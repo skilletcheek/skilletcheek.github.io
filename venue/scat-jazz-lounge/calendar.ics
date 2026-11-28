@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scat Jazz Lounge — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Scat Jazz Lounge.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-
+ united-states|8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T020000Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sheran-goodspeed-keyton%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C8-00-pm
+DESCRIPTION:Sheran Goodspeed Keyton has performed professionally for over 2
+ 0 years and has toured nationally and internationally. In music\, Sheran h
+ as worked with gospel greats Kirk Franklin and Fred Hammond\, blues great 
+ Lucky Peterson\, and many more. Known by many as DFW’s Darling Diva\, he
+ r — More: https://letsdoitdallas.com/venue/scat-jazz-lounge/
+END:VEVENT
+BEGIN:VEVENT
+UID:sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-
+ united-states|10-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T040000Z
+DTSTART:20261129T040000Z
+DTEND:20261129T070000Z
+SUMMARY:Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sheran-goodspeed-keyton%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C10-00-pm
+DESCRIPTION:Sheran Goodspeed Keyton has performed professionally for over 2
+ 0 years and has toured nationally and internationally. In music\, Sheran h
+ as worked with gospel greats Kirk Franklin and Fred Hammond\, blues great 
+ Lucky Peterson\, and many more. Known by many as DFW’s Darling Diva\, he
+ r — More: https://letsdoitdallas.com/venue/scat-jazz-lounge/
+END:VEVENT
+END:VCALENDAR

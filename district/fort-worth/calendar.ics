@@ -10,20 +10,21 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:polar-pj-party|fort-worth-museum-of-science-and-history-1600-gendy-stre
- et-fort-worth-76107-united-states|8-30-am-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261128T143000Z
-DTSTART:20261128T143000Z
-DTEND:20261128T173000Z
-SUMMARY:Polar PJ Party
-LOCATION:Fort Worth Museum of Science and History
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=polar-pj-party%7Cfort-wor
- th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107-united
- -states%7C8-30-am
-DESCRIPTION:Put on your favorite jammies\, enjoy winter activities and expe
- rience the magic of The Polar Express in the Jane & John Justin Foundation
-  Omni Theater!  Activities: 8:30 AM – 12:30 PM  Showtimes: 9:00 AM and 1
- 1:00 AM — More: https://letsdoitdallas.com/district/fort-worth/
+UID:enchanted-garden-at-the-fort-worth-botanic-garden|fort-worth-botanic-ga
+ rden-fort-worth|8-00-am-5-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T140000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+SUMMARY:Enchanted Garden at the Fort Worth Botanic Garden
+LOCATION:Fort Worth Botanic Garden
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=enchanted-garden-at-the-f
+ ort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C8-00-am-
+ 5-00-pm
+DESCRIPTION:Runs Sep 12 – Nov 30. Take a fairy-tale journey through the G
+ arden and discover a magical new exhibition featuring enchanting creatures
+  of legend. From September 12th to November 30\, twelve life-size sculptur
+ es of beloved characters—including fairies\, unicorns and wizards—will
+  be — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
@@ -93,6 +94,41 @@ DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:cliburn-family-concerts-twas-the-night-before-christmas|fort-worth-stoc
+ kyards-station-140-e-exchange-avenue-fort-worth-76164-united-states|2-30-p
+ m-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T203000Z
+DTSTART:20261128T203000Z
+DTEND:20261128T233000Z
+SUMMARY:Cliburn Family Concerts: 'Twas the Night Before Christmas
+LOCATION:Fort Worth Stockyards Station
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=cliburn-family-concerts-t
+ was-the-night-before-christmas%7Cfort-worth-stockyards-station-140-e-excha
+ nge-avenue-fort-worth-76164-united-states%7C2-30-pm
+DESCRIPTION:‘Twas the Night Before Christmas\, and all through the house\
+ , a piano was playing?! Celebrate the start of the holiday season with a o
+ ne-of-a-kind show featuring this beloved classic poem set to beautiful cla
+ ssical music while you enjoy festive crafts\, seasonal treats\, and a few 
+ s — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-light-orchestra|will-rogers-auditorium-3401-w-lancaster-fort-wor
+ th-76107-united-states|3-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T210000Z
+DTSTART:20261128T210000Z
+DTEND:20261129T000000Z
+SUMMARY:Vienna Light Orchestra
+LOCATION:Will Rogers Auditorium · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=vienna-light-orchestra%7C
+ will-rogers-auditorium-3401-w-lancaster-fort-worth-76107-united-states%7C3
+ -00-pm
+DESCRIPTION:The premier touring holiday concert of the season.   Born from 
+ the spirit of Vienna\, the birthplace of orchestral music and home to some
+  of the most celebrated Christmas concerts in the world\, The Vienna Light
+  Orchestra Christmas Tour 2026 is a global concert experience that blen 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|5-00-pm-2026-11-28@
  letsdoitdallas.com
 DTSTAMP:20261128T230000Z
@@ -104,6 +140,23 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=a-christmas-carol-fort-wo
  rth%7Ccasa-manana-fort-worth%7C5-00-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-in-the-garden-at-the-fort-worth-botanic-garden|fort-worth-bot
+ anic-garden-fort-worth|5-30-pm-9-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T233000Z
+DTSTART:20261128T233000Z
+DTEND:20261129T023000Z
+SUMMARY:Christmas in the Garden at the Fort Worth Botanic Garden
+LOCATION:Fort Worth Botanic Garden
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=christmas-in-the-garden-a
+ t-the-fort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C5
+ -30-pm-9-00-pm
+DESCRIPTION:Runs Nov 20 – Jan 3. Christmas cheer grows here! The Fort Wor
+ th Botanic Garden and Sony Music bring back Christmas in the Garden\, a ho
+ liday tradition glowing with 22 light installations and a curated soundtra
+ ck of seasonal favorites. Revisit the beloved Winter Cathedral\, discover 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:casey-rocket|hyena-s-comedy-night-club-fort-worth-fort-worth|7-00-pm-20
@@ -159,6 +212,35 @@ DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:sally-majestic|tulips-ftw-112-saint-louis-avenue-fort-worth-76104-unite
+ d-states|8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T020000Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Sally Majestic
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sally-majestic%7Ctulips-f
+ tw-112-saint-louis-avenue-fort-worth-76104-united-states%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-
+ united-states|8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T020000Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sheran-goodspeed-keyton%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C8-00-pm
+DESCRIPTION:Sheran Goodspeed Keyton has performed professionally for over 2
+ 0 years and has toured nationally and internationally. In music\, Sheran h
+ as worked with gospel greats Kirk Franklin and Fred Hammond\, blues great 
+ Lucky Peterson\, and many more. Known by many as DFW’s Darling Diva\, he
+ r — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:zro|ridglea-theater-fort-worth|8-00-pm-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261129T020000Z
 DTSTART:20261129T020000Z
@@ -182,6 +264,55 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=casey-rocket%7Chyena-s-co
  medy-night-club-fort-worth-fort-worth%7C9-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:highly-offensive-post-thanksgiving-edition|big-laugh-comedy-club-fort-w
+ orth-604-main-st-suite-100-fort-worth-tx-76102-united-states|9-30-pm-2026-
+ 11-28@letsdoitdallas.com
+DTSTAMP:20261129T033000Z
+DTSTART:20261129T033000Z
+DTEND:20261129T063000Z
+SUMMARY:Highly Offensive: Post-Thanksgiving Edition
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=highly-offensive-post-tha
+ nksgiving-edition%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-tx-76102-united-states%7C9-30-pm
+DESCRIPTION:Warning: If you cry easy\, stay home.  This is not your grandma
+ ’s comedy night. Highly Offensive is unapologetic\, unfiltered\, and gua
+ ranteed to hit nerves while splitting sides. Forget “safe spaces”. Thi
+ s is a funny space where comedians push boundaries\, roast reality\, and s
+ ay the — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ransom-rhodes|magnolia-motor-lounge-3803-southwest-blvd-fort-worth-7611
+ 6-united-states|9-30-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T033000Z
+DTSTART:20261129T033000Z
+DTEND:20261129T063000Z
+SUMMARY:Ransom Rhodes
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=ransom-rhodes%7Cmagnolia-
+ motor-lounge-3803-southwest-blvd-fort-worth-76116-united-states%7C9-30-pm
+DESCRIPTION:Ransom Rhodes  7:00 DOORS – 9:30 MUSIC   $15.00 GA ($20 at do
+ or) $120 – Table of 4 $180 – Table of 6 $240 – Table of 8  Ages 21+ 
+  @outhousetickets   Share it and tag a few friends! — More: https://le
+ tsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-
+ united-states|10-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T040000Z
+DTSTART:20261129T040000Z
+DTEND:20261129T070000Z
+SUMMARY:Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sheran-goodspeed-keyton%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C10-00-pm
+DESCRIPTION:Sheran Goodspeed Keyton has performed professionally for over 2
+ 0 years and has toured nationally and internationally. In music\, Sheran h
+ as worked with gospel greats Kirk Franklin and Fred Hammond\, blues great 
+ Lucky Peterson\, and many more. Known by many as DFW’s Darling Diva\, he
+ r — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|11-00-am-2026-11-29
@@ -584,6 +715,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=lone-star-series-texas-vs
  -tcu%7Cariat-arena-fort-worth%7C12-00-pm
 DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
  tsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|1-30-pm-2026-12-0
+ 6@letsdoitdallas.com
+DTSTAMP:20261206T193000Z
+DTSTART:20261206T193000Z
+DTEND:20261206T223000Z
+SUMMARY:Mamma Mia! - Fort Worth
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=mamma-mia-fort-worth%7Cba
+ ss-performance-hall-fort-worth%7C1-30-pm
+DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
+ om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:suites-ls-hoops-with-heart-weekend-ii|ariat-arena-fort-worth|4-00-pm-20

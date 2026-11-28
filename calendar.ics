@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
+ -details-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
+LOCATION:Gaylord Texan · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=ice-featuring-harry-potte
+ r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
+DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
+ t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
+ rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
+  breathtaking frozen displays\, two-story ice slides\, and interactive hol
+  — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:kawaii-rave|granada-theater-lower-greenville-dallas|doors-see-listing-2
  026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T000000Z
@@ -32,6 +48,39 @@ LOCATION:Rowlett
 URL:https://letsdoitdallas.com/?date=2026-11-28&e=light-up-rowlett-nominati
  on-period%7Crowlett%7Csee-details
 DESCRIPTION:Runs Nov 20 – Dec 6. — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-more-than-a-game|perot-museum-dallas|see-details-2026-11-28@lets
+ doitdallas.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Soccer: More Than A Game
+LOCATION:Perot Museum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=soccer-more-than-a-game%7
+ Cperot-museum-dallas%7Csee-details
+DESCRIPTION:Runs Mar 7 – Jan 4. Soccer: More Than A Game invites you to e
+ xperience the world’s favorite sport in a whole new way! Due to popular 
+ demand\, the Perot Museum's interactive exhibition is giving visitors even
+  more time to experience the science behind the world's most popular sport
+  — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:enchanted-garden-at-the-fort-worth-botanic-garden|fort-worth-botanic-ga
+ rden-fort-worth|8-00-am-5-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T140000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+SUMMARY:Enchanted Garden at the Fort Worth Botanic Garden
+LOCATION:Fort Worth Botanic Garden
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=enchanted-garden-at-the-f
+ ort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C8-00-am-
+ 5-00-pm
+DESCRIPTION:Runs Sep 12 – Nov 30. Take a fairy-tale journey through the G
+ arden and discover a magical new exhibition featuring enchanting creatures
+  of legend. From September 12th to November 30\, twelve life-size sculptur
+ es of beloved characters—including fairies\, unicorns and wizards—will
+  be — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
@@ -67,48 +116,52 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:turkey-trails-dallas|t-p-hill-park-3240-w-lawther-dr-dallas-tx-75214-un
- ited-states|8-00-am-2026-11-28@letsdoitdallas.com
+UID:turkey-trails-dallas|t-p-hill-park-dallas|8-00-am-11-00-am-2026-11-28@l
+ etsdoitdallas.com
 DTSTAMP:20261128T140000Z
 DTSTART:20261128T140000Z
 DTEND:20261128T170000Z
 SUMMARY:Turkey Trails- Dallas
 LOCATION:T&P Hill Park · Dallas
 URL:https://letsdoitdallas.com/?date=2026-11-28&e=turkey-trails-dallas%7Ct-
- p-hill-park-3240-w-lawther-dr-dallas-tx-75214-united-states%7C8-00-am
-DESCRIPTION:Race Day Schedule 6:30-7:45am Packet Pickup 7:55am Kids Dash (M
- eet at the Start Line and we will walk participants out to the starting ar
- ea) 8:00am National Anthem and Race Start! Results and Awards are live and
-  available at the Registration tent immediately following your finish — 
- More: https://letsdoitdallas.com/
+ p-hill-park-dallas%7C8-00-am-11-00-am
+DESCRIPTION:Enjoy a fun\, family-friendly race with 5K\, 10K\, half maratho
+ n\, 1-mile\, and kids dash options for every pace and fitness level. Regis
+ tration includes a designer shirt\, custom finisher medal\, chip timing fo
+ r select races\, free race photos\, and a slice of pie at the finish line.
+  Kid — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:polar-pj-party|fort-worth-museum-of-science-and-history-1600-gendy-stre
- et-fort-worth-76107-united-states|8-30-am-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261128T143000Z
-DTSTART:20261128T143000Z
-DTEND:20261128T173000Z
-SUMMARY:Polar PJ Party
-LOCATION:Fort Worth Museum of Science and History
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=polar-pj-party%7Cfort-wor
- th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107-united
- -states%7C8-30-am
-DESCRIPTION:Put on your favorite jammies\, enjoy winter activities and expe
- rience the magic of The Polar Express in the Jane & John Justin Foundation
-  Omni Theater!  Activities: 8:30 AM – 12:30 PM  Showtimes: 9:00 AM and 1
- 1:00 AM — More: https://letsdoitdallas.com/
+UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
+ -2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T140000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+SUMMARY:Vanta Athletics
+LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=vanta-athletics%7C12th-fl
+ oor-parking-plaza-of-the-americas-dallas%7C8-00-am
+DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
+ tion brings soccer\, basketball\, and community together 12 stories above 
+ the city. With pickup games\, tournaments\, training sessions\, events\, a
+ nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
+ hletes a — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|08-45-a
- m-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261128T144500Z
-DTSTART:20261128T144500Z
-DTEND:20261128T174500Z
-SUMMARY:Step Aerobics/Extreme Hip Hop
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=step-aerobics-extreme-hip
- -hop%7C310-e-parkerville-road-cedar-hill%7C08-45-am
-DESCRIPTION:More: https://letsdoitdallas.com/
+UID:game-changer-united-by-sports|george-w-bush-presidential-center-dallas|
+ 9-00-am-5-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T150000Z
+DTSTART:20261128T150000Z
+DTEND:20261128T180000Z
+SUMMARY:Game Changer: United by Sports
+LOCATION:George W. Bush Presidential Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=game-changer-united-by-sp
+ orts%7Cgeorge-w-bush-presidential-center-dallas%7C9-00-am-5-00-pm
+DESCRIPTION:Runs Sep 6 – Jan 10. Game Changer: United by Sports showcases
+  the power of sports in bridging divides and fostering unity across cultur
+ es through rare artifacts and inspirational stories. Explore pivotal momen
+ ts when sports brought our nation together\, such as President Bush’s fi
+  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:40-double-dutch|310-e-parkerville-road-cedar-hill|10-00-am-2026-11-28@l
@@ -123,17 +176,20 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=40-double-dutch%7C310-e-p
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2026-11-28
- @letsdoitdallas.com
+UID:7th-annual-tour-of-trees-at-trinity-falls|trinity-falls-mckinney|10-00-
+ am-5-00-pm-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T160000Z
 DTSTART:20261128T160000Z
 DTEND:20261128T190000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C10-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/
+SUMMARY:7th Annual Tour of Trees at Trinity Falls
+LOCATION:Trinity Falls · McKinney
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=7th-annual-tour-of-trees-
+ at-trinity-falls%7Ctrinity-falls-mckinney%7C10-00-am-5-00-pm
+DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
+ iday season doesn’t officially begin until they’ve walked the Tour of 
+ Trees. The 7th Annual Tour of Trees at Trinity Falls returns Saturday\, No
+ v. 14 through Sunday\, Dec. 13\, inviting visitors to stroll through beaut
+ ifull — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cocoa-cookies-christmas|1400-academy-way-desoto|10-00-am-2026-11-28@let
@@ -187,6 +243,24 @@ DESCRIPTION:Consistently rated the best local scavenger hunt since 2016!  P
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:special-exhibition-|-on-assignment-dallas-times-herald-1963|the-sixth-f
+ loor-museum-at-dealey-plaza-dallas|10-00-am-5-00-pm-2026-11-28@letsdoitdal
+ las.com
+DTSTAMP:20261128T160000Z
+DTSTART:20261128T160000Z
+DTEND:20261128T190000Z
+SUMMARY:Special Exhibition | On Assignment\, Dallas Times Herald 1963
+LOCATION:The Sixth Floor Museum at Dealey Plaza · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=special-exhibition-%7C-on
+ -assignment-dallas-times-herald-1963%7Cthe-sixth-floor-museum-at-dealey-pl
+ aza-dallas%7C10-00-am-5-00-pm
+DESCRIPTION:Runs Apr 29 – Mar 28. On Assignment: Dallas Times Herald 1963
+  is an immersive exhibition that places visitors inside the newsroom durin
+ g one of the most consequential weekends in American history. Through the 
+ work of Dallas Times Herald reporters and photographers\, the exhibition 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:stitchcraft-circle-18-|grapevine|10-00-am-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T160000Z
 DTSTART:20261128T160000Z
@@ -215,18 +289,6 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=family-story-time%7Clanca
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:family-storytime-all-ages-|1201-e-louisiana-st-mckinney|10-30-am-2026-1
- 1-28@letsdoitdallas.com
-DTSTAMP:20261128T163000Z
-DTSTART:20261128T163000Z
-DTEND:20261128T193000Z
-SUMMARY:Family Storytime (All Ages)
-LOCATION:1201 E. Louisiana St. · McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=family-storytime-all-ages
- -%7C1201-e-louisiana-st-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:home-for-the-holidays-a-mckinney-christmas|111-n-tennessee-st-mckinney|
  10-30-am-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T163000Z
@@ -239,16 +301,21 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=home-for-the-holidays-a-m
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:nature-walk-storytime-all-ages-|6861-w-eldorado-parkway-mckinney|10-30-
- am-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261128T163000Z
-DTSTART:20261128T163000Z
-DTEND:20261128T193000Z
-SUMMARY:Nature Walk Storytime (All Ages)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=nature-walk-storytime-all
- -ages-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/
+UID:black-friday-is-back-at-buffalo-exchange-with-75-off-sale-items|buffalo
+ -exchange-dallas|11-00-am-8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
+SUMMARY:Black Friday is Back at Buffalo Exchange with 75% Off Sale Items
+LOCATION:Buffalo Exchange · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=black-friday-is-back-at-b
+ uffalo-exchange-with-75-off-sale-items%7Cbuffalo-exchange-dallas%7C11-00-a
+ m-8-00-pm
+DESCRIPTION:Runs Nov 25 – Nov 30. Get your wishlists ready! From Wednesda
+ y\, 11/25 through Monday 11/30\, we’re giving you a head start on holida
+ y shopping with a sweet Black Friday deal: shop a special selection of clo
+ thes\, shoes and accessories at 75% off at all Buffalo Exchange locations\
+ , e — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
@@ -358,6 +425,36 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=saturday-music-series-at-
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
+ 6011-united-states|11-00-am-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
+SUMMARY:Texas Christkindl Market
+LOCATION:Globe Life Field · Arlington
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=texas-christkindl-market%
+ 7Cglobe-life-field-734-stadium-drive-arlington-76011-united-states%7C11-00
+ -am
+DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
+  Experience the magic of the holidays at the Texas Christkindl Market!    
+ Experience the magic of the holiday season at the Texas Christkindl Market
+ \, returning to the North Plaza at Globe Life Field in Arlington\, Texas! 
+ Ins — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|11-30-am-2026-11-28
+ @letsdoitdallas.com
+DTSTAMP:20261128T173000Z
+DTSTART:20261128T173000Z
+DTEND:20261128T203000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C11-30-am
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:block-builders-club|lancaster-veterans-memorial-library-1600-veterans-m
  emorial-parkway-lancaster|11-30-am-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T173000Z
@@ -390,17 +487,21 @@ DESCRIPTION:Registration Required to attend. Ongoing Campaign. Join us in t
  ore: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|12-00-pm-2026-11-28
- @letsdoitdallas.com
+UID:audatours-dallas-audio-tour-skyscraper-stories-timeless-towers|fountain
+ -place-dallas|12-00-pm-2-00-pm-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T180000Z
 DTSTART:20261128T180000Z
 DTEND:20261128T210000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C12-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/
+SUMMARY:AudaTours Dallas Audio Tour: Skyscraper Stories & Timeless Towers
+LOCATION:Fountain Place · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=audatours-dallas-audio-to
+ ur-skyscraper-stories-timeless-towers%7Cfountain-place-dallas%7C12-00-pm-2
+ -00-pm
+DESCRIPTION:Runs Feb 8 – Dec 31. Neon-lit towers and hidden sanctuaries s
+ hape Dallas night and day\, but most never scratch the surface. Beneath th
+ e glass and gospel lies a city fueled by wild ambitions and untold secrets
+ . This self-guided audio tour guides you down bustling sidewalks and qui 
+ — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:elite-fit-camp|310-e-parkerville-road-cedar-hill|12-00-pm-2026-11-28@le
@@ -659,6 +760,24 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:cliburn-family-concerts-twas-the-night-before-christmas|fort-worth-stoc
+ kyards-station-140-e-exchange-avenue-fort-worth-76164-united-states|2-30-p
+ m-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T203000Z
+DTSTART:20261128T203000Z
+DTEND:20261128T233000Z
+SUMMARY:Cliburn Family Concerts: 'Twas the Night Before Christmas
+LOCATION:Fort Worth Stockyards Station
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=cliburn-family-concerts-t
+ was-the-night-before-christmas%7Cfort-worth-stockyards-station-140-e-excha
+ nge-avenue-fort-worth-76164-united-states%7C2-30-pm
+DESCRIPTION:‘Twas the Night Before Christmas\, and all through the house\
+ , a piano was playing?! Celebrate the start of the holiday season with a o
+ ne-of-a-kind show featuring this beloved classic poem set to beautiful cla
+ ssical music while you enjoy festive crafts\, seasonal treats\, and a few 
+ s — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:dr-seuss-how-the-grinch-stole-christmas-the-musical-touring-|music-hall
  -at-fair-park-dallas|3-00-pm-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261128T210000Z
@@ -684,6 +803,23 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=north-texas-mean-green-fo
  otball-vs-uab-blazers-football%7Cdatcu-stadium-denton%7C3-00-pm
 DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
  as.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-light-orchestra|will-rogers-auditorium-3401-w-lancaster-fort-wor
+ th-76107-united-states|3-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T210000Z
+DTSTART:20261128T210000Z
+DTEND:20261129T000000Z
+SUMMARY:Vienna Light Orchestra
+LOCATION:Will Rogers Auditorium · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=vienna-light-orchestra%7C
+ will-rogers-auditorium-3401-w-lancaster-fort-worth-76107-united-states%7C3
+ -00-pm
+DESCRIPTION:The premier touring holiday concert of the season.   Born from 
+ the spirit of Vienna\, the birthplace of orchestral music and home to some
+  of the most celebrated Christmas concerts in the world\, The Vienna Light
+  Orchestra Christmas Tour 2026 is a global concert experience that blen 
+ — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2026-11-28@
@@ -736,6 +872,41 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=disney-on-ice-presents-ma
  gic-in-the-stars%7Ccredit-union-of-texas-event-center-allen%7C5-00-pm
 DESCRIPTION:Ice Shows event via Ticketmaster. — More: https://letsdoitdal
  las.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:highland-park-christmas-carriage-tours-by-sacred-spur|central-commons-c
+ arriage-tour-departure-point-dallas|5-00-pm-10-00-pm-2026-11-28@letsdoitda
+ llas.com
+DTSTAMP:20261128T230000Z
+DTSTART:20261128T230000Z
+DTEND:20261129T020000Z
+SUMMARY:Highland Park Christmas Carriage Tours by Sacred Spur
+LOCATION:Central Commons — Carriage Tour Departure Point · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=highland-park-christmas-c
+ arriage-tours-by-sacred-spur%7Ccentral-commons-carriage-tour-departure-poi
+ nt-dallas%7C5-00-pm-10-00-pm
+DESCRIPTION:Runs Nov 27 – Dec 31. Celebrate the Christmas season with Hig
+ hland Park Christmas Carriage Tours by Sacred Spur Carriage Company. Enjoy
+  a private\, 60-minute horse-drawn carriage ride through Highland Park’s
+  holiday lights\, departing from Central Commons in Dallas. Choose a carri
+ a — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-in-the-garden-at-the-fort-worth-botanic-garden|fort-worth-bot
+ anic-garden-fort-worth|5-30-pm-9-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T233000Z
+DTSTART:20261128T233000Z
+DTEND:20261129T023000Z
+SUMMARY:Christmas in the Garden at the Fort Worth Botanic Garden
+LOCATION:Fort Worth Botanic Garden
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=christmas-in-the-garden-a
+ t-the-fort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C5
+ -30-pm-9-00-pm
+DESCRIPTION:Runs Nov 20 – Jan 3. Christmas cheer grows here! The Fort Wor
+ th Botanic Garden and Sony Music bring back Christmas in the Garden\, a ho
+ liday tradition glowing with 22 light installations and a curated soundtra
+ ck of seasonal favorites. Revisit the beloved Winter Cathedral\, discover 
+ — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-magical-night-at-vitruvian-lights|vitruvian-park-addison|6-00-pm-10-0
@@ -818,6 +989,22 @@ DESCRIPTION:ncaa soccer event via SeatGeek. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:santa-paws-at-galleria-dallas|galleria-dallas-dallas|6-00-pm-9-00-pm-20
+ 26-11-28@letsdoitdallas.com
+DTSTAMP:20261129T000000Z
+DTSTART:20261129T000000Z
+DTEND:20261129T030000Z
+SUMMARY:Santa Paws at Galleria Dallas
+LOCATION:Galleria Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=santa-paws-at-galleria-da
+ llas%7Cgalleria-dallas-dallas%7C6-00-pm-9-00-pm
+DESCRIPTION:Runs Nov 18 – Dec 23. Ever wanted to have your precious fur b
+ aby take a photo with Santa? This year you can at Galleria Dallas! Bring y
+ our cat or dog that is under 100 pounds to our special event on Wednesdays
+ \, Nov. 18-Dec. 23 from 6 p.m. to close. Each day during the holiday sea 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker-arlington|arlington-music-hall-arlington|6-00-pm-2026-11
  -28@letsdoitdallas.com
 DTSTAMP:20261129T000000Z
@@ -840,6 +1027,21 @@ LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-11-28&e=volleyball-open-play%7C31
  0-e-parkerville-road-cedar-hill%7C06-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-very-stix-christmas|mckinney|7-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T010000Z
+DTSTART:20261129T010000Z
+DTEND:20261129T040000Z
+SUMMARY:A Very Stix Christmas
+LOCATION:McKinney
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=a-very-stix-christmas%7Cm
+ ckinney%7C7-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
+ ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
+ th festive events throughout the holiday season. Enjoy Pictures with Santa
+ \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
+ ight — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:avant-chamber-ballet-the-nutcracker|moody-performance-hall-dallas|7-00-
@@ -1053,6 +1255,22 @@ DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
  las.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051-unit
+ ed-states|7-30-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T013000Z
+DTSTART:20261129T013000Z
+DTEND:20261129T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051-united-states%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:home-for-the-holidays|bass-performance-hall-fort-worth|7-30-pm-2026-11-
  28@letsdoitdallas.com
 DTSTAMP:20261129T013000Z
@@ -1162,6 +1380,48 @@ DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/
 END:VEVENT
 BEGIN:VEVENT
+UID:conep-trappii-2-world-tour|texas-live-1650-east-randol-mill-road-arling
+ ton-76011-united-states|8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T020000Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Conep TRAPPii 2 World Tour
+LOCATION:Texas Live! · Arlington
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=conep-trappii-2-world-tou
+ r%7Ctexas-live-1650-east-randol-mill-road-arlington-76011-united-states%7C
+ 8-00-pm
+DESCRIPTION:CONEP brings his TRAPPii 2 World Tour to PBR Texas at Texas Liv
+ e! — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:sally-majestic|tulips-ftw-112-saint-louis-avenue-fort-worth-76104-unite
+ d-states|8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T020000Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Sally Majestic
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sally-majestic%7Ctulips-f
+ tw-112-saint-louis-avenue-fort-worth-76104-united-states%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-
+ united-states|8-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T020000Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sheran-goodspeed-keyton%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C8-00-pm
+DESCRIPTION:Sheran Goodspeed Keyton has performed professionally for over 2
+ 0 years and has toured nationally and internationally. In music\, Sheran h
+ as worked with gospel greats Kirk Franklin and Fred Hammond\, blues great 
+ Lucky Peterson\, and many more. Known by many as DFW’s Darling Diva\, he
+ r — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:sunday-cruise|rubber-gloves-denton|8-00-pm-2026-11-28@letsdoitdallas.co
  m
 DTSTAMP:20261129T020000Z
@@ -1226,6 +1486,21 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:rock-and-roll-over-w-infestation|fat-daddy-s-mansfield-781-west-debbie-
+ lane-mansfield-76063-united-states|8-30-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T023000Z
+DTSTART:20261129T023000Z
+DTEND:20261129T053000Z
+SUMMARY:Rock and Roll Over w/Infestation
+LOCATION:Fat Daddy’s Mansfield
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=rock-and-roll-over-w-infe
+ station%7Cfat-daddy-s-mansfield-781-west-debbie-lane-mansfield-76063-unite
+ d-states%7C8-30-pm
+DESCRIPTION:Infestation – A Salute to the Music of Ratt $5 online or with
+  reservation at the bar $7 at the door — More: https://letsdoitdallas.co
+ m/
+END:VEVENT
+BEGIN:VEVENT
 UID:deorro-ages-18-|silo-dallas|9-00-pm-2026-11-28@letsdoitdallas.com
 DTSTAMP:20261129T030000Z
 DTSTART:20261129T030000Z
@@ -1236,19 +1511,6 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=deorro-ages-18-%7Csilo-da
  llas%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/
-END:VEVENT
-BEGIN:VEVENT
-UID:emo-nite-event-18-|puzzles-deep-ellum-dallas|9-00-pm-2026-11-28@letsdoi
- tdallas.com
-DTSTAMP:20261129T030000Z
-DTSTART:20261129T030000Z
-DTEND:20261129T060000Z
-SUMMARY:Emo Nite ( Event) (18+)
-LOCATION:Puzzles Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=emo-nite-event-18-%7Cpuzz
- les-deep-ellum-dallas%7C9-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/
 END:VEVENT
 BEGIN:VEVENT
 UID:emo-nite-18-|deep-ellum-live-dallas|9-00-pm-2026-11-28@letsdoitdallas.c
@@ -1316,6 +1578,39 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:highly-offensive-post-thanksgiving-edition|big-laugh-comedy-club-fort-w
+ orth-604-main-st-suite-100-fort-worth-tx-76102-united-states|9-30-pm-2026-
+ 11-28@letsdoitdallas.com
+DTSTAMP:20261129T033000Z
+DTSTART:20261129T033000Z
+DTEND:20261129T063000Z
+SUMMARY:Highly Offensive: Post-Thanksgiving Edition
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=highly-offensive-post-tha
+ nksgiving-edition%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-tx-76102-united-states%7C9-30-pm
+DESCRIPTION:Warning: If you cry easy\, stay home.  This is not your grandma
+ ’s comedy night. Highly Offensive is unapologetic\, unfiltered\, and gua
+ ranteed to hit nerves while splitting sides. Forget “safe spaces”. Thi
+ s is a funny space where comedians push boundaries\, roast reality\, and s
+ ay the — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ransom-rhodes|magnolia-motor-lounge-3803-southwest-blvd-fort-worth-7611
+ 6-united-states|9-30-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T033000Z
+DTSTART:20261129T033000Z
+DTEND:20261129T063000Z
+SUMMARY:Ransom Rhodes
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=ransom-rhodes%7Cmagnolia-
+ motor-lounge-3803-southwest-blvd-fort-worth-76116-united-states%7C9-30-pm
+DESCRIPTION:Ransom Rhodes  7:00 DOORS – 9:30 MUSIC   $15.00 GA ($20 at do
+ or) $120 – Table of 4 $180 – Table of 6 $240 – Table of 8  Ages 21+ 
+  @outhousetickets   Share it and tag a few friends! — More: https://le
+ tsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:sophie-buddle|hyena-s-comedy-nightclub-dallas-dallas|9-30-pm-2026-11-28
  @letsdoitdallas.com
 DTSTAMP:20261129T033000Z
@@ -1339,6 +1634,22 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=habibi-please-%7Ccandlero
  om-dallas%7C10-00-pm
 DESCRIPTION:Habibi Please… at Candleroom\, a nightlife lounge and event v
  enue on Henderson Avenue in Dallas. — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-
+ united-states|10-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T040000Z
+DTSTART:20261129T040000Z
+DTEND:20261129T070000Z
+SUMMARY:Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=sheran-goodspeed-keyton%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C10-00-pm
+DESCRIPTION:Sheran Goodspeed Keyton has performed professionally for over 2
+ 0 years and has toured nationally and internationally. In music\, Sheran h
+ as worked with gospel greats Kirk Franklin and Fred Hammond\, blues great 
+ Lucky Peterson\, and many more. Known by many as DFW’s Darling Diva\, he
+ r — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:william-clark-green-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2026-1
@@ -1366,6 +1677,22 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=zillamatic-at-ctrl-room-1
 DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-tx-music-bingo-at-punch-bowl-social|punch-bowl-social-dallas-dal
+ las|see-details-2026-11-29@letsdoitdallas.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Dallas\, TX - Music Bingo at Punch Bowl Social
+LOCATION:Punch Bowl Social Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-29&e=dallas-tx-music-bingo-at-
+ punch-bowl-social%7Cpunch-bowl-social-dallas-dallas%7Csee-details
+DESCRIPTION:Runs Apr 26 – Dec 27. A fun weekly game that blends bingo wit
+ h music trivia. Hosted by Headtilt Entertainment\, players listen to songs
+  and mark their cards as tracks are called\, competing to win prizes while
+  enjoying food\, craft cocktails\, drink specials\, and great vibes. It’
+ s a — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:light-up-rowlett-nomination-period|rowlett|see-details-2026-11-29@letsd
  oitdallas.com
 DTSTAMP:20261129T000000Z
@@ -1376,6 +1703,23 @@ LOCATION:Rowlett
 URL:https://letsdoitdallas.com/?date=2026-11-29&e=light-up-rowlett-nominati
  on-period%7Crowlett%7Csee-details
 DESCRIPTION:Runs Nov 20 – Dec 6. — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-tx-76051-united-states|8-00-am-2026-11-29@letsdoitdallas.com
+DTSTAMP:20261129T140000Z
+DTSTART:20261129T140000Z
+DTEND:20261129T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-11-29&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-tx-76051-united-states%7
+ C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly\, a
+  live immersive performance series inside The Real Unreal. Blending intera
+ ctive theater with a rotating lineup of North Texas talent\, the experienc
+ e unfolds around guests as they explore\, featuring music\, dance\, comedy
+ \, — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2026-11-29
@@ -5033,18 +5377,6 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:tbd-at-dallas-mavericks|american-airlines-center-dallas|3-30-am-2026-12
- -04@letsdoitdallas.com
-DTSTAMP:20261204T093000Z
-DTSTART:20261204T093000Z
-DTEND:20261204T123000Z
-SUMMARY:TBD at Dallas Mavericks
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=tbd-at-dallas-mavericks%7
- Camerican-airlines-center-dallas%7C3-30-am
-DESCRIPTION:nba event via SeatGeek. — More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:chair-volleyball|310-e-parkerville-road-cedar-hill|09-30-am-2026-12-04@
  letsdoitdallas.com
 DTSTAMP:20261204T153000Z
@@ -5596,6 +5928,19 @@ DESCRIPTION:family event via SeatGeek. — More: https://letsdoitdallas.com
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever-presented-by-garland-civic-theatre|300-
+ n-fifth-street-garland|07-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T013000Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:The Best Christmas Pageant Ever presented by Garland Civic Theatre
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-best-christmas-pagean
+ t-ever-presented-by-garland-civic-theatre%7C300-n-fifth-street-garland%7C0
+ 7-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|7-30-pm-2
  026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T013000Z
@@ -5606,18 +5951,6 @@ LOCATION:Terrell Performing Arts Center
 URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-terrell%7C
  terrell-performing-arts-center-terrell%7C7-30-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
- t-garland|07-30-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T013000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:The Nutcracker presented by the Dallas Ballet Company
-LOCATION:300 N Fifth Street · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-presented-
- by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C07-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:asif-ali|hyena-s-comedy-nightclub-dallas-dallas|8-00-pm-2026-12-04@lets
@@ -5773,6 +6106,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-04&e=trapt%7Clove-war-in-texas
  -plano%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-mavericks-vs-san-antonio-spurs|american-airlines-center-dallas|8
+ -30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T023000Z
+DTSTART:20261205T023000Z
+DTEND:20261205T053000Z
+SUMMARY:Dallas Mavericks vs. San Antonio Spurs
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=dallas-mavericks-vs-san-a
+ ntonio-spurs%7Camerican-airlines-center-dallas%7C8-30-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:prime-time-comedy|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2
@@ -7828,6 +8174,32 @@ DESCRIPTION:Join us every Sunday afternoon for an open play Mahjong program
   PM 310 E. Parkerville RoadCedar Hill\, TX 75104 https://www.cedarhilltx.c
  om/Calendar.aspx?EID=19103/639148837140000000 — More: https://letsdoitda
  llas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cirque-italia-grand-prairie|traders-village-grand-prairie-grand-prairie
+ |1-30-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T193000Z
+DTSTART:20261206T193000Z
+DTEND:20261206T223000Z
+SUMMARY:Cirque Italia - Grand Prairie
+LOCATION:Traders Village - Grand Prairie
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=cirque-italia-grand-prair
+ ie%7Ctraders-village-grand-prairie-grand-prairie%7C1-30-pm
+DESCRIPTION:circus event via SeatGeek. — More: https://letsdoitdallas.com
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|1-30-pm-2026-12-0
+ 6@letsdoitdallas.com
+DTSTAMP:20261206T193000Z
+DTSTART:20261206T193000Z
+DTEND:20261206T223000Z
+SUMMARY:Mamma Mia! - Fort Worth
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=mamma-mia-fort-worth%7Cba
+ ss-performance-hall-fort-worth%7C1-30-pm
+DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
@@ -11215,6 +11587,219 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:coffee-with-a-cop|3535-glenshire-drive-balch-springs|07-00-am-2026-12-1
+ 2@letsdoitdallas.com
+DTSTAMP:20261212T130000Z
+DTSTART:20261212T130000Z
+DTEND:20261212T160000Z
+SUMMARY:Coffee with a Cop
+LOCATION:3535 Glenshire Drive · Balch Springs
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=coffee-with-a-cop%7C3535-
+ glenshire-drive-balch-springs%7C07-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cpr-class|7202-dick-fisher-drive-n-nrh-public-safety-training-center-no
+ rth-richland-hills|08-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T140000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T170000Z
+SUMMARY:CPR Class
+LOCATION:7202 Dick Fisher Drive N · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=cpr-class%7C7202-dick-fis
+ her-drive-n-nrh-public-safety-training-center-north-richland-hills%7C08-00
+ -am
+DESCRIPTION:Learn CPR and save a life! The NRH Fire Department conducts CPR
+  classes each month for the community. Advance registration required. Dece
+ mber 12\, 2026 08:00 AM - 12:00 PM 7202 Dick Fisher Drive N NRH Public Saf
+ ety Training CenterNorth Richland Hills\, TX 76180 https://www.nrhtx.co 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|08-45-a
+ m-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T144500Z
+DTSTART:20261212T144500Z
+DTEND:20261212T174500Z
+SUMMARY:Step Aerobics/Extreme Hip Hop
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=step-aerobics-extreme-hip
+ -hop%7C310-e-parkerville-road-cedar-hill%7C08-45-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:breakfast-with-santa|6200-skylark-circle-north-richland-hills|09-00-am-
+ 2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T150000Z
+DTSTART:20261212T150000Z
+DTEND:20261212T180000Z
+SUMMARY:Breakfast with Santa
+LOCATION:6200 Skylark Circle · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=breakfast-with-santa%7C62
+ 00-skylark-circle-north-richland-hills%7C09-00-am
+DESCRIPTION:Join Iron Horse Golf Course for a magical morning of joy and la
+ ughter at the Breakfast with Santa event! Children are encouraged to bring
+  their letters to Santa and Iron Horse staff will be accepting toy donatio
+ ns for Toys for Tots at the event. Reservations are required. Decembe — 
+ More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:tell-your-story-photography-class|cedar-hill|09-30-am-2026-12-12@letsdo
+ itdallas.com
+DTSTAMP:20261212T153000Z
+DTSTART:20261212T153000Z
+DTEND:20261212T183000Z
+SUMMARY:Tell Your Story Photography Class
+LOCATION:Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=tell-your-story-photograp
+ hy-class%7Ccedar-hill%7C09-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:40-double-dutch|310-e-parkerville-road-cedar-hill|10-00-am-2026-12-12@l
+ etsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:40+ Double Dutch
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=40-double-dutch%7C310-e-p
+ arkerville-road-cedar-hill%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-at-the-ranch|florence-ranch-homestead-1424-barnes-bridge-rd-m
+ esquite|10-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Christmas at the Ranch
+LOCATION:Florence Ranch Homestead · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-at-the-ranch%7C
+ florence-ranch-homestead-1424-barnes-bridge-rd-mesquite%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:farmers-market-storytime-all-ages-10-am|315-s-chestnut-st-mckinney|10-0
+ 0-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Farmers Market Storytime (All Ages) - 10 AM
+LOCATION:315 S Chestnut St · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=farmers-market-storytime-
+ all-ages-10-am%7C315-s-chestnut-st-mckinney%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:furry-family-holiday-photos|1400-academy-way-desoto|10-00-am-2026-12-12
+ @letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Furry Family Holiday Photos
+LOCATION:1400 Academy Way · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=furry-family-holiday-phot
+ os%7C1400-academy-way-desoto%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:second-saturday-at-heritage-heritage-hollow|6455-page-street-frisco|10-
+ 00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Second Saturday at Heritage: Heritage Hollow
+LOCATION:6455 Page Street · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=second-saturday-at-herita
+ ge-heritage-hollow%7C6455-page-street-frisco%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:stitchcraft-circle-18-|grapevine|10-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Stitchcraft Circle (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=stitchcraft-circle-18-%7C
+ grapevine%7C10-00-am
+DESCRIPTION:Help us make quilts for the Grapevine Animal Shelter & local ho
+ spital or bring your own stitching project. Adults only (18+)\, Library Ca
+ rd & Registration Required to attend. December 12\, 2026 10:00 AM - 01:00 
+ PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:crafts-and-cocoa|west-garland-library-garland|10-30-am-2026-12-12@letsd
+ oitdallas.com
+DTSTAMP:20261212T163000Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Crafts and Cocoa
+LOCATION:West Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=crafts-and-cocoa%7Cwest-g
+ arland-library-garland%7C10-30-am
+DESCRIPTION:10:30 a.m.\; Start the holiday season with a morning of hot coc
+ oa and holiday crafts! Families with children of all ages can make a varie
+ ty of seasonal crafts to decorate their homes or gift to a loved one and m
+ ake a keepsake ornament to remember their time spent together at the l —
+  More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-story-time|lancaster-veterans-memorial-library-1600-veterans-mem
+ orial-parkway-lancaster|10-30-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T163000Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Family Story Time
+LOCATION:Lancaster Veterans Memorial Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=family-story-time%7Clanca
+ ster-veterans-memorial-library-1600-veterans-memorial-parkway-lancaster%7C
+ 10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2026-12-12@l
+ etsdoitdallas.com
+DTSTAMP:20261212T163000Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:story-time-for-tots-18mo-3y-|104-s-wisteria-st-mansfield|10-30-am-2026-
+ 12-12@letsdoitdallas.com
+DTSTAMP:20261212T163000Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Story Time for Tots (18mo-3Y)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=story-time-for-tots-18mo-
+ 3y-%7C104-s-wisteria-st-mansfield%7C10-30-am
+DESCRIPTION:Come enjoy books\, songs\, finger-plays and rhymes. Story Time 
+ for Tots introduces toddlers and parents to developmentally appropriate li
+ terature and related activities. It introduces group listening skills and 
+ provides interaction with others. December 12\, 2026 10:30 AM - 11:00 AM 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ambassador-animal-encounter|dogwood-canyon-audubon-center-cedar-hill|11
+ -00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Ambassador Animal Encounter
+LOCATION:Dogwood Canyon Audubon Center · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=ambassador-animal-encount
+ er%7Cdogwood-canyon-audubon-center-cedar-hill%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-symphony-orchestra|morton-meyerson-symphony-center-dallas|11-00-
  am-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T170000Z
@@ -11226,6 +11811,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=dallas-symphony-orchestra
  %7Cmorton-meyerson-symphony-center-dallas%7C11-00-am
 DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
  las.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-concert-with-opera-underground|200-s-main-st-prosper|11-00-am-2
+ 026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Holiday Concert with Opera Underground
+LOCATION:200 S Main St · Prosper
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-concert-with-oper
+ a-underground%7C200-s-main-st-prosper%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-tea-at-restaurant-degolyer|restaurant-degolyer-at-the-dallas-ar
@@ -11245,6 +11842,90 @@ DESCRIPTION:A seasonal three-course seated tea in the DeGolyer Tea Room of
  e: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
+ sco|11-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Saturday Music Series at Frisco Fresh Market
+LOCATION:9215 John W. Elliott Dr · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=saturday-music-series-at-
+ frisco-fresh-market%7C9215-john-w-elliott-dr-frisco%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-and-paint-ages-18-|north-garland-library-garland|11-00-am-2026-12-1
+ 2@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Tea and Paint (Ages 18+)
+LOCATION:North Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=tea-and-paint-ages-18-%7C
+ north-garland-library-garland%7C11-00-am
+DESCRIPTION:11:00 a.m.\; Get ready for a fun\, laid-back\, in-person sessio
+ n where you can unleash your creativity while sipping a nice cup of tea or
+  favorite drink. No experience necessary\, just bring your creativity and 
+ join us for some artistic fun! December 12\, 2026 11:00 AM - 01:00 PM 3845
+  — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:block-builders-club|lancaster-veterans-memorial-library-1600-veterans-m
+ emorial-parkway-lancaster|11-30-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T173000Z
+DTSTART:20261212T173000Z
+DTEND:20261212T203000Z
+SUMMARY:Block Builders Club
+LOCATION:Lancaster Veterans Memorial Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=block-builders-club%7Clan
+ caster-veterans-memorial-library-1600-veterans-memorial-parkway-lancaster%
+ 7C11-30-am
+DESCRIPTION:Where creativity meets construction! December 12\, 2026 11:30 A
+ M - 12:30 PM Lancaster Veterans Memorial Library 1600 Veterans Memorial Pa
+ rkwayLancaster\, TX 75146 https://www.lancaster-tx.com/Calendar.aspx?EID=8
+ 155/639151463420000000 — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:elite-fit-camp|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-12@le
+ tsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Elite Fit Camp
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=elite-fit-camp%7C310-e-pa
+ rkerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:envision-dance-class|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12
+ -12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Envision Dance Class
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=envision-dance-class%7C31
+ 0-e-parkerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:This Adult Movement Class blends modern\, ballet\, and social d
+ ancing to build strength\, confidence\, and expressive movement! Perfect f
+ or beginners and returning dancers! December 12\, 2026 12:00 PM - 01:15 PM
+  310 E. Parkerville RoadCedar Hill\, TX 75104 https://www.cedarhilltx.com/
+ C — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
  26-12-12@letsdoitdallas.com
 DTSTAMP:20261212T180000Z
@@ -11256,6 +11937,105 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=family-magic-comedy-for-a
  ll-ages%7Carlington-improv-arlington%7C12-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/
+END:VEVENT
+BEGIN:VEVENT
+UID:junk-journaling-teen-adult-|8383-preston-center-plaza-suite-200-univers
+ ity-park|12-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Junk Journaling (Teen/Adult)
+LOCATION:8383 Preston Center Plaza · University Park
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=junk-journaling-teen-adul
+ t-%7C8383-preston-center-plaza-suite-200-university-park%7C12-00-pm
+DESCRIPTION:Get cozy at the library for an hour of junk journaling time! De
+ cember 12\, 2026 12:00 PM - 01:30 PM 8383 Preston Center Plaza Suite 200Un
+ iversity Park\, TX 75205 https://www.uptexas.org/Calendar.aspx?EID=3611/63
+ 9300141280000000 — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-12@let
+ sdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Lunch Circuit
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=lunch-circuit%7C310-e-par
+ kerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:pipe-cleaner-snowflakes-family-|104-s-wisteria-st-mansfield|12-00-pm-20
+ 26-12-12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Pipe Cleaner Snowflakes (Family)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=pipe-cleaner-snowflakes-f
+ amily-%7C104-s-wisteria-st-mansfield%7C12-00-pm
+DESCRIPTION:It’s getting chilly and we’re feeling it at MPL! Join us fo
+ r some creative family fun and make your very own snowflake out of pipe cl
+ eaners and pony beads. All supplies provided. Registration is required. De
+ cember 12\, 2026 12:00 PM - 01:00 PM 104 S. Wisteria St.Mansfield\, TX 760
+ 6 — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:recording-studio-attended|grapevine|12-00-pm-2026-12-12@letsdoitdallas.
+ com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Recording Studio Attended
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=recording-studio-attended
+ %7Cgrapevine%7C12-00-pm
+DESCRIPTION:Interested in podcasting or recording music? Come learn how to 
+ use the library’s Recording Studio! To reserve and use the Recording Stu
+ dio\, you must first complete a mandatory orientation. Orientations are of
+ fered on Saturdays from 12 to 4 pm. No registration or appointment neede 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:sparkz-cheerleading|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-
+ 12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Sparkz Cheerleading
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=sparkz-cheerleading%7C310
+ -e-parkerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:youth-programs-open-house|5828-nancy-jane-lane-frisco|12-00-pm-2026-12-
+ 12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Youth Programs Open House
+LOCATION:5828 Nancy Jane Lane · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=youth-programs-open-house
+ %7C5828-nancy-jane-lane-frisco%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:d-d-5e-campaign-full|1201-municipal-way-grapevine|12-30-pm-2026-12-12@l
+ etsdoitdallas.com
+DTSTAMP:20261212T183000Z
+DTSTART:20261212T183000Z
+DTEND:20261212T213000Z
+SUMMARY:D&D 5e Campaign- Full
+LOCATION:1201 Municipal Way · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=d-d-5e-campaign-full%7C12
+ 01-municipal-way-grapevine%7C12-30-pm
+DESCRIPTION:Registration Required to attend. Ongoing Campaign. Join us in t
+ he Library Boardroom for the ongoing campaign of D&D 5e. Space for this ga
+ me is very limited but new players are welcome. We invite everyone that wo
+ uld like to spectate or get additional information to join us at any — M
+ ore: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-duel-minnesota-v-smu|fifth-third-arena-frisco|12-30-pm-2026-12-1
@@ -11271,6 +12051,42 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:scuba-with-santa-2026|5828-nancy-jane-lane-frisco|12-30-pm-2026-12-12@l
+ etsdoitdallas.com
+DTSTAMP:20261212T183000Z
+DTSTART:20261212T183000Z
+DTEND:20261212T213000Z
+SUMMARY:Scuba with Santa 2026
+LOCATION:5828 Nancy Jane Lane · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=scuba-with-santa-2026%7C5
+ 828-nancy-jane-lane-frisco%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:71st-annual-christmas-parade-and-festival-a-willy-wonka-christmas|lanca
+ ster|01-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:71st Annual Christmas Parade and Festival: A Willy Wonka Christmas
+LOCATION:Lancaster
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=71st-annual-christmas-par
+ ade-and-festival-a-willy-wonka-christmas%7Clancaster%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cuentos-stories-bilingual-storytime|desoto|01-00-pm-2026-12-12@letsdoit
+ dallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Cuentos & Stories - Bilingual Storytime
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=cuentos-stories-bilingual
+ -storytime%7Cdesoto%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-wino-fest|venture-x-braniff-centre-7701-lemmon-ave-dallas|1-00-p
  m-6-00-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T190000Z
@@ -11284,6 +12100,48 @@ DESCRIPTION:An indoor tasting of 40+ Texas wines\, with live music\, food v
  endors and a souvenir glass\; attendance is capped to keep it small. Ticke
  ts are $40\, on sale for $20 at the time of listing. — More: https://let
  sdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:games-galore-13-|104-s-wisteria-st-mansfield|01-00-pm-2026-12-12@letsdo
+ itdallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Games Galore (13+)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=games-galore-13-%7C104-s-
+ wisteria-st-mansfield%7C01-00-pm
+DESCRIPTION:Game on at the Mansfield Public Library! Choose your favorite w
+ ay to play. Board games\, card games\, and Nintendo Switch games are avail
+ able for players of all ages! VR headsets are available for ages 13 and up
+ . No registration required. December 12\, 2026 01:00 PM - 03:00 PM 104 S 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-candlemaking-adults-|6861-w-eldorado-parkway-mckinney|01-00-pm-
+ 2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Holiday Candlemaking (Adults)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-candlemaking-adul
+ ts-%7C6861-w-eldorado-parkway-mckinney%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-story-time|4700-drexel-dr-highland-park|01-00-pm-2026-12-12@letsd
+ oitdallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Santa Story Time
+LOCATION:4700 Drexel Dr · Highland Park
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=santa-story-time%7C4700-d
+ rexel-dr-highland-park%7C01-00-pm
+DESCRIPTION:Join us for Santa Story Time! December 12\, 2026 01:00 PM - 02:
+ 00 PM 4700 Drexel DrHighland Park\, TX 75205 https://www.hptx.org/Calendar
+ .aspx?EID=5389/639260419920000000 — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
@@ -11325,6 +12183,50 @@ DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
  las.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:letters-with-santa|2600-oates-drive-mesquite|02-00-pm-2026-12-12@letsdo
+ itdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:Letters with Santa
+LOCATION:2600 Oates Drive · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=letters-with-santa%7C2600
+ -oates-drive-mesquite%7C02-00-pm
+DESCRIPTION:Enjoy cozy Christmas stories from the big man himself\, and the
+ n write letters for Santa to take back to the North Pole! December 12\, 20
+ 26 02:00 PM - 03:00 PM 2600 Oates DriveMesquite\, TX 75150 https://www.cit
+ yofmesquite.com/Calendar.aspx?EID=11761/639298222020000000 — More: https
+ ://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:reading-tails|211-e-pleasant-run-rd-suite-c-desoto|02-00-pm-2026-12-12@
+ letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:Reading Tails
+LOCATION:211 E. Pleasant Run Rd. Suite C · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=reading-tails%7C211-e-ple
+ asant-run-rd-suite-c-desoto%7C02-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:second-saturday-book-club-saturday-december-12-at-2-00-p-m-|3900-main-s
+ treet-rowlett|02-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:Second Saturday Book Club – Saturday\, December 12 at 2:00 p.m.
+LOCATION:3900 Main Street · Rowlett
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=second-saturday-book-club
+ -saturday-december-12-at-2-00-p-m-%7C3900-main-street-rowlett%7C02-00-pm
+DESCRIPTION:A book club that explores different genres each month. This mon
+ th’s read is Remarkably Bright Creatures by Shelby Van Pelt. December 12
+ \, 2026 02:00 PM - 11:59 PM 3900 Main StreetRowlett\, TX 75088 https://www
+ .rowletttx.gov/Calendar.aspx?EID=17650/639310264010000000 — More: https:
+ //letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
  00-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T200000Z
@@ -11336,6 +12238,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=texas-ballet-theater-the-
  nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever-presented-by-garland-civic-theatre|300-
+ n-fifth-street-garland|02-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T203000Z
+DTSTART:20261212T203000Z
+DTEND:20261212T233000Z
+SUMMARY:The Best Christmas Pageant Ever presented by Garland Civic Theatre
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-best-christmas-pagean
+ t-ever-presented-by-garland-civic-theatre%7C300-n-fifth-street-garland%7C0
+ 2-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:nutcracker-magical-christmas-ballet|music-hall-at-fair-park-dallas|3-00
@@ -11362,6 +12277,42 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=teachers-gone-bad-trivia-
  edition%7Cpunch-line-irving-irving%7C3-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/
+END:VEVENT
+BEGIN:VEVENT
+UID:rail-district-holiday-hop|8802-4th-st-frisco|04-00-pm-2026-12-12@letsdo
+ itdallas.com
+DTSTAMP:20261212T220000Z
+DTSTART:20261212T220000Z
+DTEND:20261213T010000Z
+SUMMARY:Rail District Holiday Hop
+LOCATION:8802 4th St · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=rail-district-holiday-hop
+ %7C8802-4th-st-frisco%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:caroling-on-the-square-all-ages-|101-e-hunt-st-mckinney|04-30-pm-2026-1
+ 2-12@letsdoitdallas.com
+DTSTAMP:20261212T223000Z
+DTSTART:20261212T223000Z
+DTEND:20261213T013000Z
+SUMMARY:Caroling on the Square (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=caroling-on-the-square-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-30-pm-2026-12
+ -12@letsdoitdallas.com
+DTSTAMP:20261213T003000Z
+DTSTART:20261213T003000Z
+DTEND:20261213T033000Z
+SUMMARY:Volleyball: Open Play
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=volleyball-open-play%7C31
+ 0-e-parkerville-road-cedar-hill%7C06-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-wichita-thunder-white-out-night|credit-union-of-texa
@@ -11430,6 +12381,24 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/
 END:VEVENT
 BEGIN:VEVENT
+UID:mesquite-community-band-presents-|-a-very-merry-mesquite-christmas-|152
+ 7-n-galloway-ave-mesquite|07-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:Mesquite Community Band Presents | "A Very Merry Mesquite Christmas
+ "
+LOCATION:1527 N. Galloway Ave. · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=mesquite-community-band-p
+ resents-%7C-a-very-merry-mesquite-christmas-%7C1527-n-galloway-ave-mesquit
+ e%7C07-00-pm
+DESCRIPTION:Celebrate the magic of the holiday season with the Mesquite Com
+ munity Band at A Very Merry Mesquite Christmas! Join us for an evening of 
+ festive music featuring holiday favorites\, both new and old. From beloved
+  Christmas classics to exciting seasonal selections\, there will be som 
+ — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:nutcracker-magical-christmas-ballet|music-hall-at-fair-park-dallas|7-00
  -pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T010000Z
@@ -11469,6 +12438,20 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:charles-dickens-a-christmas-carol-presented-by-company-of-rowlett-perfo
+ rmers|521-w-state-street-garland|07-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Charles Dickens’ A Christmas Carol presented by Company of Rowlet
+ t Performers
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=charles-dickens-a-christm
+ as-carol-presented-by-company-of-rowlett-performers%7C521-w-state-street-g
+ arland%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:holidays-with-the-dallas-symphony-orchestra|morton-meyerson-symphony-ce
  nter-dallas|7-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T013000Z
@@ -11493,6 +12476,34 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=stockyards-championship-r
  odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
+ t-garland|07-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:The Nutcracker presented by the Dallas Ballet Company
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-presented-
+ by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-sunkicks-home-for-the-holidays|505-travis-street-coppell|07-30-pm-2
+ 026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:The Sunkicks: Home for the Holidays
+LOCATION:505 Travis Street · Coppell
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-sunkicks-home-for-the
+ -holidays%7C505-travis-street-coppell%7C07-30-pm
+DESCRIPTION:Experience the high-kicking choreography and holiday magic of T
+ he Sunkicks in Home for the Holidays! This all-new holiday musical is a sp
+ arkling celebration of everything merry and bright\, featuring breathtakin
+ g vocals\, heartwarming moments\, and a showstopping kickline that will 
+ — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:33rd-annual-christmas-kanzaa-concert|bruton-theatre-dallas|8-00-pm-2026
@@ -13410,15 +14421,15 @@ DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
 BEGIN:VEVENT
-UID:kenny-hunter-s-christmas-baggage|poor-david-s-pub-dallas|doors-see-list
- ing-2026-12-20@letsdoitdallas.com
+UID:kenny-hunter-s-annual-christmas-baggage|poor-david-s-pub-dallas|doors-s
+ ee-listing-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:Kenny & Hunter's Christmas Baggage
+SUMMARY:Kenny & Hunter's Annual Christmas Baggage
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=kenny-hunter-s-christmas-
- baggage%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=kenny-hunter-s-annual-chr
+ istmas-baggage%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT

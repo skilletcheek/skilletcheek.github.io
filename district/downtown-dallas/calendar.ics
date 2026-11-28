@@ -242,17 +242,17 @@ DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:tbd-at-dallas-mavericks|american-airlines-center-dallas|3-30-am-2026-12
- -04@letsdoitdallas.com
-DTSTAMP:20261204T093000Z
-DTSTART:20261204T093000Z
-DTEND:20261204T123000Z
-SUMMARY:TBD at Dallas Mavericks
+UID:dallas-mavericks-vs-san-antonio-spurs|american-airlines-center-dallas|8
+ -30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T023000Z
+DTSTART:20261205T023000Z
+DTEND:20261205T053000Z
+SUMMARY:Dallas Mavericks vs. San Antonio Spurs
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=tbd-at-dallas-mavericks%7
- Camerican-airlines-center-dallas%7C3-30-am
-DESCRIPTION:nba event via SeatGeek. — More: https://letsdoitdallas.com/di
- strict/downtown-dallas/
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=dallas-mavericks-vs-san-a
+ ntonio-spurs%7Camerican-airlines-center-dallas%7C8-30-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-with-the-beatles-ft-abbey-road-trip|poor-david-s-pub-dallas|d
@@ -818,15 +818,15 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:kenny-hunter-s-christmas-baggage|poor-david-s-pub-dallas|doors-see-list
- ing-2026-12-20@letsdoitdallas.com
+UID:kenny-hunter-s-annual-christmas-baggage|poor-david-s-pub-dallas|doors-s
+ ee-listing-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:Kenny & Hunter's Christmas Baggage
+SUMMARY:Kenny & Hunter's Annual Christmas Baggage
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=kenny-hunter-s-christmas-
- baggage%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=kenny-hunter-s-annual-chr
+ istmas-baggage%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  district/downtown-dallas/
 END:VEVENT

@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
+ -2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T140000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+SUMMARY:Vanta Athletics
+LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=vanta-athletics%7C12th-fl
+ oor-parking-plaza-of-the-americas-dallas%7C8-00-am
+DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
+ tion brings soccer\, basketball\, and community together 12 stories above 
+ the city. With pickup games\, tournaments\, training sessions\, events\, a
+ nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
+ hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-concacaf-w-championship-quarterfinals-2-3-can-vs-pan-and-mex-vs-ha
  i|texas-health-mansfield-stadium-mansfield|1-00-pm-2026-11-28@letsdoitdall
  as.com
@@ -306,19 +322,6 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:tbd-at-dallas-mavericks|american-airlines-center-dallas|3-30-am-2026-12
- -04@letsdoitdallas.com
-DTSTAMP:20261204T093000Z
-DTSTART:20261204T093000Z
-DTEND:20261204T123000Z
-SUMMARY:TBD at Dallas Mavericks
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=tbd-at-dallas-mavericks%7
- Camerican-airlines-center-dallas%7C3-30-am
-DESCRIPTION:nba event via SeatGeek. — More: https://letsdoitdallas.com/th
- ings-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:allen-americans-vs-tahoe-knight-monsters|credit-union-of-texas-event-ce
  nter-allen|7-00-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T010000Z
@@ -369,6 +372,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-04&e=stockyards-championship-r
  odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-mavericks-vs-san-antonio-spurs|american-airlines-center-dallas|8
+ -30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T023000Z
+DTSTART:20261205T023000Z
+DTEND:20261205T053000Z
+SUMMARY:Dallas Mavericks vs. San Antonio Spurs
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=dallas-mavericks-vs-san-a
+ ntonio-spurs%7Camerican-airlines-center-dallas%7C8-30-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:tbd-at-fc-dallas-mls-cup-conference-semifinals|toyota-stadium-frisco|3-

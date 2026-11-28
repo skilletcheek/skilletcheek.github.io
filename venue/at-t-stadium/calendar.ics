@@ -9,28 +9,15 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2026-11-28
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|11-30-am-2026-11-28
  @letsdoitdallas.com
-DTSTAMP:20261128T160000Z
-DTSTART:20261128T160000Z
-DTEND:20261128T190000Z
+DTSTAMP:20261128T173000Z
+DTSTART:20261128T173000Z
+DTEND:20261128T203000Z
 SUMMARY:AT&T Stadium VIP Guided Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-11-28&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C10-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/venue/at-t-stadium/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|12-00-pm-2026-11-28
- @letsdoitdallas.com
-DTSTAMP:20261128T180000Z
-DTSTART:20261128T180000Z
-DTEND:20261128T210000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C12-00-pm
+ our%7Cat-t-stadium-arlington%7C11-30-am
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/venue/at-t-stadium/
 END:VEVENT

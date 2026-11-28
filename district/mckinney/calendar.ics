@@ -10,16 +10,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:family-storytime-all-ages-|1201-e-louisiana-st-mckinney|10-30-am-2026-1
- 1-28@letsdoitdallas.com
-DTSTAMP:20261128T163000Z
-DTSTART:20261128T163000Z
-DTEND:20261128T193000Z
-SUMMARY:Family Storytime (All Ages)
-LOCATION:1201 E. Louisiana St. · McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=family-storytime-all-ages
- -%7C1201-e-louisiana-st-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+UID:7th-annual-tour-of-trees-at-trinity-falls|trinity-falls-mckinney|10-00-
+ am-5-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261128T160000Z
+DTSTART:20261128T160000Z
+DTEND:20261128T190000Z
+SUMMARY:7th Annual Tour of Trees at Trinity Falls
+LOCATION:Trinity Falls · McKinney
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=7th-annual-tour-of-trees-
+ at-trinity-falls%7Ctrinity-falls-mckinney%7C10-00-am-5-00-pm
+DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
+ iday season doesn’t officially begin until they’ve walked the Tour of 
+ Trees. The 7th Annual Tour of Trees at Trinity Falls returns Saturday\, No
+ v. 14 through Sunday\, Dec. 13\, inviting visitors to stroll through beaut
+ ifull — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:home-for-the-holidays-a-mckinney-christmas|111-n-tennessee-st-mckinney|
@@ -31,18 +35,6 @@ SUMMARY:Home for the Holidays\, A McKinney Christmas
 LOCATION:111 N. Tennessee St. · McKinney
 URL:https://letsdoitdallas.com/?date=2026-11-28&e=home-for-the-holidays-a-m
  ckinney-christmas%7C111-n-tennessee-st-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:nature-walk-storytime-all-ages-|6861-w-eldorado-parkway-mckinney|10-30-
- am-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261128T163000Z
-DTSTART:20261128T163000Z
-DTEND:20261128T193000Z
-SUMMARY:Nature Walk Storytime (All Ages)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=nature-walk-storytime-all
- -ages-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
@@ -82,6 +74,21 @@ URL:https://letsdoitdallas.com/?date=2026-11-28&e=disney-on-ice-presents-ma
  gic-in-the-stars%7Ccredit-union-of-texas-event-center-allen%7C5-00-pm
 DESCRIPTION:Ice Shows event via Ticketmaster. — More: https://letsdoitdal
  las.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-very-stix-christmas|mckinney|7-00-pm-2026-11-28@letsdoitdallas.com
+DTSTAMP:20261129T010000Z
+DTSTART:20261129T010000Z
+DTEND:20261129T040000Z
+SUMMARY:A Very Stix Christmas
+LOCATION:McKinney
+URL:https://letsdoitdallas.com/?date=2026-11-28&e=a-very-stix-christmas%7Cm
+ ckinney%7C7-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
+ ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
+ th festive events throughout the holiday season. Enjoy Pictures with Santa
+ \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
+ ight — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:disney-on-ice-presents-magic-in-the-stars|credit-union-of-texas-event-c
@@ -608,6 +615,66 @@ SUMMARY:Nerf ATTCK (6th-12th)
 LOCATION:6861 W Eldorado Parkway · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=nerf-attck-6th-12th-%7C68
  61-w-eldorado-parkway-mckinney%7C06-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:farmers-market-storytime-all-ages-10-am|315-s-chestnut-st-mckinney|10-0
+ 0-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Farmers Market Storytime (All Ages) - 10 AM
+LOCATION:315 S Chestnut St · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=farmers-market-storytime-
+ all-ages-10-am%7C315-s-chestnut-st-mckinney%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2026-12-12@l
+ etsdoitdallas.com
+DTSTAMP:20261212T163000Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-candlemaking-adults-|6861-w-eldorado-parkway-mckinney|01-00-pm-
+ 2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Holiday Candlemaking (Adults)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-candlemaking-adul
+ ts-%7C6861-w-eldorado-parkway-mckinney%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:caroling-on-the-square-all-ages-|101-e-hunt-st-mckinney|04-30-pm-2026-1
+ 2-12@letsdoitdallas.com
+DTSTAMP:20261212T223000Z
+DTSTART:20261212T223000Z
+DTEND:20261213T013000Z
+SUMMARY:Caroling on the Square (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=caroling-on-the-square-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C04-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
