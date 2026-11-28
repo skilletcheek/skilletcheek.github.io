@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carrollton Plaza Arts Center — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Carrollton Plaza Arts Center.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
+ 30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T013000Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:A Christmas Carol - Carrollton
+LOCATION:Carrollton Plaza Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=a-christmas-carol-carroll
+ ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/carrollton-plaza-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
+ 30-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T013000Z
+DTSTART:20261206T013000Z
+DTEND:20261206T043000Z
+SUMMARY:A Christmas Carol - Carrollton
+LOCATION:Carrollton Plaza Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=a-christmas-carol-carroll
+ ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/carrollton-plaza-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|2-
+ 00-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T200000Z
+DTSTART:20261206T200000Z
+DTEND:20261206T230000Z
+SUMMARY:A Christmas Carol - Carrollton
+LOCATION:Carrollton Plaza Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=a-christmas-carol-carroll
+ ton%7Ccarrollton-plaza-arts-center-carrollton%7C2-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/carrollton-plaza-arts-center/
+END:VEVENT
+END:VCALENDAR

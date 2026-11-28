@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:north-texas-mean-green-football-vs-uab-blazers-football|datcu-stadium-d
- enton|3-00-pm-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261128T210000Z
-DTSTART:20261128T210000Z
-DTEND:20261129T000000Z
-SUMMARY:North Texas Mean Green Football vs. UAB Blazers Football
-LOCATION:DATCU Stadium · Denton
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=north-texas-mean-green-fo
- otball-vs-uab-blazers-football%7Cdatcu-stadium-denton%7C3-00-pm
-DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
- as.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:sunday-cruise|rubber-gloves-denton|8-00-pm-2026-11-28@letsdoitdallas.co
  m
 DTSTAMP:20261129T020000Z
@@ -217,6 +204,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=north-texas-mean-green-me
  perpit-denton%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:mississippi-valley-state-at-north-texas|unt-coliseum-super-pit-denton|3
+ -00-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T210000Z
+DTSTART:20261206T210000Z
+DTEND:20261207T000000Z
+SUMMARY:Mississippi Valley State at North Texas
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=mississippi-valley-state-
+ at-north-texas%7Cunt-coliseum-super-pit-denton%7C3-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:honors-college-medallion-ceremony-fall-2026|murchison-performing-arts-c
