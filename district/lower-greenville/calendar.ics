@@ -36,17 +36,17 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/lower-greenville/
 END:VEVENT
 BEGIN:VEVENT
-UID:amorphis-insomnium|granada-theater-lower-greenville-dallas|doors-see-li
- sting-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Amorphis & Insomnium
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=amorphis-insomnium%7Cgran
- ada-theater-lower-greenville-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/d
- istrict/lower-greenville/
+UID:amorphis-and-insomnium|granada-theater-dallas-dallas|7-30-pm-2026-12-09
+ @letsdoitdallas.com
+DTSTAMP:20261210T013000Z
+DTSTART:20261210T013000Z
+DTEND:20261210T043000Z
+SUMMARY:Amorphis and Insomnium
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=amorphis-and-insomnium%7C
+ granada-theater-dallas-dallas%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/lower-greenville/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-merry-little-christmas-show-with-ricki-derek|granada-theater-lower-gr

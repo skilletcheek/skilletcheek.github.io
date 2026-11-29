@@ -10,17 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-nutcracker|eisemann-center-richardson|2-00-pm-2026-11-29@letsdoitda
- llas.com
+UID:the-nutcracker-presented-by-chamberlain-ballet|charles-w-eisemann-cente
+ r-for-performing-arts-richardson|2-00-pm-4-30-pm-2026-11-29@letsdoitdallas
+ .com
 DTSTAMP:20261129T200000Z
 DTSTART:20261129T200000Z
 DTEND:20261129T230000Z
-SUMMARY:The Nutcracker
-LOCATION:Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=the-nutcracker%7Ceisemann
- -center-richardson%7C2-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/plano/
+SUMMARY:The Nutcracker Presented by Chamberlain Ballet
+LOCATION:Charles W. Eisemann Center for Performing Arts · Richardson
+URL:https://letsdoitdallas.com/?date=2026-11-29&e=the-nutcracker-presented-
+ by-chamberlain-ballet%7Ccharles-w-eisemann-center-for-performing-arts-rich
+ ardson%7C2-00-pm-4-30-pm
+DESCRIPTION:Experience the holiday magic of Chamberlain Ballet’s The Nutc
+ racker\, featuring New York City Ballet stars India Bradley as the Sugar P
+ lum Fairy and Tyler Angle as her Cavalier. Enjoy a timeless holiday classi
+ c filled with a thrilling battle scene\, sparkling Land of the Sweets\, an
+  — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-11-29@let
@@ -390,6 +395,19 @@ LOCATION:Coppell Arts Center
 URL:https://letsdoitdallas.com/?date=2026-12-08&e=2026-82major-82club-out-o
  f-control-tour-in-dallas%7Ccoppell-arts-center-coppell%7C7-00-pm
 DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:live-from-laurel-canyon|legacy-hall-plano|8-00-pm-2026-12-09@letsdoitda
+ llas.com
+DTSTAMP:20261210T020000Z
+DTSTART:20261210T020000Z
+DTEND:20261210T050000Z
+SUMMARY:Live From Laurel Canyon
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=live-from-laurel-canyon%7
+ Clegacy-hall-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/plano/
 END:VEVENT
 BEGIN:VEVENT

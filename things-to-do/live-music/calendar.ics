@@ -28,22 +28,6 @@ DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
  live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:dallas-symphony-orchestra-presents-tchaikovsky-s-piano-concerto-no-1-an
- d-swan-lake|morton-meyerson-symphony-center-dallas|2-00-pm-2026-11-29@lets
- doitdallas.com
-DTSTAMP:20261129T200000Z
-DTSTART:20261129T200000Z
-DTEND:20261129T230000Z
-SUMMARY:Dallas Symphony Orchestra Presents Tchaikovsky's Piano Concerto No 
- 1 and Swan Lake
-LOCATION:Morton Meyerson Symphony Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=dallas-symphony-orchestra
- -presents-tchaikovsky-s-piano-concerto-no-1-and-swan-lake%7Cmorton-meyerso
- n-symphony-center-dallas%7C2-00-pm
-DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
- las.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:trivium-crown-in-the-grave-world-tour|south-side-ballroom-dallas|6-35-p
  m-2026-11-29@letsdoitdallas.com
 DTSTAMP:20261130T003500Z
@@ -1181,19 +1165,6 @@ DESCRIPTION:Hip-Hop/Rap event via Ticketmaster. — More: https://letsdoitd
  allas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:amorphis-insomnium|granada-theater-lower-greenville-dallas|doors-see-li
- sting-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Amorphis & Insomnium
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=amorphis-insomnium%7Cgran
- ada-theater-lower-greenville-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
- hings-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-social-hour-harpessence-holiday-concert-ages-18-|central-library-ga
  rland|02-00-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261209T200000Z
@@ -1220,6 +1191,69 @@ LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-09&e=you-up-next-live-music-ta
  lent-showcase%7C310-e-parkerville-road-cedar-hill%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:rexv2|club-dada-dallas|7-00-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T010000Z
+DTSTART:20261210T010000Z
+DTEND:20261210T040000Z
+SUMMARY:REXV2
+LOCATION:Club Dada · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=rexv2%7Cclub-dada-dallas%
+ 7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:amorphis-and-insomnium|granada-theater-dallas-dallas|7-30-pm-2026-12-09
+ @letsdoitdallas.com
+DTSTAMP:20261210T013000Z
+DTSTART:20261210T013000Z
+DTEND:20261210T043000Z
+SUMMARY:Amorphis and Insomnium
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=amorphis-and-insomnium%7C
+ granada-theater-dallas-dallas%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:xlov|south-side-ballroom-in-gilley-s-dallas|7-30-pm-2026-12-09@letsdoit
+ dallas.com
+DTSTAMP:20261210T013000Z
+DTSTART:20261210T013000Z
+DTEND:20261210T043000Z
+SUMMARY:XLOV
+LOCATION:South Side Ballroom in Gilley's · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=xlov%7Csouth-side-ballroo
+ m-in-gilley-s-dallas%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:king-s-x|tulips-ftw-fort-worth|8-00-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T020000Z
+DTSTART:20261210T020000Z
+DTEND:20261210T050000Z
+SUMMARY:King's X
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=king-s-x%7Ctulips-ftw-for
+ t-worth%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:live-from-laurel-canyon|legacy-hall-plano|8-00-pm-2026-12-09@letsdoitda
+ llas.com
+DTSTAMP:20261210T020000Z
+DTSTART:20261210T020000Z
+DTEND:20261210T050000Z
+SUMMARY:Live From Laurel Canyon
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=live-from-laurel-canyon%7
+ Clegacy-hall-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:tyla-the-a-pop-world-tour|the-pavilion-at-toyota-music-factory-irving|8

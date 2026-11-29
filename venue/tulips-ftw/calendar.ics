@@ -9,6 +9,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104-united-states|8-00-pm-2026-12-01@letsdoitdallas.com
+DTSTAMP:20261202T020000Z
+DTSTART:20261202T020000Z
+DTEND:20261202T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-01&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104-united-s
+ tates%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
 UID:sunny-sweeney|tulips-ftw-fort-worth|8-00-pm-2026-12-02@letsdoitdallas.c
  om
 DTSTAMP:20261203T020000Z
@@ -43,6 +57,18 @@ SUMMARY:Futurebirds
 LOCATION:Tulips FTW · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-05&e=futurebirds%7Ctulips-ftw-
  fort-worth%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/tulips-ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:king-s-x|tulips-ftw-fort-worth|8-00-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T020000Z
+DTSTART:20261210T020000Z
+DTEND:20261210T050000Z
+SUMMARY:King's X
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=king-s-x%7Ctulips-ftw-for
+ t-worth%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/tulips-ftw/
 END:VEVENT
