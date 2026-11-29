@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:as-i-lay-dying|trees-dallas-dallas|8-00-pm-2026-11-28@letsdoitdallas.co
- m
-DTSTAMP:20261129T020000Z
-DTSTART:20261129T020000Z
-DTEND:20261129T050000Z
-SUMMARY:As I Lay Dying
-LOCATION:Trees - Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=as-i-lay-dying%7Ctrees-da
- llas-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/trees/
-END:VEVENT
-BEGIN:VEVENT
 UID:darkest-hour|trees-dallas-dallas|8-00-pm-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261203T020000Z
 DTSTART:20261203T020000Z
@@ -71,17 +58,17 @@ DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/trees/
 END:VEVENT
 BEGIN:VEVENT
-UID:westside-boogie|trees-dallas|doors-see-listing-2026-12-06@letsdoitdalla
- s.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:WESTSIDE BOOGIE
-LOCATION:Trees · Dallas
+UID:westside-boogie|trees-dallas-dallas|8-00-pm-2026-12-06@letsdoitdallas.c
+ om
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Westside Boogie
+LOCATION:Trees - Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-06&e=westside-boogie%7Ctrees-d
- allas%7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/venue/trees
- /
+ allas-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-emo-night-tour|trees-dallas|doors-see-listing-2026-12-11@letsdoitda
@@ -105,19 +92,6 @@ SUMMARY:GOTHCUMBIA
 LOCATION:Trees · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=gothcumbia%7Ctrees-dallas
  %7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/venue/trees
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:dizzy-sunfist|trees-dallas|doors-see-listing-2026-12-13@letsdoitdallas.
- com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:DIZZY SUNFIST
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=dizzy-sunfist%7Ctrees-dal
- las%7Cdoors-see-listing
 DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/venue/trees
  /
 END:VEVENT

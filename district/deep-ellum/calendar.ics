@@ -10,58 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:honeycomb|deep-ellum-art-co-dallas|6-00-pm-2026-11-28@letsdoitdallas.co
- m
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-SUMMARY:Honeycomb
-LOCATION:Deep Ellum Art Co. · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=honeycomb%7Cdeep-ellum-ar
- t-co-dallas%7C6-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:maximum-aggression-xcape-venadryl-eyebleed|three-links-deep-ellum-dalla
- s|7-00-pm-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261129T010000Z
-DTSTART:20261129T010000Z
-DTEND:20261129T040000Z
-SUMMARY:Maximum Aggression\, Xcape\, Venadryl\, Eyebleed
-LOCATION:Three Links Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=maximum-aggression-xcape-
- venadryl-eyebleed%7Cthree-links-deep-ellum-dallas%7C7-00-pm
-DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:as-i-lay-dying|trees-dallas-dallas|8-00-pm-2026-11-28@letsdoitdallas.co
- m
-DTSTAMP:20261129T020000Z
-DTSTART:20261129T020000Z
-DTEND:20261129T050000Z
-SUMMARY:As I Lay Dying
-LOCATION:Trees - Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=as-i-lay-dying%7Ctrees-da
- llas-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:emo-nite-18-|deep-ellum-live-dallas|9-00-pm-2026-11-28@letsdoitdallas.c
- om
-DTSTAMP:20261129T030000Z
-DTSTART:20261129T030000Z
-DTEND:20261129T060000Z
-SUMMARY:Emo Nite -18+
-LOCATION:Deep Ellum Live · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=emo-nite-18-%7Cdeep-ellum
- -live-dallas%7C9-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:born-of-osiris-and-miss-may-i-with-convictions-and-downswing|puzzles-de
  ep-ellum-dallas|7-00-pm-2026-11-29@letsdoitdallas.com
 DTSTAMP:20261130T010000Z
@@ -320,19 +268,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
-UID:westside-boogie|trees-dallas|doors-see-listing-2026-12-06@letsdoitdalla
- s.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:WESTSIDE BOOGIE
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=westside-boogie%7Ctrees-d
- allas%7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
- ep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:eyes-set-to-kill-sicksense-twist-it-moonstone|three-links-deep-ellum-da
  llas|7-00-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261207T010000Z
@@ -344,6 +279,32 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=eyes-set-to-kill-sicksens
  e-twist-it-moonstone%7Cthree-links-deep-ellum-dallas%7C7-00-pm
 DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:beats-antique|deep-ellum-art-co-dallas|8-00-pm-2026-12-06@letsdoitdalla
+ s.com
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Beats Antique
+LOCATION:Deep Ellum Art Co. · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=beats-antique%7Cdeep-ellu
+ m-art-co-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:westside-boogie|trees-dallas-dallas|8-00-pm-2026-12-06@letsdoitdallas.c
+ om
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Westside Boogie
+LOCATION:Trees - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=westside-boogie%7Ctrees-d
+ allas-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-emo-night-tour|trees-dallas|doors-see-listing-2026-12-11@letsdoitda
@@ -395,19 +356,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=dusty%7Cthree-links-deep-
  ellum-dallas%7C8-00-pm
 DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:dizzy-sunfist|trees-dallas|doors-see-listing-2026-12-13@letsdoitdallas.
- com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:DIZZY SUNFIST
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=dizzy-sunfist%7Ctrees-dal
- las%7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
- ep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-oneus-world-tour-full-moon|the-bomb-factory-dallas|7-30-pm-2026-12

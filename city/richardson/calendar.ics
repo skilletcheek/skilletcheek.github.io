@@ -9,24 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-nutcracker-presented-by-chamberlain-ballet|charles-w-eisemann-cente
- r-for-performing-arts-richardson|2-00-pm-4-30-pm-2026-11-28@letsdoitdallas
- .com
-DTSTAMP:20261128T200000Z
-DTSTART:20261128T200000Z
-DTEND:20261128T230000Z
-SUMMARY:The Nutcracker Presented by Chamberlain Ballet
-LOCATION:Charles W. Eisemann Center for Performing Arts · Richardson
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=the-nutcracker-presented-
- by-chamberlain-ballet%7Ccharles-w-eisemann-center-for-performing-arts-rich
- ardson%7C2-00-pm-4-30-pm
-DESCRIPTION:Experience the holiday magic of Chamberlain Ballet’s The Nutc
- racker\, featuring New York City Ballet stars India Bradley as the Sugar P
- lum Fairy and Tyler Angle as her Cavalier. Enjoy unforgettable scenes\, fr
- om the thrilling battle to the sparkling Land of the Sweets\, during Thank
-  — More: https://letsdoitdallas.com/city/richardson/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-nutcracker|eisemann-center-richardson|2-00-pm-2026-11-29@letsdoitda
  llas.com
 DTSTAMP:20261129T200000Z
@@ -80,5 +62,32 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=royal-dance-ballet-academ
  ichardson%7C2-00-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  city/richardson/
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-dance-ballet-academy-the-nutcracker-richardson|bank-of-america-th
+ eatre-at-eisemann-center-richardson|7-00-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261207T010000Z
+DTSTART:20261207T010000Z
+DTEND:20261207T040000Z
+SUMMARY:Royal Dance Ballet Academy - The Nutcracker - Richardson
+LOCATION:Bank of America Theatre at Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=royal-dance-ballet-academ
+ y-the-nutcracker-richardson%7Cbank-of-america-theatre-at-eisemann-center-r
+ ichardson%7C7-00-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/richardson/
+END:VEVENT
+BEGIN:VEVENT
+UID:keyboard-conversations|eisemann-center-richardson|7-30-pm-2026-12-07@le
+ tsdoitdallas.com
+DTSTAMP:20261208T013000Z
+DTSTART:20261208T013000Z
+DTEND:20261208T043000Z
+SUMMARY:Keyboard Conversations
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=keyboard-conversations%7C
+ eisemann-center-richardson%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/richardson/
 END:VEVENT
 END:VCALENDAR

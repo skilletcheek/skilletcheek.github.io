@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
- 26-11-28@letsdoitdallas.com
-DTSTAMP:20261128T180000Z
-DTSTART:20261128T180000Z
-DTEND:20261128T210000Z
-SUMMARY:Family Magic & Comedy for All Ages
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=family-magic-comedy-for-a
- ll-ages%7Carlington-improv-arlington%7C12-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:kier-junior-spates|arlington-improv-arlington|4-00-pm-2026-11-28@letsdo
- itdallas.com
-DTSTAMP:20261128T220000Z
-DTSTART:20261128T220000Z
-DTEND:20261129T010000Z
-SUMMARY:Kier ÂJuniorâ Spates
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=kier-junior-spates%7Carli
- ngton-improv-arlington%7C4-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:kier-junior-spates|arlington-improv-arlington|6-00-pm-2026-11-29@letsdo
  itdallas.com
 DTSTAMP:20261130T000000Z
@@ -161,19 +135,6 @@ SUMMARY:"The Parents Have Entered the Chat" Comedy Jam
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-06&e=-the-parents-have-entered
  -the-chat-comedy-jam%7Carlington-improv-arlington%7C6-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:jose-hoozay-velasquez|arlington-improv-arlington|8-30-pm-2026-12-06@let
- sdoitdallas.com
-DTSTAMP:20261207T023000Z
-DTSTART:20261207T023000Z
-DTEND:20261207T053000Z
-SUMMARY:Jose ÂHoozayâ Velasquez
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=jose-hoozay-velasquez%7Ca
- rlington-improv-arlington%7C8-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
@@ -368,6 +329,32 @@ DTEND:20261227T063000Z
 SUMMARY:Guy Torry
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=guy-torry%7Carlington-imp
+ rov-arlington%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:guy-torry|arlington-improv-arlington|7-00-pm-2026-12-27@letsdoitdallas.
+ com
+DTSTAMP:20261228T010000Z
+DTSTART:20261228T010000Z
+DTEND:20261228T040000Z
+SUMMARY:Guy Torry
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
+ rov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:guy-torry|arlington-improv-arlington|9-30-pm-2026-12-27@letsdoitdallas.
+ com
+DTSTAMP:20261228T033000Z
+DTSTART:20261228T033000Z
+DTEND:20261228T063000Z
+SUMMARY:Guy Torry
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
  rov-arlington%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/

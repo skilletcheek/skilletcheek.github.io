@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:home-for-the-holidays|bass-performance-hall-fort-worth|7-30-pm-2026-11-
- 28@letsdoitdallas.com
-DTSTAMP:20261129T013000Z
-DTSTART:20261129T013000Z
-DTEND:20261129T043000Z
-SUMMARY:Home for the Holidays
-LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=home-for-the-holidays%7Cb
- ass-performance-hall-fort-worth%7C7-30-pm
-DESCRIPTION:Fairs & Festivals event via Ticketmaster. — More: https://let
- sdoitdallas.com/venue/bass-performance-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0
  1@letsdoitdallas.com
 DTSTAMP:20261202T013000Z
@@ -109,6 +96,19 @@ SUMMARY:Mamma Mia! - Fort Worth
 LOCATION:Bass Performance Hall · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-06&e=mamma-mia-fort-worth%7Cba
  ss-performance-hall-fort-worth%7C1-30-pm
+DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
+ om/venue/bass-performance-hall/
+END:VEVENT
+BEGIN:VEVENT
+UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|6-30-pm-2026-12-0
+ 6@letsdoitdallas.com
+DTSTAMP:20261207T003000Z
+DTSTART:20261207T003000Z
+DTEND:20261207T033000Z
+SUMMARY:Mamma Mia! - Fort Worth
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=mamma-mia-fort-worth%7Cba
+ ss-performance-hall-fort-worth%7C6-30-pm
 DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
  om/venue/bass-performance-hall/
 END:VEVENT

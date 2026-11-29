@@ -9,46 +9,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:elle-orlando|addison-improv-addison|6-00-pm-2026-11-28@letsdoitdallas.c
- om
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-SUMMARY:Elle Orlando
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=elle-orlando%7Caddison-im
- prov-addison%7C6-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/city/addison/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-magical-night-at-vitruvian-lights|vitruvian-park-addison|6-00-pm-10-0
- 0-pm-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-SUMMARY:A Magical Night at Vitruvian Lights
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-11-29@let
+ sdoitdallas.com
+DTSTAMP:20261129T230000Z
+DTSTART:20261129T230000Z
+DTEND:20261130T020000Z
+SUMMARY:Vitruvian Lights
 LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=a-magical-night-at-vitruv
- ian-lights%7Cvitruvian-park-addison%7C6-00-pm-10-00-pm
-DESCRIPTION:The holiday season will shine brighter than ever as Vitruvian P
- ark in Addison kicks off the 14th annual Vitruvian Lights with its festive
-  tree lighting celebration on Saturday\, Nov. 28. Beginning at 6 p.m.\, Sa
- nta Claus will flip the switch on more than 1.2 million sparkling LED l 
- — More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
-UID:elle-orlando|addison-improv-addison|8-30-pm-2026-11-28@letsdoitdallas.c
- om
-DTSTAMP:20261129T023000Z
-DTSTART:20261129T023000Z
-DTEND:20261129T053000Z
-SUMMARY:Elle Orlando
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=elle-orlando%7Caddison-im
- prov-addison%7C8-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/city/addison/
+URL:https://letsdoitdallas.com/?date=2026-11-29&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/city/addison/
 END:VEVENT
 BEGIN:VEVENT
 UID:elle-orlando|addison-improv-addison|6-00-pm-2026-11-29@letsdoitdallas.c

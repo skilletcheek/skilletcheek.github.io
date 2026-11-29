@@ -9,35 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:grupo-legitimo|mesquite-arena-mesquite|6-00-pm-2026-11-28@letsdoitdalla
- s.com
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-SUMMARY:Grupo Legitimo
-LOCATION:Mesquite Arena
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=grupo-legitimo%7Cmesquite
- -arena-mesquite%7C6-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
-UID:mesquite-arts-theatre-presents-a-christmas-story-|1527-n-galloway-ave-m
- esquite|07-30-pm-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261129T013000Z
-DTSTART:20261129T013000Z
-DTEND:20261129T043000Z
-SUMMARY:Mesquite Arts Theatre Presents "A Christmas Story"
-LOCATION:1527 N. Galloway Ave. · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=mesquite-arts-theatre-pre
- sents-a-christmas-story-%7C1527-n-galloway-ave-mesquite%7C07-30-pm
-DESCRIPTION:Please join the Mesquite Arts Theatre for A Christmas Story. Hu
- morist Jean Shepherd's memoir of growing up in the midwest in the 1940s fo
- llows 9-year-old Ralphie Parker in his quest to get a genuine Red Ryder BB
-  gun under the tree for Christmas. A Christmas Story is destined to b — 
- More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
 UID:mesquite-arts-theatre-presents-a-christmas-story-|1527-n-galloway-ave-m
  esquite|02-30-pm-2026-11-29@letsdoitdallas.com
 DTSTAMP:20261129T203000Z
@@ -365,5 +336,21 @@ DESCRIPTION:Celebrate the magic of the holiday season with the Mesquite Com
  festive music featuring holiday favorites\, both new and old. From beloved
   Christmas classics to exciting seasonal selections\, there will be som 
  — More: https://letsdoitdallas.com/city/mesquite/
+END:VEVENT
+BEGIN:VEVENT
+UID:mesquite-arts-theatre-presents-a-christmas-story-|1527-n-galloway-ave-m
+ esquite|02-30-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T203000Z
+DTSTART:20261213T203000Z
+DTEND:20261213T233000Z
+SUMMARY:Mesquite Arts Theatre Presents "A Christmas Story"
+LOCATION:1527 N. Galloway Ave. · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=mesquite-arts-theatre-pre
+ sents-a-christmas-story-%7C1527-n-galloway-ave-mesquite%7C02-30-pm
+DESCRIPTION:Please join the Mesquite Arts Theatre for A Christmas Story. Hu
+ morist Jean Shepherd's memoir of growing up in the midwest in the 1940s fo
+ llows 9-year-old Ralphie Parker in his quest to get a genuine Red Ryder BB
+  gun under the tree for Christmas. A Christmas Story is destined to b — 
+ More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 END:VCALENDAR

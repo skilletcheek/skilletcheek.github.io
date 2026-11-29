@@ -10,44 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:darren-fleet|punch-line-irving-irving|7-00-pm-2026-11-28@letsdoitdallas
- .com
-DTSTAMP:20261129T010000Z
-DTSTART:20261129T010000Z
-DTEND:20261129T040000Z
-SUMMARY:Darren Fleet
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=darren-fleet%7Cpunch-line
- -irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:2-day-pass-blue-october-foiled-20th-anniversary-world-tour|the-pavilion
- -at-toyota-music-factory-irving|8-00-pm-2026-11-28@letsdoitdallas.com
-DTSTAMP:20261129T020000Z
-DTSTART:20261129T020000Z
-DTEND:20261129T050000Z
-SUMMARY:2-DAY PASS: Blue October: Foiled 20th Anniversary World Tour
-LOCATION:The Pavilion at Toyota Music Factory · Irving
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=2-day-pass-blue-october-f
- oiled-20th-anniversary-world-tour%7Cthe-pavilion-at-toyota-music-factory-i
- rving%7C8-00-pm
-DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:darren-fleet|punch-line-irving-irving|9-15-pm-2026-11-28@letsdoitdallas
- .com
-DTSTAMP:20261129T031500Z
-DTSTART:20261129T031500Z
-DTEND:20261129T061500Z
-SUMMARY:Darren Fleet
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=darren-fleet%7Cpunch-line
- -irving-irving%7C9-15-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
+UID:winter-wonderland-storytelling-at-the-ritz-carlton-las-colinas|ritz-car
+ lton-dallas-las-colinas-irving|11-00-am-5-00-pm-2026-11-29@letsdoitdallas.
+ com
+DTSTAMP:20261129T170000Z
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+SUMMARY:Winter Wonderland Storytelling at The Ritz-Carlton Las Colinas
+LOCATION:Ritz-Carlton Dallas · Irving
+URL:https://letsdoitdallas.com/?date=2026-11-29&e=winter-wonderland-storyte
+ lling-at-the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-ir
+ ving%7C11-00-am-5-00-pm
+DESCRIPTION:Nestled within the Ritz-Carlton Dallas\, Las Colinas\, luxury a
+ nd deluxe cabanas offer an exclusive holiday experience that invites guest
+ s to gather fireside for festive storytelling\, seasonal treats\, and spar
+ kling champagne beneath twinkling holiday lights. Enjoy s’mores\, handcr
+ af — More: https://letsdoitdallas.com/district/irving/
 END:VEVENT
 BEGIN:VEVENT
 UID:funky-dineva-live|punch-line-irving-irving|7-00-pm-2026-11-29@letsdoitd
@@ -435,6 +413,19 @@ SUMMARY:LeMaire Lee
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=lemaire-lee%7Cpunch-line-
  irving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:lemaire-lee|punch-line-irving-irving|7-00-pm-2026-12-27@letsdoitdallas.
+ com
+DTSTAMP:20261228T010000Z
+DTSTART:20261228T010000Z
+DTEND:20261228T040000Z
+SUMMARY:LeMaire Lee
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=lemaire-lee%7Cpunch-line-
+ irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

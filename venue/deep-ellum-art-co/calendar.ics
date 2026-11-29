@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:honeycomb|deep-ellum-art-co-dallas|6-00-pm-2026-11-28@letsdoitdallas.co
- m
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-SUMMARY:Honeycomb
-LOCATION:Deep Ellum Art Co. · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=honeycomb%7Cdeep-ellum-ar
- t-co-dallas%7C6-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/deep-ellum-art-co/
-END:VEVENT
-BEGIN:VEVENT
 UID:kendall-street-company|deep-ellum-art-co-dallas|7-00-pm-2026-12-03@lets
  doitdallas.com
 DTSTAMP:20261204T010000Z
@@ -43,6 +30,19 @@ SUMMARY:Heyz (21+)
 LOCATION:Deep Ellum Art Co. · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-04&e=heyz-21-%7Cdeep-ellum-art
  -co-dallas%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/deep-ellum-art-co/
+END:VEVENT
+BEGIN:VEVENT
+UID:beats-antique|deep-ellum-art-co-dallas|8-00-pm-2026-12-06@letsdoitdalla
+ s.com
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Beats Antique
+LOCATION:Deep Ellum Art Co. · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=beats-antique%7Cdeep-ellu
+ m-art-co-dallas%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/deep-ellum-art-co/
 END:VEVENT

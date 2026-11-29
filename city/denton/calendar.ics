@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sunday-cruise|rubber-gloves-denton|8-00-pm-2026-11-28@letsdoitdallas.co
- m
-DTSTAMP:20261129T020000Z
-DTSTART:20261129T020000Z
-DTEND:20261129T050000Z
-SUMMARY:Sunday Cruise
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=sunday-cruise%7Crubber-gl
- oves-denton%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:doctoral-recital-chelsea-day-soprano|paul-voertman-concert-hall-at-the-
  music-building-denton|6-30-pm-2026-11-30@letsdoitdallas.com
 DTSTAMP:20261201T003000Z
@@ -217,6 +204,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=mississippi-valley-state-
  at-north-texas%7Cunt-coliseum-super-pit-denton%7C3-00-pm
 DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:magnolia-and-johnson-electric-co-|rubber-gloves-denton|8-00-pm-2026-12-
+ 06@letsdoitdallas.com
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Magnolia and Johnson Electric Co.
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=magnolia-and-johnson-elec
+ tric-co-%7Crubber-gloves-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:honors-college-medallion-ceremony-fall-2026|murchison-performing-arts-c

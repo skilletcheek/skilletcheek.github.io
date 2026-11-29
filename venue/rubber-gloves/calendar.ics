@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sunday-cruise|rubber-gloves-denton|8-00-pm-2026-11-28@letsdoitdallas.co
- m
-DTSTAMP:20261129T020000Z
-DTSTART:20261129T020000Z
-DTEND:20261129T050000Z
-SUMMARY:Sunday Cruise
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-11-28&e=sunday-cruise%7Crubber-gl
- oves-denton%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/rubber-gloves/
-END:VEVENT
-BEGIN:VEVENT
 UID:your-arms-are-my-cocoon|rubber-gloves-denton|7-00-pm-2026-12-02@letsdoi
  tdallas.com
 DTSTAMP:20261203T010000Z
@@ -44,6 +31,19 @@ SUMMARY:Rickshaw Billie's Burger Patrol
 LOCATION:Rubber Gloves · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-04&e=rickshaw-billie-s-burger-
  patrol%7Crubber-gloves-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/rubber-gloves/
+END:VEVENT
+BEGIN:VEVENT
+UID:magnolia-and-johnson-electric-co-|rubber-gloves-denton|8-00-pm-2026-12-
+ 06@letsdoitdallas.com
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Magnolia and Johnson Electric Co.
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=magnolia-and-johnson-elec
+ tric-co-%7Crubber-gloves-denton%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/rubber-gloves/
 END:VEVENT
