@@ -34,6 +34,7 @@ strategy, or anything else you wouldn't publish at letsdoitdallas.com/<file>.
     scripts/test_source_health.py  hand-run: `python3` it, no deps, no network
     scripts/test_curated.py        hand-run: same; covers load_curated()
     scripts/test_dedupe.py         hand-run: same, for dedupe()
+    scripts/test_venues.py         hand-run: same, for write_venues() dormant rules
     scripts/test_social_post.py    hand-run: same-day pick rules (needs Pillow)
     scripts/notify_submitter.py  hand-run: "your event is live" mail
     scripts/venue_outreach.py    hand-run: "we built you a page" mail
@@ -114,6 +115,23 @@ lists every city page on every page: Addison and Richardson were created and
 deleted on consecutive runs, each flap rewrote all ~760 generated pages, and
 IndexNow was sent 758 and 771 "changed" URLs on two nights running. A city
 going dormant now changes only the pages that listed its events.
+
+**A dormant page is noindexed — unless people search for the room by name.**
+`venue_keep_indexed` in `feeds.json` (since 2026-11-30, `_keep_indexed_venues()`)
+lists venue slugs that stay **indexable, in the sitemap and undeleted** while
+they list nothing: the grace period never applies to them, and the page says
+"nothing on the calendar right now" instead of promising upcoming shows. The
+reason is Rodeo West Dallas: the Nov 2026 Search Console audit had it as the
+site's most-shown page (644 impressions in 28 days, ~460 of them for "rodeo
+west" and its spellings, position ~11) at the moment its ticketing feed — one
+to three shows a month — ran dry and the page went dormant and noindexed.
+Noindexing the page that ranks for the venue's own name protects against thin
+content at the price of the standing; the page is not thin in the sense the
+rule exists for. **Add a slug only on Search Console evidence** (the audit's
+Pages table), never because a room is big: an empty indexable page for a room
+nobody searches is exactly what the rule is there to stop. A slug that matches
+no published page prints a `WARNING` in the nightly log, since a typo looks
+the same as a working entry. `scripts/test_venues.py` covers it.
 
 After the grace period `write_venues()` **deletes** the directory
 (`_prune_stale_venues()`). Without it a venue that went

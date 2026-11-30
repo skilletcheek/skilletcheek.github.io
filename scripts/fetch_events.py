@@ -2173,6 +2173,32 @@ VENUE_GRACE_DAYS = 90
 # GENERATED (write_venues()); covered by `venue` in the workflow's git add.
 VENUE_REGISTRY = ROOT / "venue" / "pages.json"
 
+
+def _keep_indexed_venues() -> set:
+    """Slugs in feeds.json's `venue_keep_indexed`: venue pages that stay
+    INDEXABLE, in the sitemap and undeleted while they list nothing.
+
+    A dormant page is normally noindexed and deleted after VENUE_GRACE_DAYS.
+    That is right for a room nobody searches for and wrong for one people do:
+    on 2026-11-30 Rodeo West Dallas was the site's most-shown page (644
+    impressions in 28 days at position ~11, ~460 of them for "rodeo west"
+    and its spellings) and had just gone dormant -- its ticketing feed carries
+    one to three shows a month, so it hovers at zero. Noindexing a page that
+    ranks on page one for the venue's own NAME throws that standing away to
+    protect against thin content, and the page is not thin in the sense the
+    rule exists for: it is the right answer to a name search, saying so
+    honestly when the calendar is empty.
+
+    Data, not code, for the same reason as venue-districts.json: which rooms
+    people search for is a Search Console reading, not something the build can
+    know. Add a slug only on evidence. Missing or malformed => empty set.
+    """
+    try:
+        raw = json.loads(FEEDS_FILE.read_text()).get("venue_keep_indexed", [])
+    except Exception:  # noqa: BLE001
+        return set()
+    return {x for x in raw if isinstance(x, str)} if isinstance(raw, list) else set()
+
 # A /city/<slug>/ page needs this many upcoming events to be worth serving.
 # Lower than this is a doorway page: a "things to do in X" URL with two
 # listings is the kind of thin page Google files under "Discovered - currently
@@ -2894,7 +2920,7 @@ def _nearby_venues(slug, city, district, limit=6):
 
 
 def _venue_html(name, city, street, canonical, events, slug, district,
-                cal_url=None):
+                cal_url=None, keep_indexed=False):
     """Venue page: the long-tail surface the site otherwise has none of.
 
     Every listing links straight out to Ticketmaster, so nothing on this domain
@@ -2941,7 +2967,16 @@ def _venue_html(name, city, street, canonical, events, slug, district,
     # without starting over the first night the room books something.
     robots = ""
     if not events:
-        robots = '<meta name="robots" content="noindex,follow"/>\n'
+        # keep_indexed (see _keep_indexed_venues): a room people search by
+        # name stays indexable while empty, and says so in its description
+        # rather than promising "upcoming shows" it does not have.
+        if not keep_indexed:
+            robots = '<meta name="robots" content="noindex,follow"/>\n'
+        else:
+            desc = (f"{esc_name}"
+                    f"{f' in {_html.escape(city)}' if city and city.lower() not in name.lower() else ''}: nothing on "
+                    f"the calendar right now. New shows are listed here the "
+                    f"night they are announced.")
         rows = (f"<li>No shows on the calendar for the next {DAYS_AHEAD} days."
                 f" New dates show up here the night they are announced"
                 f" — or try the venues nearby.</li>")
@@ -3055,6 +3090,7 @@ def write_venues(events):
     # to keep it, and a registered page with nothing listed stays up, dormant,
     # until VENUE_GRACE_DAYS past the last show it carried.
     registry = _load_venue_registry()
+    pinned = _keep_indexed_venues()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     keep = {}
     _VENUE_PAGES.clear()
@@ -3082,7 +3118,9 @@ def write_venues(events):
             continue
         cutoff = (datetime.strptime(r.get("last") or today, "%Y-%m-%d")
                   + timedelta(days=VENUE_GRACE_DAYS)).strftime("%Y-%m-%d")
-        if today <= cutoff:
+        # A pinned page (venue_keep_indexed) never ages out: the grace period
+        # exists to stop dead URLs lingering, and this one is searched for.
+        if today <= cutoff or slug in pinned:
             keep[slug] = {"name": r["name"], "street": r.get("street"),
                           "city": r.get("city"), "events": [],
                           "last": r.get("last"), "district": r.get("district")}
@@ -3108,16 +3146,26 @@ def write_venues(events):
             (ROOT / "venue" / slug / CAL_NAME).unlink(missing_ok=True)
         url = _write_page(f"venue/{slug}", _venue_html(
             g["name"], g["city"], g["street"], f"{SITE}/venue/{slug}/",
-            g["events"], slug, _VENUE_META[slug]["district"], cal_url=cal))
+            g["events"], slug, _VENUE_META[slug]["district"], cal_url=cal,
+            keep_indexed=slug in pinned))
         # A dormant page is noindexed, so it stays out of the sitemap like an
-        # empty hub; it is still linked from /venue/ and its neighbours.
-        if g["events"]:
+        # empty hub; it is still linked from /venue/ and its neighbours. A
+        # pinned one is indexable, so it is in the sitemap like any other.
+        if g["events"] or slug in pinned:
             urls.append(url)
     urls.append(write_venue_index())
-    dormant = sorted(s for s, g in keep.items() if not g["events"])
+    dormant = sorted(s for s, g in keep.items() if not g["events"] and s not in pinned)
+    held = sorted(s for s, g in keep.items() if not g["events"] and s in pinned)
     print(f"wrote {len(keep)} venue pages (of {len(by_venue)} venues seen) + /venue/"
           + (f"; {len(dormant)} dormant, noindexed: {', '.join(dormant)}"
-             if dormant else ""))
+             if dormant else "")
+          + (f"; {len(held)} dormant, kept indexed: {', '.join(held)}" if held else ""))
+    # A slug that matches no published page does nothing, silently -- a typo
+    # would look exactly like a working entry, so say so.
+    unknown = sorted(pinned - set(keep))
+    if unknown:
+        print(f"WARNING: venue_keep_indexed names no published venue page: "
+              f"{', '.join(unknown)}", file=sys.stderr)
     if _prune_stale_venues(keep):
         _save_venue_registry(keep)
     return urls
