@@ -23,16 +23,16 @@ DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
  /letsdoitdallas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaa-womens-volleyball-first-round-tcu-vs-towson-texas-vs-pepperdine-|e
+UID:ncaa-womens-volleyball-first-round-texas-vs-pepperdine-tcu-vs-towson-|e
  d-rae-schollmaier-arena-fort-worth|4-30-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261204T223000Z
 DTSTART:20261204T223000Z
 DTEND:20261205T013000Z
-SUMMARY:NCAA Womens Volleyball - First Round (TCU vs Towson\, Texas vs Pepp
- erdine)
+SUMMARY:NCAA Womens Volleyball - First Round (Texas vs Pepperdine\, TCU vs 
+ Towson)
 LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
- rst-round-tcu-vs-towson-texas-vs-pepperdine-%7Ced-rae-schollmaier-arena-fo
+ rst-round-texas-vs-pepperdine-tcu-vs-towson-%7Ced-rae-schollmaier-arena-fo
  rt-worth%7C4-30-pm
 DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
  /letsdoitdallas.com/venue/ed-rae-schollmaier-arena/
@@ -65,6 +65,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-08&e=tcu-horned-frogs-mens-bas
  arena-fort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:utsa-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-worth|6-3
+ 0-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T003000Z
+DTSTART:20261211T003000Z
+DTEND:20261211T033000Z
+SUMMARY:UTSA Womens BB at TCU Womens BB
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=utsa-womens-bb-at-tcu-wom
+ ens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-clemson-tigers-mens-basketball|ed-a

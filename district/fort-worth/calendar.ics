@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:enchanted-garden-at-the-fort-worth-botanic-garden|fort-worth-botanic-ga
- rden-fort-worth|8-00-am-5-00-pm-2026-11-30@letsdoitdallas.com
-DTSTAMP:20261130T140000Z
-DTSTART:20261130T140000Z
-DTEND:20261130T170000Z
-SUMMARY:Enchanted Garden at the Fort Worth Botanic Garden
-LOCATION:Fort Worth Botanic Garden
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=enchanted-garden-at-the-f
- ort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C8-00-am-
- 5-00-pm
-DESCRIPTION:Runs Sep 12 – Nov 30. Take a fairy-tale journey through the G
- arden and discover a magical new exhibition featuring enchanting creatures
-  of legend. From September 12th to November 30\, twelve life-size sculptur
- es of beloved characters—including fairies\, unicorns and wizards—will
-  be — More: https://letsdoitdallas.com/district/fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
  ation-400-jones-st-fort-worth-76102|10-00-am-2026-11-30@letsdoitdallas.com
 DTSTAMP:20261130T160000Z
@@ -41,23 +24,6 @@ DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
  zzling Adventures are a cross between a scavenger hunt\, an adventure race
  \, and an informative self-guided walking tour. Each adventure consists of
   a series of locations that you are guided to where you are required to 
- — More: https://letsdoitdallas.com/district/fort-worth/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-in-the-garden-at-the-fort-worth-botanic-garden|fort-worth-bot
- anic-garden-fort-worth|5-30-pm-9-00-pm-2026-11-30@letsdoitdallas.com
-DTSTAMP:20261130T233000Z
-DTSTART:20261130T233000Z
-DTEND:20261201T023000Z
-SUMMARY:Christmas in the Garden at the Fort Worth Botanic Garden
-LOCATION:Fort Worth Botanic Garden
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=christmas-in-the-garden-a
- t-the-fort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C5
- -30-pm-9-00-pm
-DESCRIPTION:Runs Nov 20 – Jan 3. Christmas cheer grows here! The Fort Wor
- th Botanic Garden and Sony Music bring back Christmas in the Garden\, a ho
- liday tradition glowing with 22 light installations and a curated soundtra
- ck of seasonal favorites. Revisit the beloved Winter Cathedral\, discover 
  — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
@@ -640,16 +606,16 @@ DESCRIPTION:The primary objective of the National Multicultural Western Her
  ore: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaa-womens-volleyball-first-round-tcu-vs-towson-texas-vs-pepperdine-|e
+UID:ncaa-womens-volleyball-first-round-texas-vs-pepperdine-tcu-vs-towson-|e
  d-rae-schollmaier-arena-fort-worth|4-30-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261204T223000Z
 DTSTART:20261204T223000Z
 DTEND:20261205T013000Z
-SUMMARY:NCAA Womens Volleyball - First Round (TCU vs Towson\, Texas vs Pepp
- erdine)
+SUMMARY:NCAA Womens Volleyball - First Round (Texas vs Pepperdine\, TCU vs 
+ Towson)
 LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
- rst-round-tcu-vs-towson-texas-vs-pepperdine-%7Ced-rae-schollmaier-arena-fo
+ rst-round-texas-vs-pepperdine-tcu-vs-towson-%7Ced-rae-schollmaier-arena-fo
  rt-worth%7C4-30-pm
 DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
  /letsdoitdallas.com/district/fort-worth/
@@ -1244,19 +1210,6 @@ DESCRIPTION:The final game of the LS² – Hoops with Heart – Weekend II
  . — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:lone-star-series-texas-vs-tcu|ariat-arena-fort-worth|12-00-pm-2026-12-0
- 6@letsdoitdallas.com
-DTSTAMP:20261206T180000Z
-DTSTART:20261206T180000Z
-DTEND:20261206T210000Z
-SUMMARY:Lone Star Series: Texas vs TCU
-LOCATION:Ariat Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=lone-star-series-texas-vs
- -tcu%7Cariat-arena-fort-worth%7C12-00-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/district/fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|1-30-pm-2026-12-0
  6@letsdoitdallas.com
 DTSTAMP:20261206T193000Z
@@ -1310,6 +1263,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=a-christmas-carol-fort-wo
  rth%7Ccasa-manana-fort-worth%7C3-00-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:lone-star-series-texas-vs-tcu|ariat-arena-fort-worth|4-00-pm-2026-12-06
+ @letsdoitdallas.com
+DTSTAMP:20261206T220000Z
+DTSTART:20261206T220000Z
+DTEND:20261207T010000Z
+SUMMARY:Lone Star Series: Texas vs TCU
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=lone-star-series-texas-vs
+ -tcu%7Cariat-arena-fort-worth%7C4-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:suites-ls-hoops-with-heart-weekend-ii|ariat-arena-fort-worth|4-00-pm-20
@@ -1731,6 +1697,19 @@ DESCRIPTION:The primary objective of the National Multicultural Western Her
  historical perspective of the people and activities that built the unique 
  culture of the American West. The work of artists who documented the — M
  ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:utsa-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-worth|6-3
+ 0-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T003000Z
+DTSTART:20261211T003000Z
+DTEND:20261211T033000Z
+SUMMARY:UTSA Womens BB at TCU Womens BB
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=utsa-womens-bb-at-tcu-wom
+ ens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-performance-of-duke-ellington-s-the-nutcracker-suite|scat-jazz-lounge
@@ -2773,15 +2752,15 @@ DESCRIPTION:BIG MIKE | 3rd Wednesday – CCR Night with RTB2 and friends! D
  fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:smoked-honey|tannahill-s-music-hall-lounge-fort-worth|9-00-pm-2026-12-1
+UID:smoked-honey|tannahill-s-music-hall-lounge-fort-worth|8-00-pm-2026-12-1
  6@letsdoitdallas.com
-DTSTAMP:20261217T030000Z
-DTSTART:20261217T030000Z
-DTEND:20261217T060000Z
+DTSTAMP:20261217T020000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
 SUMMARY:Smoked Honey
 LOCATION:Tannahill's Music Hall & Lounge · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=smoked-honey%7Ctannahill-
- s-music-hall-lounge-fort-worth%7C9-00-pm
+ s-music-hall-lounge-fort-worth%7C8-00-pm
 DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT

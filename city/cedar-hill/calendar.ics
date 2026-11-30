@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chair-volleyball|310-e-parkerville-road-cedar-hill|11-00-am-2026-11-30@
- letsdoitdallas.com
-DTSTAMP:20261130T170000Z
-DTSTART:20261130T170000Z
-DTEND:20261130T200000Z
-SUMMARY:Chair Volleyball
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=chair-volleyball%7C310-e-
- parkerville-road-cedar-hill%7C11-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:beading-with-ms-titi|310-e-parkerville-road-cedar-hill|06-00-pm-2026-11
  -30@letsdoitdallas.com
 DTSTAMP:20261201T000000Z
@@ -471,6 +459,18 @@ SUMMARY:Sparkz Cheerleading
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-05&e=sparkz-cheerleading%7C310
  -e-parkerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:singleton-preserve-habitat-workday|cedar-hill|01-00-pm-2026-12-05@letsd
+ oitdallas.com
+DTSTAMP:20261205T190000Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:Singleton Preserve Habitat Workday
+LOCATION:Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=singleton-preserve-habita
+ t-workday%7Ccedar-hill%7C01-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT

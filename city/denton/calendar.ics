@@ -56,25 +56,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/denton/
 END:VEVENT
 BEGIN:VEVENT
-UID:studio-recital-students-of-malcolm-matthews-organ|winspear-performance-
- hall-at-the-murchison-performing-arts-center-denton|7-30-pm-2026-11-30@let
- sdoitdallas.com
-DTSTAMP:20261201T013000Z
-DTSTART:20261201T013000Z
-DTEND:20261201T043000Z
-SUMMARY:Studio Recital: Students of Malcolm Matthews\, organ
-LOCATION:Winspear Performance Hall at the Murchison Performing Arts Center 
- · Denton
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=studio-recital-students-o
- f-malcolm-matthews-organ%7Cwinspear-performance-hall-at-the-murchison-perf
- orming-arts-center-denton%7C7-30-pm
-DESCRIPTION:Important Links and Information      Program    Please note\, t
- his program is subject to change. Final program will be available by the d
- ay of the performance.      Livestream is not available for this event.   
-     This event is free and open to the public with general seating. — Mo
- re: https://letsdoitdallas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:doctoral-recital-jingyi-zhang-collaborative-piano|recital-hall-at-the-m
  usic-building-denton|6-30-pm-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261202T003000Z
@@ -233,6 +214,18 @@ DESCRIPTION:The Fall 2026 Honors College Medallion Ceremony celebrates Hono
  rds. Honors College members who are eligible to receive an award at the 20
  26 Fall Medallion ceremony will be notified by the Honors College Adv — 
  More: https://letsdoitdallas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:halloween|rubber-gloves-denton|7-00-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T010000Z
+DTSTART:20261211T010000Z
+DTEND:20261211T040000Z
+SUMMARY:Halloween
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=halloween%7Crubber-gloves
+ -denton%7C7-00-pm
+DESCRIPTION:music festival event via SeatGeek. — More: https://letsdoitda
+ llas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-winthrop-eagles-mens-basketb
