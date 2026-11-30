@@ -9,46 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mahjong-open-play|310-e-parkerville-road-cedar-hill|01-00-pm-2026-11-29
- @letsdoitdallas.com
-DTSTAMP:20261129T190000Z
-DTSTART:20261129T190000Z
-DTEND:20261129T220000Z
-SUMMARY:Mahjong: Open Play
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=mahjong-open-play%7C310-e
- -parkerville-road-cedar-hill%7C01-00-pm
-DESCRIPTION:Join us every Sunday afternoon for an open play Mahjong program
-  at the Alan E. Sims Recreation Center! November 29\, 2026 01:00 PM - 05:0
- 0 PM 310 E. Parkerville RoadCedar Hill\, TX 75104 https://www.cedarhilltx.
- com/Calendar.aspx?EID=19102/639148837140000000 — More: https://letsdoitd
- allas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:sparkz-cheerleading|310-e-parkerville-road-cedar-hill|04-00-pm-2026-11-
- 29@letsdoitdallas.com
-DTSTAMP:20261129T220000Z
-DTSTART:20261129T220000Z
-DTEND:20261130T010000Z
-SUMMARY:Sparkz Cheerleading
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=sparkz-cheerleading%7C310
- -e-parkerville-road-cedar-hill%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:community-care-sound-bath-series|310-e-parkerville-road-cedar-hill|05-3
- 0-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T233000Z
-DTSTART:20261129T233000Z
-DTEND:20261130T023000Z
-SUMMARY:Community Care Sound Bath Series
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=community-care-sound-bath
- -series%7C310-e-parkerville-road-cedar-hill%7C05-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:chair-volleyball|310-e-parkerville-road-cedar-hill|11-00-am-2026-11-30@
  letsdoitdallas.com
 DTSTAMP:20261130T170000Z
@@ -58,18 +18,6 @@ SUMMARY:Chair Volleyball
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-11-30&e=chair-volleyball%7C310-e-
  parkerville-road-cedar-hill%7C11-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:braiding-101|310-e-parkerville-road-cedar-hill|05-00-pm-2026-11-30@lets
- doitdallas.com
-DTSTAMP:20261130T230000Z
-DTSTART:20261130T230000Z
-DTEND:20261201T020000Z
-SUMMARY:Braiding 101
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=braiding-101%7C310-e-park
- erville-road-cedar-hill%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -137,18 +85,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-01&e=chat-youth-empowerment-pr
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:art-is-life|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-01@letsd
- oitdallas.com
-DTSTAMP:20261201T230000Z
-DTSTART:20261201T230000Z
-DTEND:20261202T020000Z
-SUMMARY:Art is Life
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=art-is-life%7C310-e-parke
- rville-road-cedar-hill%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:inferno-volleyball-youth-volleyball-program|310-e-parkerville-road-ceda
  r-hill|06-00-pm-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261202T000000Z
@@ -213,27 +149,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-02&e=lunch-circuit%7C310-e-par
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:art-is-life|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-02@letsd
- oitdallas.com
-DTSTAMP:20261202T230000Z
-DTSTART:20261202T230000Z
-DTEND:20261203T020000Z
-SUMMARY:Art is Life
+UID:you-up-next-music-talent-showcase|310-e-parkerville-road-cedar-hill|06-
+ 00-pm-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261203T000000Z
+DTSTART:20261203T000000Z
+DTEND:20261203T030000Z
+SUMMARY:You Up Next - Music Talent Showcase
 LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=art-is-life%7C310-e-parke
- rville-road-cedar-hill%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:you-up-next-live-music-talent-showcase|310-e-parkerville-road-cedar-hil
- l|05-00-pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T230000Z
-DTSTART:20261202T230000Z
-DTEND:20261203T020000Z
-SUMMARY:You Up Next - Live Music Talent Showcase
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=you-up-next-live-music-ta
- lent-showcase%7C310-e-parkerville-road-cedar-hill%7C05-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=you-up-next-music-talent-
+ showcase%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -273,18 +197,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-03&e=yogalates%7C310-e-parkerv
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:kidokinetics|310-e-parkerville-road-cedar-hill|02-00-pm-2026-12-03@lets
- doitdallas.com
-DTSTAMP:20261203T200000Z
-DTSTART:20261203T200000Z
-DTEND:20261203T230000Z
-SUMMARY:Kidokinetics
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=kidokinetics%7C310-e-park
- erville-road-cedar-hill%7C02-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:chat-youth-empowerment-program|310-e-parkerville-road-cedar-hill|04-00-
  pm-2026-12-03@letsdoitdallas.com
 DTSTAMP:20261203T220000Z
@@ -294,18 +206,6 @@ SUMMARY:CHAT Youth Empowerment Program
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-03&e=chat-youth-empowerment-pr
  ogram%7C310-e-parkerville-road-cedar-hill%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:art-is-life|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-03@letsd
- oitdallas.com
-DTSTAMP:20261203T230000Z
-DTSTART:20261203T230000Z
-DTEND:20261204T020000Z
-SUMMARY:Art is Life
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=art-is-life%7C310-e-parke
- rville-road-cedar-hill%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -381,6 +281,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-04&e=chair-volleyball%7C310-e-
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
+UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-04@let
+ sdoitdallas.com
+DTSTAMP:20261204T180000Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:Lunch Circuit
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=lunch-circuit%7C310-e-par
+ kerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
 UID:pilates-for-older-adults|310-e-parkerville-road-cedar-hill|01-00-pm-202
  6-12-04@letsdoitdallas.com
 DTSTAMP:20261204T190000Z
@@ -405,6 +317,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-04&e=days-at-dogwood-canyon-po
 DESCRIPTION:Days at Dogwood Canyon Podcast December 4\, 2026 05:00 PM - 11:
  59 PM Cedar Hill\, TX 75104 https://dcacu.podbean.com//639222998610000000 
  — More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-00-pm-2026-12
+ -04@letsdoitdallas.com
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T000000Z
+DTEND:20261205T030000Z
+SUMMARY:Volleyball: Open Play
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=volleyball-open-play%7C31
+ 0-e-parkerville-road-cedar-hill%7C06-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
 UID:girl-talk|310-e-parkerville-road-cedar-hill|06-15-pm-2026-12-04@letsdoi
@@ -538,18 +462,6 @@ DESCRIPTION:This Adult Movement Class blends modern\, ballet\, and social d
  a — More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-05@let
- sdoitdallas.com
-DTSTAMP:20261205T180000Z
-DTSTART:20261205T180000Z
-DTEND:20261205T210000Z
-SUMMARY:Lunch Circuit
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=lunch-circuit%7C310-e-par
- kerville-road-cedar-hill%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:sparkz-cheerleading|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-
  05@letsdoitdallas.com
 DTSTAMP:20261205T180000Z
@@ -562,15 +474,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=sparkz-cheerleading%7C310
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-30-pm-2026-12
+UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|03-00-pm-2026-12
  -05@letsdoitdallas.com
-DTSTAMP:20261206T003000Z
-DTSTART:20261206T003000Z
-DTEND:20261206T033000Z
+DTSTAMP:20261205T210000Z
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
 SUMMARY:Volleyball: Open Play
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-05&e=volleyball-open-play%7C31
- 0-e-parkerville-road-cedar-hill%7C06-30-pm
+ 0-e-parkerville-road-cedar-hill%7C03-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -602,18 +514,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=sparkz-cheerleading%7C310
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:community-care-sound-bath-series|310-e-parkerville-road-cedar-hill|05-3
- 0-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T233000Z
-DTSTART:20261206T233000Z
-DTEND:20261207T023000Z
-SUMMARY:Community Care Sound Bath Series
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=community-care-sound-bath
- -series%7C310-e-parkerville-road-cedar-hill%7C05-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:chair-volleyball|310-e-parkerville-road-cedar-hill|11-00-am-2026-12-07@
  letsdoitdallas.com
 DTSTAMP:20261207T170000Z
@@ -626,18 +526,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-07&e=chair-volleyball%7C310-e-
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:braiding-101|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-07@lets
- doitdallas.com
-DTSTAMP:20261207T230000Z
-DTSTART:20261207T230000Z
-DTEND:20261208T020000Z
-SUMMARY:Braiding 101
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=braiding-101%7C310-e-park
- erville-road-cedar-hill%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|06-00-p
  m-2026-12-07@letsdoitdallas.com
 DTSTAMP:20261208T000000Z
@@ -647,18 +535,6 @@ SUMMARY:Step Aerobics/Extreme Hip Hop
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-07&e=step-aerobics-extreme-hip
  -hop%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-30-pm-2026-12
- -07@letsdoitdallas.com
-DTSTAMP:20261208T003000Z
-DTSTART:20261208T003000Z
-DTEND:20261208T033000Z
-SUMMARY:Volleyball: Open Play
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=volleyball-open-play%7C31
- 0-e-parkerville-road-cedar-hill%7C06-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -695,18 +571,6 @@ SUMMARY:CHAT Youth Empowerment Program
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-08&e=chat-youth-empowerment-pr
  ogram%7C310-e-parkerville-road-cedar-hill%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:art-is-life|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-08@letsd
- oitdallas.com
-DTSTAMP:20261208T230000Z
-DTSTART:20261208T230000Z
-DTEND:20261209T020000Z
-SUMMARY:Art is Life
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=art-is-life%7C310-e-parke
- rville-road-cedar-hill%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -771,27 +635,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-09&e=lunch-circuit%7C310-e-par
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:art-is-life|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-09@letsd
- oitdallas.com
-DTSTAMP:20261209T230000Z
-DTSTART:20261209T230000Z
-DTEND:20261210T020000Z
-SUMMARY:Art is Life
+UID:you-up-next-music-talent-showcase|310-e-parkerville-road-cedar-hill|06-
+ 00-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T000000Z
+DTEND:20261210T030000Z
+SUMMARY:You Up Next - Music Talent Showcase
 LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=art-is-life%7C310-e-parke
- rville-road-cedar-hill%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:you-up-next-live-music-talent-showcase|310-e-parkerville-road-cedar-hil
- l|05-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T230000Z
-DTSTART:20261209T230000Z
-DTEND:20261210T020000Z
-SUMMARY:You Up Next - Live Music Talent Showcase
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=you-up-next-live-music-ta
- lent-showcase%7C310-e-parkerville-road-cedar-hill%7C05-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=you-up-next-music-talent-
+ showcase%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -819,18 +671,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-10&e=yogalates%7C310-e-parkerv
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:kidokinetics|310-e-parkerville-road-cedar-hill|02-00-pm-2026-12-10@lets
- doitdallas.com
-DTSTAMP:20261210T200000Z
-DTSTART:20261210T200000Z
-DTEND:20261210T230000Z
-SUMMARY:Kidokinetics
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=kidokinetics%7C310-e-park
- erville-road-cedar-hill%7C02-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:chat-youth-empowerment-program|310-e-parkerville-road-cedar-hill|04-00-
  pm-2026-12-10@letsdoitdallas.com
 DTSTAMP:20261210T220000Z
@@ -840,18 +680,6 @@ SUMMARY:CHAT Youth Empowerment Program
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-10&e=chat-youth-empowerment-pr
  ogram%7C310-e-parkerville-road-cedar-hill%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:art-is-life|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-10@letsd
- oitdallas.com
-DTSTAMP:20261210T230000Z
-DTSTART:20261210T230000Z
-DTEND:20261211T020000Z
-SUMMARY:Art is Life
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=art-is-life%7C310-e-parke
- rville-road-cedar-hill%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -931,6 +759,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=chair-volleyball%7C310-e-
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
+UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-11@let
+ sdoitdallas.com
+DTSTAMP:20261211T180000Z
+DTSTART:20261211T180000Z
+DTEND:20261211T210000Z
+SUMMARY:Lunch Circuit
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=lunch-circuit%7C310-e-par
+ kerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
 UID:pilates-for-older-adults|310-e-parkerville-road-cedar-hill|01-00-pm-202
  6-12-11@letsdoitdallas.com
 DTSTAMP:20261211T190000Z
@@ -966,6 +806,18 @@ SUMMARY:LP Dance (Ages 8-15)
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=lp-dance-ages-8-15-%7C310
  -e-parkerville-road-cedar-hill%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-00-pm-2026-12
+ -11@letsdoitdallas.com
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T000000Z
+DTEND:20261212T030000Z
+SUMMARY:Volleyball: Open Play
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=volleyball-open-play%7C31
+ 0-e-parkerville-road-cedar-hill%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -1061,18 +913,6 @@ DESCRIPTION:This Adult Movement Class blends modern\, ballet\, and social d
  C — More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-12@let
- sdoitdallas.com
-DTSTAMP:20261212T180000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:Lunch Circuit
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=lunch-circuit%7C310-e-par
- kerville-road-cedar-hill%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:sparkz-cheerleading|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-
  12@letsdoitdallas.com
 DTSTAMP:20261212T180000Z
@@ -1085,15 +925,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=sparkz-cheerleading%7C310
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-30-pm-2026-12
+UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|03-00-pm-2026-12
  -12@letsdoitdallas.com
-DTSTAMP:20261213T003000Z
-DTSTART:20261213T003000Z
-DTEND:20261213T033000Z
+DTSTAMP:20261212T210000Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
 SUMMARY:Volleyball: Open Play
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=volleyball-open-play%7C31
- 0-e-parkerville-road-cedar-hill%7C06-30-pm
+ 0-e-parkerville-road-cedar-hill%7C03-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -1125,15 +965,51 @@ URL:https://letsdoitdallas.com/?date=2026-12-13&e=sparkz-cheerleading%7C310
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 BEGIN:VEVENT
-UID:community-care-sound-bath-series|310-e-parkerville-road-cedar-hill|05-3
- 0-pm-2026-12-13@letsdoitdallas.com
-DTSTAMP:20261213T233000Z
-DTSTART:20261213T233000Z
-DTEND:20261214T023000Z
-SUMMARY:Community Care Sound Bath Series
+UID:chair-volleyball|310-e-parkerville-road-cedar-hill|11-00-am-2026-12-14@
+ letsdoitdallas.com
+DTSTAMP:20261214T170000Z
+DTSTART:20261214T170000Z
+DTEND:20261214T200000Z
+SUMMARY:Chair Volleyball
 LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=community-care-sound-bath
- -series%7C310-e-parkerville-road-cedar-hill%7C05-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=chair-volleyball%7C310-e-
+ parkerville-road-cedar-hill%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:canva-for-adults|310-e-parkerville-road-cedar-hill|06-00-pm-2026-12-14@
+ letsdoitdallas.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Canva for Adults
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=canva-for-adults%7C310-e-
+ parkerville-road-cedar-hill%7C06-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|06-00-p
+ m-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Step Aerobics/Extreme Hip Hop
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=step-aerobics-extreme-hip
+ -hop%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:lp-dance-ages-3-7-|310-e-parkerville-road-cedar-hill|07-15-pm-2026-12-1
+ 4@letsdoitdallas.com
+DTSTAMP:20261215T011500Z
+DTSTART:20261215T011500Z
+DTEND:20261215T041500Z
+SUMMARY:LP Dance (Ages 3-7)
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=lp-dance-ages-3-7-%7C310-
+ e-parkerville-road-cedar-hill%7C07-15-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

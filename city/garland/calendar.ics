@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:krishna-leela-by-kalaimamani-madurai-muralidharan|300-n-fifth-street-ga
- rland|05-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T230000Z
-DTSTART:20261129T230000Z
-DTEND:20261130T020000Z
-SUMMARY:Krishna Leela by Kalaimamani Madurai Muralidharan
-LOCATION:300 N Fifth Street · Garland
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=krishna-leela-by-kalaimam
- ani-madurai-muralidharan%7C300-n-fifth-street-garland%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
-END:VEVENT
-BEGIN:VEVENT
 UID:adopt-a-stuffy-buddy|central-library-garland|10-00-am-2026-12-01@letsdo
  itdallas.com
 DTSTAMP:20261201T160000Z
@@ -690,5 +678,21 @@ LOCATION:300 N Fifth Street · Garland
 URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-nutcracker-presented-
  by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C02-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-board-monthly-meeting|city-hall-garland|06-00-pm-2026-12-14@let
+ sdoitdallas.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Library Board Monthly Meeting
+LOCATION:City Hall · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=library-board-monthly-mee
+ ting%7Ccity-hall-garland%7C06-00-pm
+DESCRIPTION:6 p.m.\; The purpose of the Library Board is to advise the City
+  Council on problems relating to the Public Library and to recommend plans
+  and programs to promote the library system for the City. December 14\, 20
+ 26 06:00 PM - 07:00 PM 200 N. Fifth StreetGarland\, TX 75040 https://www 
+ — More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 END:VCALENDAR

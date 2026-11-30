@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:enchanted-garden-at-the-fort-worth-botanic-garden|fort-worth-botanic-ga
- rden-fort-worth|8-00-am-5-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T140000Z
-DTSTART:20261129T140000Z
-DTEND:20261129T170000Z
+ rden-fort-worth|8-00-am-5-00-pm-2026-11-30@letsdoitdallas.com
+DTSTAMP:20261130T140000Z
+DTSTART:20261130T140000Z
+DTEND:20261130T170000Z
 SUMMARY:Enchanted Garden at the Fort Worth Botanic Garden
 LOCATION:Fort Worth Botanic Garden
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=enchanted-garden-at-the-f
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=enchanted-garden-at-the-f
  ort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C8-00-am-
  5-00-pm
 DESCRIPTION:Runs Sep 12 – Nov 30. Take a fairy-tale journey through the G
@@ -28,47 +28,30 @@ DESCRIPTION:Runs Sep 12 – Nov 30. Take a fairy-tale journey through the G
 END:VEVENT
 BEGIN:VEVENT
 UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
- ation-400-jones-st-fort-worth-76102-united-states|10-00-am-2026-11-29@lets
- doitdallas.com
-DTSTAMP:20261129T160000Z
-DTSTART:20261129T160000Z
-DTEND:20261129T190000Z
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-11-30@letsdoitdallas.com
+DTSTAMP:20261130T160000Z
+DTSTART:20261130T160000Z
+DTEND:20261130T190000Z
 SUMMARY:Puzzling Adventures Scavenger Hunt
 LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=puzzling-adventures-scave
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=puzzling-adventures-scave
  nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
- rth-76102-united-states%7C10-00-am
-DESCRIPTION:Consistently rated the best local scavenger hunt since 2016!  P
- uzzling Adventures are a cross between a scavenger hunt\, an adventure rac
- e\, and an informative self-guided walking tour. Each adventure consists o
- f a series of locations that you are guided to where you are required t 
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
  — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:artist-sunday|art-space-111-111-hampton-st-fort-worth-tx-76102|1-00-pm-
- 2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T190000Z
-DTSTART:20261129T190000Z
-DTEND:20261129T220000Z
-SUMMARY:Artist Sunday
-LOCATION:Art Space 111 · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=artist-sunday%7Cart-space
- -111-111-hampton-st-fort-worth-tx-76102%7C1-00-pm
-DESCRIPTION:The Fort Worth Art Dealers Association (FWADA) invites art enth
- usiasts\, collectors\, and the community to support local artists during A
- rtists Sunday\, celebrated nationwide on November 29\, 2026. The art event
-  will take place the Sunday after Thanksgiving — between Small Business 
- S — More: https://letsdoitdallas.com/district/fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-in-the-garden-at-the-fort-worth-botanic-garden|fort-worth-bot
- anic-garden-fort-worth|5-30-pm-9-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T233000Z
-DTSTART:20261129T233000Z
-DTEND:20261130T023000Z
+ anic-garden-fort-worth|5-30-pm-9-00-pm-2026-11-30@letsdoitdallas.com
+DTSTAMP:20261130T233000Z
+DTSTART:20261130T233000Z
+DTEND:20261201T023000Z
 SUMMARY:Christmas in the Garden at the Fort Worth Botanic Garden
 LOCATION:Fort Worth Botanic Garden
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=christmas-in-the-garden-a
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=christmas-in-the-garden-a
  t-the-fort-worth-botanic-garden%7Cfort-worth-botanic-garden-fort-worth%7C5
  -30-pm-9-00-pm
 DESCRIPTION:Runs Nov 20 – Jan 3. Christmas cheer grows here! The Fort Wor
@@ -78,93 +61,57 @@ DESCRIPTION:Runs Nov 20 – Jan 3. Christmas cheer grows here! The Fort Wor
  — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102-u
- nited-states|8-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261130T020000Z
-DTSTART:20261130T020000Z
-DTEND:20261130T050000Z
-SUMMARY:The Black Dog Jazz Jam
-LOCATION:Scat Jazz Lounge · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=the-black-dog-jazz-jam%7C
- scat-jazz-lounge-111-w-4th-st-fort-worth-76102-united-states%7C8-00-pm
-DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
- the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
- nd leaders. Come sit in or just take it all in as musicians from near and 
- far gather every Sunday and make music together.  21 & up only. — More: 
- https://letsdoitdallas.com/district/fort-worth/
-END:VEVENT
-BEGIN:VEVENT
-UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
- ation-400-jones-st-fort-worth-76102-united-states|10-00-am-2026-11-30@lets
- doitdallas.com
-DTSTAMP:20261130T160000Z
-DTSTART:20261130T160000Z
-DTEND:20261130T190000Z
-SUMMARY:Puzzling Adventures Scavenger Hunt
-LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=puzzling-adventures-scave
- nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
- rth-76102-united-states%7C10-00-am
-DESCRIPTION:Consistently rated the best local scavenger hunt since 2016!  P
- uzzling Adventures are a cross between a scavenger hunt\, an adventure rac
- e\, and an informative self-guided walking tour. Each adventure consists o
- f a series of locations that you are guided to where you are required t 
- — More: https://letsdoitdallas.com/district/fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
- te-100-fort-worth-tx-76102-united-states|8-00-pm-2026-11-30@letsdoitdallas
- .com
+ te-100-fort-worth-76102|8-00-pm-2026-11-30@letsdoitdallas.com
 DTSTAMP:20261201T020000Z
 DTSTART:20261201T020000Z
 DTEND:20261201T050000Z
 SUMMARY:The Big Laugh Open Mic
 LOCATION:Big Laugh Comedy Club – Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-11-30&e=the-big-laugh-open-mic%7C
- big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-tx-76102
- -united-states%7C8-00-pm
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
 DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
  o get a good laugh?” Look no further because we have the spot for you. T
  he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
- ugh and have a good time.  So grab your grandma or your side piece and hea
+ ugh and have a good time. So grab your grandma or your side piece and head
   — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:dock-open-mic|dock-bookshop-6637-meadowbrook-dr-fort-worth-tx-75116|7-0
- 0-am-2026-12-01@letsdoitdallas.com
+UID:dock-open-mic|dock-bookshop-6637-meadowbrook-dr-fort-worth-75116|7-00-a
+ m-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261201T130000Z
 DTSTART:20261201T130000Z
 DTEND:20261201T160000Z
 SUMMARY:Dock Open Mic
-LOCATION:dock bookshop · Fort Worth Tx
+LOCATION:dock bookshop · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=dock-open-mic%7Cdock-book
- shop-6637-meadowbrook-dr-fort-worth-tx-75116%7C7-00-am
+ shop-6637-meadowbrook-dr-fort-worth-75116%7C7-00-am
 DESCRIPTION:The Dock open mic presents Speak And Be Published. Everyone who
-  reads gets their poem published in an anthology   June 16\, 2026 at 7:30 
- PM CDT  The Dock Bookshop  $7 — More: https://letsdoitdallas.com/distric
- t/fort-worth/
+  reads gets their poem published in an anthology June 16\, 2026 at 7:30 PM
+  CDT The Dock Bookshop $7 — More: https://letsdoitdallas.com/district/fo
+ rt-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
- et-fort-worth-76107-united-states|10-00-am-2026-12-01@letsdoitdallas.com
+ et-fort-worth-76107|10-00-am-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261201T160000Z
 DTSTART:20261201T160000Z
 DTEND:20261201T190000Z
 SUMMARY:Forces at Play
 LOCATION:Fort Worth Museum of Science and History
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=forces-at-play%7Cfort-wor
- th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107-united
- -states%7C10-00-am
-DESCRIPTION:April 25\, 2026 – February 28\, 2027    Forces at Play is
-  an interactive exhibit that explores the science behind some of the world
- ’s most beloved sports. Through hands-on activities and historical colle
- ctions\, visitors discover how forces like gravity\, friction\, and moment
- um impac — More: https://letsdoitdallas.com/district/fort-worth/
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
- ation-400-jones-st-fort-worth-76102-united-states|10-00-am-2026-12-01@lets
- doitdallas.com
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261201T160000Z
 DTSTART:20261201T160000Z
 DTEND:20261201T190000Z
@@ -172,11 +119,11 @@ SUMMARY:Puzzling Adventures Scavenger Hunt
 LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=puzzling-adventures-scave
  nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
- rth-76102-united-states%7C10-00-am
-DESCRIPTION:Consistently rated the best local scavenger hunt since 2016!  P
- uzzling Adventures are a cross between a scavenger hunt\, an adventure rac
- e\, and an informative self-guided walking tour. Each adventure consists o
- f a series of locations that you are guided to where you are required t 
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
  — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
@@ -220,15 +167,15 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
 END:VEVENT
 BEGIN:VEVENT
 UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
- -fort-worth-76104-united-states|8-00-pm-2026-12-01@letsdoitdallas.com
+ -fort-worth-76104|8-00-pm-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261202T020000Z
 DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
 LOCATION:Tulips FTW · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=-2-dollar-tuesdays-live-a
- t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104-united-s
- tates%7C8-00-pm
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
 DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
  t-worth/
 END:VEVENT
@@ -244,6 +191,106 @@ URL:https://letsdoitdallas.com/?date=2026-12-01&e=randy-s-cheeseburger-picn
  ic-randys-cheeseburger-picnic%7Cthe-rail-club-fort-worth%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T160000Z
+DTSTART:20261202T160000Z
+DTEND:20261202T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T160000Z
+DTSTART:20261202T160000Z
+DTEND:20261202T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T170000Z
+DTSTART:20261202T170000Z
+DTEND:20261202T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sensory-time|fort-worth-museum-of-science-and-history-1600-gendy-street
+ -fort-worth-76107|3-00-pm-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T210000Z
+DTSTART:20261202T210000Z
+DTEND:20261203T000000Z
+SUMMARY:Sensory Time
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=sensory-time%7Cfort-worth
+ -museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C3-00-p
+ m
+DESCRIPTION:Every first Wednesday of the month\, lighting and sound will be
+  adjusted to accommodate Museum visitors needs from 3PM – 5PM. This is i
+ ncluded with regular admission. — More: https://letsdoitdallas.com/distr
+ ict/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:panther-city-eye-care-anniversary-trunk-show|fort-worth|4-00-pm-2026-12
+ -02@letsdoitdallas.com
+DTSTAMP:20261202T220000Z
+DTSTART:20261202T220000Z
+DTEND:20261203T010000Z
+SUMMARY:Panther City Eye Care Anniversary Trunk Show
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=panther-city-eye-care-ann
+ iversary-trunk-show%7Cfort-worth%7C4-00-pm
+DESCRIPTION:Panther City Eye Care is celebrating its 2nd anniversary with a
+  special community celebration on Wednesday\, December 2\, 2026\, from 4:0
+ 0–7:00 p.m. at 2902 Race Street in Fort Worth. Guests are invited to cel
+ ebrate two years of independent\, locally owned eye care in the Riverside 
+ c — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261203T013000Z
+DTSTART:20261203T013000Z
+DTEND:20261203T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0
@@ -298,6 +345,91 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:matt-the-cat-hillyer-|-1st-wednesday|magnolia-motor-lounge-3803-southwe
+ st-blvd-fort-worth-76116|9-00-pm-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261203T030000Z
+DTSTART:20261203T030000Z
+DTEND:20261203T060000Z
+SUMMARY:MATT “THE CAT” HILLYER | 1st Wednesday
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=matt-the-cat-hillyer-%7C-
+ 1st-wednesday%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116
+ %7C9-00-pm
+DESCRIPTION:MATT “THE CAT” HILLYER | 1st Wednesday Every 1st Wednesday 
+ at 9:00PM No cover / No Ticket Needed Ages 21+ @outhousetickets Share it a
+ nd tag a few friends! — More: https://letsdoitdallas.com/district/fort-w
+ orth/
+END:VEVENT
+BEGIN:VEVENT
+UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
+ ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261203T033000Z
+DTSTART:20261203T033000Z
+DTEND:20261203T063000Z
+SUMMARY:Wizop Wednesday’s Open Mic Night
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=wizop-wednesday-s-open-mi
+ c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
+ h-76102%7C9-30-pm
+DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
+  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
+ t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
+  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
+ qu — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261203T160000Z
+DTSTART:20261203T160000Z
+DTEND:20261203T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261203T160000Z
+DTSTART:20261203T160000Z
+DTEND:20261203T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261203T170000Z
+DTSTART:20261203T170000Z
+DTEND:20261203T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:critical-role-live-fort-worth|ariat-arena-fort-worth|7-00-pm-2026-12-03
  @letsdoitdallas.com
 DTSTAMP:20261204T010000Z
@@ -309,6 +441,39 @@ URL:https://letsdoitdallas.com/?date=2026-12-03&e=critical-role-live-fort-w
  orth%7Cariat-arena-fort-worth%7C7-00-pm
 DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261204T013000Z
+DTSTART:20261204T013000Z
+DTEND:20261204T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:charlie-brown-christmas-the-music-of-vince-guaraldi|scat-jazz-lounge-11
+ 1-w-4th-st-fort-worth-76102|7-30-pm-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261204T013000Z
+DTSTART:20261204T013000Z
+DTEND:20261204T043000Z
+SUMMARY:Charlie Brown Christmas – The Music of Vince Guaraldi
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=charlie-brown-christmas-t
+ he-music-of-vince-guaraldi%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7610
+ 2%7C7-30-pm
+DESCRIPTION:Celebrate the magic of the season with an unforgettable evening
+  of A Charlie Brown Christmas \, featuring the timeless music of jazz lege
+ nd Vince Guaraldi. From the playful swing of “Linus and Lucy” to the b
+ eautiful nostalgia of “Christmas Time Is Here\,” Guaraldi’s beloved 
+ melodie — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0
@@ -363,6 +528,183 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:free-show-playtown|magnolia-motor-lounge-3803-southwest-blvd-fort-worth
+ -76116|9-00-pm-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261204T030000Z
+DTSTART:20261204T030000Z
+DTEND:20261204T060000Z
+SUMMARY:FREE SHOW – Playtown
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=free-show-playtown%7Cmagn
+ olia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-00-pm
+DESCRIPTION:FREE SHOW – Playtown Doors at 7:00 PM – Show at 8:00 PM FRE
+ E GA Ages 21+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:charlie-brown-christmas-the-music-of-vince-guaraldi|scat-jazz-lounge-11
+ 1-w-4th-st-fort-worth-76102|9-30-pm-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261204T033000Z
+DTSTART:20261204T033000Z
+DTEND:20261204T063000Z
+SUMMARY:Charlie Brown Christmas – The Music of Vince Guaraldi
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=charlie-brown-christmas-t
+ he-music-of-vince-guaraldi%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7610
+ 2%7C9-30-pm
+DESCRIPTION:Celebrate the magic of the season with an unforgettable evening
+  of A Charlie Brown Christmas \, featuring the timeless music of jazz lege
+ nd Vince Guaraldi. From the playful swing of “Linus and Lucy” to the b
+ eautiful nostalgia of “Christmas Time Is Here\,” Guaraldi’s beloved 
+ melodie — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:anime-frontier|fort-worth-convention-center-1200-houston-st-fort-worth|
+ all-day-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Anime Frontier
+LOCATION:fort worth convention center
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=anime-frontier%7Cfort-wor
+ th-convention-center-1200-houston-st-fort-worth%7Call-day
+DESCRIPTION:Set in Fort Worth\, TX\, a city that blends cosmopolitan energy
+  and cowboy culture\, Anime Frontier brings together the best of the US an
+ d Japan for a showcase of what’s next in Japanese entertainment. Featuri
+ ng some of the biggest guests in anime & manga and leading publishers in t
+  — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-first-and-second-round-all-sessions|ed-rae-schol
+ lmaier-arena-fort-worth|3-30-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T093000Z
+DTSTART:20261204T093000Z
+DTEND:20261204T123000Z
+SUMMARY:NCAA Womens Volleyball - First and Second Round - All Sessions
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
+ rst-and-second-round-all-sessions%7Ced-rae-schollmaier-arena-fort-worth%7C
+ 3-30-am
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T160000Z
+DTSTART:20261204T160000Z
+DTEND:20261204T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T160000Z
+DTSTART:20261204T160000Z
+DTEND:20261204T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T170000Z
+DTSTART:20261204T170000Z
+DTEND:20261204T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-first-round-tcu-vs-towson-texas-vs-pepperdine-|e
+ d-rae-schollmaier-arena-fort-worth|4-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T223000Z
+DTSTART:20261204T223000Z
+DTEND:20261205T013000Z
+SUMMARY:NCAA Womens Volleyball - First Round (TCU vs Towson\, Texas vs Pepp
+ erdine)
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
+ rst-round-tcu-vs-towson-texas-vs-pepperdine-%7Ced-rae-schollmaier-arena-fo
+ rt-worth%7C4-30-pm
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T013000Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:holidays-with-the-unt-one-o-clock-lab-band|bass-performance-hall-525-co
+ mmerce-street-fort-worth-76102|7-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T013000Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:Holidays with the UNT One O’Clock Lab Band
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=holidays-with-the-unt-one
+ -o-clock-lab-band%7Cbass-performance-hall-525-commerce-street-fort-worth-7
+ 6102%7C7-30-pm
+DESCRIPTION:DECEMBER 4\, 2026 AT MCDAVID STUDIO Jazz up your holidays with 
+ the University of North Texas’ One O’Clock Lab Band ! The Grammy ® -n
+ ominated jazz ensemble returns to the intimate McDavid Studio for its annu
+ al “Holidays with the One O’Clock” concert. Celebrate the yuletide s
+ eason a — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:kev-herrera-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-76102|7-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T013000Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:Kev Herrera: Live
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=kev-herrera-live%7Cbig-la
+ ugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C7-30-p
+ m
+DESCRIPTION:Some comedians make you laugh because they’re clever. Kevin m
+ akes you laugh because he’s telling the truth. Every story feels pulled 
+ straight from real life. Family. Relationships. The conversations everyone
+  has but nobody admits to having. Kevin has a way of finding the humor hi 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0
  4@letsdoitdallas.com
 DTSTAMP:20261205T013000Z
@@ -389,6 +731,35 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:taste-of-herb|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8-00-pm-20
+ 26-12-04@letsdoitdallas.com
+DTSTAMP:20261205T020000Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:Taste of Herb
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=taste-of-herb%7Cscat-jazz
+ -lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:A Taste of Herb is the premier Herb Alpert and the Tijuana Bras
+ s tribute band in the North Texas – Metroplex area. ATOH is dedicated to
+  reviving the sounds and feel of the once-popular style of music. In the 1
+ 960s\, the music of Herb Alpert and the Tijuana Brass could be heard on 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-impossibles|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00
+ -pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T020000Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:The Impossibles
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-impossibles%7Ctulips-
+ ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|8-00-pm-2026-12-04@le
  tsdoitdallas.com
 DTSTAMP:20261205T020000Z
@@ -400,6 +771,21 @@ URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-music-of-johnny-mathi
  s%7Ccasa-manana-fort-worth%7C8-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-merchant|magnolia-motor-lounge-3803-southwest-blvd-fort-worth-761
+ 16|9-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T033000Z
+DTSTART:20261205T033000Z
+DTEND:20261205T063000Z
+SUMMARY:Henry Merchant
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=henry-merchant%7Cmagnolia
+ -motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-30-pm
+DESCRIPTION:Henry Merchant 7:00 DOORS – 9:30 MUSIC $15 GA ($20 at door) $
+ 120 – Table of 4 $180 – Table of 6 $240 – Table of 8 Ages 21+ @outho
+ usetickets Share it and tag a few friends! — More: https://letsdoitdalla
+ s.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:dedrick-flynn|hyena-s-comedy-night-club-fort-worth-fort-worth|10-00-pm-
@@ -415,6 +801,90 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:taste-of-herb|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|10-00-pm-2
+ 026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T040000Z
+DTSTART:20261205T040000Z
+DTEND:20261205T070000Z
+SUMMARY:Taste of Herb
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=taste-of-herb%7Cscat-jazz
+ -lounge-111-w-4th-st-fort-worth-76102%7C10-00-pm
+DESCRIPTION:A Taste of Herb is the premier Herb Alpert and the Tijuana Bras
+ s tribute band in the North Texas – Metroplex area. ATOH is dedicated to
+  reviving the sounds and feel of the once-popular style of music. In the 1
+ 960s\, the music of Herb Alpert and the Tijuana Brass could be heard on 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:color-vibe-5k|panther-island-pavilion-395-purcey-street-fort-worth-7610
+ 2|7-00-am-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T130000Z
+DTSTART:20261205T130000Z
+DTEND:20261205T160000Z
+SUMMARY:Color Vibe 5K
+LOCATION:Panther Island Pavilion · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=color-vibe-5k%7Cpanther-i
+ sland-pavilion-395-purcey-street-fort-worth-76102%7C7-00-am
+DESCRIPTION:Color Vibe: From the moment you arrive\, you’ll step into a v
+ ibrant festival atmosphere filled with music\, laughter\, and excitement. 
+ Along the route\, you’ll pass through color stations where every step br
+ ings you deeper into the experience\, transforming you from head to toe in
+  clo — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T160000Z
+DTSTART:20261205T160000Z
+DTEND:20261205T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T160000Z
+DTSTART:20261205T160000Z
+DTEND:20261205T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T170000Z
+DTSTART:20261205T170000Z
+DTEND:20261205T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|1-00-pm-2026-12-05@
  letsdoitdallas.com
 DTSTAMP:20261205T190000Z
@@ -426,6 +896,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=a-christmas-carol-fort-wo
  rth%7Ccasa-manana-fort-worth%7C1-00-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-wino-fest|the-ironwood-event-venue-5501-thelin-st-suite-139-
+ fort-worth-76115|1-00-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T190000Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:Fort Worth Wino Fest
+LOCATION:The Ironwood Event Venue · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=fort-worth-wino-fest%7Cth
+ e-ironwood-event-venue-5501-thelin-st-suite-139-fort-worth-76115%7C1-00-pm
+DESCRIPTION:Sip your way across Texas at Fort Worth Wino Fest on Saturday\,
+  Dec. 5\, from 1-7 PM at The Ironwood Event Venue in south Fort Worth. Thi
+ s indoor festival showcases 40+ wines from wineries throughout Texas\, fro
+ m well-known names to small boutique producers\, with live music and food 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|1-30-pm-2026-12-0
@@ -441,17 +927,36 @@ DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
- |2-00-pm-2026-12-05@letsdoitdallas.com
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|2-00
+ -pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T200000Z
 DTSTART:20261205T200000Z
 DTEND:20261205T230000Z
-SUMMARY:The Nutcracker - Fort Worth
-LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-fort-worth
- %7Ci-m-terrell-performing-arts-center-fort-worth%7C2-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- district/fort-worth/
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C2-00-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:water-lantern-festival|panther-island-pavilion-395-purcey-street-fort-w
+ orth-76102|2-30-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T203000Z
+DTSTART:20261205T203000Z
+DTEND:20261205T233000Z
+SUMMARY:Water Lantern Festival
+LOCATION:Panther Island Pavilion · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=water-lantern-festival%7C
+ panther-island-pavilion-395-purcey-street-fort-worth-76102%7C2-30-pm
+DESCRIPTION:The Experience An Evening of Magic & Reflection Arrive & Explor
+ e Check in\, receive your lantern kit\, and step into a vibrant festival a
+ tmosphere filled with live music\, food\, and activities. Create & Connect
+  Personalize your lantern with a message or intention\, and take time to s
+  — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-youth-ballet-fort-worth|will-rogers-auditorium-fort-worth|3
@@ -467,6 +972,38 @@ DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:fort-worth-christmas-market|templo-logos-9065-john-t-white-rd-fort-wort
+ h-76120|4-00-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T220000Z
+DTSTART:20261205T220000Z
+DTEND:20261206T010000Z
+SUMMARY:Fort Worth Christmas Market
+LOCATION:Templo Logos · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=fort-worth-christmas-mark
+ et%7Ctemplo-logos-9065-john-t-white-rd-fort-worth-76120%7C4-00-pm
+DESCRIPTION:elebrate the magic of the Christmas season with us at the Templ
+ o Logos Christmas Market! Bring your family and friends for an evening fil
+ led with holiday cheer\, festive shopping\, and unforgettable memories. Ex
+ plore a variety of local vendors offering unique gifts\, handmade items\, 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-pj-party|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|4-30-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T223000Z
+DTSTART:20261205T223000Z
+DTEND:20261206T013000Z
+SUMMARY:Polar PJ Party
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=polar-pj-party%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C4-30
+ -pm
+DESCRIPTION:Put on your favorite jammies\, enjoy winter activities and expe
+ rience the magic of The Polar Express in the Jane & John Justin Foundation
+  Omni Theater! Activities: 4:30 PM – 8:30 PM Showtimes: 5:00 PM and 7:00
+  PM — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|5-00-pm-2026-12-05@
  letsdoitdallas.com
 DTSTAMP:20261205T230000Z
@@ -478,6 +1015,23 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=a-christmas-carol-fort-wo
  rth%7Ccasa-manana-fort-worth%7C5-00-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:chay-s-21st-annual-christmas-party|magnolia-motor-lounge-3803-southwest
+ -blvd-fort-worth-76116|6-30-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T003000Z
+DTSTART:20261206T003000Z
+DTEND:20261206T033000Z
+SUMMARY:Chay’s 21st Annual Christmas Party
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=chay-s-21st-annual-christ
+ mas-party%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C6
+ -30-pm
+DESCRIPTION:Chay’s 21st Annual Christmas Party Musical performances by…
+  THE DROPTINES MATT MARTINDALE LEGACY 4 THE CUNNINGHAM SISTERS LIVE CHARIT
+ Y AUCTION Doors at 5:30 pm – Music at 6:30 pm $100 – Advance GA ($150 
+ Day of Show) Ages 21+ @outhousetickets Share it and tag a few friends! —
+  More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-youth-ballet-fort-worth|will-rogers-auditorium-fort-worth|6
@@ -506,6 +1060,19 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaa-womens-volleyball-second-round|ed-rae-schollmaier-arena-fort-worth
+ |7-00-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T010000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T040000Z
+SUMMARY:NCAA Womens Volleyball - Second Round
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=ncaa-womens-volleyball-se
+ cond-round%7Ced-rae-schollmaier-arena-fort-worth%7C7-00-pm
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:suites-for-king-country|ariat-arena-fort-worth|7-00-pm-2026-12-05@letsd
  oitdallas.com
 DTSTAMP:20261206T010000Z
@@ -517,6 +1084,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=suites-for-king-country%7
  Cariat-arena-fort-worth%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T013000Z
+DTSTART:20261206T013000Z
+DTEND:20261206T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0
@@ -557,6 +1140,22 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:mahogany-the-artist|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8-00
+ -pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T020000Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Mahogany the Artist
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=mahogany-the-artist%7Csca
+ t-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Mahogany has stretched her soul vocals singing back ground with
+  world-renowned bass player Foley (Miles Davis/Joni Mitchel/Chaka Khan). S
+ he graced the stage with percussionist Victor Orlando (GAP band\, Tina Mar
+ ie\, Chaka Khan) live in Dallas and has also recently served as Music D 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|8-00-pm-2026-12-05@le
  tsdoitdallas.com
 DTSTAMP:20261206T020000Z
@@ -583,6 +1182,39 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:mahogany-the-artist|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|10-0
+ 0-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T040000Z
+DTSTART:20261206T040000Z
+DTEND:20261206T070000Z
+SUMMARY:Mahogany the Artist
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=mahogany-the-artist%7Csca
+ t-jazz-lounge-111-w-4th-st-fort-worth-76102%7C10-00-pm
+DESCRIPTION:Mahogany has stretched her soul vocals singing back ground with
+  world-renowned bass player Foley (Miles Davis/Joni Mitchel/Chaka Khan). S
+ he graced the stage with percussionist Victor Orlando (GAP band\, Tina Mar
+ ie\, Chaka Khan) live in Dallas and has also recently served as Music D 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T160000Z
+DTSTART:20261206T160000Z
+DTEND:20261206T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|11-00-am-2026-12-06
  @letsdoitdallas.com
 DTSTAMP:20261206T170000Z
@@ -594,6 +1226,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=a-christmas-carol-fort-wo
  rth%7Ccasa-manana-fort-worth%7C11-00-am
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ls-hoops-with-heart-weekend-ii|ariat-arena-1911-montgomery-street-fort-
+ worth-76107|12-00-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T180000Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:LS² – Hoops with Heart – Weekend II
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=ls-hoops-with-heart-weeke
+ nd-ii%7Cariat-arena-1911-montgomery-street-fort-worth-76107%7C12-00-pm
+DESCRIPTION:The final game of the LS² – Hoops with Heart – Weekend II 
+ is on Sunday\, December 6\, 2026 at Ariat Arena between Texas and TCU. Tic
+ kets are on sale via Ticketmaster.com . Looking for group tickets? Email g
+ roupsales@ariatarena.com or call 817-402-9100 for tickets for groups of 9+
+ . — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:lone-star-series-texas-vs-tcu|ariat-arena-fort-worth|12-00-pm-2026-12-0
@@ -620,6 +1268,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=mamma-mia-fort-worth%7Cba
  ss-performance-hall-fort-worth%7C1-30-pm
 DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|2-00
+ -pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T200000Z
+DTSTART:20261206T200000Z
+DTEND:20261206T230000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C2-00-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
@@ -700,6 +1364,56 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8
+ -00-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:The Black Dog Jazz Jam
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=the-black-dog-jazz-jam%7C
+ scat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
+ the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
+ nd leaders. Come sit in or just take it all in as musicians from near and 
+ far gather every Sunday and make music together. 21 & up only. — More: h
+ ttps://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-07@letsdoitdallas.com
+DTSTAMP:20261207T160000Z
+DTSTART:20261207T160000Z
+DTEND:20261207T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2026-12-07@letsdoitdallas.com
+DTSTAMP:20261208T020000Z
+DTSTART:20261208T020000Z
+DTEND:20261208T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-alabama-state-hornets-mens-basketba
  ll|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-08@letsdoit
  dallas.com
@@ -716,6 +1430,55 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:dock-open-mic|dock-bookshop-6637-meadowbrook-dr-fort-worth-75116|7-00-a
+ m-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261208T130000Z
+DTSTART:20261208T130000Z
+DTEND:20261208T160000Z
+SUMMARY:Dock Open Mic
+LOCATION:dock bookshop · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=dock-open-mic%7Cdock-book
+ shop-6637-meadowbrook-dr-fort-worth-75116%7C7-00-am
+DESCRIPTION:The Dock open mic presents Speak And Be Published. Everyone who
+  reads gets their poem published in an anthology June 16\, 2026 at 7:30 PM
+  CDT The Dock Bookshop $7 — More: https://letsdoitdallas.com/district/fo
+ rt-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261208T160000Z
+DTSTART:20261208T160000Z
+DTEND:20261208T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261208T160000Z
+DTSTART:20261208T160000Z
+DTEND:20261208T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|7-30-pm-2026-12-08@le
  tsdoitdallas.com
 DTSTAMP:20261209T013000Z
@@ -727,6 +1490,105 @@ URL:https://letsdoitdallas.com/?date=2026-12-08&e=the-music-of-johnny-mathi
  s%7Ccasa-manana-fort-worth%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261209T020000Z
+DTSTART:20261209T020000Z
+DTEND:20261209T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261209T160000Z
+DTSTART:20261209T160000Z
+DTEND:20261209T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261209T160000Z
+DTSTART:20261209T160000Z
+DTEND:20261209T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261209T170000Z
+DTSTART:20261209T170000Z
+DTEND:20261209T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-performance-of-duke-ellington-s-the-nutcracker-suite|scat-jazz-lounge
+ -111-w-4th-st-fort-worth-76102|7-30-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T013000Z
+DTSTART:20261210T013000Z
+DTEND:20261210T043000Z
+SUMMARY:A Performance of Duke Ellington’s The Nutcracker Suite
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=a-performance-of-duke-ell
+ ington-s-the-nutcracker-suite%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7
+ 6102%7C7-30-pm
+DESCRIPTION:A Scat Lounge Holiday tradition continues! The Chris Milyo Jazz
+  Orchestra will perform Tchaikovsky’s Nutcracker Suite arranged by the i
+ ncomparable Duke Ellington himself. An all-Star big band performing this j
+ azz\, holiday classic…it’s the perfect atmosphere for a night of great
+  m — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T013000Z
+DTSTART:20261210T013000Z
+DTEND:20261210T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|7-30-pm-2026-12-09@le
@@ -754,6 +1616,172 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:scott-copeland-|-2nd-wednesday|magnolia-motor-lounge-3803-southwest-blv
+ d-fort-worth-76116|9-00-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T030000Z
+DTSTART:20261210T030000Z
+DTEND:20261210T060000Z
+SUMMARY:SCOTT COPELAND | 2nd Wednesday
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=scott-copeland-%7C-2nd-we
+ dnesday%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-0
+ 0-pm
+DESCRIPTION:SCOTT COPELAND | 2nd Wednesday Every 2nd Wednesday at 9:00PM No
+  cover / No Ticket Needed Ages 21+ @outhousetickets Share it and tag a few
+  friends! — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-performance-of-duke-ellington-s-the-nutcracker-suite|scat-jazz-lounge
+ -111-w-4th-st-fort-worth-76102|9-30-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T033000Z
+DTSTART:20261210T033000Z
+DTEND:20261210T063000Z
+SUMMARY:A Performance of Duke Ellington’s The Nutcracker Suite
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=a-performance-of-duke-ell
+ ington-s-the-nutcracker-suite%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7
+ 6102%7C9-30-pm
+DESCRIPTION:A Scat Lounge Holiday tradition continues! The Chris Milyo Jazz
+  Orchestra will perform Tchaikovsky’s Nutcracker Suite arranged by the i
+ ncomparable Duke Ellington himself. An all-Star big band performing this j
+ azz\, holiday classic…it’s the perfect atmosphere for a night of great
+  m — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
+ ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T033000Z
+DTSTART:20261210T033000Z
+DTEND:20261210T063000Z
+SUMMARY:Wizop Wednesday’s Open Mic Night
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=wizop-wednesday-s-open-mi
+ c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
+ h-76102%7C9-30-pm
+DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
+  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
+ t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
+  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
+ qu — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T160000Z
+DTSTART:20261210T160000Z
+DTEND:20261210T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T160000Z
+DTSTART:20261210T160000Z
+DTEND:20261210T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:state-of-the-city-2026|ariat-arena-1911-montgomery-street-fort-worth-76
+ 107|10-30-am-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T163000Z
+DTSTART:20261210T163000Z
+DTEND:20261210T193000Z
+SUMMARY:State of the City 2026
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=state-of-the-city-2026%7C
+ ariat-arena-1911-montgomery-street-fort-worth-76107%7C10-30-am
+DESCRIPTION:The Fort Worth Chamber will host Mayor Mattie Parker’s 2026 S
+ tate of the City\, Fort Worth Wrapped \, presented by Simmons Bank \, on T
+ hursday\, Dec.10. This year\, Mayor Parker will countdown the top 10 momen
+ ts\, milestones and achievements that defined Fort Worth in 2026\, while s
+ hari — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T170000Z
+DTSTART:20261210T170000Z
+DTEND:20261210T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-performance-of-duke-ellington-s-the-nutcracker-suite|scat-jazz-lounge
+ -111-w-4th-st-fort-worth-76102|7-30-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T013000Z
+DTSTART:20261211T013000Z
+DTEND:20261211T043000Z
+SUMMARY:A Performance of Duke Ellington’s The Nutcracker Suite
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=a-performance-of-duke-ell
+ ington-s-the-nutcracker-suite%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7
+ 6102%7C7-30-pm
+DESCRIPTION:A Scat Lounge Holiday tradition continues! The Chris Milyo Jazz
+  Orchestra will perform Tchaikovsky’s Nutcracker Suite arranged by the i
+ ncomparable Duke Ellington himself. An all-Star big band performing this j
+ azz\, holiday classic…it’s the perfect atmosphere for a night of great
+  m — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T013000Z
+DTSTART:20261211T013000Z
+DTEND:20261211T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sister-s-christmas-catechism|bass-performance-hall-525-commerce-street-
+ fort-worth-76102|7-30-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T013000Z
+DTSTART:20261211T013000Z
+DTEND:20261211T043000Z
+SUMMARY:Sister’s Christmas Catechism
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=sister-s-christmas-catech
+ ism%7Cbass-performance-hall-525-commerce-street-fort-worth-76102%7C7-30-pm
+DESCRIPTION:DECEMBER 10-13\, 2026 It’s “CSI: Bethlehem” in this holid
+ ay mystery extravaganza\, from the author of Late Nite Catechism \, as Sis
+ ter takes on the mystery that has intrigued historians throughout the ages
+  – whatever happened to the Magi’s gold? (“We know that Mary used th
+ e frankinc — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|7-30-pm-2026-12-10@le
  tsdoitdallas.com
 DTSTAMP:20261211T013000Z
@@ -767,6 +1795,146 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:olive-vox|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00-pm-20
+ 26-12-10@letsdoitdallas.com
+DTSTAMP:20261211T020000Z
+DTSTART:20261211T020000Z
+DTEND:20261211T050000Z
+SUMMARY:Olive Vox
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=olive-vox%7Ctulips-ftw-11
+ 2-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:free-show-playtown|magnolia-motor-lounge-3803-southwest-blvd-fort-worth
+ -76116|9-00-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T030000Z
+DTSTART:20261211T030000Z
+DTEND:20261211T060000Z
+SUMMARY:FREE SHOW – Playtown
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=free-show-playtown%7Cmagn
+ olia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-00-pm
+DESCRIPTION:FREE SHOW – Playtown Doors at 7:00 PM – Show at 8:00 PM FRE
+ E GA Ages 21+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-performance-of-duke-ellington-s-the-nutcracker-suite|scat-jazz-lounge
+ -111-w-4th-st-fort-worth-76102|9-30-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T033000Z
+DTSTART:20261211T033000Z
+DTEND:20261211T063000Z
+SUMMARY:A Performance of Duke Ellington’s The Nutcracker Suite
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=a-performance-of-duke-ell
+ ington-s-the-nutcracker-suite%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7
+ 6102%7C9-30-pm
+DESCRIPTION:A Scat Lounge Holiday tradition continues! The Chris Milyo Jazz
+  Orchestra will perform Tchaikovsky’s Nutcracker Suite arranged by the i
+ ncomparable Duke Ellington himself. An all-Star big band performing this j
+ azz\, holiday classic…it’s the perfect atmosphere for a night of great
+  m — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T160000Z
+DTSTART:20261211T160000Z
+DTEND:20261211T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T160000Z
+DTSTART:20261211T160000Z
+DTEND:20261211T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T170000Z
+DTSTART:20261211T170000Z
+DTEND:20261211T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:nygma|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|7-00-pm-2026-1
+ 2-11@letsdoitdallas.com
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:NYGMA
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=nygma%7Ctulips-ftw-112-sa
+ int-louis-avenue-fort-worth-76104%7C7-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sister-s-christmas-catechism|bass-performance-hall-525-commerce-street-
+ fort-worth-76102|7-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:Sister’s Christmas Catechism
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=sister-s-christmas-catech
+ ism%7Cbass-performance-hall-525-commerce-street-fort-worth-76102%7C7-30-pm
+DESCRIPTION:DECEMBER 10-13\, 2026 It’s “CSI: Bethlehem” in this holid
+ ay mystery extravaganza\, from the author of Late Nite Catechism \, as Sis
+ ter takes on the mystery that has intrigued historians throughout the ages
+  – whatever happened to the Magi’s gold? (“We know that Mary used th
+ e frankinc — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:suites-billy-strings|ariat-arena-fort-worth|7-30-pm-2026-12-11@letsdoit
  dallas.com
 DTSTAMP:20261212T013000Z
@@ -778,6 +1946,23 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=suites-billy-strings%7Car
  iat-arena-fort-worth%7C7-30-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:uncle-lazer-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-76102|7-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:Uncle Lazer Live
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=uncle-lazer-live%7Cbig-la
+ ugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C7-30-p
+ m
+DESCRIPTION:Uncle Lazer: Live in Fort Worth Some comedians play it safe. Un
+ cle Lazer doesn’t. His stand-up is raw\, honest\, and packed with the ki
+ nd of stories that only come from living a life most people couldn’t mak
+ e up. From working the Texas oil fields to headlining comedy clubs across 
+ t — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-mavericks|tannahill-s-music-hall-lounge-fort-worth|8-00-pm-2026-12-
@@ -819,6 +2004,72 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:tis-the-season-with-sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-
+ st-fort-worth-76102|8-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:Tis The Season with Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=tis-the-season-with-shera
+ n-goodspeed-keyton%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00
+ -pm
+DESCRIPTION:Get into the spirit of the season with Sheran Goodspeed Keyton 
+ and some of her favorite holiday tunes. This will be a wonderful night to 
+ relax and have some fun\, the only way Sheran knows how to roll. Sheran Go
+ odspeed Keyton has performed professionally for over 20 years and has — 
+ More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:gatlin-johnson|magnolia-motor-lounge-3803-southwest-blvd-fort-worth-761
+ 16|9-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T030000Z
+DTSTART:20261212T030000Z
+DTEND:20261212T060000Z
+SUMMARY:GATLIN JOHNSON
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=gatlin-johnson%7Cmagnolia
+ -motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-00-pm
+DESCRIPTION:GATLIN JOHNSON 7:00 DOORS – 9:00 MUSIC $10 GA ($15 at door) $
+ 80 – Table of 4 $120 – Table of 6 $160 – Table of 8 Ages 21+ @outhou
+ setickets Share it and tag a few friends! — More: https://letsdoitdallas
+ .com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:uncle-lazer-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-76102|9-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T033000Z
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Uncle Lazer Live
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=uncle-lazer-live%7Cbig-la
+ ugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C9-30-p
+ m
+DESCRIPTION:Uncle Lazer: Live in Fort Worth Some comedians play it safe. Un
+ cle Lazer doesn’t. His stand-up is raw\, honest\, and packed with the ki
+ nd of stories that only come from living a life most people couldn’t mak
+ e up. From working the Texas oil fields to headlining comedy clubs across 
+ t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:tis-the-season-with-sheran-goodspeed-keyton|scat-jazz-lounge-111-w-4th-
+ st-fort-worth-76102|10-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T040000Z
+DTSTART:20261212T040000Z
+DTEND:20261212T070000Z
+SUMMARY:Tis The Season with Sheran Goodspeed Keyton
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=tis-the-season-with-shera
+ n-goodspeed-keyton%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C10-0
+ 0-pm
+DESCRIPTION:Get into the spirit of the season with Sheran Goodspeed Keyton 
+ and some of her favorite holiday tunes. This will be a wonderful night to 
+ relax and have some fun\, the only way Sheran knows how to roll. Sheran Go
+ odspeed Keyton has performed professionally for over 20 years and has — 
+ More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-clemson-tigers-mens-basketball|ed-a
  nd-rae-schollmaier-arena-fort-worth|see-details-2026-12-12@letsdoitdallas.
  com
@@ -834,6 +2085,74 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|2-00
+ -pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C2-00-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
  00-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T200000Z
@@ -845,6 +2164,170 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=texas-ballet-theater-the-
  nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sister-s-christmas-catechism|bass-performance-hall-525-commerce-street-
+ fort-worth-76102|3-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T210000Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:Sister’s Christmas Catechism
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=sister-s-christmas-catech
+ ism%7Cbass-performance-hall-525-commerce-street-fort-worth-76102%7C3-00-pm
+DESCRIPTION:DECEMBER 10-13\, 2026 It’s “CSI: Bethlehem” in this holid
+ ay mystery extravaganza\, from the author of Late Nite Catechism \, as Sis
+ ter takes on the mystery that has intrigued historians throughout the ages
+  – whatever happened to the Magi’s gold? (“We know that Mary used th
+ e frankinc — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-on-the-circle|the-mixmatch-3462-bluebonnet-cir-100-fort-worth
+ -tx-76109-fort-worth-76109|5-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T230000Z
+DTSTART:20261212T230000Z
+DTEND:20261213T020000Z
+SUMMARY:Christmas on the Circle
+LOCATION:The MixMatch · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-on-the-circle%7
+ Cthe-mixmatch-3462-bluebonnet-cir-100-fort-worth-tx-76109-fort-worth-76109
+ %7C5-00-pm
+DESCRIPTION:Join The MixMatch and Her Place Books on Saturday\, December 12
+ \, from 5–10 p.m. on Bluebonnet Circle (3462 Bluebonnet Circle\, Fort Wo
+ rth) for Christmas on the Circle \, a free\, family-friendly holiday night
+  market. Guests can enjoy shopping with local artisans and small businesse
+ s\, — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:hook-in-concert|will-rogers-auditorium-3401-w-lancaster-fort-worth-7610
+ 7|7-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Hook in Concert
+LOCATION:Will Rogers Auditorium · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=hook-in-concert%7Cwill-ro
+ gers-auditorium-3401-w-lancaster-fort-worth-76107%7C7-30-pm
+DESCRIPTION:Overview FULL FEATURE FILM with LIVE ORCHESTRA Fly back to Neve
+ rland as the Fort Worth Symphony Orchestra presents Hook in Concert! Celeb
+ rate the film’s 35th anniversary as Steven Spielberg’s beloved classic
+  comes to life with a live 75-piece orchestra performing John Williams’ 
+ i — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sister-s-christmas-catechism|bass-performance-hall-525-commerce-street-
+ fort-worth-76102|7-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Sister’s Christmas Catechism
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=sister-s-christmas-catech
+ ism%7Cbass-performance-hall-525-commerce-street-fort-worth-76102%7C7-30-pm
+DESCRIPTION:DECEMBER 10-13\, 2026 It’s “CSI: Bethlehem” in this holid
+ ay mystery extravaganza\, from the author of Late Nite Catechism \, as Sis
+ ter takes on the mystery that has intrigued historians throughout the ages
+  – whatever happened to the Magi’s gold? (“We know that Mary used th
+ e frankinc — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:uncle-lazer-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-76102|7-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Uncle Lazer Live
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=uncle-lazer-live%7Cbig-la
+ ugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C7-30-p
+ m
+DESCRIPTION:Uncle Lazer: Live in Fort Worth Some comedians play it safe. Un
+ cle Lazer doesn’t. His stand-up is raw\, honest\, and packed with the ki
+ nd of stories that only come from living a life most people couldn’t mak
+ e up. From working the Texas oil fields to headlining comedy clubs across 
+ t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-with-clarence|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|
+ 8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Christmas with Clarence
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-with-clarence%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:It’s the most wonderful time of the year\, so come take it in
+ . With a wide influence from the deeply rooted rhythms and tribal chants o
+ f Congo Square and the Mardi Gras Indians\, to the historical traditional 
+ jazz\, brass band\, R&B\, and Funk cultures of his hometown of New Orleans
+ \, — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-comedy-competition-finals|big-laugh-comedy-club-fort-worth-6
+ 04-main-st-suite-100-fort-worth-76102|8-00-pm-2026-12-12@letsdoitdallas.co
+ m
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Fort Worth Comedy Competition – FINALS
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=fort-worth-comedy-competi
+ tion-finals%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-
+ worth-76102%7C8-00-pm
+DESCRIPTION:6 finalists. 1 winner. The first-ever Fort Worth Comedy Competi
+ tion champion crowned tonight. This is what 9 weeks has been building towa
+ rd. Six finalists. Ten-minute sets. The Panther Room. One winner walks awa
+ y with $2\,500 cash\, a multi-city headlining tour booked through The L 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:matt-rife-stay-golden-world-tour|ariat-arena-1911-montgomery-street-for
+ t-worth-76107|8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Matt Rife: Stay Golden World Tour
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=matt-rife-stay-golden-wor
+ ld-tour%7Cariat-arena-1911-montgomery-street-fort-worth-76107%7C8-00-pm
+DESCRIPTION:Matt Rife is returning to Dickies Arena for his Stay Golden Wor
+ ld Tour on Saturday. December 12\, 2026! Presale is available Thursday\, N
+ ovember 13 at 12 p.m. through Friday\, November 14 at 11 a.m. with unlock 
+ code DICKIES at checkout. Tickets go on sale to the public Friday\, Novem 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:twen-mini-trees|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00
+ -pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:TWEN + Mini Trees
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=twen-mini-trees%7Ctulips-
+ ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Tulips FTW is excited to host TWEN + Mini Trees on December 12t
+ h\, 2026 at your local independent venue! Doors 7 pm II Concert 8 pm — E
+ verything about TWEN is hands-on. Ian produces\, engineers\, and mixes the
+ ir albums. Jane designs every visual element\, from videos\, to posters\, 
+ to — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|8-
@@ -873,6 +2356,56 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:uncle-lazer-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-76102|9-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T033000Z
+DTSTART:20261213T033000Z
+DTEND:20261213T063000Z
+SUMMARY:Uncle Lazer Live
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=uncle-lazer-live%7Cbig-la
+ ugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C9-30-p
+ m
+DESCRIPTION:Uncle Lazer: Live in Fort Worth Some comedians play it safe. Un
+ cle Lazer doesn’t. His stand-up is raw\, honest\, and packed with the ki
+ nd of stories that only come from living a life most people couldn’t mak
+ e up. From working the Texas oil fields to headlining comedy clubs across 
+ t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-with-clarence|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|
+ 10-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T040000Z
+DTSTART:20261213T040000Z
+DTEND:20261213T070000Z
+SUMMARY:Christmas with Clarence
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-with-clarence%7
+ Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C10-00-pm
+DESCRIPTION:It’s the most wonderful time of the year\, so come take it in
+ . With a wide influence from the deeply rooted rhythms and tribal chants o
+ f Congo Square and the Mardi Gras Indians\, to the historical traditional 
+ jazz\, brass band\, R&B\, and Funk cultures of his hometown of New Orleans
+ \, — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T160000Z
+DTSTART:20261213T160000Z
+DTEND:20261213T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:suites-uslbm-coast-to-coast-challenge|ariat-arena-fort-worth|1-00-pm-20
  26-12-13@letsdoitdallas.com
 DTSTAMP:20261213T190000Z
@@ -886,6 +2419,22 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|2-00
+ -pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T200000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C2-00-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-13@lets
  doitdallas.com
 DTSTAMP:20261213T200000Z
@@ -897,6 +2446,38 @@ URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-nutcracker%7Cbass-per
  formance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sister-s-christmas-catechism|bass-performance-hall-525-commerce-street-
+ fort-worth-76102|3-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T210000Z
+DTSTART:20261213T210000Z
+DTEND:20261214T000000Z
+SUMMARY:Sister’s Christmas Catechism
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=sister-s-christmas-catech
+ ism%7Cbass-performance-hall-525-commerce-street-fort-worth-76102%7C3-00-pm
+DESCRIPTION:DECEMBER 10-13\, 2026 It’s “CSI: Bethlehem” in this holid
+ ay mystery extravaganza\, from the author of Late Nite Catechism \, as Sis
+ ter takes on the mystery that has intrigued historians throughout the ages
+  – whatever happened to the Magi’s gold? (“We know that Mary used th
+ e frankinc — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ondas-book-club|ondas-cma-1800-mcpherson-ave-fort-worth-76110|3-30-pm-2
+ 026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T213000Z
+DTSTART:20261213T213000Z
+DTEND:20261214T003000Z
+SUMMARY:Ondas Book Club
+LOCATION:Ondas CMA · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=ondas-book-club%7Condas-c
+ ma-1800-mcpherson-ave-fort-worth-76110%7C3-30-pm
+DESCRIPTION:The final 2026 Ondas Bookclub meeting this year will be Sunday\
+ , December 13th at 3:30pm CT. As always\, we would LOVE for you to join us
+  in person\, but we will also have a virtual option available. Just regist
+ er through this link (also on the website) and tell us how you will atte 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|7-
@@ -925,6 +2506,120 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8
+ -00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261214T020000Z
+DTSTART:20261214T020000Z
+DTEND:20261214T050000Z
+SUMMARY:The Black Dog Jazz Jam
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-black-dog-jazz-jam%7C
+ scat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
+ the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
+ nd leaders. Come sit in or just take it all in as musicians from near and 
+ far gather every Sunday and make music together. 21 & up only. — More: h
+ ttps://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T160000Z
+DTSTART:20261214T160000Z
+DTEND:20261214T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261215T020000Z
+DTSTART:20261215T020000Z
+DTEND:20261215T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:dock-open-mic|dock-bookshop-6637-meadowbrook-dr-fort-worth-75116|7-00-a
+ m-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T130000Z
+DTSTART:20261215T130000Z
+DTEND:20261215T160000Z
+SUMMARY:Dock Open Mic
+LOCATION:dock bookshop · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=dock-open-mic%7Cdock-book
+ shop-6637-meadowbrook-dr-fort-worth-75116%7C7-00-am
+DESCRIPTION:The Dock open mic presents Speak And Be Published. Everyone who
+  reads gets their poem published in an anthology June 16\, 2026 at 7:30 PM
+  CDT The Dock Bookshop $7 — More: https://letsdoitdallas.com/district/fo
+ rt-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T160000Z
+DTSTART:20261215T160000Z
+DTEND:20261215T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T160000Z
+DTSTART:20261215T160000Z
+DTEND:20261215T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sounds-of-the-season|fort-worth|7-00-pm-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261216T010000Z
+DTSTART:20261216T010000Z
+DTEND:20261216T040000Z
+SUMMARY:Sounds of the Season
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=sounds-of-the-season%7Cfo
+ rt-worth%7C7-00-pm
+DESCRIPTION:Overview The Sounds of the Season concert has become a beloved 
+ Southlake family tradition\, bringing audiences together for an evening of
+  festive orchestral favorites. This year’s program journeys through the 
+ magic of the holidays with selections from The Nutcracker and The Polar 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|7-30-pm-2026-12-15@le
  tsdoitdallas.com
 DTSTAMP:20261216T013000Z
@@ -936,6 +2631,72 @@ URL:https://letsdoitdallas.com/?date=2026-12-15&e=the-music-of-johnny-mathi
  s%7Ccasa-manana-fort-worth%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261216T020000Z
+DTSTART:20261216T020000Z
+DTEND:20261216T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T160000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T160000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T170000Z
+DTSTART:20261216T170000Z
+DTEND:20261216T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:suites-pentatonix-christmas-in-the-city-tour|ariat-arena-fort-worth|7-0
@@ -951,6 +2712,39 @@ DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|7-30-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T013000Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C7
+ -30-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T013000Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|7-30-pm-2026-12-16@le
  tsdoitdallas.com
 DTSTAMP:20261217T013000Z
@@ -962,6 +2756,21 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=the-music-of-johnny-mathi
  s%7Ccasa-manana-fort-worth%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-mike-|-3rd-wednesday|magnolia-motor-lounge-3803-southwest-blvd-fort
+ -worth-76116|8-00-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T020000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
+SUMMARY:BIG MIKE | 3rd Wednesday
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=big-mike-%7C-3rd-wednesda
+ y%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C8-00-pm
+DESCRIPTION:BIG MIKE | 3rd Wednesday – CCR Night with RTB2 and friends! D
+ oors at 7:00 PM – Show at 8:00 PM FREE GA Ages 21+ @outhousetickets Shar
+ e it and tag a few friends! — More: https://letsdoitdallas.com/district/
+ fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:smoked-honey|tannahill-s-music-hall-lounge-fort-worth|9-00-pm-2026-12-1
@@ -977,6 +2786,92 @@ DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|9-30-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T033000Z
+DTSTART:20261217T033000Z
+DTEND:20261217T063000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C9
+ -30-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
+ ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T033000Z
+DTSTART:20261217T033000Z
+DTEND:20261217T063000Z
+SUMMARY:Wizop Wednesday’s Open Mic Night
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=wizop-wednesday-s-open-mi
+ c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
+ h-76102%7C9-30-pm
+DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
+  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
+ t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
+  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
+ qu — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T160000Z
+DTSTART:20261217T160000Z
+DTEND:20261217T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T160000Z
+DTSTART:20261217T160000Z
+DTEND:20261217T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T170000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|7-00-pm-2026-12-17@lets
  doitdallas.com
 DTSTAMP:20261218T010000Z
@@ -988,6 +2883,39 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=the-nutcracker%7Cbass-per
  formance-hall-fort-worth%7C7-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|7-30-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261218T013000Z
+DTSTART:20261218T013000Z
+DTEND:20261218T043000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C7
+ -30-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261218T013000Z
+DTSTART:20261218T013000Z
+DTEND:20261218T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|7-30-pm-2026-12-17@le
@@ -1003,6 +2931,104 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:free-show-playtown|magnolia-motor-lounge-3803-southwest-blvd-fort-worth
+ -76116|9-00-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261218T030000Z
+DTSTART:20261218T030000Z
+DTEND:20261218T060000Z
+SUMMARY:FREE SHOW – Playtown
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=free-show-playtown%7Cmagn
+ olia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-00-pm
+DESCRIPTION:FREE SHOW – Playtown Doors at 7:00 PM – Show at 8:00 PM FRE
+ E GA Ages 21+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|9-30-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261218T033000Z
+DTSTART:20261218T033000Z
+DTEND:20261218T063000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C9
+ -30-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:wpra-national-breakaway-finals|will-rogers-center-3401-lancaster-ave-fo
+ rt-worth-76107|all-day-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:WPRA National Breakaway Finals
+LOCATION:Will Rogers Center · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=wpra-national-breakaway-f
+ inals%7Cwill-rogers-center-3401-lancaster-ave-fort-worth-76107%7Call-day
+DESCRIPTION:WPRA National Breakaway Finals is coming to Will Rogers Coliseu
+ m on Friday\, December 18 and Saturday\, December 18\, 2026. The Women’s
+  Professional Rodeo Association and the Fort Worth Stock Show & Rodeo (FWS
+ SR) are excited to announce a new three-year agreement to bring the Wrangl
+  — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T160000Z
+DTSTART:20261218T160000Z
+DTEND:20261218T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T160000Z
+DTSTART:20261218T160000Z
+DTEND:20261218T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T170000Z
+DTSTART:20261218T170000Z
+DTEND:20261218T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:wpra-national-breakaway-finals|will-rogers-coliseum-fort-worth|7-00-pm-
  2026-12-18@letsdoitdallas.com
 DTSTAMP:20261219T010000Z
@@ -1014,6 +3040,55 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=wpra-national-breakaway-f
  inals%7Cwill-rogers-coliseum-fort-worth%7C7-00-pm
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|8-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8
+ -00-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:le-cure-thin-white-dukes|tulips-ftw-112-saint-louis-avenue-fort-worth-7
+ 6104|8-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Le Cure + Thin White Dukes
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=le-cure-thin-white-dukes%
+ 7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Tulips FTW is excited to host Le Cure + Thin White Dukes on Dec
+ ember 18th\, 2026 at your local independent venue! Doors 7 pm II Concert 8
+  pm Tulips FTW – Fort Worth’s Premier Live Music & Culture Venue Locat
+ ed in the heart of Near Southside Fort Worth\, Tulips FTW brings big-city 
+ s — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:matt-rife-stay-golden-world-tour|ariat-arena-fort-worth|8-00-pm-2026-12
@@ -1055,6 +3130,56 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:michael-lee-the-wartime-limousine|magnolia-motor-lounge-3803-southwest-
+ blvd-fort-worth-76116|9-30-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T033000Z
+DTSTART:20261219T033000Z
+DTEND:20261219T063000Z
+SUMMARY:Michael Lee & The Wartime Limousine
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=michael-lee-the-wartime-l
+ imousine%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-
+ 30-pm
+DESCRIPTION:Michael Lee & The Wartime Limousine 7:00 DOORS – 9:30 MUSIC $
+ 10 GA ($15 at door) $80 – Table of 4 $120 – Table of 6 $160 – Table 
+ of 8 Ages 21+ @outhousetickets Share it and tag a few friends! — More: h
+ ttps://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|10-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T040000Z
+DTSTART:20261219T040000Z
+DTEND:20261219T070000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C1
+ 0-00-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-laughs-down-dirty-comedy-show|big-laugh-comedy-club-fort-worth-604-
+ main-st-suite-100-fort-worth-76102|10-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T040000Z
+DTSTART:20261219T040000Z
+DTEND:20261219T070000Z
+SUMMARY:Big Laughs: Down & Dirty Comedy Show
+LOCATION:Big Laugh Comedy Club Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=big-laughs-down-dirty-com
+ edy-show%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wor
+ th-76102%7C10-00-pm
+DESCRIPTION:If you’re easily offended… this probably isn’t the show f
+ or you. But if you love comedy that goes there and then keeps going. Welco
+ me to Big Laughs: Down & Dirty\, where the only thing clean is the drink g
+ lasses. This Saturday night at 10pm\, we bring you the wildest\, filthiest
+ \, mo — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-holy-cross-crusaders-mens-basketbal
  l|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-19@letsdoitd
  allas.com
@@ -1069,6 +3194,90 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=tcu-horned-frogs-mens-bas
  rena-fort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:candy-cane-course|gateway-park-751-beach-st-fort-worth-76111|9-00-am-20
+ 26-12-19@letsdoitdallas.com
+DTSTAMP:20261219T150000Z
+DTSTART:20261219T150000Z
+DTEND:20261219T180000Z
+SUMMARY:Candy Cane Course
+LOCATION:Gateway Park · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=candy-cane-course%7Cgatew
+ ay-park-751-beach-st-fort-worth-76111%7C9-00-am
+DESCRIPTION:Race Day Schedule 7:30-8:45am Packet Pickup 8:55am Kids Dash (M
+ eet at the Start Line and we will walk participants out to the starting ar
+ ea) 9:00am National Anthem and Race Start! Results and Awards are live and
+  available at the Registration tent immediately following your finish — 
+ More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T160000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T160000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T170000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|2-00
+ -pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C2-00-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-19@lets
@@ -1097,6 +3306,39 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|7-30
+ -pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|8-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T020000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8
+ -00-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:matt-rife-stay-golden-world-tour|ariat-arena-fort-worth|8-00-pm-2026-12
  -19@letsdoitdallas.com
 DTSTAMP:20261220T020000Z
@@ -1121,6 +3363,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=robert-earl-keen%7Ctannah
  ill-s-music-hall-lounge-fort-worth%7C8-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:robert-earl-keen|fort-worth|8-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T020000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:Robert Earl Keen
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=robert-earl-keen%7Cfort-w
+ orth%7C8-00-pm
+DESCRIPTION:Robert Earl Keen Doors: 7pm Show: 8pm EVENT DETAILSWe offer sev
+ eral opportunities to enhance your ex — More: https://letsdoitdallas.com
+ /district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|8-00-pm-2026-12-19@le
@@ -1162,6 +3417,71 @@ DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:joey-green|magnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116|9
+ -00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T030000Z
+DTSTART:20261220T030000Z
+DTEND:20261220T060000Z
+SUMMARY:JOEY GREEN
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=joey-green%7Cmagnolia-mot
+ or-lounge-3803-southwest-blvd-fort-worth-76116%7C9-00-pm
+DESCRIPTION:JOEY GREEN Doors at 7:00 PM $15 – Advanced GA ($20 at the doo
+ r) $120 – Table of 4 $180 – Table of 6 Ages 21+ @outhousetickets Share
+  it and tag a few friends! — More: https://letsdoitdallas.com/district/f
+ ort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-merry-little-christmas-show-with-ricki-derek|scat-jazz-lounge-111-w-4
+ th-st-fort-worth-76102|10-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T040000Z
+DTSTART:20261220T040000Z
+DTEND:20261220T070000Z
+SUMMARY:A Merry Little Christmas Show with Ricki Derek
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=a-merry-little-christmas-
+ show-with-ricki-derek%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C1
+ 0-00-pm
+DESCRIPTION:Ricki’s annual Christmas show\, A Merry Little Christmas Show
+ \, has become the swankiest holiday tradition around! Step back in time wi
+ th Ricki Derek & his Ho\, Ho\, Ho Orchestra\, and some very special guests
+ . You’ll have those feet tapping listening to the classics live like onl
+ y Ri — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T160000Z
+DTSTART:20261220T160000Z
+DTEND:20261220T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-is-calm|stage-west-821-west-vickery-boulevard-fort-worth-76104|2-00
+ -pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T200000Z
+DTSTART:20261220T200000Z
+DTEND:20261220T230000Z
+SUMMARY:All is Calm
+LOCATION:Stage West · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=all-is-calm%7Cstage-west-
+ 821-west-vickery-boulevard-fort-worth-76104%7C2-00-pm
+DESCRIPTION:Christmas Eve. World War I. The Western Front. In the silent ni
+ ght\, a lone soldier steps into no man’s land to sing. Thus begins a rem
+ arkable true story. At war with each other\, would-be enemies come togethe
+ r to share a holiday of camaraderie and peace. Witness this forgotten his 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-20@lets
  doitdallas.com
 DTSTAMP:20261220T200000Z
@@ -1201,6 +3521,52 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:boiled-jam|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00-pm-2
+ 026-12-20@letsdoitdallas.com
+DTSTAMP:20261221T020000Z
+DTSTART:20261221T020000Z
+DTEND:20261221T050000Z
+SUMMARY:Boiled Jam
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=boiled-jam%7Ctulips-ftw-1
+ 12-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8
+ -00-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261221T020000Z
+DTSTART:20261221T020000Z
+DTEND:20261221T050000Z
+SUMMARY:The Black Dog Jazz Jam
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=the-black-dog-jazz-jam%7C
+ scat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
+ the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
+ nd leaders. Come sit in or just take it all in as musicians from near and 
+ far gather every Sunday and make music together. 21 & up only. — More: h
+ ttps://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T160000Z
+DTSTART:20261221T160000Z
+DTEND:20261221T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-21@lets
  doitdallas.com
 DTSTAMP:20261221T200000Z
@@ -1227,6 +3593,23 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261222T020000Z
+DTSTART:20261222T020000Z
+DTEND:20261222T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-houston-christian-huskies-mens-bask
  etball|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-22@lets
  doitdallas.com
@@ -1241,6 +3624,40 @@ URL:https://letsdoitdallas.com/?date=2026-12-22&e=tcu-horned-frogs-mens-bas
  ier-arena-fort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T160000Z
+DTSTART:20261222T160000Z
+DTEND:20261222T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T160000Z
+DTSTART:20261222T160000Z
+DTEND:20261222T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
@@ -1269,6 +3686,72 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261223T020000Z
+DTSTART:20261223T020000Z
+DTEND:20261223T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T160000Z
+DTSTART:20261223T160000Z
+DTEND:20261223T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T160000Z
+DTSTART:20261223T160000Z
+DTEND:20261223T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T170000Z
+DTSTART:20261223T170000Z
+DTEND:20261223T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
  00-pm-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T200000Z
@@ -1280,6 +3763,35 @@ URL:https://letsdoitdallas.com/?date=2026-12-23&e=texas-ballet-theater-the-
  nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockheed-martin-armed-forces-bowl|amon-g-carter-stadium-2850-stadium-dr
+ ive-fort-worth-76109|4-30-pm-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T223000Z
+DTSTART:20261223T223000Z
+DTEND:20261224T013000Z
+SUMMARY:Lockheed Martin Armed Forces Bowl
+LOCATION:Amon G Carter Stadium · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=lockheed-martin-armed-for
+ ces-bowl%7Camon-g-carter-stadium-2850-stadium-drive-fort-worth-76109%7C4-3
+ 0-pm
+DESCRIPTION:Wednesday\, Dec 23\, 2026 / 4:30pm Amon Carter Stadium (TCU Cam
+ pus) Teams TBD — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-helms-|-4th-wednesday|magnolia-motor-lounge-3803-southwest-blvd-f
+ ort-worth-76116|7-00-pm-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261224T010000Z
+DTSTART:20261224T010000Z
+DTEND:20261224T040000Z
+SUMMARY:STEVE HELMS | 4th Wednesday
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=steve-helms-%7C-4th-wedne
+ sday%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C7-00-p
+ m
+DESCRIPTION:STEVE HELMS | 4th Wednesday Every 4th Wednesday at 9:00PM No co
+ ver / No Ticket Needed Ages 21+ @outhousetickets Share it and tag a few fr
+ iends! — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|7-00-pm-2026-12-23@lets
@@ -1295,6 +3807,75 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
+ ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261224T033000Z
+DTSTART:20261224T033000Z
+DTEND:20261224T063000Z
+SUMMARY:Wizop Wednesday’s Open Mic Night
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=wizop-wednesday-s-open-mi
+ c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
+ h-76102%7C9-30-pm
+DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
+  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
+ t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
+  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
+ qu — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T160000Z
+DTSTART:20261224T160000Z
+DTEND:20261224T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T160000Z
+DTSTART:20261224T160000Z
+DTEND:20261224T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T170000Z
+DTSTART:20261224T170000Z
+DTEND:20261224T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
  00-pm-2026-12-24@letsdoitdallas.com
 DTSTAMP:20261224T200000Z
@@ -1306,6 +3887,110 @@ URL:https://letsdoitdallas.com/?date=2026-12-24&e=texas-ballet-theater-the-
  nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T160000Z
+DTSTART:20261225T160000Z
+DTEND:20261225T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T160000Z
+DTSTART:20261225T160000Z
+DTEND:20261225T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T170000Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T160000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T160000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T170000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-26@lets
@@ -1334,6 +4019,23 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
 END:VEVENT
 BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-27@letsdoitdallas.com
+DTSTAMP:20261227T160000Z
+DTSTART:20261227T160000Z
+DTEND:20261227T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
  00-pm-2026-12-27@letsdoitdallas.com
 DTSTAMP:20261227T200000Z
@@ -1345,5 +4047,188 @@ URL:https://letsdoitdallas.com/?date=2026-12-27&e=texas-ballet-theater-the-
  nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8
+ -00-pm-2026-12-27@letsdoitdallas.com
+DTSTAMP:20261228T020000Z
+DTSTART:20261228T020000Z
+DTEND:20261228T050000Z
+SUMMARY:The Black Dog Jazz Jam
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=the-black-dog-jazz-jam%7C
+ scat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
+ the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
+ nd leaders. Come sit in or just take it all in as musicians from near and 
+ far gather every Sunday and make music together. 21 & up only. — More: h
+ ttps://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-28@letsdoitdallas.com
+DTSTAMP:20261228T160000Z
+DTSTART:20261228T160000Z
+DTEND:20261228T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2026-12-28@letsdoitdallas.com
+DTSTAMP:20261229T020000Z
+DTSTART:20261229T020000Z
+DTEND:20261229T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-oral-roberts-golden-eagles-mens-bas
+ ketball|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-29@let
+ sdoitdallas.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Oral Roberts Golden Eagles Men
+ s Basketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=tcu-horned-frogs-mens-bas
+ ketball-vs-oral-roberts-golden-eagles-mens-basketball%7Ced-and-rae-schollm
+ aier-arena-fort-worth%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261229T160000Z
+DTSTART:20261229T160000Z
+DTEND:20261229T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261229T160000Z
+DTSTART:20261229T160000Z
+DTEND:20261229T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261230T020000Z
+DTSTART:20261230T020000Z
+DTEND:20261230T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/district/for
+ t-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261230T160000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:puzzling-adventures-scavenger-hunt|puzzling-adventures-start-finish-loc
+ ation-400-jones-st-fort-worth-76102|10-00-am-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261230T160000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T190000Z
+SUMMARY:Puzzling Adventures Scavenger Hunt
+LOCATION:Puzzling Adventures Start & Finish Location · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=puzzling-adventures-scave
+ nger-hunt%7Cpuzzling-adventures-start-finish-location-400-jones-st-fort-wo
+ rth-76102%7C10-00-am
+DESCRIPTION:Consistently rated the best local scavenger hunt since 2016! Pu
+ zzling Adventures are a cross between a scavenger hunt\, an adventure race
+ \, and an informative self-guided walking tour. Each adventure consists of
+  a series of locations that you are guided to where you are required to 
+ — More: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
+ ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
+ 20|11-00-am-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261230T170000Z
+DTSTART:20261230T170000Z
+DTEND:20261230T200000Z
+SUMMARY:National Multi Cultural Western Heritage Museum
+LOCATION:The National Multicultural Western Heritage Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=national-multi-cultural-w
+ estern-heritage-museum%7Cthe-national-multicultural-western-heritage-museu
+ m-2201-dottie-lynn-pkwy-suite-115-fort-worth-76120%7C11-00-am
+DESCRIPTION:The primary objective of the National Multicultural Western Her
+ itage Museum and Hall of Fame is to offer the visitor a true and complete 
+ historical perspective of the people and activities that built the unique 
+ culture of the American West. The work of artists who documented the — M
+ ore: https://letsdoitdallas.com/district/fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
+ ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261231T033000Z
+DTSTART:20261231T033000Z
+DTEND:20261231T063000Z
+SUMMARY:Wizop Wednesday’s Open Mic Night
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=wizop-wednesday-s-open-mi
+ c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
+ h-76102%7C9-30-pm
+DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
+  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
+ t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
+  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
+ qu — More: https://letsdoitdallas.com/district/fort-worth/
 END:VEVENT
 END:VCALENDAR

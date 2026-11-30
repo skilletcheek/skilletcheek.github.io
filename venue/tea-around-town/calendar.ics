@@ -9,31 +9,15 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202-uni
- ted-states|8-00-am-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T140000Z
-DTSTART:20261129T140000Z
-DTEND:20261129T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202-united-states%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/venue/tea-around-town/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202-uni
- ted-states|8-00-am-2026-11-30@letsdoitdallas.com
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-11-30@letsdoitdallas.com
 DTSTAMP:20261130T140000Z
 DTSTART:20261130T140000Z
 DTEND:20261130T170000Z
 SUMMARY:Tea Around Town® Dallas
 LOCATION:Tea Around Town · Dallas
 URL:https://letsdoitdallas.com/?date=2026-11-30&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202-united-states%7C8-00-am
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
 DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  as brings vibrant city views and a cozy afternoon tea experience aboard ou
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
@@ -41,15 +25,479 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/venue/tea-around-town/
 END:VEVENT
 BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202-uni
- ted-states|8-00-am-2026-12-01@letsdoitdallas.com
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261201T140000Z
 DTSTART:20261201T140000Z
 DTEND:20261201T170000Z
 SUMMARY:Tea Around Town® Dallas
 LOCATION:Tea Around Town · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202-united-states%7C8-00-am
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T140000Z
+DTSTART:20261202T140000Z
+DTEND:20261202T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261203T140000Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T140000Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T140000Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T140000Z
+DTSTART:20261206T140000Z
+DTEND:20261206T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-07@letsdoitdallas.com
+DTSTAMP:20261207T140000Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261208T140000Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261209T140000Z
+DTSTART:20261209T140000Z
+DTEND:20261209T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T140000Z
+DTSTART:20261210T140000Z
+DTEND:20261210T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T140000Z
+DTSTART:20261211T140000Z
+DTEND:20261211T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T140000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T140000Z
+DTSTART:20261213T140000Z
+DTEND:20261213T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T140000Z
+DTSTART:20261214T140000Z
+DTEND:20261214T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T140000Z
+DTSTART:20261215T140000Z
+DTEND:20261215T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T140000Z
+DTSTART:20261216T140000Z
+DTEND:20261216T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T140000Z
+DTSTART:20261217T140000Z
+DTEND:20261217T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T140000Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T140000Z
+DTSTART:20261219T140000Z
+DTEND:20261219T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T140000Z
+DTSTART:20261220T140000Z
+DTEND:20261220T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T140000Z
+DTSTART:20261221T140000Z
+DTEND:20261221T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T140000Z
+DTSTART:20261222T140000Z
+DTEND:20261222T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T140000Z
+DTSTART:20261223T140000Z
+DTEND:20261223T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T140000Z
+DTSTART:20261224T140000Z
+DTEND:20261224T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T140000Z
+DTSTART:20261225T140000Z
+DTEND:20261225T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T140000Z
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-27@letsdoitdallas.com
+DTSTAMP:20261227T140000Z
+DTSTART:20261227T140000Z
+DTEND:20261227T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-28@letsdoitdallas.com
+DTSTAMP:20261228T140000Z
+DTSTART:20261228T140000Z
+DTEND:20261228T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261229T140000Z
+DTSTART:20261229T140000Z
+DTEND:20261229T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261230T140000Z
+DTSTART:20261230T140000Z
+DTEND:20261230T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
 DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  as brings vibrant city views and a cozy afternoon tea experience aboard ou
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 

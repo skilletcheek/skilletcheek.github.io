@@ -177,4 +177,17 @@ URL:https://letsdoitdallas.com/?date=2026-12-26&e=boxing-day-with-the-dead-
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT
+BEGIN:VEVENT
+UID:open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-see-listing-2
+ 026-12-30@letsdoitdallas.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Open Mic - Hosted by Rob Case
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=open-mic-hosted-by-rob-ca
+ se%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ venue/poor-david-s-pub/
+END:VEVENT
 END:VCALENDAR

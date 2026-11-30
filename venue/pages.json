@@ -18,16 +18,16 @@
   "american-airlines-center": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2026-12-26",
+   "last": "2026-12-29",
    "name": "American Airlines Center",
-   "street": null
+   "street": "2500 Victory Ave"
   },
   "ariat-arena": {
    "city": "Fort Worth",
    "district": "fort-worth",
    "last": "2026-12-19",
    "name": "Ariat Arena",
-   "street": null
+   "street": "1911 Montgomery Street"
   },
   "arlington-improv": {
    "city": "Arlington",
@@ -48,7 +48,7 @@
    "district": "arlington",
    "last": "2026-12-27",
    "name": "AT&T Stadium",
-   "street": null
+   "street": "1 AT&T Way"
   },
   "bank-of-america-theatre-at-eisemann-center": {
    "city": "Richardson",
@@ -62,14 +62,21 @@
    "district": "fort-worth",
    "last": "2026-12-27",
    "name": "Bass Performance Hall",
-   "street": null
+   "street": "525 Commerce Street"
+  },
+  "big-laugh-comedy-club-fort-worth": {
+   "city": "Fort Worth",
+   "district": "fort-worth",
+   "last": "2026-12-30",
+   "name": "Big Laugh Comedy Club – Fort Worth",
+   "street": "604 Main St"
   },
   "billy-bob-s": {
    "city": "Fort Worth",
    "district": "stockyards",
-   "last": "2026-12-26",
+   "last": "2026-12-30",
    "name": "Billy Bob's",
-   "street": null
+   "street": "2520 Rodeo Plaza"
   },
   "bruton-theatre": {
    "city": "Dallas",
@@ -116,7 +123,7 @@
   "county-line-records": {
    "city": "Keller",
    "district": null,
-   "last": "2026-12-01",
+   "last": "2026-12-30",
    "name": "County Line Records",
    "street": "600 N Main St Building B"
   },
@@ -125,7 +132,7 @@
    "district": "stockyards",
    "last": "2026-12-28",
    "name": "Cowtown Coliseum",
-   "street": null
+   "street": "121 East Exchange Avenue"
   },
   "credit-union-of-texas-event-center": {
    "city": "Allen",
@@ -162,17 +169,24 @@
    "name": "Dickies Arena",
    "street": null
   },
+  "dock-bookshop": {
+   "city": "Fort Worth",
+   "district": "fort-worth",
+   "last": "2026-12-15",
+   "name": "dock bookshop",
+   "street": "6637 Meadowbrook Dr"
+  },
   "ed-rae-schollmaier-arena": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-12-22",
+   "last": "2026-12-29",
    "name": "Ed & Rae Schollmaier Arena",
    "street": null
   },
   "fat-daddy-s-mansfield": {
    "city": "Mansfield",
    "district": null,
-   "last": "2026-11-28",
+   "last": "2026-12-19",
    "name": "Fat Daddy’s Mansfield",
    "street": "781 West Debbie Lane"
   },
@@ -186,7 +200,7 @@
   "fifth-third-arena": {
    "city": "Frisco",
    "district": "frisco",
-   "last": "2026-12-21",
+   "last": "2026-12-28",
    "name": "Fifth Third Arena",
    "street": null
   },
@@ -200,7 +214,7 @@
   "fort-worth-museum-of-science-and-history": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-12-01",
+   "last": "2026-12-30",
    "name": "Fort Worth Museum of Science and History",
    "street": "1600 Gendy Street"
   },
@@ -214,14 +228,14 @@
   "globe-life-field": {
    "city": "Arlington",
    "district": "arlington",
-   "last": "2026-12-01",
+   "last": "2026-12-30",
    "name": "Globe Life Field",
    "street": "734 Stadium Drive"
   },
   "granada-theater": {
    "city": "Dallas",
    "district": "lower-greenville",
-   "last": "2026-12-26",
+   "last": "2026-12-30",
    "name": "Granada Theater",
    "street": null
   },
@@ -235,7 +249,7 @@
   "grapevine-public-library": {
    "city": "Grapevine",
    "district": "grapevine",
-   "last": "2026-12-07",
+   "last": "2026-12-14",
    "name": "Grapevine Public Library",
    "street": "1201 Municipal Way"
   },
@@ -312,7 +326,7 @@
   "magnolia-motor-lounge": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-11-28",
+   "last": "2026-12-23",
    "name": "Magnolia Motor Lounge",
    "street": "3803 Southwest Blvd"
   },
@@ -329,6 +343,13 @@
    "last": "2026-12-23",
    "name": "Margot and Bill Winspear Opera House",
    "street": null
+  },
+  "meow-wolf": {
+   "city": "Grapevine",
+   "district": "grapevine",
+   "last": "2026-12-27",
+   "name": "Meow Wolf",
+   "street": "3000 Grapevine Mills Pkwy"
   },
   "mic-drop-comedy-plano": {
    "city": "Plano",
@@ -361,7 +382,7 @@
   "music-hall-at-fair-park": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "name": "Music Hall At Fair Park",
    "street": null
   },
@@ -386,10 +407,17 @@
    "name": "Paul Voertman Concert Hall at the Music Building",
    "street": null
   },
+  "peace-plaza": {
+   "city": "Grapevine",
+   "district": "grapevine",
+   "last": "2026-12-26",
+   "name": "Peace Plaza",
+   "street": "801 S. Main Street"
+  },
   "poor-david-s-pub": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2026-12-26",
+   "last": "2026-12-30",
    "name": "Poor David's Pub",
    "street": null
   },
@@ -410,7 +438,7 @@
   "puzzling-adventures-start-finish-location": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-12-01",
+   "last": "2026-12-30",
    "name": "Puzzling Adventures Start & Finish Location",
    "street": "400 Jones St"
   },
@@ -442,10 +470,17 @@
    "name": "Rubber Gloves",
    "street": null
   },
+  "runway-theatre": {
+   "city": "Grapevine",
+   "district": "grapevine",
+   "last": "2026-12-20",
+   "name": "Runway Theatre",
+   "street": "215 N Dooley Street"
+  },
   "scat-jazz-lounge": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-11-29",
+   "last": "2026-12-27",
    "name": "Scat Jazz Lounge",
    "street": "111 W 4th St"
   },
@@ -455,6 +490,13 @@
    "last": "2026-12-27",
    "name": "SILO",
    "street": null
+  },
+  "stage-west": {
+   "city": "Fort Worth",
+   "district": "fort-worth",
+   "last": "2026-12-20",
+   "name": "Stage West",
+   "street": "821 West Vickery Boulevard"
   },
   "sundown-at-granada": {
    "city": "Dallas",
@@ -473,7 +515,7 @@
   "tea-around-town": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2026-12-01",
+   "last": "2026-12-30",
    "name": "Tea Around Town",
    "street": "646 Main Street"
   },
@@ -487,7 +529,7 @@
   "texas-live": {
    "city": "Arlington",
    "district": "arlington",
-   "last": "2026-12-03",
+   "last": "2026-12-27",
    "name": "Texas Live!",
    "street": "1650 East Randol Mill Road"
   },
@@ -518,6 +560,13 @@
    "last": "2026-12-26",
    "name": "The Kessler Theater",
    "street": null
+  },
+  "the-national-multicultural-western-heritage-museum": {
+   "city": "Fort Worth",
+   "district": "fort-worth",
+   "last": "2026-12-30",
+   "name": "The National Multicultural Western Heritage Museum",
+   "street": "2201 Dottie Lynn Pkwy"
   },
   "the-pavilion-at-toyota-music-factory": {
    "city": "Irving",
@@ -578,7 +627,7 @@
   "tulips-ftw": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-12-19",
+   "last": "2026-12-29",
    "name": "Tulips FTW",
    "street": "112 Saint Louis Avenue"
   },
@@ -602,6 +651,13 @@
    "last": "2026-12-22",
    "name": "UNT Superpit",
    "street": null
+  },
+  "will-rogers-auditorium": {
+   "city": "Fort Worth",
+   "district": "fort-worth",
+   "last": "2026-12-12",
+   "name": "Will Rogers Auditorium",
+   "street": "3401 W Lancaster"
   },
   "winspear-performance-hall-at-the-murchison-performing-arts-c": {
    "city": "Denton",

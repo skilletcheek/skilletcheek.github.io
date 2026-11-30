@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ripe|the-kessler-theater-dallas|8-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261130T020000Z
-DTSTART:20261130T020000Z
-DTEND:20261130T050000Z
-SUMMARY:Ripe
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=ripe%7Cthe-kessler-theate
- r-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/the-kessler-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-milk-carton-kids|the-kessler-theater-dallas|8-00-pm-2026-12-04@lets
  doitdallas.com
 DTSTAMP:20261205T020000Z

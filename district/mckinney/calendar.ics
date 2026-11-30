@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7th-annual-tour-of-trees-at-trinity-falls|trinity-falls-mckinney|10-00-
- am-5-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T160000Z
-DTSTART:20261129T160000Z
-DTEND:20261129T190000Z
+ am-5-00-pm-2026-11-30@letsdoitdallas.com
+DTSTAMP:20261130T160000Z
+DTSTART:20261130T160000Z
+DTEND:20261130T190000Z
 SUMMARY:7th Annual Tour of Trees at Trinity Falls
 LOCATION:Trinity Falls · McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=7th-annual-tour-of-trees-
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=7th-annual-tour-of-trees-
  at-trinity-falls%7Ctrinity-falls-mckinney%7C10-00-am-5-00-pm
 DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
  iday season doesn’t officially begin until they’ve walked the Tour of 
@@ -26,51 +26,13 @@ DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
  ifull — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
-UID:disney-on-ice-presents-magic-in-the-stars|credit-union-of-texas-event-c
- enter-allen|12-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T180000Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Disney On Ice presents Magic in the Stars
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=disney-on-ice-presents-ma
- gic-in-the-stars%7Ccredit-union-of-texas-event-center-allen%7C12-00-pm
-DESCRIPTION:Ice Shows event via Ticketmaster. — More: https://letsdoitdal
- las.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:home-for-the-holidays-a-mckinney-christmas|111-n-tennessee-st-mckinney|
- 12-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T180000Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Home for the Holidays\, A McKinney Christmas
-LOCATION:111 N. Tennessee St. · McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=home-for-the-holidays-a-m
- ckinney-christmas%7C111-n-tennessee-st-mckinney%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:disney-on-ice-presents-magic-in-the-stars|credit-union-of-texas-event-c
- enter-allen|4-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T220000Z
-DTSTART:20261129T220000Z
-DTEND:20261130T010000Z
-SUMMARY:Disney On Ice presents Magic in the Stars
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=disney-on-ice-presents-ma
- gic-in-the-stars%7Ccredit-union-of-texas-event-center-allen%7C4-00-pm
-DESCRIPTION:Ice Shows event via Ticketmaster. — More: https://letsdoitdal
- las.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-very-stix-christmas|mckinney|7-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261130T010000Z
-DTSTART:20261130T010000Z
-DTEND:20261130T040000Z
+UID:a-very-stix-christmas|mckinney|7-00-pm-2026-11-30@letsdoitdallas.com
+DTSTAMP:20261201T010000Z
+DTSTART:20261201T010000Z
+DTEND:20261201T040000Z
 SUMMARY:A Very Stix Christmas
 LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=a-very-stix-christmas%7Cm
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=a-very-stix-christmas%7Cm
  ckinney%7C7-00-pm
 DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
  ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
@@ -125,6 +87,22 @@ LOCATION:401 E. Virginia St. · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=canceled-%7C-mckinney-urb
  an-transit-district-board-mutd-%7C401-e-virginia-st-mckinney%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:pictures-with-santa-christmas-movie-trivia|the-stix-icehouse-mckinney|6
+ -00-pm-8-00-pm-2026-12-01@letsdoitdallas.com
+DTSTAMP:20261202T000000Z
+DTSTART:20261202T000000Z
+DTEND:20261202T030000Z
+SUMMARY:Pictures with Santa + Christmas Movie Trivia
+LOCATION:The Stix Icehouse · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-01&e=pictures-with-santa-chris
+ tmas-movie-trivia%7Cthe-stix-icehouse-mckinney%7C6-00-pm-8-00-pm
+DESCRIPTION:Get into the holiday spirit at Tinseltown Tavern with Pictures 
+ with Santa and Christmas Movie Trivia at The Stix Icehouse. Stop by for fe
+ stive Santa photos from 6 to 8 p.m.\, then test your knowledge of favorite
+  Christmas movies during trivia starting at 7pm! — More: https://letsdoi
+ tdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:american-mahjong-hour-adults-|6861-w-eldorado-parkway-mckinney|06-30-pm
@@ -310,6 +288,24 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=allen-americans-vs-tahoe-
  %7C7-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:mckinney-all-star-christmas-concert|trinity-presbyterian-church-great-h
+ all-5871-virginia-pkwy-mckinney-75071|7-00-pm-2026-12-05@letsdoitdallas.co
+ m
+DTSTAMP:20261206T010000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T040000Z
+SUMMARY:McKinney All Star Christmas Concert
+LOCATION:Trinity Presbyterian Church (Great Hall) · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=mckinney-all-star-christm
+ as-concert%7Ctrinity-presbyterian-church-great-hall-5871-virginia-pkwy-mck
+ inney-75071%7C7-00-pm
+DESCRIPTION:Tatiana LadyMay Mayfield and Friends with the McKinney Philharm
+ onic Orchestra Celebrate the magic of the season with an unforgettable eve
+ ning of holiday music\, spectacular artistry\, original arrangements and f
+ estive cheer! Join the McKinney Philharmonic Orchestra for All Star Chr 
+ — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:brother-cane|the-sanctuary-music-events-mckinney|8-00-pm-2026-12-05@let
@@ -640,6 +636,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=allen-americans-vs-wichit
  0-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-me-0-10-months-|6861-w-eldorado-pkwy-mckinney|10-30-am-2026-12-14@
+ letsdoitdallas.com
+DTSTAMP:20261214T163000Z
+DTSTART:20261214T163000Z
+DTEND:20261214T193000Z
+SUMMARY:Baby & Me (0-10 Months)
+LOCATION:6861 W. Eldorado Pkwy. · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=baby-me-0-10-months-%7C68
+ 61-w-eldorado-pkwy-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-rapid-city-rush-school-day-game|credit-union-of-texa

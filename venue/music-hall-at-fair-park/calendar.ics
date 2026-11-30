@@ -9,34 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dr-seuss-how-the-grinch-stole-christmas-the-musical-touring-|music-hall
- -at-fair-park-dallas|1-00-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T190000Z
-DTSTART:20261129T190000Z
-DTEND:20261129T220000Z
-SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=dr-seuss-how-the-grinch-s
- tole-christmas-the-musical-touring-%7Cmusic-hall-at-fair-park-dallas%7C1-0
- 0-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/music-hall-at-fair-park/
-END:VEVENT
-BEGIN:VEVENT
-UID:dr-seuss-how-the-grinch-stole-christmas-the-musical-touring-|music-hall
- -at-fair-park-dallas|6-30-pm-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261130T003000Z
-DTSTART:20261130T003000Z
-DTEND:20261130T033000Z
-SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=dr-seuss-how-the-grinch-s
- tole-christmas-the-musical-touring-%7Cmusic-hall-at-fair-park-dallas%7C6-3
- 0-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/music-hall-at-fair-park/
-END:VEVENT
-BEGIN:VEVENT
 UID:beat-belew-vai-levin-bozzio-performing-the-music-of-king-crimson|music-
  hall-at-fair-park-dallas|7-30-pm-2026-11-30@letsdoitdallas.com
 DTSTAMP:20261201T013000Z
@@ -294,6 +266,19 @@ SUMMARY:The Phantom of the Opera (Touring)
 LOCATION:Music Hall At Fair Park · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=the-phantom-of-the-opera-
  touring-%7Cmusic-hall-at-fair-park-dallas%7C7-00-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/music-hall-at-fair-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-30-p
+ m-2026-12-28@letsdoitdallas.com
+DTSTAMP:20261229T013000Z
+DTSTART:20261229T013000Z
+DTEND:20261229T043000Z
+SUMMARY:The Phantom of the Opera (Touring)
+LOCATION:Music Hall At Fair Park · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=the-phantom-of-the-opera-
+ touring-%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
 DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
  s.com/venue/music-hall-at-fair-park/
 END:VEVENT

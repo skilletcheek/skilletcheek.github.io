@@ -11,36 +11,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+ -details-2026-11-30@letsdoitdallas.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
 LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=ice-featuring-harry-potte
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=ice-featuring-harry-potte
  r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
 DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
  t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
  rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
   breathtaking frozen displays\, two-story ice slides\, and interactive hol
   — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
- e-tx-76051-united-states|8-00-am-2026-11-29@letsdoitdallas.com
-DTSTAMP:20261129T140000Z
-DTSTART:20261129T140000Z
-DTEND:20261129T170000Z
-SUMMARY:Phenomenomaly at Meow Wolf
-LOCATION:Meow Wolf · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=phenomenomaly-at-meow-wol
- f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-tx-76051-united-states%7
- C8-00-am
-DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly\, a
-  live immersive performance series inside The Real Unreal. Blending intera
- ctive theater with a rotating lineup of North Texas talent\, the experienc
- e unfolds around guests as they explore\, featuring music\, dance\, comedy
- \, — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:stem-lab-18-|grapevine|10-00-am-2026-11-30@letsdoitdallas.com
@@ -261,6 +244,22 @@ DESCRIPTION:Join us virtually for a downright intoxicating conversation wit
  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T140000Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:lifelong-learners-ages-55-|grapevine|10-00-am-2026-12-04@letsdoitdallas
  .com
 DTSTAMP:20261204T160000Z
@@ -305,6 +304,38 @@ DESCRIPTION:Open Play Fridays 12:30-4:30. Tables available on a first come
  s and bags. Ages 18 and up. December 4\, 2026 12:30 PM - 04:30 PM Grapevin
  e\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17597/63920 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|7-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T013000Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T140000Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:artisan-market-annual-friends-of-the-library-fundraiser|grapevine-publi
@@ -385,6 +416,54 @@ DESCRIPTION:The 1st and 3rd Saturday the library is visited by therapy dogs
  . December 5\, 2026 02:30 PM - 03:30 PM Grapevine\, TX 76051 https://www.g
  rapevinetexas.gov/Calendar.aspx?EID=17688/639221334170000000 — More: htt
  ps://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T013000Z
+DTSTART:20261206T013000Z
+DTEND:20261206T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|7-30-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T013000Z
+DTSTART:20261206T013000Z
+DTEND:20261206T043000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T140000Z
+DTSTART:20261206T140000Z
+DTEND:20261206T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:artisan-market-annual-friends-of-the-library-fundraiser|grapevine-publi
@@ -481,6 +560,22 @@ DESCRIPTION:Unleash your creativity and make a journal that’s completely
  collage\, doodle\, decorate\, write\, and experiment with different papers
  \, stickers\, ephemera\, and other fun materials. Whether you’re new to 
  junk journalin — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|3-00-pm-2026-12-06@letsdoitdallas.com
+DTSTAMP:20261206T210000Z
+DTSTART:20261206T210000Z
+DTEND:20261207T000000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C3-00-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:stem-lab-18-|grapevine|10-00-am-2026-12-07@letsdoitdallas.com
@@ -731,6 +826,22 @@ DESCRIPTION:Cooking authentic Korean food at home doesn't have to be intimi
  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T140000Z
+DTSTART:20261211T140000Z
+DTEND:20261211T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:maker-arts-18-|grapevine|10-00-am-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261211T160000Z
 DTSTART:20261211T160000Z
@@ -774,6 +885,22 @@ DESCRIPTION:Volunteers from our area high schools will be bringing their cr
  mber 11\, 2026 05:15 PM - 05:45 PM Grapevine\, TX 76051 https://www.grapev
  inetexas.gov/Calendar.aspx?EID=17876/639284448890000000 — More: https://
  letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T140000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:stitchcraft-circle-18-|grapevine|10-00-am-2026-12-12@letsdoitdallas.com
@@ -821,6 +948,70 @@ DESCRIPTION:Registration Required to attend. Ongoing Campaign. Join us in t
  me is very limited but new players are welcome. We invite everyone that wo
  uld like to spectate or get additional information to join us at any — M
  ore: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|3-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T210000Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C3-00-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|7-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T140000Z
+DTSTART:20261213T140000Z
+DTEND:20261213T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:open-sewing-fiber-arts-studio-18-|grapevine|10-00-am-2026-12-13@letsdoi
@@ -883,5 +1074,291 @@ DESCRIPTION:Join us in the Children's Department for a family friendly Chri
   02:00 PM - 03:30 PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/C
  alendar.aspx?EID=17942/639305334860000000 — More: https://letsdoitdallas
  .com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|3-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T210000Z
+DTSTART:20261213T210000Z
+DTEND:20261214T000000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C3-00-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:stem-lab-18-|grapevine|10-00-am-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T160000Z
+DTSTART:20261214T160000Z
+DTEND:20261214T190000Z
+SUMMARY:STEM Lab (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=stem-lab-18-%7Cgrapevine%
+ 7C10-00-am
+DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
+ at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
+ ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
+ edgeable staff will be available to provide guidance\, tips\, and support 
+ as — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:entwined-minds-book-club-for-adults|1201-municipal-way-grapevine|01-00-
+ pm-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T190000Z
+DTSTART:20261214T190000Z
+DTEND:20261214T220000Z
+SUMMARY:Entwined Minds Book Club for Adults
+LOCATION:1201 Municipal Way · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=entwined-minds-book-club-
+ for-adults%7C1201-municipal-way-grapevine%7C01-00-pm
+DESCRIPTION:This book club is FULL and closed to new members. Please\, emai
+ l us\, if you'd like to be put on the waitlist. December 14\, 2026 01:00 P
+ M - 03:00 PM 1201 Municipal WayGrapevine\, TX 76051 https://www.grapevinet
+ exas.gov/Calendar.aspx?EID=16069/638992445230000000 — More: https://lets
+ doitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-school-cinema-snacks|grapevine-public-library-1201-municipal-way-
+ grapevine|04-30-pm-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T223000Z
+DTSTART:20261214T223000Z
+DTEND:20261215T013000Z
+SUMMARY:After-School Cinema & Snacks
+LOCATION:Grapevine Public Library
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=after-school-cinema-snack
+ s%7Cgrapevine-public-library-1201-municipal-way-grapevine%7C04-30-pm
+DESCRIPTION:Kick back after school\, bring your favorite snacks\, and enjoy
+  a movie with friends! For teens ages 13 and up. December 14\, 2026 04:30 
+ PM - 06:00 PM Grapevine Public Library 1201 Municipal WayGrapevine\, TX 76
+ 051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17659/63921035423000 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:knit-crochet-circle|grapevine|05-30-pm-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T233000Z
+DTSTART:20261214T233000Z
+DTEND:20261215T023000Z
+SUMMARY:Knit & Crochet Circle
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=knit-crochet-circle%7Cgra
+ pevine%7C05-30-pm
+DESCRIPTION:Looking for a cozy way to unwind and connect with fellow yarn e
+ nthusiasts? Join us Mondays for our casual Knit & Crochet Circle! Whether 
+ you're a seasoned pro or just picking up your first set of needles or hook
+ s\, this is the perfect opportunity to share your latest projects\, swa 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:tinker-create-innovate-3d-adventure-with-tinkercad|grapevine|05-30-pm-2
+ 026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T233000Z
+DTSTART:20261214T233000Z
+DTEND:20261215T023000Z
+SUMMARY:Tinker\, Create\, Innovate: 3D Adventure with TinkerCAD
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=tinker-create-innovate-3d
+ -adventure-with-tinkercad%7Cgrapevine%7C05-30-pm
+DESCRIPTION:Who: Ages 8+ When: Monday\, December 14th\, from 5:30 to 6:30 p
+ m Where: The Grapevine Library Esports Academy No Registration Required. D
+ ecember 14\, 2026 05:30 PM - 06:30 PM Grapevine\, TX 76051 https://www.gra
+ pevinetexas.gov/Calendar.aspx?EID=17931/639304516670000000 — More: https
+ ://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:express-yourself-writers-club-for-adults|grapevine|06-00-pm-2026-12-14@
+ letsdoitdallas.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Express Yourself Writers' Club for Adults
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=express-yourself-writers-
+ club-for-adults%7Cgrapevine%7C06-00-pm
+DESCRIPTION:Have you recently taken up writing as a hobby or have been writ
+ ing for years? Enjoy journaling? Like writing poetry or short stories? Wor
+ king on a novel? Play or screenplay? Would you like a place to share what 
+ you’ve written or are currently writing? Let’s meet to share and disc 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T140000Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|7-30-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T140000Z
+DTSTART:20261219T140000Z
+DTEND:20261219T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|7-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T140000Z
+DTSTART:20261220T140000Z
+DTEND:20261220T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
+ evine-76051|3-00-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T210000Z
+DTSTART:20261220T210000Z
+DTEND:20261221T000000Z
+SUMMARY:The Best Christmas Pageant Ever
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=the-best-christmas-pagean
+ t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C3-00-pm
+DESCRIPTION:The story only a community could tell. What happens when the wo
+ rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
+ tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
+ ut they just might help everyone rediscover what this season is all ab —
+  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T140000Z
+DTSTART:20261225T140000Z
+DTEND:20261225T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T140000Z
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261227T013000Z
+DTSTART:20261227T013000Z
+DTEND:20261227T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2026-12-27@letsdoitdallas.com
+DTSTAMP:20261227T140000Z
+DTSTART:20261227T140000Z
+DTEND:20261227T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 END:VCALENDAR

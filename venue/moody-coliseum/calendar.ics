@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:virginia-womens-bb-at-smu-womens-bb|moody-coliseum-dallas|5-00-pm-2026-
- 11-29@letsdoitdallas.com
-DTSTAMP:20261129T230000Z
-DTSTART:20261129T230000Z
-DTEND:20261130T020000Z
-SUMMARY:Virginia Womens BB at SMU Womens BB
-LOCATION:Moody Coliseum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=virginia-womens-bb-at-smu
- -womens-bb%7Cmoody-coliseum-dallas%7C5-00-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/venue/moody-coliseum/
-END:VEVENT
-BEGIN:VEVENT
 UID:smu-mustangs-mens-basketball-vs-stephen-f-austin-lumberjacks-mens-baske
  tball|moody-coliseum-dallas|7-00-pm-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261202T010000Z
@@ -48,6 +35,47 @@ URL:https://letsdoitdallas.com/?date=2026-12-02&e=georgia-womens-bb-at-smu-
  womens-bb%7Cmoody-coliseum-dallas%7C8-15-pm
 DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
  tsdoitdallas.com/venue/moody-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-first-and-second-round-all-sessions|moody-colise
+ um-dallas|3-30-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T093000Z
+DTSTART:20261204T093000Z
+DTEND:20261204T123000Z
+SUMMARY:NCAA Womens Volleyball - First and Second Round - All Sessions
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
+ rst-and-second-round-all-sessions%7Cmoody-coliseum-dallas%7C3-30-am
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/venue/moody-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-first-round-smu-vs-incarnate-word-illinois-vs-co
+ lorado-|moody-coliseum-dallas|4-00-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T220000Z
+DTSTART:20261204T220000Z
+DTEND:20261205T010000Z
+SUMMARY:NCAA Womens Volleyball - First Round (SMU vs Incarnate Word\, Illin
+ ois vs Colorado)
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
+ rst-round-smu-vs-incarnate-word-illinois-vs-colorado-%7Cmoody-coliseum-dal
+ las%7C4-00-pm
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/venue/moody-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-second-round|moody-coliseum-dallas|7-00-pm-2026-
+ 12-05@letsdoitdallas.com
+DTSTAMP:20261206T010000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T040000Z
+SUMMARY:NCAA Womens Volleyball - Second Round
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=ncaa-womens-volleyball-se
+ cond-round%7Cmoody-coliseum-dallas%7C7-00-pm
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/venue/moody-coliseum/
 END:VEVENT
 BEGIN:VEVENT
 UID:smu-mustangs-mens-basketball-vs-texas-san-antonio-roadrunners-mens-bask

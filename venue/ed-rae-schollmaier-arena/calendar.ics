@@ -9,6 +9,48 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ncaa-womens-volleyball-first-and-second-round-all-sessions|ed-rae-schol
+ lmaier-arena-fort-worth|3-30-am-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T093000Z
+DTSTART:20261204T093000Z
+DTEND:20261204T123000Z
+SUMMARY:NCAA Womens Volleyball - First and Second Round - All Sessions
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
+ rst-and-second-round-all-sessions%7Ced-rae-schollmaier-arena-fort-worth%7C
+ 3-30-am
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-first-round-tcu-vs-towson-texas-vs-pepperdine-|e
+ d-rae-schollmaier-arena-fort-worth|4-30-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T223000Z
+DTSTART:20261204T223000Z
+DTEND:20261205T013000Z
+SUMMARY:NCAA Womens Volleyball - First Round (TCU vs Towson\, Texas vs Pepp
+ erdine)
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ncaa-womens-volleyball-fi
+ rst-round-tcu-vs-towson-texas-vs-pepperdine-%7Ced-rae-schollmaier-arena-fo
+ rt-worth%7C4-30-pm
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-womens-volleyball-second-round|ed-rae-schollmaier-arena-fort-worth
+ |7-00-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T010000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T040000Z
+SUMMARY:NCAA Womens Volleyball - Second Round
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=ncaa-womens-volleyball-se
+ cond-round%7Ced-rae-schollmaier-arena-fort-worth%7C7-00-pm
+DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
+ /letsdoitdallas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-alabama-state-hornets-mens-basketba
  ll|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-08@letsdoit
  dallas.com
@@ -68,6 +110,22 @@ LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-22&e=tcu-horned-frogs-mens-bas
  ketball-vs-houston-christian-huskies-mens-basketball%7Ced-and-rae-schollma
  ier-arena-fort-worth%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-oral-roberts-golden-eagles-mens-bas
+ ketball|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-29@let
+ sdoitdallas.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Oral Roberts Golden Eagles Men
+ s Basketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=tcu-horned-frogs-mens-bas
+ ketball-vs-oral-roberts-golden-eagles-mens-basketball%7Ced-and-rae-schollm
+ aier-arena-fort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT

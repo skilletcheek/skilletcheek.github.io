@@ -10,15 +10,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
- -fort-worth-76104-united-states|8-00-pm-2026-12-01@letsdoitdallas.com
+ -fort-worth-76104|8-00-pm-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261202T020000Z
 DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
 LOCATION:Tulips FTW · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=-2-dollar-tuesdays-live-a
- t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104-united-s
- tates%7C8-00-pm
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
 DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
  -ftw/
 END:VEVENT
@@ -49,6 +49,19 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/tulips-ftw/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-impossibles|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00
+ -pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T020000Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:The Impossibles
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-impossibles%7Ctulips-
+ ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
 UID:futurebirds|tulips-ftw-fort-worth|8-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T020000Z
@@ -59,6 +72,20 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=futurebirds%7Ctulips-ftw-
  fort-worth%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/tulips-ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261209T020000Z
+DTSTART:20261209T020000Z
+DTEND:20261209T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
 END:VEVENT
 BEGIN:VEVENT
 UID:king-s-x|tulips-ftw-fort-worth|8-00-pm-2026-12-09@letsdoitdallas.com
@@ -73,6 +100,78 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/tulips-ftw/
 END:VEVENT
 BEGIN:VEVENT
+UID:olive-vox|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00-pm-20
+ 26-12-10@letsdoitdallas.com
+DTSTAMP:20261211T020000Z
+DTSTART:20261211T020000Z
+DTEND:20261211T050000Z
+SUMMARY:Olive Vox
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=olive-vox%7Ctulips-ftw-11
+ 2-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:nygma|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|7-00-pm-2026-1
+ 2-11@letsdoitdallas.com
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:NYGMA
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=nygma%7Ctulips-ftw-112-sa
+ int-louis-avenue-fort-worth-76104%7C7-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:twen-mini-trees|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00
+ -pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:TWEN + Mini Trees
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=twen-mini-trees%7Ctulips-
+ ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Tulips FTW is excited to host TWEN + Mini Trees on December 12t
+ h\, 2026 at your local independent venue! Doors 7 pm II Concert 8 pm — E
+ verything about TWEN is hands-on. Ian produces\, engineers\, and mixes the
+ ir albums. Jane designs every visual element\, from videos\, to posters\, 
+ to — More: https://letsdoitdallas.com/venue/tulips-ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261216T020000Z
+DTSTART:20261216T020000Z
+DTEND:20261216T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:le-cure-thin-white-dukes|tulips-ftw-112-saint-louis-avenue-fort-worth-7
+ 6104|8-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Le Cure + Thin White Dukes
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=le-cure-thin-white-dukes%
+ 7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Tulips FTW is excited to host Le Cure + Thin White Dukes on Dec
+ ember 18th\, 2026 at your local independent venue! Doors 7 pm II Concert 8
+  pm Tulips FTW – Fort Worth’s Premier Live Music & Culture Venue Locat
+ ed in the heart of Near Southside Fort Worth\, Tulips FTW brings big-city 
+ s — More: https://letsdoitdallas.com/venue/tulips-ftw/
+END:VEVENT
+BEGIN:VEVENT
 UID:emo-nite-18-|tulips-ftw-fort-worth|9-00-pm-2026-12-19@letsdoitdallas.co
  m
 DTSTAMP:20261220T030000Z
@@ -84,5 +183,46 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=emo-nite-18-%7Ctulips-ftw
  -fort-worth%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/tulips-ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:boiled-jam|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00-pm-2
+ 026-12-20@letsdoitdallas.com
+DTSTAMP:20261221T020000Z
+DTSTART:20261221T020000Z
+DTEND:20261221T050000Z
+SUMMARY:Boiled Jam
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=boiled-jam%7Ctulips-ftw-1
+ 12-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261223T020000Z
+DTSTART:20261223T020000Z
+DTEND:20261223T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
+ -fort-worth-76104|8-00-pm-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261230T020000Z
+DTSTART:20261230T020000Z
+DTEND:20261230T050000Z
+SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=-2-dollar-tuesdays-live-a
+ t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
+ m
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
 END:VEVENT
 END:VCALENDAR

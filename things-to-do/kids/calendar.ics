@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:santa-paws-at-galleria-dallas|galleria-dallas-dallas|6-00-pm-9-00-pm-20
- 26-11-29@letsdoitdallas.com
-DTSTAMP:20261130T000000Z
-DTSTART:20261130T000000Z
-DTEND:20261130T030000Z
-SUMMARY:Santa Paws at Galleria Dallas
-LOCATION:Galleria Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-29&e=santa-paws-at-galleria-da
- llas%7Cgalleria-dallas-dallas%7C6-00-pm-9-00-pm
-DESCRIPTION:Runs Nov 18 – Dec 23. Ever wanted to have your precious fur b
- aby take a photo with Santa? This year you can at Galleria Dallas! Bring y
- our cat or dog that is under 100 pounds to our special event on Wednesdays
- \, Nov. 18-Dec. 23 from 6 p.m. to close. Each day during the holiday sea 
- — More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
 UID:baby-bookworms|12450-elam-rd-balch-springs|10-30-am-2026-11-30@letsdoit
  dallas.com
 DTSTAMP:20261130T163000Z
@@ -52,6 +36,22 @@ DESCRIPTION:Children 3-6 years old\, both English and Spanish speakers\, wi
  ymes in both English and Spanish. This story time fosters emergent literac
  y\, reinforces group listening skills and allows children to become famili
   — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-paws-at-galleria-dallas|galleria-dallas-dallas|6-00-pm-9-00-pm-20
+ 26-11-30@letsdoitdallas.com
+DTSTAMP:20261201T000000Z
+DTSTART:20261201T000000Z
+DTEND:20261201T030000Z
+SUMMARY:Santa Paws at Galleria Dallas
+LOCATION:Galleria Dallas
+URL:https://letsdoitdallas.com/?date=2026-11-30&e=santa-paws-at-galleria-da
+ llas%7Cgalleria-dallas-dallas%7C6-00-pm-9-00-pm
+DESCRIPTION:Runs Nov 18 – Dec 23. Ever wanted to have your precious fur b
+ aby take a photo with Santa? This year you can at Galleria Dallas! Bring y
+ our cat or dog that is under 100 pounds to our special event on Wednesdays
+ \, Nov. 18-Dec. 23 from 6 p.m. to close. Each day during the holiday sea 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:pajama-storytime|desoto|06-30-pm-2026-11-30@letsdoitdallas.com
@@ -248,6 +248,22 @@ LOCATION:DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-01&e=teen-tuesdays-teen-holida
  y-gift-making-party%7Cdesoto%7C05-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:pictures-with-santa-christmas-movie-trivia|the-stix-icehouse-mckinney|6
+ -00-pm-8-00-pm-2026-12-01@letsdoitdallas.com
+DTSTAMP:20261202T000000Z
+DTSTART:20261202T000000Z
+DTEND:20261202T030000Z
+SUMMARY:Pictures with Santa + Christmas Movie Trivia
+LOCATION:The Stix Icehouse · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-01&e=pictures-with-santa-chris
+ tmas-movie-trivia%7Cthe-stix-icehouse-mckinney%7C6-00-pm-8-00-pm
+DESCRIPTION:Get into the holiday spirit at Tinseltown Tavern with Pictures 
+ with Santa and Christmas Movie Trivia at The Stix Icehouse. Stop by for fe
+ stive Santa photos from 6 to 8 p.m.\, then test your knowledge of favorite
+  Christmas movies during trivia starting at 7pm! — More: https://letsdoi
+ tdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:homeschool-p-e-|1700-veterans-memorial-parkway-lancaster|09-00-am-2026-
@@ -1374,6 +1390,20 @@ DESCRIPTION:5:30 p.m.\; Celebrate the winter holidays with an evening of fu
   More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
+UID:santa-s-gone-loco-bingo-loco|texas-live-1650-east-randol-mill-road-arli
+ ngton-76011|6-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T003000Z
+DTSTART:20261212T003000Z
+DTEND:20261212T033000Z
+SUMMARY:Santa’s Gone Loco: Bingo Loco
+LOCATION:Texas Live! · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=santa-s-gone-loco-bingo-l
+ oco%7Ctexas-live-1650-east-randol-mill-road-arlington-76011%7C6-30-pm
+DESCRIPTION:The wildest bingo-meets-music-trivia party is taking over Texas
+  Live!—epic prizes\, insane energy\, and non-stop mayhem — More: https
+ ://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
 UID:breakfast-with-santa|6200-skylark-circle-north-richland-hills|09-00-am-
  2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T150000Z
@@ -1412,6 +1442,23 @@ LOCATION:1400 Academy Way · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=furry-family-holiday-phot
  os%7C1400-academy-way-desoto%7C10-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-rangers-5k-family-fun-run-holiday-festival|globe-life-field-734-s
+ tadium-drive-arlington-76011|10-00-am-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Texas Rangers 5K\, Family Fun Run\, & Holiday Festival
+LOCATION:Globe Life Field · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=texas-rangers-5k-family-f
+ un-run-holiday-festival%7Cglobe-life-field-734-stadium-drive-arlington-760
+ 11%7C10-00-am
+DESCRIPTION:Saturday\, December 12\, 2026 • 10:00 am Join us for the Texa
+ s Rangers 5K presented by Medical City Healthcare at Globe Life Field! Joi
+ n us for the 2026 Texas Rangers 5K\, Fun Run & Holiday Festival\, presente
+ d by Medical City Healthcare\, the Official Healthcare System of the Texas
+  R — More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:family-story-time|lancaster-veterans-memorial-library-1600-veterans-mem
@@ -1560,6 +1607,57 @@ SUMMARY:Caroling on the Square (All Ages)
 LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=caroling-on-the-square-al
  l-ages-%7C101-e-hunt-st-mckinney%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-me-0-10-months-|6861-w-eldorado-pkwy-mckinney|10-30-am-2026-12-14@
+ letsdoitdallas.com
+DTSTAMP:20261214T163000Z
+DTSTART:20261214T163000Z
+DTEND:20261214T193000Z
+SUMMARY:Baby & Me (0-10 Months)
+LOCATION:6861 W. Eldorado Pkwy. · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=baby-me-0-10-months-%7C68
+ 61-w-eldorado-pkwy-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-bookworms|12450-elam-rd-balch-springs|10-30-am-2026-12-14@letsdoit
+ dallas.com
+DTSTAMP:20261214T163000Z
+DTSTART:20261214T163000Z
+DTEND:20261214T193000Z
+SUMMARY:Baby Bookworms
+LOCATION:12450 Elam Rd · Balch Springs
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=baby-bookworms%7C12450-el
+ am-rd-balch-springs%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:bilingual-story-time|104-s-wisteria-st-mansfield|10-30-am-2026-12-14@le
+ tsdoitdallas.com
+DTSTAMP:20261214T163000Z
+DTSTART:20261214T163000Z
+DTEND:20261214T193000Z
+SUMMARY:Bilingual Story Time
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=bilingual-story-time%7C10
+ 4-s-wisteria-st-mansfield%7C10-30-am
+DESCRIPTION:Children 3-6 years old\, both English and Spanish speakers\, wi
+ th a caregiver can enjoy 30 minutes of books\, songs\, finger-plays and rh
+ ymes in both English and Spanish. This story time fosters emergent literac
+ y\, reinforces group listening skills and allows children to become famili
+  — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:pajama-storytime|desoto|06-30-pm-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261215T003000Z
+DTSTART:20261215T003000Z
+DTEND:20261215T033000Z
+SUMMARY:Pajama Storytime
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=pajama-storytime%7Cdesoto
+ %7C06-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT

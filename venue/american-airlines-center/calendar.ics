@@ -63,6 +63,19 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/american-airlines-center/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-wings-select-a-seat|american-airlines-center-2500-victory-ave-da
+ llas-75219|6-00-pm-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T000000Z
+DTEND:20261209T030000Z
+SUMMARY:Dallas Wings – Select a Seat
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=dallas-wings-select-a-sea
+ t%7Camerican-airlines-center-2500-victory-ave-dallas-75219%7C6-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-stars-vs-toronto-maple-leafs|american-airlines-center-dallas|6-3
  0-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261210T003000Z
@@ -206,5 +219,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-26&e=dallas-mavericks-vs-phoen
  ix-suns%7Camerican-airlines-center-dallas%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-heat|american-airlines-center-2500-victory-ave-dallas-7521
+ 9|7-00-pm-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261230T010000Z
+DTSTART:20261230T010000Z
+DTEND:20261230T040000Z
+SUMMARY:Mavericks vs. Heat
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=mavericks-vs-heat%7Cameri
+ can-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
+ /
 END:VEVENT
 END:VCALENDAR
