@@ -417,6 +417,36 @@ def ics_category(raw: str, default: str) -> str:
 
 ICS_ATTEMPTS = 3
 
+# Pause between ICS attempts: short for a blip, long after a rate limit. UNT's
+# Localist feed answered 429 on 7 of the 39 nightly runs between 2026-11-15
+# and 2026-11-29 (once on all three attempts, 10s apart, which zeroed the feed
+# and turned the job red). It takes the server 20-43s to BUILD the file and
+# then serves a cached copy for 10 minutes (cache-control: max-age=600), so a
+# retry 10s later lands in the middle of the same build and a retry after the
+# build gets the cached file in under a second -- observed 2026-11-30: 21s for
+# the first request, 0.8s for the next. Wait out a build, never hammer one.
+ICS_RETRY_PAUSE = 10
+ICS_RATE_LIMIT_PAUSE = 45
+ICS_PAUSE_MAX = 90
+
+
+def _ics_pause(err) -> int:
+    """Seconds to wait after a failed ICS attempt.
+
+    429 and 503 mean "busy, come back": wait at least ICS_RATE_LIMIT_PAUSE, or
+    the host's own Retry-After when it sends a number of seconds (an HTTP-date
+    is ignored), capped at ICS_PAUSE_MAX so a hostile value cannot stall the
+    nightly run. Anything else -- a timeout, a 404, a refused connection -- is
+    a blip, and keeps the short pause.
+    """
+    if isinstance(err, urllib.error.HTTPError) and err.code in (429, 503):
+        try:
+            asked = int((err.headers.get("Retry-After") or "").strip())
+        except (ValueError, AttributeError):
+            asked = 0
+        return min(max(asked, ICS_RATE_LIMIT_PAUSE), ICS_PAUSE_MAX)
+    return ICS_RETRY_PAUSE
+
 
 def fetch_ics_feeds(start, end):
     if not FEEDS_FILE.exists():
@@ -464,7 +494,7 @@ def fetch_ics_feeds(start, end):
                 print(f"ics feed failed ({url}, attempt {attempt}/{ICS_ATTEMPTS}): {e}",
                       file=sys.stderr)
                 if attempt < ICS_ATTEMPTS:
-                    time.sleep(10)
+                    time.sleep(_ics_pause(e))
         if lines is None:
             continue
         # The request succeeded but what came back is not a calendar: the

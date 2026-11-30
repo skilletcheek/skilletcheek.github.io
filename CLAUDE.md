@@ -605,8 +605,19 @@ Its JSON-LD has no time-of-day and no ticket link; both are
   **UNT's export is slow to build** — `x-runtime` ~43s in Nov 2026, against
   a 30s default timeout, so it needed retries on 13 of 30 runs and lost the
   feed on two. Its `feeds.json` entry carries `timeout: 120`; any feed may.
-  It also rate-limits to one request per short window (`x-ratelimit-limit:
-  1`), so a probe by hand right before a run can 429 the run's first try.
+  It also answers **429** now and then — 7 of 39 nightly runs between Nov 15
+  and Nov 29, once on all three attempts (Nov 27 15:16 UTC, which zeroed the
+  feed and turned the job red). Its headers say `x-ratelimit-limit: 0` and
+  `cache-control: max-age=600`; measured 2026-11-30, the first request took
+  21s to build the file and the next came back in 0.8s from cache. The
+  working theory (an inference, UNT's side is not visible) is that a request
+  arriving while another build is in progress is refused. The retries used to
+  wait a flat 10s, inside the same build; `_ics_pause()` now waits at least
+  `ICS_RATE_LIMIT_PAUSE` (45s) after a 429/503 — longer if `Retry-After`
+  says so, capped at `ICS_PAUSE_MAX` (90s) — and keeps 10s for timeouts and
+  404s. If it still 429s after this, check `ics feed failed` lines in the
+  logs before touching the pause: a probe by hand right before a run can
+  also take the window.
   Rejected 2026-09-28: fortworthreport.org (robots.txt disallows `/events/`,
   and `?ical=1` exports only ~2 days), dallasdoinggood.com (social-service
   listings, not things to do).

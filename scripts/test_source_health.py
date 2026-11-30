@@ -747,6 +747,58 @@ def test_ics_blocked_carry_forward():
         F.OUT_FILE = real_out
 
 
+def test_ics_rate_limit_pause():
+    print("ics: a rate limit waits out the host's rebuild, a blip does not")
+    import email.message
+    import urllib.error
+
+    def http_err(code, retry_after=None):
+        h = email.message.Message()
+        if retry_after is not None:
+            h["Retry-After"] = retry_after
+        return urllib.error.HTTPError("https://r.test/c.ics", code, "x", h, None)
+
+    check("429 with no header waits ICS_RATE_LIMIT_PAUSE",
+          F._ics_pause(http_err(429)), F.ICS_RATE_LIMIT_PAUSE)
+    check("503 is treated the same", F._ics_pause(http_err(503)), F.ICS_RATE_LIMIT_PAUSE)
+    check("a Retry-After above the floor is honoured",
+          F._ics_pause(http_err(429, "70")), 70)
+    check("a Retry-After below the floor never shortens it",
+          F._ics_pause(http_err(429, "5")), F.ICS_RATE_LIMIT_PAUSE)
+    check("a huge Retry-After is capped",
+          F._ics_pause(http_err(429, "86400")), F.ICS_PAUSE_MAX)
+    check("an HTTP-date Retry-After is ignored, not a crash",
+          F._ics_pause(http_err(429, "Wed, 21 Oct 2026 07:28:00 GMT")), F.ICS_RATE_LIMIT_PAUSE)
+    check("a 404 keeps the short pause", F._ics_pause(http_err(404)), F.ICS_RETRY_PAUSE)
+    check("a timeout keeps the short pause", F._ics_pause(OSError("timed out")), F.ICS_RETRY_PAUSE)
+
+    # End to end: UNT's 2026-11-27 pattern -- three 429s in a row -- must wait
+    # between attempts by the long pause, and a feed that recovers on attempt 2
+    # must have waited once.
+    feeds = {"ics_feeds": [{"url": "https://r.test/c.ics", "category": "music",
+                            "area": "Hall, Denton"}]}
+    for label, fail_n, want in (("recovers on attempt 2", 1, [F.ICS_RATE_LIMIT_PAUSE]),
+                                ("fails all three", 3, [F.ICS_RATE_LIMIT_PAUSE] * 2)):
+        reset()
+        calls, sleeps = [], []
+        path = pathlib.Path(tempfile.mkdtemp()) / "feeds.json"
+        path.write_text(json.dumps(feeds))
+
+        def fake(url, *a, **k):
+            calls.append(url)
+            if len(calls) <= fail_n:
+                raise http_err(429)
+            return "BEGIN:VCALENDAR\nEND:VCALENDAR\n"
+
+        real = (F.FEEDS_FILE, F.http_text, F.time.sleep)
+        F.FEEDS_FILE, F.http_text, F.time.sleep = path, fake, sleeps.append
+        try:
+            F.fetch_ics_feeds(*WINDOW)
+        finally:
+            F.FEEDS_FILE, F.http_text, F.time.sleep = real[0], _real_http_text, real[2]
+        check(f"UNT-style 429s, {label}: pauses between attempts", sleeps, want)
+
+
 def main():
     F.SOURCE_COUNTS_FILE = pathlib.Path(tempfile.mkdtemp()) / "source-counts.json"
     for t in (test_sunday_false_alarm, test_zero_rule, test_drop_rule,
@@ -755,7 +807,8 @@ def main():
               test_prekindle_health, test_prekindle_per_venue_yield,
               test_singles_health, test_club_pages, test_ics_health,
               test_ics_cache_bust, test_ics_per_feed_yield,
-              test_ics_timeout_and_short_body, test_ics_blocked_carry_forward):
+              test_ics_timeout_and_short_body, test_ics_blocked_carry_forward,
+              test_ics_rate_limit_pause):
         t()
         print()
     if FAILURES:
