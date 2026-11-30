@@ -598,6 +598,197 @@ def fetch_ics_feeds(start, end):
     return out
 
 
+# ------------------------------------------------- The Events Calendar, REST
+# Sites running The Events Calendar (Modern Tribe) serve the same events two
+# ways, and they are not equivalent. The ICS export (/events/?ical=1) is capped
+# at 30 VEVENTs starting from now, and on whatsupfortworth.com four of the 30
+# are long-running attractions already underway, so it reached only 2-3 days
+# ahead: measured 2026-11-30, 26 usable events against 402 in the next 30 days
+# from the REST API. The REST API (/wp-json/tribe/events/v1/events) is
+# paginated and takes a date range, so it carries the whole window. Its
+# robots.txt allows /wp-json/. Configured in feeds.json's tribe_rest.
+REST_PER_PAGE = 50
+REST_MAX_PAGES = 12
+REST_PAGE_PAUSE = 1.0
+
+# Hosts whose REST fetch delivered FRESH rows this run (not carried forward).
+# _prefer_rest() drops those hosts' ICS rows: the REST rows are a superset, and
+# keeping both would leave near-duplicates for dedupe to guess at.
+_REST_FRESH = set()
+
+
+def _rest_text(fragment) -> str:
+    """Plain text from a field Tribe delivers as HTML with entities
+    (`Tea Around Town&#174;`, `<p>...</p>`)."""
+    t = re.sub(r"<br\s*/?>|</p>", " ", str(fragment or ""), flags=re.I)
+    t = re.sub(r"<[^>]+>", " ", t)
+    return re.sub(r"\s+", " ", _html.unescape(t)).strip()
+
+
+def _rest_cost(raw):
+    """Tribe's `cost` is free text: '', 'Free', '$25', '$20 - $40', 'From $15'.
+    A number when one can be read (the lowest, which is how every feed price on
+    this site is treated), 0 for free, None when it says nothing."""
+    t = str(raw or "").strip()
+    if not t:
+        return None
+    nums = [float(n) for n in re.findall(r"\d+(?:\.\d+)?", t.replace(",", ""))]
+    if nums:
+        low = min(nums)
+        return int(low) if low == int(low) else low
+    return 0 if re.search(r"\bfree\b", t, re.I) else None
+
+
+def _rest_city(raw) -> str | None:
+    """The venue city with a trailing state removed. whatsupfortworth.com
+    lists the Dock Bookshop's open mics in "Fort Worth Tx" -- the venue field
+    is free text -- which is_dfw_city() rightly does not recognise, so three
+    real Fort Worth events were filtered as off-area until this."""
+    c = re.sub(r"[,\s]+(?:tx|texas)\.?$", "", _rest_text(raw), flags=re.I).strip(" ,")
+    return c or None
+
+
+def fetch_tribe_rest(start, end):
+    """Events from The Events Calendar's REST API, one source per site in
+    feeds.json's tribe_rest ({url, source, area, category, fallback_url}).
+
+    The unit for parse health is the event: one with no title or no readable
+    start is a fault (the schema moved); before-window, off-area and canceled
+    ones are filters. A response that is not JSON and is a short HTML page is
+    the host's bot challenge (whatsupfortworth.com sends the same ~205-char
+    page here as for ICS) and is handled exactly like a blocked ICS feed:
+    last night's rows are carried forward, and the alarm waits for
+    BLOCKED_ALARM_RUNS in a row. Never answered or worked around.
+    """
+    _REST_FRESH.clear()
+    if not FEEDS_FILE.exists():
+        return []
+    try:
+        sites = json.loads(FEEDS_FILE.read_text()).get("tribe_rest", [])
+    except Exception as e:  # noqa: BLE001
+        print(f"feeds.json unreadable: {e}", file=sys.stderr)
+        return []
+    lo, hi = start.strftime("%Y-%m-%d"), end.strftime("%Y-%m-%d")
+    out = []
+    for site in sites:
+        base = site.get("url")
+        if not base:
+            continue
+        host = urllib.parse.urlsplit(base).hostname
+        key = f"tribe_rest ({host})"
+        _SUB_YIELDS[key] = 0
+        label = site.get("source") or host
+        default_cat = site.get("category", "festival")
+        rows, listed, faults, total_pages = [], 0, 0, 1
+        filtered = {"before window": 0, "off area": 0, "canceled": 0}
+        blocked = None
+        page = 1
+        while page <= min(total_pages, site.get("max_pages", REST_MAX_PAGES)):
+            q = urllib.parse.urlencode({"start_date": lo, "end_date": hi,
+                                        "per_page": site.get("per_page", REST_PER_PAGE),
+                                        "page": page})
+            data = None
+            for attempt in (1, 2):
+                try:
+                    body = http_text(f"{base}?{q}", timeout=site.get("timeout", 30))
+                except Exception as e:  # noqa: BLE001
+                    print(f"tribe rest failed ({label}, page {page}, attempt {attempt}/2): {e}",
+                          file=sys.stderr)
+                    if attempt == 1:
+                        time.sleep(_ics_pause(e))
+                    continue
+                try:
+                    data = json.loads(body)
+                except ValueError:
+                    if page == 1 and body.lstrip()[:1] == "<" and len(body) < 2000:
+                        blocked = body.strip()[:600].replace("\r", " ").replace("\n", " ")
+                    else:
+                        print(f"tribe rest ({label}, page {page}): not JSON "
+                              f"({len(body)} chars, starts {body.lstrip()[:40]!r})",
+                              file=sys.stderr)
+                        faults += 1
+                break
+            if data is None or not isinstance(data, dict):
+                break
+            total_pages = int(data.get("total_pages") or 1)
+            for ev in data.get("events") or []:
+                listed += 1
+                title = _rest_text(ev.get("title"))
+                m = re.match(r"(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})", str(ev.get("start_date") or ""))
+                if not (title and m):
+                    faults += 1
+                    continue
+                date, hhmm = m.group(1), m.group(2)
+                if date < lo or date > hi:
+                    filtered["before window"] += 1
+                    continue
+                if re.match(r"(cancell?ed|postponed)\b", title, re.I):
+                    filtered["canceled"] += 1
+                    continue
+                venue = ev.get("venue") if isinstance(ev.get("venue"), dict) else {}
+                city = _rest_city(venue.get("city"))
+                if not is_dfw_city(city, _rest_text(venue.get("stateprovince") or venue.get("state"))):
+                    filtered["off area"] += 1
+                    continue
+                parts = [_rest_text(venue.get("venue")), _rest_text(venue.get("address")),
+                         city, _rest_text(venue.get("zip"))]
+                area = ", ".join(x for x in parts if x) or site.get("area")
+                if city and city.lower() not in area.lower():
+                    area = f"{area}, {city}"
+                cats = " ".join(_rest_text(c.get("name")) for c in ev.get("categories") or []
+                                if isinstance(c, dict))
+                link = ev.get("url") or ""
+                if not link.startswith(("http://", "https://")):
+                    link = site.get("fallback_url")
+                img = ev.get("image")
+                img = img.get("url") if isinstance(img, dict) else None
+                rows.append(row(
+                    title, ics_category(cats, default_cat), area, date,
+                    "All day" if ev.get("all_day") else pretty_time(hhmm),
+                    _rest_cost(ev.get("cost")), _rest_text(ev.get("description")),
+                    link, img))
+            page += 1
+            if page <= min(total_pages, site.get("max_pages", REST_MAX_PAGES)):
+                time.sleep(REST_PAGE_PAUSE)
+        if blocked is not None:
+            streak = _blocked_streak(key) + 1
+            carried = _carry_forward(host, lo, hi) if streak <= BLOCKED_CARRY_RUNS else []
+            _BLOCKED[key] = len(carried)
+            out.extend(carried)
+            print(f"tribe rest ({label}): BLOCKED -- {blocked!r}; carried forward "
+                  f"{len(carried)} rows from the last run (blocked {streak} run(s) in a row)")
+            continue
+        _SUB_YIELDS[key] = len(rows)
+        if rows:
+            _REST_FRESH.add(host)
+        out.extend(rows)
+        why = ", ".join(f"{n} {k}" for k, n in filtered.items() if n)
+        print(f"tribe rest ({label}): {len(rows)} events from {listed} listed over "
+              f"{min(page - 1, total_pages)} page(s)" + (f" ({why})" if why else "")
+              + (f", {faults} UNPARSED" if faults else ""))
+        report_parse_health(key, listed, faults,
+                            f"{faults} missing title or start_date", unit="listed events")
+    return out
+
+
+def _prefer_rest(sources):
+    """`sources` ([(name, rows)]) with the CARRIED-FORWARD ICS rows of every
+    host whose REST fetch delivered fresh rows removed.
+
+    Only those: when the ICS feed answered normally its rows are fresh, the
+    REST rows come first in the order and win dedupe, and an event only the
+    ICS feed has survives. But when ICS is blocked its rows are last night's
+    copy of THIS host's rows by link host -- which, once REST is the source,
+    means last night's REST rows -- so they would shadow tonight's fresh ones
+    in dedupe. Health counts are taken BEFORE this, so the ICS feed's own
+    yield and blocked bookkeeping are unchanged."""
+    stale = {h for h in _REST_FRESH if f"ics_feeds ({h})" in _BLOCKED}
+    if not stale:
+        return sources
+    return [(n, [r for r in got
+                 if urllib.parse.urlsplit(r.get("url") or "").hostname not in stale])
+            if n == "ics_feeds" else (n, got) for n, got in sources]
+
 # ------------------------------------------------------------------- CivicPlus
 # Six DFW suburbs run their city calendar on CivicPlus, which publishes the
 # same RSS at the same path on every one of them -- so this is ONE parser for
@@ -5820,6 +6011,7 @@ def main():
     sources = [
         ("ticketmaster", fetch_ticketmaster(start, end)),
         ("seatgeek", fetch_seatgeek(start, end)),
+        ("tribe_rest", fetch_tribe_rest(start, end)),
         ("ics_feeds", fetch_ics_feeds(start, end)),
         ("civicplus", fetch_civicplus(start, end)),
         ("prekindle", fetch_prekindle(start, end)),
@@ -5829,8 +6021,12 @@ def main():
         ("dallasites101", fetch_dallasites101(start, end)),
         ("seated", fetch_seated(start, end)),
     ]
-    rows = [r for _name, got in sources for r in got]
+    # Counts first: health tracking sees what each fetcher PRODUCED, before
+    # _prefer_rest() drops the stale carried-forward ICS rows a fresh REST
+    # fetch supersedes. tribe_rest runs BEFORE ics_feeds so its richer rows
+    # (image, price, full address) win dedupe against the ICS twins.
     source_counts = {name: len(got) for name, got in sources}
+    rows = [r for _name, got in _prefer_rest(sources) for r in got]
     source_counts.update(_SUB_YIELDS)
 
     # Every page writer, the feeds and calendar.ics parse `date` strictly; one

@@ -589,6 +589,31 @@ Its JSON-LD has no time-of-day and no ticket link; both are
   A club with a dated listing gets **no** standing entry — the homepage
   would show "Candleroom" beside "Exclusive Saturdays ft JARM" on the same
   night, and the two share no title word for dedupe to merge on.
+- **The Events Calendar sites are read through their REST API, not the ICS
+  export** (`fetch_tribe_rest()`, `tribe_rest` in `feeds.json`, since
+  2026-11-30). What's Up Fort Worth's `/events/?ical=1` is capped at 30
+  VEVENTs from now and four of those were long-running attractions, so it
+  reached 2-3 days ahead: 26 usable events on Nov 30 against **402 in the
+  next 30 days** from `/wp-json/tribe/events/v1/events` (9 pages of 50; its
+  robots.txt allows `/wp-json/`). The Nov 28 "27 -> 8" alarm was the same
+  limit meeting the clock: a run after 00:00 UTC (6 PM CST) treats that
+  evening's events as past, and with only 30 events most of them were. The
+  ICS entry **stays as the fallback**. Order matters: `tribe_rest` runs
+  *before* `ics_feeds`, so the REST row (image, price, full address) wins
+  dedupe against its ICS twin and an event only ICS has still survives;
+  `_prefer_rest()` drops only the ICS rows that were *carried forward* from
+  last night (they are last night's REST rows by link host and would shadow
+  tonight's). Health counts are taken before that, so `ics_feeds` keeps its
+  baseline. Same bot-challenge page as ICS (about 1 run in 6): carried
+  forward, and the alarm waits `BLOCKED_ALARM_RUNS` — never answered. Per
+  event: no title or unreadable start is a fault; before-window, off-area and
+  canceled are filters. The venue's `city` is free text — "Fort Worth Tx" —
+  so `_rest_city()` strips a trailing state before `is_dfw_city()`. A run that
+  began before the window (Rodeo Rink, Christmas in the Garden) is skipped,
+  as in ICS. Measured offline before shipping: +310 net rows after dedupe,
+  0 orphans, ten venues newly clearing `VENUE_MIN_EVENTS` — and with them
+  roughly 300 more `/event/` pages, so expect a large IndexNow batch the
+  first night.
 - Adding an ICS feed: try `<site>/events/?ical=1`, then
   `/wp-json/tribe/events/v1/events`. **Confirm the content-type is
   `text/calendar`** — several DFW sites answer 200 with an HTML page.

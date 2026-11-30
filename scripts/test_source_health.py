@@ -23,6 +23,7 @@ Sunday morning into a red build.
 
 import json
 import pathlib
+import re
 import sys
 import tempfile
 from datetime import datetime
@@ -799,6 +800,149 @@ def test_ics_rate_limit_pause():
         check(f"UNT-style 429s, {label}: pauses between attempts", sleeps, want)
 
 
+def _tribe_event(i, start="2026-10-10 19:00:00", title=None, city="Fort Worth", cost="",
+                 cats=("Live Music",), all_day=False, venue=True):
+    return {"title": title if title is not None else f"Show {i}", "start_date": start,
+            "all_day": all_day, "cost": cost, "url": f"https://r.test/event/show-{i}/",
+            "description": "<p>A &amp; B night</p>", "image": {"url": f"https://r.test/i{i}.jpg"},
+            "categories": [{"name": c} for c in cats],
+            "venue": ({"venue": "The Hall", "address": "1 Main St", "city": city, "zip": "76102"}
+                      if venue else [])}
+
+
+def _tribe(pages, cfg_extra=None):
+    """Run fetch_tribe_rest() against canned pages: {page_no: body | Exception}."""
+    cfg = {"tribe_rest": [{"url": "https://r.test/wp-json/tribe/events/v1/events",
+                           "source": "R", "area": "Fort Worth", "category": "festival",
+                           "fallback_url": "https://r.test/events/", **(cfg_extra or {})}]}
+    path = pathlib.Path(tempfile.mkdtemp()) / "feeds.json"
+    path.write_text(json.dumps(cfg))
+
+    def fake(url, *a, **k):
+        n = int(re.search(r"[?&]page=(\d+)", url).group(1))
+        got = pages.get(n)
+        if got is None or isinstance(got, Exception):
+            raise got or OSError("HTTP Error 404: Not Found")
+        return got if isinstance(got, str) else json.dumps(got)
+
+    real = (F.FEEDS_FILE, F.http_text, F.time.sleep)
+    F.FEEDS_FILE, F.http_text, F.time.sleep = path, fake, lambda *_: None
+    F._SUB_YIELDS.clear(); F._SOURCE_FAULTS.clear(); F._BLOCKED.clear()
+    try:
+        return F.fetch_tribe_rest(*WINDOW)
+    finally:
+        F.FEEDS_FILE, F.http_text, F.time.sleep = real[0], _real_http_text, real[2]
+
+
+def test_tribe_rest():
+    print("tribe_rest: The Events Calendar's REST API")
+    page = lambda evs, total_pages=1: {"events": evs, "total": len(evs), "total_pages": total_pages}
+    K = "tribe_rest (r.test)"
+
+    reset()
+    rows = _tribe({1: page([_tribe_event(i) for i in range(3)], 2),
+                   2: page([_tribe_event(i) for i in range(3, 5)], 2)})
+    check("healthy: every page is read and every event is a row",
+          (len(rows), F._SOURCE_FAULTS, F._SUB_YIELDS.get(K)), (5, [], 5))
+    r = rows[0]
+    check("fields: date, time, area, category, link, image, entity-decoded text",
+          (r["date"], r["time"], r["area"], r["category"], r["url"], r["image"], r["description"]),
+          ("2026-10-10", "7:00 PM", "The Hall, 1 Main St, Fort Worth, 76102", "music",
+           "https://r.test/event/show-0/", "https://r.test/i0.jpg", "A & B night"))
+    check("fresh rows mark the host", F._REST_FRESH, {"r.test"})
+
+    check("cost: '' none, free 0, '$25' 25, '$20 - $40' 20, 'From $12.50' 12.5, words none",
+          [F._rest_cost(x) for x in ("", "Free", "$25", "$20 - $40", "From $12.50", "Donation")],
+          [None, 0, 25, 20, 12.5, None])
+    rows = _tribe({1: page([_tribe_event(1, all_day=True, start="2026-10-10 00:00:00",
+                                         title="Tea Around Town&#174; &amp; Co",
+                                         cats=("Festivals &amp; Events",))])})
+    check("all-day, entity title, 'Festivals & Events' maps to festival",
+          (rows[0]["time"], rows[0]["name"], rows[0]["category"]),
+          ("All day", "Tea Around Town® & Co", "festival"))
+    rows = _tribe({1: page([_tribe_event(1, cats=("Unheard Of",))])})
+    check("an unrecognised category falls back to the site's", rows[0]["category"], "festival")
+    rows = _tribe({1: page([_tribe_event(1, city="Fort Worth Tx")])})
+    check("'Fort Worth Tx' (a real typo on the site) is Fort Worth, not off-area",
+          (len(rows), rows[0]["area"]), (1, "The Hall, 1 Main St, Fort Worth, 76102"))
+    rows = _tribe({1: page([_tribe_event(1, venue=False)])})
+    check("an event with no venue uses the site's area", rows[0]["area"], "Fort Worth")
+
+    reset()
+    rows = _tribe({1: page([_tribe_event(0), _tribe_event(1, city="Austin"),
+                            _tribe_event(2, start="2026-09-20 19:00:00"),
+                            _tribe_event(3, start="2026-12-20 19:00:00"),
+                            _tribe_event(4, title="CANCELLED: Show 4")])})
+    check("off-area, before/after the window and canceled are filters, not faults",
+          (len(rows), F._SOURCE_FAULTS), (1, []))
+
+    reset()
+    rows = _tribe({1: page([_tribe_event(i, title="") for i in range(6)])})
+    check("events with no title are faults and alarm", (len(rows), len(F._SOURCE_FAULTS)), (0, 1))
+    reset()
+    rows = _tribe({1: page([_tribe_event(i, start="soon") for i in range(6)])})
+    check("an unreadable start is a fault too", (len(rows), len(F._SOURCE_FAULTS)), (0, 1))
+
+    reset()
+    rows = _tribe({1: "{not json"})
+    check("a body that is not JSON yields nothing and is not a challenge",
+          (rows, F._BLOCKED, F._SUB_YIELDS.get(K)), ([], {}, 0))
+    rows = _tribe({})
+    check("page 1 failing (404) records a 0 and does not crash",
+          (rows, F._SUB_YIELDS.get(K), F._BLOCKED), ([], 0, {}))
+    rows = _tribe({1: page([_tribe_event(i) for i in range(3)], 2)})
+    check("page 2 failing keeps page 1's rows", (len(rows), F._SUB_YIELDS.get(K)), (3, 3))
+    check("max_pages bounds the walk",
+          len(_tribe({1: page([_tribe_event(1)], 9), 2: page([_tribe_event(2)], 9),
+                      3: page([_tribe_event(3)], 9)}, {"max_pages": 2})), 2)
+
+    # The bot-challenge page: carried forward like a blocked ICS feed.
+    print("\ntribe_rest: a host that answers with a challenge page instead of JSON")
+    challenge = '<html><head><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/"></head></html>'
+    last_night = [{"name": f"Show {i}", "area": "Fort Worth", "date": "2026-10-12",
+                   "time": "7:00 PM", "url": f"https://r.test/event/show-{i}/"} for i in range(25)] + [
+                  {"name": "Gone", "area": "Fort Worth", "date": "2026-09-30", "time": "7:00 PM",
+                   "url": "https://r.test/event/old/"},
+                  {"name": "Other", "area": "Dallas", "date": "2026-10-12", "time": "7:00 PM",
+                   "url": "https://elsewhere.test/1"}]
+    real_out = F.OUT_FILE
+    F.OUT_FILE = pathlib.Path(tempfile.mkdtemp()) / "live-events.json"
+    F.OUT_FILE.write_text(json.dumps(last_night))
+    try:
+        reset()
+        for _ in range(3):
+            rows = _tribe({1: page([_tribe_event(i) for i in range(25)])})
+            F.check_source_health({"tribe_rest": len(rows), **F._SUB_YIELDS})
+        rows = _tribe({1: challenge})
+        counts = {"tribe_rest": len(rows), **F._SUB_YIELDS}
+        alarms = F.check_source_health(counts)
+        check("blocked: last night's in-window rows on that host are carried",
+              sorted(r["name"] for r in rows), sorted(f"Show {i}" for i in range(25)))
+        check("the host's own yield reads 0, and it is a note, not an alarm",
+              (counts[K], alarms), (0, []))
+        check("the host is not marked fresh", F._REST_FRESH, set())
+    finally:
+        F.OUT_FILE = real_out
+
+    print("\ntribe_rest: _prefer_rest() drops only the STALE ICS rows")
+    ics = [{"name": "A", "url": "https://r.test/event/a/"}, {"name": "B", "url": "https://x.test/b"}]
+    srcs = [("tribe_rest", [{"name": "A2", "url": "https://r.test/event/a/"}]), ("ics_feeds", ics)]
+    F._REST_FRESH.clear(); F._BLOCKED.clear()
+    check("ICS answered normally: its rows are kept (REST wins dedupe by order)",
+          _names(F._prefer_rest(srcs)), {"tribe_rest": ["A2"], "ics_feeds": ["A", "B"]})
+    F._REST_FRESH.add("r.test"); F._BLOCKED["ics_feeds (r.test)"] = 1
+    check("ICS blocked and REST fresh: that host's carried rows go, other hosts stay",
+          _names(F._prefer_rest(srcs)), {"tribe_rest": ["A2"], "ics_feeds": ["B"]})
+    F._REST_FRESH.clear()
+    check("ICS blocked and REST NOT fresh: the carried rows are all there is",
+          _names(F._prefer_rest(srcs)), {"tribe_rest": ["A2"], "ics_feeds": ["A", "B"]})
+    F._BLOCKED.clear()
+
+
+def _names(sources):
+    return {n: [r["name"] for r in got] for n, got in sources}
+
+
 def main():
     F.SOURCE_COUNTS_FILE = pathlib.Path(tempfile.mkdtemp()) / "source-counts.json"
     for t in (test_sunday_false_alarm, test_zero_rule, test_drop_rule,
@@ -808,7 +952,7 @@ def main():
               test_singles_health, test_club_pages, test_ics_health,
               test_ics_cache_bust, test_ics_per_feed_yield,
               test_ics_timeout_and_short_body, test_ics_blocked_carry_forward,
-              test_ics_rate_limit_pause):
+              test_ics_rate_limit_pause, test_tribe_rest):
         t()
         print()
     if FAILURES:
