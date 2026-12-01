@@ -868,6 +868,29 @@ def test_tribe_rest():
     rows = _tribe({1: page([_tribe_event(1, venue=False)])})
     check("an event with no venue uses the site's area", rows[0]["area"], "Fort Worth")
 
+    # Lost Oak: venue records are a bare name ("Burleson", "Boerne") with no
+    # city, so `venues` supplies the area and anything unmapped is off-area.
+    def bare(i, name, title=None):
+        ev = _tribe_event(i, title=title)
+        ev["venue"] = {"venue": name}
+        return ev
+    lost_oak = {"venues": {"Burleson": "Lost Oak Winery, 8101 County Road 802, Burleson"},
+                "skip_titles": ["case sale", "closed"]}
+    reset()
+    rows = _tribe({1: page([bare(0, "Burleson"), bare(1, "Boerne"), bare(2, "burleson"),
+                            bare(3, "Burleson", "Case Sale – FINAL DAY!"),
+                            bare(4, "Burleson", "Closed Christmas Day")])}, lost_oak)
+    check("venues: a mapped bare venue takes its area; unmapped (Boerne) is off-area;"
+          " skip_titles drop; none of it is a fault",
+          ([r["area"] for r in rows], F._SOURCE_FAULTS, F._SUB_YIELDS.get(K)),
+          (["Lost Oak Winery, 8101 County Road 802, Burleson"] * 2, [], 2))
+    rows = _tribe({1: page([bare(0, "Boerne")])})
+    check("without `venues`, a city-less venue still passes as before",
+          (len(rows), rows[0]["area"]), (1, "Boerne"))
+    rows = _tribe({1: page([_tribe_event(0)])}, lost_oak)
+    check("with `venues`, a venue that HAS a city is untouched",
+          rows[0]["area"], "The Hall, 1 Main St, Fort Worth, 76102")
+
     reset()
     rows = _tribe({1: page([_tribe_event(0), _tribe_event(1, city="Austin"),
                             _tribe_event(2, start="2026-09-20 19:00:00"),

@@ -614,6 +614,23 @@ Its JSON-LD has no time-of-day and no ticket link; both are
   0 orphans, ten venues newly clearing `VENUE_MIN_EVENTS` — and with them
   roughly 300 more `/event/` pages, so expect a large IndexNow batch the
   first night.
+
+  **Lost Oak Winery** (Burleson) is the second `tribe_rest` site, since
+  2026-12-01, REST only — its ICS export has the same 30-event cap. Its
+  venue records are a bare name ("Burleson", "Boerne") with **no city or
+  address**, which the DFW gate used to let through, so two optional keys
+  exist for it: `venues` maps a city-less venue name to a full area (and an
+  unmapped city-less venue is then off-area — that is what keeps the Boerne
+  tasting room out), and `skip_titles` drops non-events by title substring
+  as a filter. `page_pause` honours its robots.txt `Crawl-delay: 10`.
+  **One venue for every row means dedupe's venue clause always passes**, so
+  any shared title word within 90 minutes merges two different events: the
+  daily all-day "Lost Oak Holiday Village" swallowed all eight "Holiday
+  Elevated Tasting" rows until it was skipped, and two more pairs still merge
+  (a "Holiday Celebration" into a tasting half an hour earlier; "Christmas
+  Music Bingo" into a "Candlelight Christmas Tour"). Same weakness as
+  CivicPlus with a bare city; check the dropped pairs before adding a
+  single-venue source.
 - Adding an ICS feed: try `<site>/events/?ical=1`, then
   `/wp-json/tribe/events/v1/events`. **Confirm the content-type is
   `text/calendar`** — several DFW sites answer 200 with an HTML page.

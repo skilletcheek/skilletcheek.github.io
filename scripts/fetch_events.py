@@ -679,8 +679,18 @@ def fetch_tribe_rest(start, end):
         _SUB_YIELDS[key] = 0
         label = site.get("source") or host
         default_cat = site.get("category", "festival")
+        # venues: {name: area} for a site whose venue records carry only a
+        # name -- Lost Oak's are "Burleson" and "Boerne", with no city or
+        # address -- so the DFW gate below has nothing to read. A city-less
+        # venue in the map takes that area (and its last part as the city);
+        # one NOT in the map is off-area, since an unmapped name is exactly
+        # how the Hill Country location would get in. skip_titles: title
+        # substrings that are not events (case sales, standing happy hours,
+        # "closed"), dropped as a filter.
+        venues = {k.lower(): v for k, v in (site.get("venues") or {}).items()}
+        skips = [s.lower() for s in site.get("skip_titles") or []]
         rows, listed, faults, total_pages = [], 0, 0, 1
-        filtered = {"before window": 0, "off area": 0, "canceled": 0}
+        filtered = {"before window": 0, "off area": 0, "canceled": 0, "skipped title": 0}
         blocked = None
         page = 1
         while page <= min(total_pages, site.get("max_pages", REST_MAX_PAGES)):
@@ -725,14 +735,24 @@ def fetch_tribe_rest(start, end):
                 if re.match(r"(cancell?ed|postponed)\b", title, re.I):
                     filtered["canceled"] += 1
                     continue
+                if any(s in title.lower() for s in skips):
+                    filtered["skipped title"] += 1
+                    continue
                 venue = ev.get("venue") if isinstance(ev.get("venue"), dict) else {}
                 city = _rest_city(venue.get("city"))
+                mapped = None
+                if venues and not city:
+                    mapped = venues.get(_rest_text(venue.get("venue")).lower())
+                    if not mapped:
+                        filtered["off area"] += 1
+                        continue
+                    city = mapped.rsplit(",", 1)[-1].strip()
                 if not is_dfw_city(city, _rest_text(venue.get("stateprovince") or venue.get("state"))):
                     filtered["off area"] += 1
                     continue
                 parts = [_rest_text(venue.get("venue")), _rest_text(venue.get("address")),
                          city, _rest_text(venue.get("zip"))]
-                area = ", ".join(x for x in parts if x) or site.get("area")
+                area = mapped or ", ".join(x for x in parts if x) or site.get("area")
                 if city and city.lower() not in area.lower():
                     area = f"{area}, {city}"
                 cats = " ".join(_rest_text(c.get("name")) for c in ev.get("categories") or []
@@ -749,7 +769,8 @@ def fetch_tribe_rest(start, end):
                     link, img))
             page += 1
             if page <= min(total_pages, site.get("max_pages", REST_MAX_PAGES)):
-                time.sleep(REST_PAGE_PAUSE)
+                # page_pause: a site's robots.txt Crawl-delay (Lost Oak's is 10).
+                time.sleep(site.get("page_pause", REST_PAGE_PAUSE))
         if blocked is not None:
             streak = _blocked_streak(key) + 1
             carried = _carry_forward(host, lo, hi) if streak <= BLOCKED_CARRY_RUNS else []
