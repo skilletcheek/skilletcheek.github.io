@@ -95,6 +95,45 @@ def test_fuzzy_pass_unchanged():
                    ev("Cipha Sounds", "Hyena's Comedy Club, Dallas"))), 2)
 
 
+def test_seasonal_words():
+    print("seasonal words alone don't make two titles one event (2026-12-01)")
+    lo = "Lost Oak Winery, 8101 County Road 1016, Burleson"
+    check("Lost Oak 12-05: Holiday Celebration 2:00 vs Holiday Elevated Tasting 1:30 -> two",
+          len(kept(ev("Holiday Elevated Tasting", lo, "1:30 PM", "2026-12-05"),
+                   ev("Holiday Celebration", lo, "2:00 PM", "2026-12-05"))), 2)
+    check("Lost Oak 12-18: Christmas Music Bingo 6:00 vs Candlelight Christmas Tour 5:00 -> two",
+          len(kept(ev("Candlelight Christmas Tour", lo, "5:00 PM", "2026-12-18"),
+                   ev("Christmas Music Bingo", lo, "6:00 PM", "2026-12-18"))), 2)
+    check("an all-day holiday listing does not swallow a timed one",
+          len(kept(ev("Lost Oak Holiday Village", lo, "All day"),
+                   ev("Holiday Elevated Tasting", lo, "1:30 PM"))), 2)
+    check("a non-seasonal shared word still merges as before",
+          len(kept(ev("Holiday Elevated Tasting", lo, "1:30 PM"),
+                   ev("Elevated Tasting", lo, "2:00 PM"))), 1)
+
+    print("  seasonal-only overlap merges only on the same room at the same minute")
+    check("same venue, same time, only 'christmas' shared -> one",
+          len(kept(ev("Christmas Spectacular", "Meyerson Symphony Center, Dallas", "7:30 PM"),
+                   ev("A Dallas Symphony Christmas", "Meyerson Symphony Center, Dallas",
+                      "7:30 PM"))), 1)
+    check("same venue, 15 minutes apart -> two",
+          len(kept(ev("Christmas Spectacular", "Meyerson Symphony Center, Dallas", "7:30 PM"),
+                   ev("A Dallas Symphony Christmas", "Meyerson Symphony Center, Dallas",
+                      "7:45 PM"))), 2)
+    check("same time, venue only a subset -> two",
+          len(kept(ev("Holiday Crafts", "North Garland Library, Garland", "10:30 AM"),
+                   ev("Holiday Storytime", "Library, Garland", "10:30 AM"))), 2)
+    check("same time, unknown time on one side -> two",
+          len(kept(ev("Holiday Crafts", lo, "See details"),
+                   ev("Holiday Storytime", lo, "See details"))), 2)
+    check("an all-seasonal title keeps its words, so identical ones still merge",
+          F._title_tokens(F._norm_name("Christmas Eve")),
+          ({"christmas", "eve"}, {"christmas", "eve"}))
+    check("and differently-timed identical all-seasonal titles merge via pass 2 too",
+          len(kept(ev("New Year's Eve", "Trees, Dallas", "9:00 PM"),
+                   ev("New Years Eve!", "Trees, Dallas", "10:00 PM"))), 1)
+
+
 def test_districts():
     print("districts: a named venue beats a city word")
     check("Cowtown Coliseum is the Stockyards, not Fort Worth",
@@ -110,7 +149,7 @@ def test_districts():
 
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_districts):
+              test_seasonal_words, test_districts):
         t()
         print()
     if FAILURES:

@@ -344,7 +344,7 @@ async function loadLiveEvents(date) {
     const norm = _dedupeKey(e.name);
     if (!norm) continue;
     const cand = {
-      tokens: _meaningfulTokens(norm),
+      ..._titleTokens(norm),
       venue: _venueTokens(e.area),
       mins: _timeMinutes(e.time),
     };
@@ -380,8 +380,19 @@ const _VAGUE_TIMES = ["", "see details", "all day", "doors — see listing"];
 // the gap between a matinee and an evening show so those stay separate.
 const _TIME_SLACK_MIN = 90;
 
-function _meaningfulTokens(norm) {
-  return new Set(norm.split(" ").filter((t) => t.length > 1 && !_STOP.has(t)));
+// Seasonal filler a month of unrelated listings share. Mirrors _SEASONAL in
+// scripts/fetch_events.py (see there: one-venue sources merged "Holiday
+// Celebration" into "Holiday Elevated Tasting"). Title-only, never venue.
+const _SEASONAL = new Set(["holiday", "holidays", "christmas", "xmas", "festive",
+  "winter", "new", "year", "years", "eve", "nye", "merry", "santa"]);
+
+/* {tokens, every}: a title's meaningful words (every), and those minus the
+   seasonal ones (tokens) -- unless that leaves none, when the seasonal words
+   are the title. Mirrors _title_tokens() in scripts/fetch_events.py. */
+function _titleTokens(norm) {
+  const every = new Set(norm.split(" ").filter((t) => t.length > 1 && !_STOP.has(t)));
+  const core = new Set([...every].filter((t) => !_SEASONAL.has(t)));
+  return { tokens: core.size ? core : every, every };
 }
 
 /* variant venue name -> canonical, keyed by _venueKey. Populated from
@@ -476,7 +487,14 @@ function _subsetOrEqual(a, b) {
 }
 
 function _sameEvent(a, b) {
-  if (![...a.tokens].some((t) => b.tokens.has(t))) return false;  // unrelated titles
+  if (![...a.tokens].some((t) => b.tokens.has(t))) {
+    // Only a seasonal word in common: same room AND same known minute, or
+    // apart. Mirrors the second branch of _same_event() in fetch_events.py.
+    if (![...a.every].some((t) => b.every.has(t))) return false;  // unrelated titles
+    return a.venue.size > 0 && a.venue.size === b.venue.size
+      && [...a.venue].every((t) => b.venue.has(t))
+      && a.mins != null && a.mins === b.mins;
+  }
   if (!a.venue.size || !b.venue.size) return false;               // unknown venue: don't guess
   if (!_subsetOrEqual(a.venue, b.venue)) return false;
   if (a.mins == null || b.mins == null) return true;              // unknown time can't prove separation

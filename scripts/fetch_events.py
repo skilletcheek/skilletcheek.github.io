@@ -5344,6 +5344,18 @@ def _norm_name(name: str) -> str:
 
 _STOP = {"the", "a", "an", "at", "vs", "v", "and", "of", "in", "on", "for",
          "with", "not", "featuring", "night", "show", "series"}
+# Seasonal filler: words a whole month of unrelated listings share. A source
+# with ONE venue (Lost Oak Winery, a CivicPlus city with a bare-city `area`)
+# always passes the venue clause, so a shared "holiday" or "christmas" was
+# enough to merge two different events -- measured 2026-12-01, "Holiday
+# Celebration" (2:00 PM) into "Holiday Elevated Tasting" (1:30 PM) and
+# "Christmas Music Bingo" (6:00 PM) into "Candlelight Christmas Tour"
+# (5:00 PM). Overlap on these words alone does not count as a shared title
+# word -- see _title_tokens() and _same_event(). Title-only: _venue_tokens()
+# still uses _STOP, so no venue's tokens changed. Mirrored by _SEASONAL in
+# js/sources.js.
+_SEASONAL = {"holiday", "holidays", "christmas", "xmas", "festive", "winter",
+             "new", "year", "years", "eve", "nye", "merry", "santa"}
 _VAGUE_TIMES = ("", "see details", "all day", "doors — see listing")
 # Sources disagree about whether a listing's time is doors or downbeat, so allow
 # an hour and a half of slack. Wide enough to merge a 7:00/8:00 PM disagreement,
@@ -5533,19 +5545,46 @@ def _venues_compatible(venue, p_venue) -> bool:
     return bool(venue and p_venue) and (venue <= p_venue or p_venue <= venue)
 
 
+def _title_tokens(norm: str):
+    """(core, every) token sets for a _norm_name() title. `every` is the
+    title's meaningful words; `core` is those minus _SEASONAL -- unless that
+    would leave nothing ("Christmas Eve", "Holiday"), in which case the
+    seasonal words ARE the title and core keeps them. Without that fallback
+    two identical all-seasonal titles could never share a core word, and
+    js/sources.js, which has no identical-title pass, would stop merging them
+    while dedupe()'s pass 1 still did. Mirrored by _titleTokens()."""
+    every = {t for t in norm.split() if t not in _STOP and len(t) > 1}
+    return (every - _SEASONAL) or every, every
+
+
 def _same_event(tokens, venue, mins, p_tokens, p_venue, p_mins) -> bool:
     """Two rows on the same date describe one event when the titles share a
     meaningful word, the venues agree, and the times are close.
 
+    `tokens` is a (core, every) pair from _title_tokens().
+
     Every clause matters. Titles alone miss "White Sox at Rangers" vs "Texas
     Rangers vs. Chicago White Sox". Venue+time alone wrongly merged Jackie
     Fabulous into Cipha Sounds at one comedy club, and Ultimate Bullfighters
-    into the Stockyards Championship Rodeo."""
-    if not (tokens & p_tokens):            # unrelated titles => different events
+    into the Stockyards Championship Rodeo.
+
+    Titles that share ONLY a _SEASONAL word are a weaker signal, and get a
+    stricter rule: identical venue tokens (not a subset) and the same known
+    start minute. Two sources listing one show under different wording still
+    agree on the room and the clock; two different things at one winery need
+    not -- the Lost Oak pairs were 30 and 60 minutes apart. A duplicate that
+    differs by a few minutes AND shares only a seasonal word is listed twice,
+    which is visible and fixable; a wrong merge silently deletes an event,
+    which the orphan audit cannot see. An unknown time never satisfies it: that is how an all-day "Lost
+    Oak Holiday Village" swallowed every tasting that day."""
+    (core, every), (p_core, p_every) = tokens, p_tokens
+    if core & p_core:
+        if not _venues_compatible(venue, p_venue):
+            return False
+        return _times_compatible(mins, p_mins)
+    if not (every & p_every):              # unrelated titles => different events
         return False
-    if not _venues_compatible(venue, p_venue):
-        return False
-    return _times_compatible(mins, p_mins)
+    return bool(venue) and venue == p_venue and mins is not None and mins == p_mins
 
 
 # (kept row, row that pass 1 merged into it before 2026-10-02 and no longer
@@ -5579,7 +5618,7 @@ def dedupe(rows):
         if not r.get("date") or not r.get("name"):
             continue
         norm = _norm_name(r["name"])
-        tokens = {t for t in norm.split() if t not in _STOP and len(t) > 1}
+        tokens = _title_tokens(norm)
         venue = _venue_tokens(r.get("area"))
         mins = _time_minutes(r.get("time"))
         dup, split_from = False, None
