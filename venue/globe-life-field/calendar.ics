@@ -10,22 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-11-30@letsdoitdallas.com
-DTSTAMP:20261130T170000Z
-DTSTART:20261130T170000Z
-DTEND:20261130T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/venue/globe-life-field/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
  6011|11-00-am-2026-12-01@letsdoitdallas.com
 DTSTAMP:20261201T170000Z
 DTSTART:20261201T170000Z
@@ -418,6 +402,22 @@ DTEND:20261230T190000Z
 SUMMARY:Passion 2027
 LOCATION:Globe Life Field · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=passion-2027%7Cglobe-life
+ -field-734-stadium-drive-arlington-76011%7C10-00-am
+DESCRIPTION:Tuesday\, December 29\, 2026 – Thursday\, December 31\, 2026 
+ Passion is coming to Globe Life Field in 2027! For 30 years\, Passion Conf
+ erences has been gathering a generation for the glory of God\, and this mo
+ ment is unlike any seen before. Across campuses and cities around the worl
+ d\, — More: https://letsdoitdallas.com/venue/globe-life-field/
+END:VEVENT
+BEGIN:VEVENT
+UID:passion-2027|globe-life-field-734-stadium-drive-arlington-76011|10-00-a
+ m-2026-12-31@letsdoitdallas.com
+DTSTAMP:20261231T160000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T190000Z
+SUMMARY:Passion 2027
+LOCATION:Globe Life Field · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=passion-2027%7Cglobe-life
  -field-734-stadium-drive-arlington-76011%7C10-00-am
 DESCRIPTION:Tuesday\, December 29\, 2026 – Thursday\, December 31\, 2026 
  Passion is coming to Globe Life Field in 2027! For 30 years\, Passion Conf

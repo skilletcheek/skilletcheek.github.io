@@ -10,17 +10,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-mavericks-vs-boston-celtics|american-airlines-center-dallas|7-00
- -pm-2026-11-30@letsdoitdallas.com
-DTSTAMP:20261201T010000Z
-DTSTART:20261201T010000Z
-DTEND:20261201T040000Z
-SUMMARY:Dallas Mavericks vs. Boston Celtics
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=dallas-mavericks-vs-bosto
- n-celtics%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
+UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
+ -2026-12-01@letsdoitdallas.com
+DTSTAMP:20261201T140000Z
+DTSTART:20261201T140000Z
+DTEND:20261201T170000Z
+SUMMARY:Vanta Athletics
+LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-01&e=vanta-athletics%7C12th-fl
+ oor-parking-plaza-of-the-americas-dallas%7C8-00-am
+DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
+ tion brings soccer\, basketball\, and community together 12 stories above 
+ the city. With pickup games\, tournaments\, training sessions\, events\, a
+ nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
+ hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:concacaf-women-s-championship-semifinals|texas-health-mansfield-stadium
@@ -1237,15 +1240,44 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-heat|american-airlines-center-2500-victory-ave-dallas-7521
- 9|7-00-pm-2026-12-29@letsdoitdallas.com
+UID:dallas-mavericks-vs-miami-heat|american-airlines-center-dallas|7-00-pm-
+ 2026-12-29@letsdoitdallas.com
 DTSTAMP:20261230T010000Z
 DTSTART:20261230T010000Z
 DTEND:20261230T040000Z
-SUMMARY:Mavericks vs. Heat
+SUMMARY:Dallas Mavericks vs. Miami Heat
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=mavericks-vs-heat%7Cameri
- can-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=dallas-mavericks-vs-miami
+ -heat%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:buckin-new-years-eve-2026|cowtown-coliseum-121-east-exchange-avenue-for
+ t-worth-76164|8-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Buckin’ New Years Eve 2026
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=buckin-new-years-eve-2026
+ %7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C8-00-pm
+DESCRIPTION:Event Details Buck off 2026 and say howdy to 2027 with an unfor
+ gettable night of rodeo action\, live music\, and celebration at Buckin’
+  New Year’s Eve in Cowtown Coliseum! The night will feature thrilling br
+ onc riding\, heart-pounding bull riding\, and electrifying American freest
+ yle — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-rangers|american-airlines-center-2500-victory-ave-dallas-75219
+ |8-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Stars vs. Rangers
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=stars-vs-rangers%7Cameric
+ an-airlines-center-2500-victory-ave-dallas-75219%7C8-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

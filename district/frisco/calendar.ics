@@ -314,6 +314,17 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:bowling|frisco|01-00-pm-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T190000Z
+DTSTART:20261215T190000Z
+DTEND:20261215T220000Z
+SUMMARY:Bowling
+LOCATION:Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=bowling%7Cfrisco%7C01-00-
+ pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-college-classic-friday|fifth-third-arena-frisco|1-00-pm-2
  026-12-18@letsdoitdallas.com
 DTSTAMP:20261218T190000Z

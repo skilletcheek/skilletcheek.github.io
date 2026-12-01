@@ -9,24 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
- te-100-fort-worth-76102|8-00-pm-2026-11-30@letsdoitdallas.com
-DTSTAMP:20261201T020000Z
-DTSTART:20261201T020000Z
-DTEND:20261201T050000Z
-SUMMARY:The Big Laugh Open Mic
-LOCATION:Big Laugh Comedy Club – Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-11-30&e=the-big-laugh-open-mic%7C
- big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
- 8-00-pm
-DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
- o get a good laugh?” Look no further because we have the spot for you. T
- he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
- ugh and have a good time. So grab your grandma or your side piece and head
-  — More: https://letsdoitdallas.com/venue/big-laugh-comedy-club-fort-wor
- th/
-END:VEVENT
-BEGIN:VEVENT
 UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
  ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261203T033000Z
@@ -277,6 +259,25 @@ DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
  t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
   absolutely addictive\, your new Wednesday night ritual. Expect lightning-
  qu — More: https://letsdoitdallas.com/venue/big-laugh-comedy-club-fort-w
+ orth/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-laugh-spotlight-post-christmas-edition|big-laugh-comedy-club-fort-w
+ orth-604-main-st-suite-100-fort-worth-76102|8-00-pm-2026-12-26@letsdoitdal
+ las.com
+DTSTAMP:20261227T020000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T050000Z
+SUMMARY:Big Laugh Spotlight: Post-Christmas Edition
+LOCATION:Big Laugh Comedy Club Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=big-laugh-spotlight-post-
+ christmas-edition%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100
+ -fort-worth-76102%7C8-00-pm
+DESCRIPTION:Big sets. Real laughs. No filler. Big Laugh Spotlight is a stan
+ d-up comedy recording series built to showcase comedians the right way. Ea
+ ch show features 3–4 standout comedians performing extended 15–20 minu
+ te sets\, recorded live in front of a real audience. This isn’t an open 
+ mi — More: https://letsdoitdallas.com/venue/big-laugh-comedy-club-fort-w
  orth/
 END:VEVENT
 BEGIN:VEVENT
