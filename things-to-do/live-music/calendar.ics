@@ -78,19 +78,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:emma-ruth-rundle|deep-ellum-dallas|8-00-pm-2026-12-02@letsdoitdallas.co
- m
-DTSTAMP:20261203T020000Z
-DTSTART:20261203T020000Z
-DTEND:20261203T050000Z
-SUMMARY:Emma Ruth Rundle
-LOCATION:Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=emma-ruth-rundle%7Cdeep-e
- llum-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:scott-h-biram|the-post-at-river-east-fort-worth|8-00-pm-2026-12-02@lets
  doitdallas.com
 DTSTAMP:20261203T020000Z
@@ -174,6 +161,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-03&e=the-crimson-armada%7Cdeep
  -ellum-dallas%7C5-30-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:best-of-big-d-2026|astoria-caffe-wine-bar-irving|6-00-pm-10-00-pm-2026-
+ 12-03@letsdoitdallas.com
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T000000Z
+DTEND:20261204T030000Z
+SUMMARY:Best of Big D 2026
+LOCATION:Astoria Caffe & Wine Bar · Irving
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=best-of-big-d-2026%7Casto
+ ria-caffe-wine-bar-irving%7C6-00-pm-10-00-pm
+DESCRIPTION:Deal yourself in to D Magazine’s annual Best of Big D celebra
+ tion! Experience the best of Dallas under one roof with bites from the cit
+ y’s top restaurants\, cocktails\, live entertainment by Emerald City Ban
+ d and DJ Alaska\, blackjack and roulette\, interactive photo experiences\,
+  and — More: https://letsdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:disney-descendants-zombies-camp-rock-worlds-collide-concert-tour|americ
@@ -371,6 +374,19 @@ DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
  o help support vinyl recycling efforts! Collection bins will be out throug
  h the end of September. — More: https://letsdoitdallas.com/things-to-do/
  live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:american-aquarium|ridglea-theater-fort-worth|7-00-pm-2026-12-04@letsdoi
+ tdallas.com
+DTSTAMP:20261205T010000Z
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
+SUMMARY:American Aquarium
+LOCATION:Ridglea Theater · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=american-aquarium%7Cridgl
+ ea-theater-fort-worth%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:catch-your-breath-16-and-under-with-parent-or-legal-guardian-|the-studi
@@ -1084,19 +1100,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:open-mic|the-woman-s-club-of-fort-worth-fort-worth|8-00-pm-2026-12-07@l
- etsdoitdallas.com
-DTSTAMP:20261208T020000Z
-DTSTART:20261208T020000Z
-DTEND:20261208T050000Z
-SUMMARY:Open Mic
-LOCATION:The Woman's Club of Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=open-mic%7Cthe-woman-s-cl
- ub-of-fort-worth-fort-worth%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
  -main-st-building-b-keller-76248|11-00-am-2026-12-08@letsdoitdallas.com
 DTSTAMP:20261208T170000Z
@@ -1670,18 +1673,6 @@ DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:junhee|club-dada-dallas|7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Junhee
-LOCATION:Club Dada · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=junhee%7Cclub-dada-dallas
- %7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:nygma|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|7-00-pm-2026-1
  2-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -1695,15 +1686,15 @@ DESCRIPTION:Event Details — More: https://letsdoitdallas.com/things-to-do
  /live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:silverada|longhorn-ballroom-dallas|7-00-pm-2026-12-11@letsdoitdallas.co
- m
+UID:oakwood|ferris-wheelers-backyard-and-bbq-dallas|7-00-pm-2026-12-11@lets
+ doitdallas.com
 DTSTAMP:20261212T010000Z
 DTSTART:20261212T010000Z
 DTEND:20261212T040000Z
-SUMMARY:Silverada
-LOCATION:Longhorn Ballroom · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=silverada%7Clonghorn-ball
- room-dallas%7C7-00-pm
+SUMMARY:Oakwood
+LOCATION:Ferris Wheelers Backyard and BBQ · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=oakwood%7Cferris-wheelers
+ -backyard-and-bbq-dallas%7C7-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
@@ -3764,5 +3755,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=old-97-s%7Ctulips-ftw-112
  -saint-louis-avenue-fort-worth-76104%7C9-00-pm
 DESCRIPTION:Event Details — More: https://letsdoitdallas.com/things-to-do
  /live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
+ -main-st-building-b-keller-76248|11-00-am-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T170000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:County Line Records & WMG Vinyl Take-Back Event
+LOCATION:County Line Records · Keller
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=county-line-records-wmg-v
+ inyl-take-back-event%7Ccounty-line-records-600-n-main-st-building-b-keller
+ -76248%7C11-00-am
+DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
+ . While you’re there drop off your damaged or unplayable vinyl records t
+ o help support vinyl recycling efforts! Collection bins will be out throug
+ h the end of September. — More: https://letsdoitdallas.com/things-to-do/
+ live-music/
 END:VEVENT
 END:VCALENDAR

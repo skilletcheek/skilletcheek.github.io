@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
+ -2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T140000Z
+DTSTART:20261202T140000Z
+DTEND:20261202T170000Z
+SUMMARY:Vanta Athletics
+LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=vanta-athletics%7C12th-fl
+ oor-parking-plaza-of-the-americas-dallas%7C8-00-am
+DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
+ tion brings soccer\, basketball\, and community together 12 stories above 
+ the city. With pickup games\, tournaments\, training sessions\, events\, a
+ nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
+ hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-concacaf-w-championship-play-in-rounds|texas-health-mansfield-stad
  ium-mansfield|1-00-pm-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T190000Z
@@ -1235,5 +1251,22 @@ LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=stars-vs-rangers%7Cameric
  an-airlines-center-2500-victory-ave-dallas-75219%7C8-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic|at-t-sta
+ dium-1-at-t-way-arlington-76011|12-00-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T180000Z
+DTSTART:20270101T180000Z
+DTEND:20270101T210000Z
+SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=2027-cfp-quarterfinal-at-
+ the-91st-goodyear-cotton-bowl-classic%7Cat-t-stadium-1-at-t-way-arlington-
+ 76011%7C12-00-pm
+DESCRIPTION:The 2027 College Football Playoff Quarterfinal at the 91st Good
+ year Cotton Bowl Classic is set for Friday\, January 1\, 2027 at AT&T Stad
+ ium. Follow the Goodyear Cotton Bowl Classic on Twitter \, Facebook \, Ins
+ tagram \, YouTube \, LinkedIn and TikTok . Tickets will go on sale at a la
+ t — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

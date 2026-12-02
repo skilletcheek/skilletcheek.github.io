@@ -772,19 +772,6 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
-UID:open-mic|the-woman-s-club-of-fort-worth-fort-worth|8-00-pm-2026-12-07@l
- etsdoitdallas.com
-DTSTAMP:20261208T020000Z
-DTSTART:20261208T020000Z
-DTEND:20261208T050000Z
-SUMMARY:Open Mic
-LOCATION:The Woman's Club of Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=open-mic%7Cthe-woman-s-cl
- ub-of-fort-worth-fort-worth%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
  te-100-fort-worth-76102|8-00-pm-2026-12-07@letsdoitdallas.com
 DTSTAMP:20261208T020000Z
@@ -909,6 +896,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-10&e=ola-dada%7Cpunch-line-irv
  ing-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:aida-rodriguez|mic-drop-comedy-plano-plano|7-00-pm-2026-12-11@letsdoitd
+ allas.com
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:Aida Rodriguez
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=aida-rodriguez%7Cmic-drop
+ -comedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:laurie-kilmartin|punch-line-irving-irving|7-00-pm-2026-12-11@letsdoitda

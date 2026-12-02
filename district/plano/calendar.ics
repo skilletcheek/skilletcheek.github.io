@@ -10,6 +10,38 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
+ 02@letsdoitdallas.com
+DTSTAMP:20261202T200000Z
+DTSTART:20261202T200000Z
+DTEND:20261202T230000Z
+SUMMARY:The Nutcracker
+LOCATION:Texas Ballet Theatre · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=the-nutcracker%7Ctexas-ba
+ llet-theatre-richardson%7C2-00-pm-8-00-pm
+DESCRIPTION:Runs Dec 1 – Dec 6. Presented by Texas Ballet Theater\, this 
+ timeless holiday classic follows young Clara through a dreamlike journey f
+ rom her family’s festive home to the shimmering Kingdom of Sweets. With 
+ spectacular sets\, iconic choreography\, and moments of pure wonder\, The 
+ Nut — More: https://letsdoitdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-02@let
+ sdoitdallas.com
+DTSTAMP:20261202T230000Z
+DTSTART:20261202T230000Z
+DTEND:20261203T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:vinnie-corrales|addison-improv-addison|7-00-pm-2026-12-02@letsdoitdalla
  s.com
 DTSTAMP:20261203T010000Z
@@ -362,6 +394,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-10&e=jesus-castillo%7Caddison-
  improv-addison%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:aida-rodriguez|mic-drop-comedy-plano-plano|7-00-pm-2026-12-11@letsdoitd
+ allas.com
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:Aida Rodriguez
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=aida-rodriguez%7Cmic-drop
+ -comedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:chris-o-connor|addison-improv-addison|7-30-pm-2026-12-11@letsdoitdallas

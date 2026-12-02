@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
+ -details-2026-12-02@letsdoitdallas.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
+LOCATION:Gaylord Texan · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=ice-featuring-harry-potte
+ r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
+DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
+ t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
+ rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
+  breathtaking frozen displays\, two-story ice slides\, and interactive hol
+  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:stem-lab-18-|grapevine|10-00-am-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T160000Z
 DTSTART:20261202T160000Z
@@ -117,6 +133,22 @@ DESCRIPTION:Join us virtually for a downright intoxicating conversation wit
  g new novel\, Kiss of the Black Flame. December 3\, 2026 06:00 PM - 11:59 
  PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:47th-annual-parade-of-lights|grapevine|7-00-pm-2026-12-03@letsdoitdalla
+ s.com
+DTSTAMP:20261204T010000Z
+DTSTART:20261204T010000Z
+DTEND:20261204T040000Z
+SUMMARY:47th Annual Parade of Lights
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=47th-annual-parade-of-lig
+ hts%7Cgrapevine%7C7-00-pm
+DESCRIPTION:The annual Parade of Lights lights up Historic Main Street with
+  more than 100 dazzling lighted floats and marching bands! This family-fri
+ endly tradition offers festive fun for all ages and kicks off at 7 p.m. wi
+ th Santa Claus making a special appearance on the final float. Come e — 
+ More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
@@ -1375,6 +1407,22 @@ DTEND:20261227T170000Z
 SUMMARY:Phenomenomaly at Meow Wolf
 LOCATION:Meow Wolf · Grapevine
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T140000Z
+DTSTART:20270101T140000Z
+DTEND:20270101T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=phenomenomaly-at-meow-wol
  f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
 DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
  a live immersive performance series inside The Real Unreal . Blending inte
