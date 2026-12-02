@@ -9,39 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bilingual-toddler-storytime|300-west-grubb-drive-mesquite|10-30-am-2026
- -12-01@letsdoitdallas.com
-DTSTAMP:20261201T163000Z
-DTSTART:20261201T163000Z
-DTEND:20261201T193000Z
-SUMMARY:Bilingual Toddler Storytime
-LOCATION:300 West Grubb Drive · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=bilingual-toddler-storyti
- me%7C300-west-grubb-drive-mesquite%7C10-30-am
-DESCRIPTION:Library storytime will meet every Tuesday at 10:30 AM at theMai
- n Library. Join us as we read books and learn fun songs. For more informat
- ion\, please call the Main Library at 972-216-6220. December 1\, 2026 10:3
- 0 AM - 11:00 AM 300 West Grubb DriveMesquite\, TX 75149 https://www.city 
- — More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
-UID:keep-mesquite-beautiful-youth-environmental-leaders-meeting|1616-n-gall
- oway-ave-mesquite|05-15-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T231500Z
-DTSTART:20261201T231500Z
-DTEND:20261202T021500Z
-SUMMARY:Keep Mesquite Beautiful Youth Environmental Leaders Meeting
-LOCATION:1616 N Galloway Ave · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=keep-mesquite-beautiful-y
- outh-environmental-leaders-meeting%7C1616-n-galloway-ave-mesquite%7C05-15-
- pm
-DESCRIPTION:Youth Environmental Leaders is open to high school students who
-  live in or attend school in Mesquite. Students may earn service hours whi
- le making a difference in the Mesquite environment! Students may join at a
- ny time during the year. Competitive scholarships are available to YE — 
- More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
 UID:preschool-storytime|300-west-grubb-drive-mesquite|10-30-am-2026-12-02@l
  etsdoitdallas.com
 DTSTAMP:20261202T163000Z
@@ -367,5 +334,20 @@ DESCRIPTION:Library storytime will meet every Tuesday at 10:30 AM at theMai
  ion\, please call the Main Library at 972-216-6220. December 15\, 2026 10:
  30 AM - 11:00 AM 300 West Grubb DriveMesquite\, TX 75149 https://www.cit 
  — More: https://letsdoitdallas.com/city/mesquite/
+END:VEVENT
+BEGIN:VEVENT
+UID:preschool-storytime|300-west-grubb-drive-mesquite|10-30-am-2026-12-16@l
+ etsdoitdallas.com
+DTSTAMP:20261216T163000Z
+DTSTART:20261216T163000Z
+DTEND:20261216T193000Z
+SUMMARY:Preschool Storytime
+LOCATION:300 West Grubb Drive · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=preschool-storytime%7C300
+ -west-grubb-drive-mesquite%7C10-30-am
+DESCRIPTION:Join us every Wednesday for stories\, playtime and bubbles! Dec
+ ember 16\, 2026 10:30 AM - 11:00 AM 300 West Grubb DriveMesquite\, TX 7514
+ 9 https://www.cityofmesquite.com/Calendar.aspx?EID=11782/63917818279000000
+ 0 — More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 END:VCALENDAR

@@ -10,63 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T140000Z
-DTSTART:20261201T140000Z
-DTEND:20261201T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:concacaf-women-s-championship-semifinals|texas-health-mansfield-stadium
- -mansfield|12-00-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T180000Z
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-SUMMARY:CONCACAF Women's Championship - Semifinals
-LOCATION:Texas Health Mansfield Stadium
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=concacaf-women-s-champion
- ship-semifinals%7Ctexas-health-mansfield-stadium-mansfield%7C12-00-pm
-DESCRIPTION:soccer event via SeatGeek. — More: https://letsdoitdallas.com
- /things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-concacaf-w-championship-all-semifinals|texas-health-mansfield-stad
- ium-mansfield|5-00-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T230000Z
-DTSTART:20261201T230000Z
-DTEND:20261202T020000Z
-SUMMARY:2026 Concacaf W Championship All Semifinals
-LOCATION:Texas Health Mansfield Stadium
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=2026-concacaf-w-champions
- hip-all-semifinals%7Ctexas-health-mansfield-stadium-mansfield%7C5-00-pm
-DESCRIPTION:Soccer event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:smu-mustangs-mens-basketball-vs-stephen-f-austin-lumberjacks-mens-baske
- tball|moody-coliseum-dallas|7-00-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261202T010000Z
-DTSTART:20261202T010000Z
-DTEND:20261202T040000Z
-SUMMARY:SMU Mustangs Mens Basketball vs. Stephen F. Austin Lumberjacks Mens
-  Basketball
-LOCATION:Moody Coliseum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=smu-mustangs-mens-basketb
- all-vs-stephen-f-austin-lumberjacks-mens-basketball%7Cmoody-coliseum-dalla
- s%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-concacaf-w-championship-play-in-rounds|texas-health-mansfield-stad
  ium-mansfield|1-00-pm-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T190000Z
@@ -438,17 +381,17 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:tbd-at-fc-dallas-mls-cup-conference-semifinals|toyota-stadium-frisco|2-
+UID:tbd-at-fc-dallas-western-conference-semifinals|toyota-stadium-frisco|2-
  30-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261206T203000Z
 DTSTART:20261206T203000Z
 DTEND:20261206T233000Z
-SUMMARY:TBD at FC Dallas - MLS Cup Conference Semifinals
+SUMMARY:TBD at FC Dallas: Western Conference Semifinals
 LOCATION:Toyota Stadium · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=tbd-at-fc-dallas-mls-cup-
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=tbd-at-fc-dallas-western-
  conference-semifinals%7Ctoyota-stadium-frisco%7C2-30-pm
-DESCRIPTION:mls event via SeatGeek. — More: https://letsdoitdallas.com/th
- ings-to-do/sports/
+DESCRIPTION:Soccer event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:mississippi-valley-state-at-north-texas|unt-coliseum-super-pit-denton|3
@@ -1251,6 +1194,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-29&e=dallas-mavericks-vs-miami
  -heat%7Camerican-airlines-center-dallas%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-savannah-ghost-pirates-nye|credit-union-of-texas-eve
+ nt-center-allen|6-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T000000Z
+DTEND:20270101T030000Z
+SUMMARY:Allen Americans vs Savannah Ghost Pirates - NYE
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
+ ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C6-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:buckin-new-years-eve-2026|cowtown-coliseum-121-east-exchange-avenue-for

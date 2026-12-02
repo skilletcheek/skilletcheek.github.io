@@ -10,35 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:honky-tonk-tuesday-with-texas-zephyrs|poor-david-s-pub-dallas|doors-see
- -listing-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Honky Tonk Tuesday with Texas Zephyrs
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=honky-tonk-tuesday-with-t
- exas-zephyrs%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T140000Z
-DTSTART:20261201T140000Z
-DTEND:20261201T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:poor-david-s-open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-
  see-listing-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T000000Z
@@ -1418,6 +1389,19 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-30-p
+ m-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261231T013000Z
+DTSTART:20261231T013000Z
+DTEND:20261231T043000Z
+SUMMARY:The Phantom of the Opera (Touring)
+LOCATION:Music Hall At Fair Park · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=the-phantom-of-the-opera-
+ touring-%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-31@letsdoitdallas.com
 DTSTAMP:20261231T140000Z
@@ -1432,6 +1416,19 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
  and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
  — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|1-30-p
+ m-2026-12-31@letsdoitdallas.com
+DTSTAMP:20261231T193000Z
+DTSTART:20261231T193000Z
+DTEND:20261231T223000Z
+SUMMARY:The Phantom of the Opera (Touring)
+LOCATION:Music Hall At Fair Park · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=the-phantom-of-the-opera-
+ touring-%7Cmusic-hall-at-fair-park-dallas%7C1-30-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:stars-vs-rangers|american-airlines-center-2500-victory-ave-dallas-75219

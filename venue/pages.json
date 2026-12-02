@@ -4,7 +4,7 @@
   "addison-improv": {
    "city": "Addison",
    "district": "plano",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "name": "Addison Improv",
    "street": null
   },
@@ -32,7 +32,7 @@
   "arlington-improv": {
    "city": "Arlington",
    "district": "arlington",
-   "last": "2026-12-27",
+   "last": "2026-12-30",
    "name": "Arlington Improv",
    "street": null
   },
@@ -109,7 +109,7 @@
   "central-library": {
    "city": "Garland",
    "district": null,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "name": "Central Library",
    "street": null
   },
@@ -137,7 +137,7 @@
   "credit-union-of-texas-event-center": {
    "city": "Allen",
    "district": "mckinney",
-   "last": "2026-12-27",
+   "last": "2026-12-31",
    "name": "Credit Union of Texas Event Center",
    "street": null
   },
@@ -147,6 +147,13 @@
    "last": "2026-12-31",
    "name": "CTRL Room",
    "street": null
+  },
+  "dallas-arboretum": {
+   "city": "Dallas",
+   "district": null,
+   "last": "2027-01-01",
+   "name": "Dallas Arboretum",
+   "street": "8525 Garland Rd"
   },
   "dallas-comedy-club-mainstage-theater": {
    "city": "Dallas",
@@ -316,6 +323,13 @@
    "name": "Longhorn Ballroom & Backyard Amphitheater",
    "street": null
   },
+  "lost-oak-winery": {
+   "city": "Burleson",
+   "district": null,
+   "last": "2026-12-31",
+   "name": "Lost Oak Winery",
+   "street": "8101 County Road 802"
+  },
   "lyric-theater-at-the-murchison-performing-arts-center": {
    "city": "Denton",
    "district": null,
@@ -382,14 +396,14 @@
   "music-hall-at-fair-park": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2026-12-29",
+   "last": "2026-12-31",
    "name": "Music Hall At Fair Park",
    "street": null
   },
   "north-garland-library": {
    "city": "Garland",
    "district": null,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "name": "North Garland Library",
    "street": null
   },
@@ -578,7 +592,7 @@
   "the-post-at-river-east": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2026-12-03",
+   "last": "2026-12-10",
    "name": "The Post at River East",
    "street": null
   },

@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:adopt-a-stuffy-buddy|central-library-garland|10-00-am-2026-12-01@letsdo
- itdallas.com
-DTSTAMP:20261201T160000Z
-DTSTART:20261201T160000Z
-DTEND:20261201T190000Z
-SUMMARY:Adopt-A-Stuffy Buddy
-LOCATION:Central Library · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=adopt-a-stuffy-buddy%7Cce
- ntral-library-garland%7C10-00-am
-DESCRIPTION:10:00 a.m.\; Volunteers have been sewing stuffed buddies all ye
- ar long in the makerspace. Children are invited to pick their own buddy to
-  adopt and take home. Stuffy Buddies are limited\, so sign up and reserve 
- a time to pick up your new friend. December 1\, 2026 10:00 AM - 11:00 AM 
- — More: https://letsdoitdallas.com/venue/central-library/
-END:VEVENT
-BEGIN:VEVENT
 UID:medicaid-and-chip-application-renewal-assistance-with-parkland-hospital
  |central-library-garland|10-00-am-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T160000Z
@@ -165,6 +149,36 @@ DESCRIPTION:6:30 p.m.\; Join other graphic novel lovers in a monthly book d
  iscussion. Each month features a different title to read and explore toget
  her. December 15\, 2026 06:30 PM - 07:30 PM 625 Austin St.Garland\, TX 750
  40 https://www.garlandtx.gov/Calendar.aspx?EID=13485/639311305130000000 
+ — More: https://letsdoitdallas.com/venue/central-library/
+END:VEVENT
+BEGIN:VEVENT
+UID:medicaid-and-chip-application-renewal-assistance-with-parkland-hospital
+ |central-library-garland|10-00-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T160000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:Medicaid and CHIP Application & Renewal Assistance with Parkland Ho
+ spital
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=medicaid-and-chip-applica
+ tion-renewal-assistance-with-parkland-hospital%7Ccentral-library-garland%7
+ C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/venue/central-library/
+END:VEVENT
+BEGIN:VEVENT
+UID:thrills-chills-book-club-ages-18-|central-library-garland|06-30-pm-2026
+ -12-16@letsdoitdallas.com
+DTSTAMP:20261217T003000Z
+DTSTART:20261217T003000Z
+DTEND:20261217T033000Z
+SUMMARY:Thrills & Chills Book Club (Ages 18+)
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=thrills-chills-book-club-
+ ages-18-%7Ccentral-library-garland%7C06-30-pm
+DESCRIPTION:6:30 p.m.\; Readers who enjoy crime fiction and thrillers are i
+ nvited to join monthly discussions. Each session features a different book
+  plus refreshments. December 16\, 2026 06:30 PM - 07:30 PM 625 Austin St.G
+ arland\, TX 75040 https://www.garlandtx.gov/Calendar.aspx?EID=13488/6393 
  — More: https://letsdoitdallas.com/venue/central-library/
 END:VEVENT
 END:VCALENDAR

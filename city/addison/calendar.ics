@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-01@let
- sdoitdallas.com
-DTSTAMP:20261201T230000Z
-DTSTART:20261201T230000Z
-DTEND:20261202T020000Z
-SUMMARY:Vitruvian Lights
-LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=vitruvian-lights%7Cvitruv
- ian-park-addison%7C5-00-pm-11-00-pm
-DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
- o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
- hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
- 70 trees\, creating a festive experience for visitors to enjoy. Guests are
-  — More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
 UID:vinnie-corrales|addison-improv-addison|7-00-pm-2026-12-02@letsdoitdalla
  s.com
 DTSTAMP:20261203T010000Z
@@ -360,6 +344,32 @@ DTEND:20261230T064500Z
 SUMMARY:Marlon Wayans
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-29&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|7-30-pm-2026-12-30@letsdoitdallas.
+ com
+DTSTAMP:20261231T013000Z
+DTSTART:20261231T013000Z
+DTEND:20261231T043000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|9-45-pm-2026-12-30@letsdoitdallas.
+ com
+DTSTAMP:20261231T034500Z
+DTSTART:20261231T034500Z
+DTEND:20261231T064500Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
  mprov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/city/addison/

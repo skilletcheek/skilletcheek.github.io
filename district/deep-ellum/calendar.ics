@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-pineapple-thief|the-bomb-factory-dallas-dallas|8-00-pm-2026-12-01@l
- etsdoitdallas.com
-DTSTAMP:20261202T020000Z
-DTSTART:20261202T020000Z
-DTEND:20261202T050000Z
-SUMMARY:The Pineapple Thief
-LOCATION:The Bomb Factory - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=the-pineapple-thief%7Cthe
- -bomb-factory-dallas-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:darkest-hour|trees-dallas-dallas|8-00-pm-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261203T020000Z
 DTSTART:20261203T020000Z
@@ -31,6 +18,19 @@ SUMMARY:Darkest Hour
 LOCATION:Trees - Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-02&e=darkest-hour%7Ctrees-dall
  as-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:emma-ruth-rundle|deep-ellum-dallas|8-00-pm-2026-12-02@letsdoitdallas.co
+ m
+DTSTAMP:20261203T020000Z
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+SUMMARY:Emma Ruth Rundle
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-02&e=emma-ruth-rundle%7Cdeep-e
+ llum-dallas%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
@@ -291,6 +291,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=flight-by-nothing-clement
  -hall%7Cthree-links-deep-ellum-dallas%7C7-00-pm
 DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:junhee|club-dada-dallas|7-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:Junhee
+LOCATION:Club Dada · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=junhee%7Cclub-dada-dallas
+ %7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:gothcumbia|trees-dallas|doors-see-listing-2026-12-12@letsdoitdallas.com

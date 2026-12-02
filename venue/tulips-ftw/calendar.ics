@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
- -fort-worth-76104|8-00-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261202T020000Z
-DTSTART:20261202T020000Z
-DTEND:20261202T050000Z
-SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
-LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=-2-dollar-tuesdays-live-a
- t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
- m
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
- -ftw/
-END:VEVENT
-BEGIN:VEVENT
 UID:sunny-sweeney|tulips-ftw-fort-worth|8-00-pm-2026-12-02@letsdoitdallas.c
  om
 DTSTAMP:20261203T020000Z
@@ -100,17 +86,16 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/tulips-ftw/
 END:VEVENT
 BEGIN:VEVENT
-UID:olive-vox|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00-pm-20
- 26-12-10@letsdoitdallas.com
+UID:olive-vox|tulips-ftw-fort-worth|8-00-pm-2026-12-10@letsdoitdallas.com
 DTSTAMP:20261211T020000Z
 DTSTART:20261211T020000Z
 DTEND:20261211T050000Z
 SUMMARY:Olive Vox
 LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=olive-vox%7Ctulips-ftw-11
- 2-saint-louis-avenue-fort-worth-76104%7C8-00-pm
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
- -ftw/
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=olive-vox%7Ctulips-ftw-fo
+ rt-worth%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/tulips-ftw/
 END:VEVENT
 BEGIN:VEVENT
 UID:nygma|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|7-00-pm-2026-1

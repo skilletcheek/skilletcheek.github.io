@@ -10,69 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
-LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=ice-featuring-harry-potte
- r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
- t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
- rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
-  breathtaking frozen displays\, two-story ice slides\, and interactive hol
-  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:community-blood-drive-at-the-library|grapevine|10-00-am-2026-12-01@lets
- doitdallas.com
-DTSTAMP:20261201T160000Z
-DTSTART:20261201T160000Z
-DTEND:20261201T190000Z
-SUMMARY:Community Blood Drive at the Library
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=community-blood-drive-at-
- the-library%7Cgrapevine%7C10-00-am
-DESCRIPTION:The library is partnering with the American Red Cross to host a
-  community blood drive and invite neighbors to make a life-saving differen
- ce. Donating blood is a simple act that can help patients in emergencies\,
-  surgeries\, and ongoing medical care. Whether you’re a first-time dono 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:maker-arts-18-|grapevine|10-00-am-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T160000Z
-DTSTART:20261201T160000Z
-DTEND:20261201T190000Z
-SUMMARY:Maker Arts (18+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=maker-arts-18-%7Cgrapevin
- e%7C10-00-am
-DESCRIPTION:Bring your own fiber arts project or junk journal and enjoy ope
- n studio time working alongside others. This open session gives you access
-  to sewing machines\, fiber arts equipment and journal supplies. Open to a
- dults 18+\, library card in good standing required. December 1\, 2026 10 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:storytime-for-toddlers-preschoolers|grapevine|10-30-am-2026-12-01@letsd
- oitdallas.com
-DTSTAMP:20261201T163000Z
-DTSTART:20261201T163000Z
-DTEND:20261201T193000Z
-SUMMARY:Storytime for Toddlers/Preschoolers
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=storytime-for-toddlers-pr
- eschoolers%7Cgrapevine%7C10-30-am
-DESCRIPTION:Books\, songs\, parachutes and more! Toddlers/Preschoolers are 
- welcome and no registrations is needed. (This is a Ticketed Program\; plea
- se stop at the Children's Desk 15 minutes before the program to receive ti
- ckets. 1 per attendee.) December 1\, 2026 10:30 AM - 11:00 AM Grapevine\, 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
 UID:stem-lab-18-|grapevine|10-00-am-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T160000Z
 DTSTART:20261202T160000Z
@@ -309,6 +246,17 @@ DESCRIPTION:Help us make quilts for the Grapevine Animal Shelter & local ho
  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
+UID:open-play-saturday|grapevine|12-00-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T180000Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:Open Play Saturday
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=open-play-saturday%7Cgrap
+ evine%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:recording-studio-attended|grapevine|12-00-pm-2026-12-05@letsdoitdallas.
  com
 DTSTAMP:20261205T180000Z
@@ -478,10 +426,10 @@ LOCATION:Grapevine
 URL:https://letsdoitdallas.com/?date=2026-12-06&e=sunday-movie-matinee%7Cgr
  apevine%7C02-00-pm
 DESCRIPTION:Join us in the Children's Department for a family friendly Chri
- stmas movie. This week is Olive the other Reindeer! December 6\, 2026 02:0
- 0 PM - 03:30 PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calend
- ar.aspx?EID=17941/639305333150000000 — More: https://letsdoitdallas.com/
- district/grapevine/
+ stmas movie. This week is Home Alone. This movie is rated PG. December 6\,
+  2026 02:00 PM - 03:30 PM Grapevine\, TX 76051 https://www.grapevinetexas.
+ gov/Calendar.aspx?EID=17941/639317389500000000 — More: https://letsdoitd
+ allas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:teen-junk-journal-club-ages-13-17-|grapevine|02-00-pm-2026-12-06@letsdo
@@ -637,6 +585,21 @@ DESCRIPTION:What happens when the country you love forces you out\, leaving
  ne for an extraordinary conversation with author and essayist Ana Hebra Fl
  aster as we discuss her sweeping yet deeply intimate memoir Property of 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-08@letsdoitdall
+ as.com
+DTSTAMP:20261208T223000Z
+DTSTART:20261208T223000Z
+DTEND:20261209T013000Z
+SUMMARY:Open Practice and Play Night
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=open-practice-and-play-ni
+ ght%7Cgrapevine%7C04-30-pm
+DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
+  ranked play. Ages 12 and up. December 8\, 2026 04:30 PM - 07:00 PM Grapev
+ ine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=18104/6393
+ 17341370000000 — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:dnd-mini-adventures-registration-required-|grapevine|05-00-pm-2026-12-0
@@ -854,6 +817,17 @@ DESCRIPTION:Help us make quilts for the Grapevine Animal Shelter & local ho
  rd & Registration Required to attend. December 12\, 2026 10:00 AM - 01:00 
  PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-play-saturday|grapevine|12-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Open Play Saturday
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=open-play-saturday%7Cgrap
+ evine%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:recording-studio-attended|grapevine|12-00-pm-2026-12-12@letsdoitdallas.
@@ -1169,6 +1143,68 @@ DESCRIPTION:The Moon captivates our collective imagination\, serving as a c
  oin us for a fascinating virtual conversation with Smithsonian National Ai
  r and Space Museum curator Matthew Shindell as we delve into his book\, Lu
   — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:stem-lab-18-|grapevine|10-00-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T160000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:STEM Lab (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=stem-lab-18-%7Cgrapevine%
+ 7C10-00-am
+DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
+ at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
+ ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
+ edgeable staff will be available to provide guidance\, tips\, and support 
+ as — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:storytime-for-toddlers-preschoolers|grapevine|10-30-am-2026-12-16@letsd
+ oitdallas.com
+DTSTAMP:20261216T163000Z
+DTSTART:20261216T163000Z
+DTEND:20261216T193000Z
+SUMMARY:Storytime for Toddlers/Preschoolers
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=storytime-for-toddlers-pr
+ eschoolers%7Cgrapevine%7C10-30-am
+DESCRIPTION:Books\, songs\, parachutes and more! Toddlers/Preschoolers are 
+ welcome and no registrations is needed. (This is a Ticketed Program\; plea
+ se stop at the Children's Desk 15 minutes before the program to receive ti
+ ckets. 1 per attendee.) December 16\, 2026 10:30 AM - 11:00 AM Grapevine\,
+  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-16@letsdoitdall
+ as.com
+DTSTAMP:20261216T223000Z
+DTSTART:20261216T223000Z
+DTEND:20261217T013000Z
+SUMMARY:Open Practice and Play Night
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=open-practice-and-play-ni
+ ght%7Cgrapevine%7C04-30-pm
+DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
+  ranked play. Ages 12 and up. December 16\, 2026 04:30 PM - 07:30 PM Grape
+ vine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17756/639
+ 232829710000000 — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:cardmaking-with-kari-18-|grapevine|06-00-pm-2026-12-16@letsdoitdallas.c
+ om
+DTSTAMP:20261217T000000Z
+DTSTART:20261217T000000Z
+DTEND:20261217T030000Z
+SUMMARY:Cardmaking with Kari (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=cardmaking-with-kari-18-%
+ 7Cgrapevine%7C06-00-pm
+DESCRIPTION:Come make a fun card with Kari and learn some cardmaking techni
+ ques. Supplies and space are limited. This class is for adults 18+. Regist
+ ration Required December 16\, 2026 06:00 PM - 07:30 PM Grapevine\, TX 7605
+ 1 https://www.grapevinetexas.gov/Calendar.aspx?EID=17435/63915473369000 
+ — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin

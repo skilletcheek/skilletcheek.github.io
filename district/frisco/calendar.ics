@@ -10,29 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bowling|frisco|01-00-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T190000Z
-DTSTART:20261201T190000Z
-DTEND:20261201T220000Z
-SUMMARY:Bowling
-LOCATION:Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=bowling%7Cfrisco%7C01-00-
- pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:budget-and-audit-committee-meeting|6101-frisco-square-blvd-suite-600-fr
- isco|04-00-pm-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T220000Z
-DTSTART:20261201T220000Z
-DTEND:20261202T010000Z
-SUMMARY:Budget and Audit Committee Meeting
-LOCATION:6101 Frisco Square Blvd.
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=budget-and-audit-committe
- e-meeting%7C6101-frisco-square-blvd-suite-600-frisco%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:frosty-5k-packet-pickup|5828-nancy-jane-lane-frisco|06-30-am-2026-12-02
  @letsdoitdallas.com
 DTSTAMP:20261202T123000Z
@@ -117,17 +94,17 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=merry-main-street%7C6101-
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:tbd-at-fc-dallas-mls-cup-conference-semifinals|toyota-stadium-frisco|2-
+UID:tbd-at-fc-dallas-western-conference-semifinals|toyota-stadium-frisco|2-
  30-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261206T203000Z
 DTSTART:20261206T203000Z
 DTEND:20261206T233000Z
-SUMMARY:TBD at FC Dallas - MLS Cup Conference Semifinals
+SUMMARY:TBD at FC Dallas: Western Conference Semifinals
 LOCATION:Toyota Stadium · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=tbd-at-fc-dallas-mls-cup-
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=tbd-at-fc-dallas-western-
  conference-semifinals%7Ctoyota-stadium-frisco%7C2-30-pm
-DESCRIPTION:mls event via SeatGeek. — More: https://letsdoitdallas.com/di
- strict/frisco/
+DESCRIPTION:Soccer event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:bowling|frisco|01-00-pm-2026-12-08@letsdoitdallas.com

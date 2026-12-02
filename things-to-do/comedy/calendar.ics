@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dock-open-mic|dock-bookshop-6637-meadowbrook-dr-fort-worth-75116|7-00-a
- m-2026-12-01@letsdoitdallas.com
-DTSTAMP:20261201T130000Z
-DTSTART:20261201T130000Z
-DTEND:20261201T160000Z
-SUMMARY:Dock Open Mic
-LOCATION:dock bookshop · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-01&e=dock-open-mic%7Cdock-book
- shop-6637-meadowbrook-dr-fort-worth-75116%7C7-00-am
-DESCRIPTION:The Dock open mic presents Speak And Be Published. Everyone who
-  reads gets their poem published in an anthology June 16\, 2026 at 7:30 PM
-  CDT The Dock Bookshop $7 — More: https://letsdoitdallas.com/things-to-d
- o/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:poor-david-s-open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-
  see-listing-2026-12-02@letsdoitdallas.com
 DTSTAMP:20261202T000000Z
@@ -785,6 +770,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=marlon-wayans%7Chyena-s-c
  omedy-nightclub-dallas-dallas%7C8-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-mic|the-woman-s-club-of-fort-worth-fort-worth|8-00-pm-2026-12-07@l
+ etsdoitdallas.com
+DTSTAMP:20261208T020000Z
+DTSTART:20261208T020000Z
+DTEND:20261208T050000Z
+SUMMARY:Open Mic
+LOCATION:The Woman's Club of Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=open-mic%7Cthe-woman-s-cl
+ ub-of-fort-worth-fort-worth%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
@@ -1864,6 +1862,32 @@ DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-30@letsdoitdal
+ las.com
+DTSTAMP:20261231T003000Z
+DTSTART:20261231T003000Z
+DTEND:20261231T033000Z
+SUMMARY:Test Your Mic
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=test-your-mic%7Carlington
+ -improv-arlington%7C6-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|7-30-pm-2026-12-30@letsdoitdallas.
+ com
+DTSTAMP:20261231T013000Z
+DTSTART:20261231T013000Z
+DTEND:20261231T043000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
  ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261231T033000Z
@@ -1879,5 +1903,18 @@ DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
  t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
   absolutely addictive\, your new Wednesday night ritual. Expect lightning-
  qu — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|9-45-pm-2026-12-30@letsdoitdallas.
+ com
+DTSTAMP:20261231T034500Z
+DTSTART:20261231T034500Z
+DTEND:20261231T064500Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
 END:VEVENT
 END:VCALENDAR
