@@ -10,23 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:sugar-plum-lounge-at-the-dallas-arboretum|dallas-arboretum-8525-garland
- -rd-dallas|5-00-pm-10-00-pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T230000Z
-DTSTART:20261202T230000Z
-DTEND:20261203T020000Z
-SUMMARY:Sugar Plum Lounge at the Dallas Arboretum
-LOCATION:Dallas Arboretum
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=sugar-plum-lounge-at-the-
- dallas-arboretum%7Cdallas-arboretum-8525-garland-rd-dallas%7C5-00-pm-10-00
- -pm
-DESCRIPTION:A 21+ holiday speakeasy in the Dallas Arboretum's DeGolyer cour
- tyard during Holiday at the Arboretum\, with seasonal music\, wine cocktai
- ls\, small plates and sweets by Proof of the Pudding. Entry is with Holida
- y at Night admission ($35–$40 adults online)\; drinks and food are extra
- . — More: https://letsdoitdallas.com/venue/dallas-arboretum/
-END:VEVENT
-BEGIN:VEVENT
-UID:sugar-plum-lounge-at-the-dallas-arboretum|dallas-arboretum-8525-garland
  -rd-dallas|5-00-pm-10-00-pm-2026-12-03@letsdoitdallas.com
 DTSTAMP:20261203T230000Z
 DTSTART:20261203T230000Z
@@ -527,6 +510,23 @@ DTEND:20270102T020000Z
 SUMMARY:Sugar Plum Lounge at the Dallas Arboretum
 LOCATION:Dallas Arboretum
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=sugar-plum-lounge-at-the-
+ dallas-arboretum%7Cdallas-arboretum-8525-garland-rd-dallas%7C5-00-pm-10-00
+ -pm
+DESCRIPTION:A 21+ holiday speakeasy in the Dallas Arboretum's DeGolyer cour
+ tyard during Holiday at the Arboretum\, with seasonal music\, wine cocktai
+ ls\, small plates and sweets by Proof of the Pudding. Entry is with Holida
+ y at Night admission ($35–$40 adults online)\; drinks and food are extra
+ . — More: https://letsdoitdallas.com/venue/dallas-arboretum/
+END:VEVENT
+BEGIN:VEVENT
+UID:sugar-plum-lounge-at-the-dallas-arboretum|dallas-arboretum-8525-garland
+ -rd-dallas|5-00-pm-10-00-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270102T230000Z
+DTSTART:20270102T230000Z
+DTEND:20270103T020000Z
+SUMMARY:Sugar Plum Lounge at the Dallas Arboretum
+LOCATION:Dallas Arboretum
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=sugar-plum-lounge-at-the-
  dallas-arboretum%7Cdallas-arboretum-8525-garland-rd-dallas%7C5-00-pm-10-00
  -pm
 DESCRIPTION:A 21+ holiday speakeasy in the Dallas Arboretum's DeGolyer cour

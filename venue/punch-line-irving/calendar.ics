@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jeff-dean|punch-line-irving-irving|7-30-pm-2026-12-02@letsdoitdallas.co
- m
-DTSTAMP:20261203T013000Z
-DTSTART:20261203T013000Z
-DTEND:20261203T043000Z
-SUMMARY:Jeff Dean
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=jeff-dean%7Cpunch-line-ir
- ving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:jack-fm-presents-josh-wolf|punch-line-irving-irving|7-30-pm-2026-12-03@
  letsdoitdallas.com
 DTSTAMP:20261204T013000Z
@@ -381,6 +368,32 @@ SUMMARY:Comedy Allstars
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2026-12-29&e=comedy-allstars%7Cpunch-l
  ine-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
+ rving|7-30-pm-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261231T013000Z
+DTSTART:20261231T013000Z
+DTEND:20261231T043000Z
+SUMMARY:Sylvia & Scott's Parents Night Out: New Year's Eve Eve
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=sylvia-scott-s-parents-ni
+ ght-out-new-year-s-eve-eve%7Cpunch-line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:kenny-lee-friends|punch-line-irving-irving|9-00-pm-2026-12-31@letsdoitd
+ allas.com
+DTSTAMP:20270101T030000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T060000Z
+SUMMARY:Kenny Lee & Friends
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=kenny-lee-friends%7Cpunch
+ -line-irving-irving%7C9-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

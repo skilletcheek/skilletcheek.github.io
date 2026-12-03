@@ -10,87 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-owner-s-experience-tour|at-t-stadium-arlington|10-00-am-20
- 26-12-02@letsdoitdallas.com
-DTSTAMP:20261202T160000Z
-DTSTART:20261202T160000Z
-DTEND:20261202T190000Z
-SUMMARY:AT&T Stadium Owner's Experience Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=at-t-stadium-owner-s-expe
- rience-tour%7Cat-t-stadium-arlington%7C10-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T170000Z
-DTSTART:20261202T170000Z
-DTEND:20261202T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-owner-s-experience-tour|at-t-stadium-arlington|12-00-pm-20
- 26-12-02@letsdoitdallas.com
-DTSTAMP:20261202T180000Z
-DTSTART:20261202T180000Z
-DTEND:20261202T210000Z
-SUMMARY:AT&T Stadium Owner's Experience Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=at-t-stadium-owner-s-expe
- rience-tour%7Cat-t-stadium-arlington%7C12-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2026-12-02@
- letsdoitdallas.com
-DTSTAMP:20261202T200000Z
-DTSTART:20261202T200000Z
-DTEND:20261202T230000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C2-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2026-12-02@
- letsdoitdallas.com
-DTSTAMP:20261202T220000Z
-DTSTART:20261202T220000Z
-DTEND:20261203T010000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C4-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-02@letsdoitdal
- las.com
-DTSTAMP:20261203T003000Z
-DTSTART:20261203T003000Z
-DTEND:20261203T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2026-12-03
  @letsdoitdallas.com
 DTSTAMP:20261203T160000Z
@@ -827,6 +746,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-petersens|arlington-music-hall-arlington|7-30-pm-2026-12-11@letsdoi
+ tdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:The Petersens
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-petersens%7Carlington
+ -music-hall-arlington%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arnez-j|arlington-improv-arlington|9-45-pm-2026-12-11@letsdoitdallas.co
  m
 DTSTAMP:20261212T034500Z
@@ -1441,20 +1373,30 @@ DESCRIPTION:Let the confetti rain as 2027 kicks off with Sickick opening an
  ington/
 END:VEVENT
 BEGIN:VEVENT
+UID:ron-taylor|arlington-improv-arlington|10-30-pm-2026-12-31@letsdoitdalla
+ s.com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:Ron Taylor
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Carlington-im
+ prov-arlington%7C10-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic|at-t-sta
- dium-1-at-t-way-arlington-76011|12-00-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T180000Z
-DTSTART:20270101T180000Z
-DTEND:20270101T210000Z
+ dium-arlington|see-details-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=2027-cfp-quarterfinal-at-
- the-91st-goodyear-cotton-bowl-classic%7Cat-t-stadium-1-at-t-way-arlington-
- 76011%7C12-00-pm
-DESCRIPTION:The 2027 College Football Playoff Quarterfinal at the 91st Good
- year Cotton Bowl Classic is set for Friday\, January 1\, 2027 at AT&T Stad
- ium. Follow the Goodyear Cotton Bowl Classic on Twitter \, Facebook \, Ins
- tagram \, YouTube \, LinkedIn and TikTok . Tickets will go on sale at a la
- t — More: https://letsdoitdallas.com/district/arlington/
+ the-91st-goodyear-cotton-bowl-classic%7Cat-t-stadium-arlington%7Csee-detai
+ ls
+DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
+ as.com/district/arlington/
 END:VEVENT
 END:VCALENDAR

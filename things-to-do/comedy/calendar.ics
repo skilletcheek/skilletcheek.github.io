@@ -10,88 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:poor-david-s-open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-
- see-listing-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Poor David's Open Mic - Hosted by Rob Case
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=poor-david-s-open-mic-hos
- ted-by-rob-case%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-02@letsdoitdal
- las.com
-DTSTAMP:20261203T003000Z
-DTSTART:20261203T003000Z
-DTEND:20261203T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:vinnie-corrales|addison-improv-addison|7-00-pm-2026-12-02@letsdoitdalla
- s.com
-DTSTAMP:20261203T010000Z
-DTSTART:20261203T010000Z
-DTEND:20261203T040000Z
-SUMMARY:Vinnie Corrales
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=vinnie-corrales%7Caddison
- -improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:damon-williams|mic-drop-comedy-plano-plano|7-30-pm-2026-12-02@letsdoitd
- allas.com
-DTSTAMP:20261203T013000Z
-DTSTART:20261203T013000Z
-DTEND:20261203T043000Z
-SUMMARY:Damon Williams
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=damon-williams%7Cmic-drop
- -comedy-plano-plano%7C7-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:jeff-dean|punch-line-irving-irving|7-30-pm-2026-12-02@letsdoitdallas.co
- m
-DTSTAMP:20261203T013000Z
-DTSTART:20261203T013000Z
-DTEND:20261203T043000Z
-SUMMARY:Jeff Dean
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=jeff-dean%7Cpunch-line-ir
- ving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
- ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261203T033000Z
-DTSTART:20261203T033000Z
-DTEND:20261203T063000Z
-SUMMARY:Wizop Wednesday’s Open Mic Night
-LOCATION:Big Laugh Comedy Club – Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=wizop-wednesday-s-open-mi
- c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
- h-76102%7C9-30-pm
-DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
-  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
- t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
-  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
- qu — More: https://letsdoitdallas.com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:we-own-the-laughs|dallas-comedy-club-mainstage-theater-dallas|7-00-pm-2
  026-12-03@letsdoitdallas.com
 DTSTAMP:20261204T010000Z
@@ -922,6 +840,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=laurie-kilmartin%7Cpunch-
  line-irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:adam-hunter|hyena-s-comedy-night-club-fort-worth-fort-worth|7-30-pm-202
+ 6-12-11@letsdoitdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:Adam Hunter
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=adam-hunter%7Chyena-s-com
+ edy-night-club-fort-worth-fort-worth%7C7-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:arnez-j|arlington-improv-arlington|7-30-pm-2026-12-11@letsdoitdallas.co
@@ -1888,6 +1819,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
+ rving|7-30-pm-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261231T013000Z
+DTSTART:20261231T013000Z
+DTEND:20261231T043000Z
+SUMMARY:Sylvia & Scott's Parents Night Out: New Year's Eve Eve
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=sylvia-scott-s-parents-ni
+ ght-out-new-year-s-eve-eve%7Cpunch-line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
  ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261231T033000Z
@@ -1914,6 +1858,58 @@ SUMMARY:Marlon Wayans
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
  mprov-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|7-00-pm-2026-12-31@letsdoitdallas.
+ com
+DTSTAMP:20270101T010000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T040000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:kenny-lee-friends|punch-line-irving-irving|9-00-pm-2026-12-31@letsdoitd
+ allas.com
+DTSTAMP:20270101T030000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T060000Z
+SUMMARY:Kenny Lee & Friends
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=kenny-lee-friends%7Cpunch
+ -line-irving-irving%7C9-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|10-30-pm-2026-12-31@letsdoitdallas
+ .com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C10-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-taylor|arlington-improv-arlington|10-30-pm-2026-12-31@letsdoitdalla
+ s.com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:Ron Taylor
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Carlington-im
+ prov-arlington%7C10-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT

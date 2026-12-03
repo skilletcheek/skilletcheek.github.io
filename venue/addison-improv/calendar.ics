@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vinnie-corrales|addison-improv-addison|7-00-pm-2026-12-02@letsdoitdalla
- s.com
-DTSTAMP:20261203T010000Z
-DTSTART:20261203T010000Z
-DTEND:20261203T040000Z
-SUMMARY:Vinnie Corrales
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=vinnie-corrales%7Caddison
- -improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:robyn-schall|addison-improv-addison|7-30-pm-2026-12-03@letsdoitdallas.c
  om
 DTSTAMP:20261204T013000Z
@@ -371,6 +358,32 @@ SUMMARY:Marlon Wayans
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
  mprov-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|7-00-pm-2026-12-31@letsdoitdallas.
+ com
+DTSTAMP:20270101T010000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T040000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|10-30-pm-2026-12-31@letsdoitdallas
+ .com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C10-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
 END:VEVENT

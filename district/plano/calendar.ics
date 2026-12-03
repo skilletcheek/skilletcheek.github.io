@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
- 02@letsdoitdallas.com
-DTSTAMP:20261202T200000Z
-DTSTART:20261202T200000Z
-DTEND:20261202T230000Z
+ 03@letsdoitdallas.com
+DTSTAMP:20261203T200000Z
+DTSTART:20261203T200000Z
+DTEND:20261203T230000Z
 SUMMARY:The Nutcracker
 LOCATION:Texas Ballet Theatre · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=the-nutcracker%7Ctexas-ba
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=the-nutcracker%7Ctexas-ba
  llet-theatre-richardson%7C2-00-pm-8-00-pm
 DESCRIPTION:Runs Dec 1 – Dec 6. Presented by Texas Ballet Theater\, this 
  timeless holiday classic follows young Clara through a dreamlike journey f
@@ -26,46 +26,20 @@ DESCRIPTION:Runs Dec 1 – Dec 6. Presented by Texas Ballet Theater\, this
  Nut — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-02@let
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-03@let
  sdoitdallas.com
-DTSTAMP:20261202T230000Z
-DTSTART:20261202T230000Z
-DTEND:20261203T020000Z
+DTSTAMP:20261203T230000Z
+DTSTART:20261203T230000Z
+DTEND:20261204T020000Z
 SUMMARY:Vitruvian Lights
 LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=vitruvian-lights%7Cvitruv
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=vitruvian-lights%7Cvitruv
  ian-park-addison%7C5-00-pm-11-00-pm
 DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
  o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
  hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
  70 trees\, creating a festive experience for visitors to enjoy. Guests are
   — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:vinnie-corrales|addison-improv-addison|7-00-pm-2026-12-02@letsdoitdalla
- s.com
-DTSTAMP:20261203T010000Z
-DTSTART:20261203T010000Z
-DTEND:20261203T040000Z
-SUMMARY:Vinnie Corrales
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=vinnie-corrales%7Caddison
- -improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:damon-williams|mic-drop-comedy-plano-plano|7-30-pm-2026-12-02@letsdoitd
- allas.com
-DTSTAMP:20261203T013000Z
-DTSTART:20261203T013000Z
-DTEND:20261203T043000Z
-SUMMARY:Damon Williams
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=damon-williams%7Cmic-drop
- -comedy-plano-plano%7C7-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:robyn-schall|addison-improv-addison|7-30-pm-2026-12-03@letsdoitdallas.c
@@ -79,6 +53,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-03&e=robyn-schall%7Caddison-im
  prov-addison%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-tribute-to-michael-buble-christmas-at-the-addison|addison-circle-park
+ -addison|6-00-pm-8-00-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T000000Z
+DTEND:20261205T030000Z
+SUMMARY:A Tribute to Michael Buble Christmas at The Addison
+LOCATION:Addison Circle Park
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=a-tribute-to-michael-bubl
+ e-christmas-at-the-addison%7Caddison-circle-park-addison%7C6-00-pm-8-00-pm
+DESCRIPTION:Addison is turning up the holiday magic this December with the 
+ debut of A Merry Month of Everything\, a celebration that will transform A
+ ddison Circle Park and the surrounding district into a holiday destination
+  filled with lights\, entertainment and festive experiences. The world’ 
+ — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:yannis-pappas|mic-drop-comedy-plano-plano|7-00-pm-2026-12-04@letsdoitda
@@ -186,6 +176,25 @@ DESCRIPTION:How about a fun\, creative start to your weekend? Bring your fa
   More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
+UID:thewellnessblend-sisters-exclusive-aufguss-performances-at-worldsprings
+ -dallas|worldsprings-3240-plano-pkwy-the-colony-75056|11-30-am-2026-12-05@
+ letsdoitdallas.com
+DTSTAMP:20261205T173000Z
+DTSTART:20261205T173000Z
+DTEND:20261205T203000Z
+SUMMARY:TheWellnessBlend Sisters’ Exclusive Aufguss Performances at World
+ Springs Dallas
+LOCATION:WorldSprings · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=thewellnessblend-sisters-
+ exclusive-aufguss-performances-at-worldsprings-dallas%7Cworldsprings-3240-
+ plano-pkwy-the-colony-75056%7C11-30-am
+DESCRIPTION:For one weekend only\, WorldSprings Dallas welcomes TheWellness
+ Blend Sisters\, two-time American Aufguss National Champions and former Ci
+ rque du Soleil performers\, for eight exclusive guided sauna sessions. Fol
+ lowing a week of training with the WorldSprings sauna team\, the sisters 
+ — More: https://letsdoitdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|addison-improv-addison|2-00-pm-2026-12
  -05@letsdoitdallas.com
 DTSTAMP:20261205T200000Z
@@ -199,18 +208,17 @@ DESCRIPTION:Magic & Illusion event via Ticketmaster. — More: https://lets
  doitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
-UID:royal-dance-ballet-academy-the-nutcracker-richardson|bank-of-america-th
- eatre-at-eisemann-center-richardson|2-00-pm-2026-12-05@letsdoitdallas.com
+UID:royale-ballet-dance-academy-w-the-nutcracker|eisemann-center-richardson
+ |2-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T200000Z
 DTSTART:20261205T200000Z
 DTEND:20261205T230000Z
-SUMMARY:Royal Dance Ballet Academy - The Nutcracker - Richardson
-LOCATION:Bank of America Theatre at Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=royal-dance-ballet-academ
- y-the-nutcracker-richardson%7Cbank-of-america-theatre-at-eisemann-center-r
- ichardson%7C2-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- district/plano/
+SUMMARY:Royale Ballet Dance Academy w/ The Nutcracker
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=royale-ballet-dance-acade
+ my-w-the-nutcracker%7Ceisemann-center-richardson%7C2-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:natasha-leggero|addison-improv-addison|7-00-pm-2026-12-05@letsdoitdalla
@@ -226,18 +234,17 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
-UID:royal-dance-ballet-academy-the-nutcracker-richardson|bank-of-america-th
- eatre-at-eisemann-center-richardson|7-00-pm-2026-12-05@letsdoitdallas.com
+UID:royale-ballet-dance-academy-w-the-nutcracker|eisemann-center-richardson
+ |7-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T010000Z
 DTSTART:20261206T010000Z
 DTEND:20261206T040000Z
-SUMMARY:Royal Dance Ballet Academy - The Nutcracker - Richardson
-LOCATION:Bank of America Theatre at Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=royal-dance-ballet-academ
- y-the-nutcracker-richardson%7Cbank-of-america-theatre-at-eisemann-center-r
- ichardson%7C7-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- district/plano/
+SUMMARY:Royale Ballet Dance Academy w/ The Nutcracker
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=royale-ballet-dance-acade
+ my-w-the-nutcracker%7Ceisemann-center-richardson%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:yannis-pappas|mic-drop-comedy-plano-plano|7-00-pm-2026-12-05@letsdoitda
@@ -318,18 +325,17 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
-UID:royal-dance-ballet-academy-the-nutcracker-richardson|bank-of-america-th
- eatre-at-eisemann-center-richardson|7-00-pm-2026-12-06@letsdoitdallas.com
+UID:royale-ballet-dance-academy-w-the-nutcracker|eisemann-center-richardson
+ |7-00-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261207T010000Z
 DTSTART:20261207T010000Z
 DTEND:20261207T040000Z
-SUMMARY:Royal Dance Ballet Academy - The Nutcracker - Richardson
-LOCATION:Bank of America Theatre at Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=royal-dance-ballet-academ
- y-the-nutcracker-richardson%7Cbank-of-america-theatre-at-eisemann-center-r
- ichardson%7C7-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- district/plano/
+SUMMARY:Royale Ballet Dance Academy w/ The Nutcracker
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=royale-ballet-dance-acade
+ my-w-the-nutcracker%7Ceisemann-center-richardson%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:tag-team|legacy-hall-plano|8-00-pm-2026-12-06@letsdoitdallas.com
@@ -718,6 +724,32 @@ SUMMARY:Marlon Wayans
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
  mprov-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|7-00-pm-2026-12-31@letsdoitdallas.
+ com
+DTSTAMP:20270101T010000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T040000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:marlon-wayans|addison-improv-addison|10-30-pm-2026-12-31@letsdoitdallas
+ .com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:Marlon Wayans
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
+ mprov-addison%7C10-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/plano/
 END:VEVENT

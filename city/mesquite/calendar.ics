@@ -9,37 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:preschool-storytime|300-west-grubb-drive-mesquite|10-30-am-2026-12-02@l
- etsdoitdallas.com
-DTSTAMP:20261202T163000Z
-DTSTART:20261202T163000Z
-DTEND:20261202T193000Z
-SUMMARY:Preschool Storytime
-LOCATION:300 West Grubb Drive · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=preschool-storytime%7C300
- -west-grubb-drive-mesquite%7C10-30-am
-DESCRIPTION:Join us every Wednesday for stories\, playtime and bubbles! Dec
- ember 2\, 2026 10:30 AM - 11:00 AM 300 West Grubb DriveMesquite\, TX 75149
-  https://www.cityofmesquite.com/Calendar.aspx?EID=11780/639178182790000000
-  — More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
-UID:start-up-to-success-the-small-business-workshop|300-west-grubb-drive-me
- squite|12-15-pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T181500Z
-DTSTART:20261202T181500Z
-DTEND:20261202T211500Z
-SUMMARY:START UP TO SUCCESS: THE SMALL BUSINESS WORKSHOP
-LOCATION:300 West Grubb Drive · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=start-up-to-success-the-s
- mall-business-workshop%7C300-west-grubb-drive-mesquite%7C12-15-pm
-DESCRIPTION:Free\, practical workshops for current and aspiring small busin
- ess owners. No business classes required. Presented by the Dallas College 
- Entrepreneurship Program in partnership with the Mesquite Public Library S
- ystem and SPUR Mesquite. December 2\, 2026 12:15 PM - 01:00 PM 300 West 
- — More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
 UID:library-playdate|2600-oates-drive-mesquite|10-30-am-2026-12-03@letsdoit
  dallas.com
 DTSTAMP:20261203T163000Z
@@ -104,22 +73,6 @@ DESCRIPTION:Please join the Mesquite Arts Theatre for A Christmas Story. Hu
  More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-in-the-park|600-gross-rd-mesquite|02-00-pm-2026-12-05@letsdoi
- tdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:Christmas in the Park
-LOCATION:600 Gross Rd. · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=christmas-in-the-park%7C6
- 00-gross-rd-mesquite%7C02-00-pm
-DESCRIPTION:Bring your holiday spirit to Westlake Park\, 600 Gross Rd. on S
- aturday\, December 5 and Sunday\, December 6 for a two-day family friendly
-  event. Westlake Park will be transformed into a wonderland with Christmas
-  lights\, holiday music\, and festive decorations. Families will have the 
- — More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
 UID:mesquite-symphony-orchestra-presents-holiday-magic-|1527-n-galloway-ave
  -mesquite|05-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T230000Z
@@ -146,22 +99,6 @@ DESCRIPTION:Please join the Mesquite Arts Theatre for A Christmas Story. Hu
  llows 9-year-old Ralphie Parker in his quest to get a genuine Red Ryder BB
   gun under the tree for Christmas. A Christmas Story is destined to b — 
  More: https://letsdoitdallas.com/city/mesquite/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-in-the-park|600-gross-rd-mesquite|02-00-pm-2026-12-06@letsdoi
- tdallas.com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:Christmas in the Park
-LOCATION:600 Gross Rd. · Mesquite
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=christmas-in-the-park%7C6
- 00-gross-rd-mesquite%7C02-00-pm
-DESCRIPTION:Bring your holiday spirit to Westlake Park\, 600 Gross Rd. on S
- aturday\, December 5 and Sunday\, December 6 for a two-day family friendly
-  event. Westlake Park will be transformed into a wonderland with Christmas
-  lights\, holiday music\, and festive decorations. Families will have the 
- — More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 BEGIN:VEVENT
 UID:mesquite-arts-theatre-presents-a-christmas-story-|1527-n-galloway-ave-m
@@ -255,6 +192,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-at-the-ranch%7C
 DESCRIPTION:More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 BEGIN:VEVENT
+UID:christmas-in-the-park|600-gross-rd-mesquite|02-00-pm-2026-12-12@letsdoi
+ tdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:Christmas in the Park
+LOCATION:600 Gross Rd. · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-in-the-park%7C6
+ 00-gross-rd-mesquite%7C02-00-pm
+DESCRIPTION:Bring your holiday spirit to Westlake Park\, 600 Gross Rd. on S
+ aturday\, December 12 and Sunday\, December 13 for a two-day family friend
+ ly event. Westlake Park will be transformed into a wonderland with Christm
+ as lights\, holiday music\, and festive decorations. Families will have th
+  — More: https://letsdoitdallas.com/city/mesquite/
+END:VEVENT
+BEGIN:VEVENT
 UID:letters-with-santa|2600-oates-drive-mesquite|02-00-pm-2026-12-12@letsdo
  itdallas.com
 DTSTAMP:20261212T200000Z
@@ -287,6 +240,22 @@ DESCRIPTION:Celebrate the magic of the holiday season with the Mesquite Com
  festive music featuring holiday favorites\, both new and old. From beloved
   Christmas classics to exciting seasonal selections\, there will be som 
  — More: https://letsdoitdallas.com/city/mesquite/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-in-the-park|600-gross-rd-mesquite|02-00-pm-2026-12-13@letsdoi
+ tdallas.com
+DTSTAMP:20261213T200000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:Christmas in the Park
+LOCATION:600 Gross Rd. · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=christmas-in-the-park%7C6
+ 00-gross-rd-mesquite%7C02-00-pm
+DESCRIPTION:Bring your holiday spirit to Westlake Park\, 600 Gross Rd. on S
+ aturday\, December 12 and Sunday\, December 13 for a two-day family friend
+ ly event. Westlake Park will be transformed into a wonderland with Christm
+ as lights\, holiday music\, and festive decorations. Families will have th
+  — More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 BEGIN:VEVENT
 UID:mesquite-arts-theatre-presents-a-christmas-story-|1527-n-galloway-ave-m
@@ -349,5 +318,33 @@ DESCRIPTION:Join us every Wednesday for stories\, playtime and bubbles! Dec
  ember 16\, 2026 10:30 AM - 11:00 AM 300 West Grubb DriveMesquite\, TX 7514
  9 https://www.cityofmesquite.com/Calendar.aspx?EID=11782/63917818279000000
  0 — More: https://letsdoitdallas.com/city/mesquite/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-playdate|2600-oates-drive-mesquite|10-30-am-2026-12-17@letsdoit
+ dallas.com
+DTSTAMP:20261217T163000Z
+DTSTART:20261217T163000Z
+DTEND:20261217T193000Z
+SUMMARY:Library Playdate
+LOCATION:2600 Oates Drive · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=library-playdate%7C2600-o
+ ates-drive-mesquite%7C10-30-am
+DESCRIPTION:Children will be able to play\, socialize\, and learn with fun 
+ active play activities. December 17\, 2026 10:30 AM - 11:00 AM 2600 Oates 
+ DriveMesquite\, TX 75150 https://www.cityofmesquite.com/Calendar.aspx?EID=
+ 11952/639293824100000000 — More: https://letsdoitdallas.com/city/mesquit
+ e/
+END:VEVENT
+BEGIN:VEVENT
+UID:teachers-jazz-collective-|-swingle-bells-concerts|1527-n-galloway-ave-m
+ esquite|07-00-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261218T010000Z
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+SUMMARY:Teachers Jazz Collective | "Swingle Bells" Concerts
+LOCATION:1527 N. Galloway Ave. · Mesquite
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=teachers-jazz-collective-
+ %7C-swingle-bells-concerts%7C1527-n-galloway-ave-mesquite%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/mesquite/
 END:VEVENT
 END:VCALENDAR

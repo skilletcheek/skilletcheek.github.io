@@ -22,6 +22,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/music-hall-at-fair-park/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-bald-and-the-beautiful-podcast-dallas|music-hall-at-fair-park-dalla
+ s|7-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:The Bald and the Beautiful Podcast - Dallas
+LOCATION:Music Hall at Fair Park · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-bald-and-the-beautifu
+ l-podcast-dallas%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
+DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
+ las.com/venue/music-hall-at-fair-park/
+END:VEVENT
+BEGIN:VEVENT
 UID:nutcracker-magical-christmas-ballet|music-hall-at-fair-park-dallas|3-00
  -pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T210000Z

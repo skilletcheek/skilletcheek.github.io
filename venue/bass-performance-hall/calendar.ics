@@ -9,17 +9,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0
- 2@letsdoitdallas.com
-DTSTAMP:20261203T013000Z
-DTSTART:20261203T013000Z
-DTEND:20261203T043000Z
-SUMMARY:Mamma Mia! - Fort Worth
+UID:mamma-mia-|bass-performance-hall-fort-worth|1-30-pm-2026-12-03@letsdoit
+ dallas.com
+DTSTAMP:20261203T193000Z
+DTSTART:20261203T193000Z
+DTEND:20261203T223000Z
+SUMMARY:Mamma Mia!
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=mamma-mia-fort-worth%7Cba
- ss-performance-hall-fort-worth%7C7-30-pm
-DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
- om/venue/bass-performance-hall/
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=mamma-mia-%7Cbass-perform
+ ance-hall-fort-worth%7C1-30-pm
+DESCRIPTION:Runs Dec 2 – Dec 6. Escape to a sun-soaked Greek island with 
+ MAMMA MIA!\, the feel-good musical featuring the timeless hits of ABBA. As
+  a bride-to-be sets out to discover the identity of her father\, three men
+  from her mother's past return for a wedding filled with unexpected surpr 
+ — More: https://letsdoitdallas.com/venue/bass-performance-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:mamma-mia-fort-worth|bass-performance-hall-fort-worth|7-30-pm-2026-12-0

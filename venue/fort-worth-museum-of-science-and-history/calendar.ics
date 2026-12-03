@@ -10,40 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
- et-fort-worth-76107|10-00-am-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T160000Z
-DTSTART:20261202T160000Z
-DTEND:20261202T190000Z
-SUMMARY:Forces at Play
-LOCATION:Fort Worth Museum of Science and History
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=forces-at-play%7Cfort-wor
- th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
- 0-am
-DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
- eractive exhibit that explores the science behind some of the world’s mo
- st beloved sports. Through hands-on activities and historical collections\
- , visitors discover how forces like gravity\, friction\, and momentum impa
- ct t — More: https://letsdoitdallas.com/venue/fort-worth-museum-of-scien
- ce-and-history/
-END:VEVENT
-BEGIN:VEVENT
-UID:sensory-time|fort-worth-museum-of-science-and-history-1600-gendy-street
- -fort-worth-76107|3-00-pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T210000Z
-DTSTART:20261202T210000Z
-DTEND:20261203T000000Z
-SUMMARY:Sensory Time
-LOCATION:Fort Worth Museum of Science and History
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=sensory-time%7Cfort-worth
- -museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C3-00-p
- m
-DESCRIPTION:Every first Wednesday of the month\, lighting and sound will be
-  adjusted to accommodate Museum visitors needs from 3PM – 5PM. This is i
- ncluded with regular admission. — More: https://letsdoitdallas.com/venue
- /fort-worth-museum-of-science-and-history/
-END:VEVENT
-BEGIN:VEVENT
-UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
  et-fort-worth-76107|10-00-am-2026-12-03@letsdoitdallas.com
 DTSTAMP:20261203T160000Z
 DTSTART:20261203T160000Z
@@ -446,6 +412,24 @@ DTEND:20270101T190000Z
 SUMMARY:Forces at Play
 LOCATION:Fort Worth Museum of Science and History
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=forces-at-play%7Cfort-wor
+ th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
+ 0-am
+DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int
+ eractive exhibit that explores the science behind some of the world’s mo
+ st beloved sports. Through hands-on activities and historical collections\
+ , visitors discover how forces like gravity\, friction\, and momentum impa
+ ct t — More: https://letsdoitdallas.com/venue/fort-worth-museum-of-scien
+ ce-and-history/
+END:VEVENT
+BEGIN:VEVENT
+UID:forces-at-play|fort-worth-museum-of-science-and-history-1600-gendy-stre
+ et-fort-worth-76107|10-00-am-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270102T160000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T190000Z
+SUMMARY:Forces at Play
+LOCATION:Fort Worth Museum of Science and History
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=forces-at-play%7Cfort-wor
  th-museum-of-science-and-history-1600-gendy-street-fort-worth-76107%7C10-0
  0-am
 DESCRIPTION:April 25\, 2026 – February 28\, 2027 Forces at Play is an int

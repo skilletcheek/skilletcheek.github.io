@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-02@letsdoitdal
- las.com
-DTSTAMP:20261203T003000Z
-DTSTART:20261203T003000Z
-DTEND:20261203T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:tacarra-williams|arlington-improv-arlington|7-30-pm-2026-12-03@letsdoit
  dallas.com
 DTSTAMP:20261204T013000Z
@@ -382,6 +369,19 @@ SUMMARY:Test Your Mic
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=test-your-mic%7Carlington
  -improv-arlington%7C6-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-taylor|arlington-improv-arlington|10-30-pm-2026-12-31@letsdoitdalla
+ s.com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:Ron Taylor
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Carlington-im
+ prov-arlington%7C10-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT

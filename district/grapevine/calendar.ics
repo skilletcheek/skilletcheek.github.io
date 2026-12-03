@@ -11,81 +11,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+ -details-2026-12-03@letsdoitdallas.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
 SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
 LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=ice-featuring-harry-potte
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=ice-featuring-harry-potte
  r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
 DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
  t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
  rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
   breathtaking frozen displays\, two-story ice slides\, and interactive hol
   — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:stem-lab-18-|grapevine|10-00-am-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T160000Z
-DTSTART:20261202T160000Z
-DTEND:20261202T190000Z
-SUMMARY:STEM Lab (18+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=stem-lab-18-%7Cgrapevine%
- 7C10-00-am
-DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
- at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
- ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
- edgeable staff will be available to provide guidance\, tips\, and support 
- as — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:storytime-for-toddlers-preschoolers|grapevine|10-30-am-2026-12-02@letsd
- oitdallas.com
-DTSTAMP:20261202T163000Z
-DTSTART:20261202T163000Z
-DTEND:20261202T193000Z
-SUMMARY:Storytime for Toddlers/Preschoolers
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=storytime-for-toddlers-pr
- eschoolers%7Cgrapevine%7C10-30-am
-DESCRIPTION:Books\, songs\, parachutes and more! Toddlers/Preschoolers are 
- welcome and no registrations is needed. (This is a Ticketed Program\; plea
- se stop at the Children's Desk 15 minutes before the program to receive ti
- ckets. 1 per attendee.) December 2\, 2026 10:30 AM - 11:00 AM Grapevine\, 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-02@letsdoitdall
- as.com
-DTSTAMP:20261202T223000Z
-DTSTART:20261202T223000Z
-DTEND:20261203T013000Z
-SUMMARY:Open Practice and Play Night
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=open-practice-and-play-ni
- ght%7Cgrapevine%7C04-30-pm
-DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
-  ranked play. Ages 12 and up. December 2\, 2026 04:30 PM - 07:30 PM Grapev
- ine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17754/6392
- 32829710000000 — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:art-night-for-adults-18-|grapevine|06-00-pm-2026-12-02@letsdoitdallas.c
- om
-DTSTAMP:20261203T000000Z
-DTSTART:20261203T000000Z
-DTEND:20261203T030000Z
-SUMMARY:Art Night for Adults (18+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=art-night-for-adults-18-%
- 7Cgrapevine%7C06-00-pm
-DESCRIPTION:Not all art has to be Fine Art. Make Fun Art. Join us for a fun
-  evening of feel-good\, no-pressure\, creativity. All supplies will be pro
- vided. Adults only. (18+). Registration Required. December 2\, 2026 06:00 
- PM - 07:30 PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calenda 
- — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:music-movement-storytime|grapevine|10-30-am-2026-12-03@letsdoitdallas.c
@@ -1208,21 +1146,6 @@ DESCRIPTION:Books\, songs\, parachutes and more! Toddlers/Preschoolers are
   — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
-UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-16@letsdoitdall
- as.com
-DTSTAMP:20261216T223000Z
-DTSTART:20261216T223000Z
-DTEND:20261217T013000Z
-SUMMARY:Open Practice and Play Night
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=open-practice-and-play-ni
- ght%7Cgrapevine%7C04-30-pm
-DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
-  ranked play. Ages 12 and up. December 16\, 2026 04:30 PM - 07:30 PM Grape
- vine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17756/639
- 232829710000000 — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
 UID:cardmaking-with-kari-18-|grapevine|06-00-pm-2026-12-16@letsdoitdallas.c
  om
 DTSTAMP:20261217T000000Z
@@ -1237,6 +1160,68 @@ DESCRIPTION:Come make a fun card with Kari and learn some cardmaking techni
  ration Required December 16\, 2026 06:00 PM - 07:30 PM Grapevine\, TX 7605
  1 https://www.grapevinetexas.gov/Calendar.aspx?EID=17435/63915473369000 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:music-movement-storytime|grapevine|10-30-am-2026-12-17@letsdoitdallas.c
+ om
+DTSTAMP:20261217T163000Z
+DTSTART:20261217T163000Z
+DTEND:20261217T193000Z
+SUMMARY:Music & Movement Storytime
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=music-movement-storytime%
+ 7Cgrapevine%7C10-30-am
+DESCRIPTION:Books\, songs\, music\, parachutes and more! Toddlers to school
+  age are welcome! Space is limited. Tickets are available 15 minutes befor
+ e storytime. December 17\, 2026 10:30 AM - 11:00 AM Grapevine\, TX 76051 h
+ ttps://www.grapevinetexas.gov/Calendar.aspx?EID=17904/639300940360000000 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:mahjong-learn-play|grapevine|12-30-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T183000Z
+DTSTART:20261217T183000Z
+DTEND:20261217T213000Z
+SUMMARY:Mahjong: Learn & Play
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=mahjong-learn-play%7Cgrap
+ evine%7C12-30-pm
+DESCRIPTION:Learn to Play Mahjong Thursdays 12:30-4:30. Beginners\, please 
+ arrive at 12:30. Open play tables available on a first come first serve ba
+ sis\, Space is Limited. Ages 18 and up. December 17\, 2026 12:30 PM - 04:3
+ 0 PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EI 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:bilingual-storytime-english-espa-ol-|grapevine|04-30-pm-2026-12-17@lets
+ doitdallas.com
+DTSTAMP:20261217T223000Z
+DTSTART:20261217T223000Z
+DTEND:20261218T013000Z
+SUMMARY:Bilingual Storytime (English/Español)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=bilingual-storytime-engli
+ sh-espa-ol-%7Cgrapevine%7C04-30-pm
+DESCRIPTION:Join us for a fun and engaging Bilingual Storytime! Perfect for
+  children and families\, this event features stories\, songs\, and activit
+ ies in both Spanish and English. Come ready to sing\, laugh\, and explore 
+ stories together. All are welcome—no prior Spanish or English experience
+  i — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-17@letsdoitdall
+ as.com
+DTSTAMP:20261217T223000Z
+DTSTART:20261217T223000Z
+DTEND:20261218T013000Z
+SUMMARY:Open Practice and Play Night
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=open-practice-and-play-ni
+ ght%7Cgrapevine%7C04-30-pm
+DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
+  ranked play. Ages 12 and up. December 17\, 2026 04:30 PM - 07:30 PM Grape
+ vine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17756/639
+ 318121390000000 — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
@@ -1429,5 +1414,37 @@ DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \,
  ractive theater with a rotating lineup of North Texas talent\, the experie
  nce unfolds around guests as they explore\, featuring music\, dance\, come
  d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270102T140000Z
+DTSTART:20270102T140000Z
+DTEND:20270102T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T013000Z
+DTSTART:20270103T013000Z
+DTEND:20270103T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 END:VCALENDAR

@@ -9,45 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:turbo-toddlers-storytime-18-months-3-years-|desoto|10-30-am-2026-12-02@
- letsdoitdallas.com
-DTSTAMP:20261202T163000Z
-DTSTART:20261202T163000Z
-DTEND:20261202T193000Z
-SUMMARY:Turbo Toddlers Storytime (18 Months - 3 Years)
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=turbo-toddlers-storytime-
- 18-months-3-years-%7Cdesoto%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:cancelled-computer-classes-for-adults|211-e-pleasant-run-rd-desoto|12-0
- 0-pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261202T180000Z
-DTSTART:20261202T180000Z
-DTEND:20261202T210000Z
-SUMMARY:CANCELLED - Computer Classes for Adults
-LOCATION:211 E. Pleasant Run Rd. · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=cancelled-computer-classe
- s-for-adults%7C211-e-pleasant-run-rd-desoto%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:park-board|211-e-pleasant-run-road-desoto|05-30-pm-2026-12-02@letsdoitd
- allas.com
-DTSTAMP:20261202T233000Z
-DTSTART:20261202T233000Z
-DTEND:20261203T023000Z
-SUMMARY:Park Board
-LOCATION:211 E. Pleasant Run Road · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=park-board%7C211-e-pleasa
- nt-run-road-desoto%7C05-30-pm
-DESCRIPTION:This meeting will take place in the Council Chambers. December 
- 2\, 2026 05:30 PM - 07:00 PM 211 E. Pleasant Run RoadDeSoto\, TX 75115 htt
- ps://www.desototexas.gov/Calendar.aspx?EID=1750/639214326650000000 — Mor
- e: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:library-and-computer-lab-closed-2-5pm|211-e-pleasant-run-road-ste-c-des
  oto|02-00-pm-2026-12-03@letsdoitdallas.com
 DTSTAMP:20261203T200000Z
@@ -207,6 +168,20 @@ URL:https://letsdoitdallas.com/?date=2026-12-09&e=computer-classes-for-adul
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 BEGIN:VEVENT
+UID:polk-street-at-ten-mile-creek-bridge-beautification-project-virtual-pub
+ lic-meeting|desoto|07-00-pm-2026-12-09@letsdoitdallas.com
+DTSTAMP:20261210T010000Z
+DTSTART:20261210T010000Z
+DTEND:20261210T040000Z
+SUMMARY:Polk Street at Ten-Mile Creek Bridge Beautification Project - Virtu
+ al Public Meeting
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=polk-street-at-ten-mile-c
+ reek-bridge-beautification-project-virtual-public-meeting%7Cdesoto%7C07-00
+ -pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
 UID:make-it-ugly-ugly-sweater-decorating-party|211-e-pleasant-run-rd-desoto
  |04-00-pm-2026-12-10@letsdoitdallas.com
 DTSTAMP:20261210T220000Z
@@ -347,6 +322,18 @@ SUMMARY:Computer Classes for Adults - File Organization
 LOCATION:211 E. Pleasant Run Rd. · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=computer-classes-for-adul
  ts-file-organization%7C211-e-pleasant-run-rd-desoto%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-of-journaling|211-e-pleasant-run-rd-desoto|04-30-pm-2026-12-17@lets
+ doitdallas.com
+DTSTAMP:20261217T223000Z
+DTSTART:20261217T223000Z
+DTEND:20261218T013000Z
+SUMMARY:Art of Journaling
+LOCATION:211 E. Pleasant Run Rd. · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=art-of-journaling%7C211-e
+ -pleasant-run-rd-desoto%7C04-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 END:VCALENDAR

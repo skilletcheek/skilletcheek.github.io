@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:legacy-of-the-longhorn|cowtown-coliseum-fort-worth|12-30-pm-2026-12-02@
- letsdoitdallas.com
-DTSTAMP:20261202T183000Z
-DTSTART:20261202T183000Z
-DTEND:20261202T213000Z
-SUMMARY:Legacy of the Longhorn
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=legacy-of-the-longhorn%7C
- cowtown-coliseum-fort-worth%7C12-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/cowtown-coliseum/
-END:VEVENT
-BEGIN:VEVENT
 UID:legacy-of-the-longhorn|cowtown-coliseum-fort-worth|12-30-pm-2026-12-03@
  letsdoitdallas.com
 DTSTAMP:20261203T183000Z
@@ -389,19 +376,33 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/cowtown-coliseum/
 END:VEVENT
 BEGIN:VEVENT
-UID:buckin-new-years-eve-2026|cowtown-coliseum-121-east-exchange-avenue-for
- t-worth-76164|8-00-pm-2026-12-31@letsdoitdallas.com
+UID:pbr-buckin-new-years-eve|cowtown-coliseum-fort-worth|8-00-pm-2026-12-31
+ @letsdoitdallas.com
 DTSTAMP:20270101T020000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
-SUMMARY:Buckin’ New Years Eve 2026
+SUMMARY:PBR Buckin New Years Eve
 LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=buckin-new-years-eve-2026
- %7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C8-00-pm
-DESCRIPTION:Event Details Buck off 2026 and say howdy to 2027 with an unfor
- gettable night of rodeo action\, live music\, and celebration at Buckin’
-  New Year’s Eve in Cowtown Coliseum! The night will feature thrilling br
- onc riding\, heart-pounding bull riding\, and electrifying American freest
- yle — More: https://letsdoitdallas.com/venue/cowtown-coliseum/
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=pbr-buckin-new-years-eve%
+ 7Ccowtown-coliseum-fort-worth%7C8-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/cowtown-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo-1-2-matinee|cowtown-coliseum-121-east-exc
+ hange-avenue-fort-worth-76164|1-30-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270102T193000Z
+DTSTART:20270102T193000Z
+DTEND:20270102T223000Z
+SUMMARY:Stockyards Championship Rodeo 1/2 Matinee
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=stockyards-championship-r
+ odeo-1-2-matinee%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76
+ 164%7C1-30-pm
+DESCRIPTION:Event Details Bio The Stockyards Championship Rodeo is held in 
+ the historic Cowtown Coliseum\, home of the world’s first indoor rodeo. 
+ Our rodeo features timed events such as tie-down roping\, breakaway roping
+ \, team roping and barrel racing. We also offer the excitement of rough st
+  — More: https://letsdoitdallas.com/venue/cowtown-coliseum/
 END:VEVENT
 END:VCALENDAR

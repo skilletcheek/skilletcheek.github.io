@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-mavericks-vs-orlando-magic|american-airlines-center-dallas|7-00-
- pm-2026-12-02@letsdoitdallas.com
-DTSTAMP:20261203T010000Z
-DTSTART:20261203T010000Z
-DTEND:20261203T040000Z
-SUMMARY:Dallas Mavericks vs. Orlando Magic
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=dallas-mavericks-vs-orlan
- do-magic%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/venue/american-airlines-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:disney-descendants-zombies-camp-rock-worlds-collide-concert-tour|americ
  an-airlines-center-dallas|7-00-pm-2026-12-03@letsdoitdallas.com
 DTSTAMP:20261204T010000Z
@@ -221,15 +208,28 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/american-airlines-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-rangers|american-airlines-center-2500-victory-ave-dallas-75219
- |8-00-pm-2026-12-31@letsdoitdallas.com
+UID:dallas-stars-vs-new-york-rangers|american-airlines-center-dallas|8-00-p
+ m-2026-12-31@letsdoitdallas.com
 DTSTAMP:20270101T020000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
-SUMMARY:Stars vs. Rangers
+SUMMARY:Dallas Stars vs. New York Rangers
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=stars-vs-rangers%7Cameric
- an-airlines-center-2500-victory-ave-dallas-75219%7C8-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=dallas-stars-vs-new-york-
+ rangers%7Camerican-airlines-center-dallas%7C8-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-blackhawks|american-airlines-center-2500-victory-ave-dallas-75
+ 219|7-00-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T010000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
+SUMMARY:Stars vs. Blackhawks
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=stars-vs-blackhawks%7Came
+ rican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
  /
 END:VEVENT

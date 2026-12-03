@@ -9,20 +9,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:outdoor-warning-sirens-test|north-richland-hills|01-00-pm-2026-12-02@le
- tsdoitdallas.com
-DTSTAMP:20261202T190000Z
-DTSTART:20261202T190000Z
-DTEND:20261202T220000Z
-SUMMARY:Outdoor Warning Sirens Test
+UID:recycling-of-cooking-oils-grease|north-richland-hills|08-00-am-2026-12-
+ 03@letsdoitdallas.com
+DTSTAMP:20261203T140000Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Recycling of Cooking Oils & Grease
 LOCATION:North Richland Hills
-URL:https://letsdoitdallas.com/?date=2026-12-02&e=outdoor-warning-sirens-te
- st%7Cnorth-richland-hills%7C01-00-pm
-DESCRIPTION:The City of North Richland Hills conducts an audible test of th
- e 10 outdoor emergency warning sirens on the 1st Wednesday of each month. 
- The test will not be performed if threatening weather is near or there is 
- low cloud cover. December 2\, 2026 01:00 PM - 01:05 PM Citywide https: —
-  More: https://letsdoitdallas.com/city/north-richland-hills/
+URL:https://letsdoitdallas.com/?date=2026-12-03&e=recycling-of-cooking-oils
+ -grease%7Cnorth-richland-hills%7C08-00-am
+DESCRIPTION:Runs Dec 1 – Dec 4. The NRH Public Works Department will coll
+ ect used cooking oils and grease for recycling Dec. 1-4\, 2027. December 1
+ \, 2026 - December 4\, 2026 08:00 AM - 05:00 PM https://www.nrhtx.com/Cale
+ ndar.aspx?EID=7392/639318104020000000 — More: https://letsdoitdallas.com
+ /city/north-richland-hills/
 END:VEVENT
 BEGIN:VEVENT
 UID:nrh-christmas-tree-lighting|9010-grand-avenue-north-richland-hills|06-0
@@ -41,6 +41,22 @@ DESCRIPTION:Join us to kick off the Christmas season with the NRH Christmas
  — More: https://letsdoitdallas.com/city/north-richland-hills/
 END:VEVENT
 BEGIN:VEVENT
+UID:recycling-of-cooking-oils-grease|north-richland-hills|08-00-am-2026-12-
+ 04@letsdoitdallas.com
+DTSTAMP:20261204T140000Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Recycling of Cooking Oils & Grease
+LOCATION:North Richland Hills
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=recycling-of-cooking-oils
+ -grease%7Cnorth-richland-hills%7C08-00-am
+DESCRIPTION:Runs Dec 1 – Dec 4. The NRH Public Works Department will coll
+ ect used cooking oils and grease for recycling Dec. 1-4\, 2027. December 1
+ \, 2026 - December 4\, 2026 08:00 AM - 05:00 PM https://www.nrhtx.com/Cale
+ ndar.aspx?EID=7392/639318104020000000 — More: https://letsdoitdallas.com
+ /city/north-richland-hills/
+END:VEVENT
+BEGIN:VEVENT
 UID:run-run-rudolph-family-fun-5k-run-walk|6000-hawk-avenue-north-richland-
  hills|08-00-am-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T140000Z
@@ -55,6 +71,19 @@ DESCRIPTION:The annual Run Run Rudolph 5K will take place the morning of Sa
  \, all for holiday fun! Participants are encouraged to dress in fun and fe
  stive holiday attire! Hoodies are included with each PAID registration. 
  — More: https://letsdoitdallas.com/city/north-richland-hills/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-bulls-at-lone-star-brahmas|nytex-sports-centre-north-richland-h
+ ills|7-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T013000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:Houston Bulls at Lone Star Brahmas
+LOCATION:NYTEX Sports Centre · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=houston-bulls-at-lone-sta
+ r-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
+DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
+ oitdallas.com/city/north-richland-hills/
 END:VEVENT
 BEGIN:VEVENT
 UID:cpr-class|7202-dick-fisher-drive-n-nrh-public-safety-training-center-no
