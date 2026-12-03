@@ -506,15 +506,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-best-christmas-pagean
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|7-30-pm-2
- 026-12-04@letsdoitdallas.com
+UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
+ |7-30-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T013000Z
 DTSTART:20261205T013000Z
 DTEND:20261205T043000Z
-SUMMARY:The Nutcracker - Terrell
-LOCATION:Terrell Performing Arts Center
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-terrell%7C
- terrell-performing-arts-center-terrell%7C7-30-pm
+SUMMARY:The Nutcracker - Fort Worth
+LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-fort-worth
+ %7Ci-m-terrell-performing-arts-center-fort-worth%7C7-30-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  things-to-do/christmas/
 END:VEVENT
@@ -842,18 +842,6 @@ DESCRIPTION:Experience the magic of the season with a festive candlelight w
  More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:holiday-main-street-fest-parade|rowlett|05-00-pm-2026-12-05@letsdoitdal
- las.com
-DTSTAMP:20261205T230000Z
-DTSTART:20261205T230000Z
-DTEND:20261206T020000Z
-SUMMARY:Holiday Main Street Fest & Parade
-LOCATION:Rowlett
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=holiday-main-street-fest-
- parade%7Crowlett%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:mesquite-symphony-orchestra-presents-holiday-magic-|1527-n-galloway-ave
  -mesquite|05-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T230000Z
@@ -1028,15 +1016,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-best-christmas-pagean
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
- |7-30-pm-2026-12-05@letsdoitdallas.com
+UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|7-30-pm-2
+ 026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T013000Z
 DTSTART:20261206T013000Z
 DTEND:20261206T043000Z
-SUMMARY:The Nutcracker - Fort Worth
-LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-fort-worth
- %7Ci-m-terrell-performing-arts-center-fort-worth%7C7-30-pm
+SUMMARY:The Nutcracker - Terrell
+LOCATION:Terrell Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-terrell%7C
+ terrell-performing-arts-center-terrell%7C7-30-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  things-to-do/christmas/
 END:VEVENT
@@ -1912,6 +1900,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-nutcracker-presented-
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-christmas-carol-mckinney|mckinney-performing-arts-center-mckinney|8-0
+ 0-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:A Christmas Carol - McKinney
+LOCATION:McKinney Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=a-christmas-carol-mckinne
+ y%7Cmckinney-performing-arts-center-mckinney%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-nutcracker|bass-performance-hall-fort-worth|8-00-pm-2026-12-11@lets
  doitdallas.com
 DTSTAMP:20261212T020000Z
@@ -2172,6 +2173,18 @@ LOCATION:300 N Fifth Street · Garland
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-best-christmas-pagean
  t-ever-presented-by-garland-civic-theatre%7C300-n-fifth-street-garland%7C0
  2-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-main-street-parade-postponed-to-december-12|rowlett|03-00-pm-20
+ 26-12-12@letsdoitdallas.com
+DTSTAMP:20261212T210000Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:Holiday Main Street Parade POSTPONED to December 12
+LOCATION:Rowlett
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-main-street-parad
+ e-postponed-to-december-12%7Crowlett%7C03-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT

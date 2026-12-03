@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2026-12-03
- @letsdoitdallas.com
-DTSTAMP:20261203T160000Z
-DTSTART:20261203T160000Z
-DTEND:20261203T190000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C10-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
  6011|11-00-am-2026-12-03@letsdoitdallas.com
 DTSTAMP:20261203T170000Z
@@ -39,41 +26,28 @@ DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026
  ire — More: https://letsdoitdallas.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|12-00-pm-2026-12-03
- @letsdoitdallas.com
-DTSTAMP:20261203T180000Z
-DTSTART:20261203T180000Z
-DTEND:20261203T210000Z
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|1-00-pm-2026-12-03@
+ letsdoitdallas.com
+DTSTAMP:20261203T190000Z
+DTSTART:20261203T190000Z
+DTEND:20261203T220000Z
 SUMMARY:AT&T Stadium VIP Guided Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-03&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C12-00-pm
+ our%7Cat-t-stadium-arlington%7C1-00-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2026-12-03@
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|3-00-pm-2026-12-03@
  letsdoitdallas.com
-DTSTAMP:20261203T200000Z
-DTSTART:20261203T200000Z
-DTEND:20261203T230000Z
+DTSTAMP:20261203T210000Z
+DTSTART:20261203T210000Z
+DTEND:20261204T000000Z
 SUMMARY:AT&T Stadium VIP Guided Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-03&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C2-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2026-12-03@
- letsdoitdallas.com
-DTSTAMP:20261203T220000Z
-DTSTART:20261203T220000Z
-DTEND:20261204T010000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C4-00-pm
+ our%7Cat-t-stadium-arlington%7C3-00-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
@@ -885,6 +859,18 @@ DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026
  rience the magic of the holiday season at the Texas Christkindl Market\, r
  eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
  ire — More: https://letsdoitdallas.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:nctcog-transportation-public-meeting|616-six-flags-drive-arlington|12-0
+ 0-pm-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T180000Z
+DTSTART:20261214T180000Z
+DTEND:20261214T210000Z
+SUMMARY:NCTCOG Transportation Public Meeting
+LOCATION:616 Six Flags Drive · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=nctcog-transportation-pub
+ lic-meeting%7C616-six-flags-drive-arlington%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7

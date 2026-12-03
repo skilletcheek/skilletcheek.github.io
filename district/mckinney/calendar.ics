@@ -40,30 +40,6 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
-UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
- am-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T163000Z
-DTSTART:20261203T163000Z
-DTEND:20261203T193000Z
-SUMMARY:Toddler Time (16 Months-3 Years)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=toddler-time-16-months-3-
- years-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:little-explorers-3-5-years-|6861-w-eldorado-parkway-mckinney|11-30-am-2
- 026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T173000Z
-DTSTART:20261203T173000Z
-DTEND:20261203T203000Z
-SUMMARY:Little Explorers (3-5 Years)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=little-explorers-3-5-year
- s-%7C6861-w-eldorado-parkway-mckinney%7C11-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:art-challenge-6th-12th-grade-|6861-w-eldorado-parkway-mckinney|04-30-pm
  -2026-12-03@letsdoitdallas.com
 DTSTAMP:20261203T223000Z
@@ -426,6 +402,19 @@ LOCATION:6861 W Eldorado Parkway · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=nerf-attck-6th-12th-%7C68
  61-w-eldorado-parkway-mckinney%7C06-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-mckinney|mckinney-performing-arts-center-mckinney|8-0
+ 0-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:A Christmas Carol - McKinney
+LOCATION:McKinney Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=a-christmas-carol-mckinne
+ y%7Cmckinney-performing-arts-center-mckinney%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:farmers-market-storytime-all-ages-10-am|315-s-chestnut-st-mckinney|10-0
