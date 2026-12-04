@@ -9,40 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:charlie-brown-christmas-the-music-of-vince-guaraldi|scat-jazz-lounge-11
- 1-w-4th-st-fort-worth-76102|7-30-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261204T013000Z
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-SUMMARY:Charlie Brown Christmas – The Music of Vince Guaraldi
-LOCATION:Scat Jazz Lounge · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=charlie-brown-christmas-t
- he-music-of-vince-guaraldi%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7610
- 2%7C7-30-pm
-DESCRIPTION:Celebrate the magic of the season with an unforgettable evening
-  of A Charlie Brown Christmas \, featuring the timeless music of jazz lege
- nd Vince Guaraldi. From the playful swing of “Linus and Lucy” to the b
- eautiful nostalgia of “Christmas Time Is Here\,” Guaraldi’s beloved 
- melodie — More: https://letsdoitdallas.com/venue/scat-jazz-lounge/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlie-brown-christmas-the-music-of-vince-guaraldi|scat-jazz-lounge-11
- 1-w-4th-st-fort-worth-76102|9-30-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261204T033000Z
-DTSTART:20261204T033000Z
-DTEND:20261204T063000Z
-SUMMARY:Charlie Brown Christmas – The Music of Vince Guaraldi
-LOCATION:Scat Jazz Lounge · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=charlie-brown-christmas-t
- he-music-of-vince-guaraldi%7Cscat-jazz-lounge-111-w-4th-st-fort-worth-7610
- 2%7C9-30-pm
-DESCRIPTION:Celebrate the magic of the season with an unforgettable evening
-  of A Charlie Brown Christmas \, featuring the timeless music of jazz lege
- nd Vince Guaraldi. From the playful swing of “Linus and Lucy” to the b
- eautiful nostalgia of “Christmas Time Is Here\,” Guaraldi’s beloved 
- melodie — More: https://letsdoitdallas.com/venue/scat-jazz-lounge/
-END:VEVENT
-BEGIN:VEVENT
 UID:taste-of-herb|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8-00-pm-20
  26-12-04@letsdoitdallas.com
 DTSTAMP:20261205T020000Z
@@ -456,5 +422,21 @@ DESCRIPTION:It’s the coolest way to Ring a ding\, ding in the New Year. A
   beyond. Featuring entertainment by Ricki Derek & the Vegas Six. Your admi
  ssion includes hors d’ oeuvres\, party favors\, balloon drop and champag
  ne to — More: https://letsdoitdallas.com/venue/scat-jazz-lounge/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8
+ -00-pm-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270104T020000Z
+DTSTART:20270104T020000Z
+DTEND:20270104T050000Z
+SUMMARY:The Black Dog Jazz Jam
+LOCATION:Scat Jazz Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=the-black-dog-jazz-jam%7C
+ scat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
+ the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
+ nd leaders. Come sit in or just take it all in as musicians from near and 
+ far gather every Sunday and make music together. 21 & up only. — More: h
+ ttps://letsdoitdallas.com/venue/scat-jazz-lounge/
 END:VEVENT
 END:VCALENDAR

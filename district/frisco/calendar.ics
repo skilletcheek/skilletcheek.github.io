@@ -10,46 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:frosty-5k-packet-pickup|5828-nancy-jane-lane-frisco|08-00-am-2026-12-03
- @letsdoitdallas.com
-DTSTAMP:20261203T140000Z
-DTSTART:20261203T140000Z
-DTEND:20261203T170000Z
-SUMMARY:Frosty 5K Packet Pickup
-LOCATION:5828 Nancy Jane Lane · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=frosty-5k-packet-pickup%7
- C5828-nancy-jane-lane-frisco%7C08-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:plaza-live-|8802-4th-street-frisco|06-00-pm-2026-12-03@letsdoitdallas.c
- om
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T000000Z
-DTEND:20261204T030000Z
-SUMMARY:Plaza Live!
-LOCATION:8802 4th Street · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=plaza-live-%7C8802-4th-st
- reet-frisco%7C06-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:corrido-tequila-dinner-at-cantina-laredo|cantina-laredo-frisco|7-00-pm-
- 9-00-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261204T010000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:Corrido Tequila Dinner at Cantina Laredo
-LOCATION:Cantina Laredo · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=corrido-tequila-dinner-at
- -cantina-laredo%7Ccantina-laredo-frisco%7C7-00-pm-9-00-pm
-DESCRIPTION:Savor the bold flavors of modern Mexican cuisine at Cantina Lar
- edo in Frisco during an exclusive four-course tequila dinner. Guests will 
- be treated to a Corrido Tequila flight during the cocktail reception at 7 
- p.m.\, and dinner will be served at 7:30 p.m. Each course will include —
-  More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:breakfast-with-santa|8300-mckinney-rd-frisco|08-00-am-2026-12-05@letsdo
  itdallas.com
 DTSTAMP:20261205T140000Z
@@ -86,18 +46,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=saturday-music-series-at-
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:merry-main-street|6101-frisco-square-blvd-frisco|03-00-pm-2026-12-05@le
- tsdoitdallas.com
-DTSTAMP:20261205T210000Z
-DTSTART:20261205T210000Z
-DTEND:20261206T000000Z
-SUMMARY:Merry Main Street
-LOCATION:6101 Frisco Square Blvd
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=merry-main-street%7C6101-
- frisco-square-blvd-frisco%7C03-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:st-louis-city-sc-at-fc-dallas-western-conference-semifinals|toyota-stad
  ium-frisco|2-30-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261206T203000Z
@@ -119,6 +67,18 @@ SUMMARY:Bowling
 LOCATION:Frisco
 URL:https://letsdoitdallas.com/?date=2026-12-08&e=bowling%7Cfrisco%7C01-00-
  pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:merry-main-street|6101-frisco-square-blvd-frisco|05-00-pm-2026-12-08@le
+ tsdoitdallas.com
+DTSTAMP:20261208T230000Z
+DTSTART:20261208T230000Z
+DTEND:20261209T020000Z
+SUMMARY:Merry Main Street
+LOCATION:6101 Frisco Square Blvd
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=merry-main-street%7C6101-
+ frisco-square-blvd-frisco%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
@@ -209,15 +169,41 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:second-saturday-at-heritage-heritage-hollow|6455-page-street-frisco|10-
- 00-am-2026-12-12@letsdoitdallas.com
+UID:tbd-at-fc-dallas-mls-cup-conference-finals|toyota-stadium-frisco|3-30-a
+ m-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T093000Z
+DTSTART:20261212T093000Z
+DTEND:20261212T123000Z
+SUMMARY:TBD at FC Dallas - MLS Cup Conference Finals
+LOCATION:Toyota Stadium · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=tbd-at-fc-dallas-mls-cup-
+ conference-finals%7Ctoyota-stadium-frisco%7C3-30-am
+DESCRIPTION:mls event via SeatGeek. — More: https://letsdoitdallas.com/di
+ strict/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-football-nations-cup|ford-center-frisco|8-30-am-2026-12-12@letsdoit
+ dallas.com
+DTSTAMP:20261212T143000Z
+DTSTART:20261212T143000Z
+DTEND:20261212T173000Z
+SUMMARY:USA Football Nations Cup
+LOCATION:Ford Center · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=usa-football-nations-cup%
+ 7Cford-center-frisco%7C8-30-am
+DESCRIPTION:high school football event via SeatGeek. — More: https://lets
+ doitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:second-saturday-holiday-at-heritage|6455-page-street-frisco|10-00-am-20
+ 26-12-12@letsdoitdallas.com
 DTSTAMP:20261212T160000Z
 DTSTART:20261212T160000Z
 DTEND:20261212T190000Z
-SUMMARY:Second Saturday at Heritage: Heritage Hollow
+SUMMARY:Second Saturday Holiday at Heritage
 LOCATION:6455 Page Street · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=second-saturday-at-herita
- ge-heritage-hollow%7C6455-page-street-frisco%7C10-00-am
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=second-saturday-holiday-a
+ t-heritage%7C6455-page-street-frisco%7C10-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
@@ -304,6 +290,19 @@ LOCATION:Frisco
 URL:https://letsdoitdallas.com/?date=2026-12-15&e=bowling%7Cfrisco%7C01-00-
  pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:frisco-football-classic|the-ford-center-at-the-star-frisco|8-00-pm-2026
+ -12-15@letsdoitdallas.com
+DTSTAMP:20261216T020000Z
+DTSTART:20261216T020000Z
+DTEND:20261216T050000Z
+SUMMARY:Frisco Football Classic
+LOCATION:The Ford Center at the Star · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=frisco-football-classic%7
+ Cthe-ford-center-at-the-star-frisco%7C8-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:plaza-live-|8802-4th-street-frisco|06-00-pm-2026-12-17@letsdoitdallas.c
@@ -395,6 +394,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-21&e=donate-to-american-heart-
  59-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:frisco-bowl|the-ford-center-at-the-star-frisco|8-00-pm-2026-12-23@letsd
+ oitdallas.com
+DTSTAMP:20261224T020000Z
+DTSTART:20261224T020000Z
+DTEND:20261224T050000Z
+SUMMARY:Frisco Bowl
+LOCATION:The Ford Center at the Star · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=frisco-bowl%7Cthe-ford-ce
+ nter-at-the-star-frisco%7C8-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-vs-stockton-kings|fifth-third-arena-frisco|7-00-pm-2026-1

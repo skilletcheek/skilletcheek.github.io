@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7th-annual-tour-of-trees-at-trinity-falls|trinity-falls-mckinney|10-00-
- am-5-00-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T160000Z
-DTSTART:20261203T160000Z
-DTEND:20261203T190000Z
+ am-5-00-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T160000Z
+DTSTART:20261204T160000Z
+DTEND:20261204T190000Z
 SUMMARY:7th Annual Tour of Trees at Trinity Falls
 LOCATION:Trinity Falls · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=7th-annual-tour-of-trees-
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=7th-annual-tour-of-trees-
  at-trinity-falls%7Ctrinity-falls-mckinney%7C10-00-am-5-00-pm
 DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
  iday season doesn’t officially begin until they’ve walked the Tour of 
@@ -26,57 +26,19 @@ DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
  ifull — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
-UID:allen-americans-vs-kansas-city-mavericks-school-day-game|credit-union-o
- f-texas-event-center-allen|10-00-am-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T160000Z
-DTSTART:20261203T160000Z
-DTEND:20261203T190000Z
-SUMMARY:Allen Americans vs Kansas City Mavericks - School Day Game
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=allen-americans-vs-kansas
- -city-mavericks-school-day-game%7Ccredit-union-of-texas-event-center-allen
- %7C10-00-am
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:art-challenge-6th-12th-grade-|6861-w-eldorado-parkway-mckinney|04-30-pm
- -2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T223000Z
-DTSTART:20261203T223000Z
-DTEND:20261204T013000Z
-SUMMARY:Art Challenge (6th-12th Grade)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=art-challenge-6th-12th-gr
- ade-%7C6861-w-eldorado-parkway-mckinney%7C04-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261204T010000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
+UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261205T010000Z
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
 SUMMARY:A Very Stix Christmas
 LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=a-very-stix-christmas%7Cm
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=a-very-stix-christmas%7Cm
  ckinney%7C7-00-pm
 DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
  ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
  th festive events throughout the holiday season. Enjoy Pictures with Santa
  \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
  ight — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
- am-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261204T163000Z
-DTSTART:20261204T163000Z
-DTEND:20261204T193000Z
-SUMMARY:Toddler Time (16 Months-3 Years)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=toddler-time-16-months-3-
- years-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-tahoe-knight-monsters|credit-union-of-texas-event-ce
@@ -637,6 +599,29 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=anime-art-6th-12th-grade-
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
+UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
+ am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T163000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T193000Z
+SUMMARY:Toddler Time (16 Months-3 Years)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=toddler-time-16-months-3-
+ years-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-hours|hall-adults-mckinney|06-30-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T003000Z
+DTSTART:20261219T003000Z
+DTEND:20261219T033000Z
+SUMMARY:After Hours
+LOCATION:Hall (Adults) · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=after-hours%7Chall-adults
+ -mckinney%7C06-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
 UID:allen-americans-vs-rapid-city-rush|credit-union-of-texas-event-center-a
  llen|7-00-pm-2026-12-18@letsdoitdallas.com
 DTSTAMP:20261219T010000Z
@@ -699,6 +684,19 @@ SUMMARY:Allen Americans vs Savannah Ghost Pirates - NYE
 LOCATION:Credit Union of Texas Event Center · Allen
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
  ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C6-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
+ enter-allen|7-00-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T010000Z
+DTSTART:20270102T010000Z
+DTEND:20270102T040000Z
+SUMMARY:Allen Americans vs Savannah Ghost Pirates
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=allen-americans-vs-savann
+ ah-ghost-pirates%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/
 END:VEVENT

@@ -10,58 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-crimson-armada|deep-ellum-dallas|5-30-pm-2026-12-03@letsdoitdallas.
- com
-DTSTAMP:20261203T233000Z
-DTSTART:20261203T233000Z
-DTEND:20261204T023000Z
-SUMMARY:The Crimson Armada
-LOCATION:Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=the-crimson-armada%7Cdeep
- -ellum-dallas%7C5-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:kendall-street-company|deep-ellum-art-co-dallas|7-00-pm-2026-12-03@lets
- doitdallas.com
-DTSTAMP:20261204T010000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:Kendall Street Company
-LOCATION:Deep Ellum Art Co. · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=kendall-street-company%7C
- deep-ellum-art-co-dallas%7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:d-r-i-dirty-rotten-imbeciles|trees-dallas-dallas|8-00-pm-2026-12-03@let
- sdoitdallas.com
-DTSTAMP:20261204T020000Z
-DTSTART:20261204T020000Z
-DTEND:20261204T050000Z
-SUMMARY:D.R.I. - Dirty Rotten Imbeciles
-LOCATION:Trees - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=d-r-i-dirty-rotten-imbeci
- les%7Ctrees-dallas-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:mondo-cozmo|the-studio-at-the-bomb-factory-dallas|8-00-pm-2026-12-03@le
- tsdoitdallas.com
-DTSTAMP:20261204T020000Z
-DTSTART:20261204T020000Z
-DTEND:20261204T050000Z
-SUMMARY:Mondo Cozmo
-LOCATION:The Studio at the Bomb Factory · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=mondo-cozmo%7Cthe-studio-
- at-the-bomb-factory-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:catch-your-breath-16-and-under-with-parent-or-legal-guardian-|the-studi
  o-at-the-bomb-factory-dallas|7-00-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T010000Z
@@ -217,19 +165,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-emo-night-tour|trees-dallas|doors-see-listing-2026-12-11@letsdoitda
- llas.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:THE EMO NIGHT TOUR
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-emo-night-tour%7Ctree
- s-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
- ep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:flight-by-nothing-clement-hall|three-links-deep-ellum-dallas|7-00-pm-20
  26-12-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -266,6 +201,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=night-rider%7Cpuzzles-dee
  p-ellum-dallas%7C7-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-emo-night-tour-dallas|trees-dallas-dallas|8-00-pm-2026-12-11@letsdo
+ itdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:The Emo Night Tour - Dallas
+LOCATION:Trees - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-emo-night-tour-dallas
+ %7Ctrees-dallas-dallas%7C8-00-pm
+DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:gothcumbia|trees-dallas|doors-see-listing-2026-12-12@letsdoitdallas.com

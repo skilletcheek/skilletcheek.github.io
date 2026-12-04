@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:waka-flocka-flame|texas-live-arlington|7-00-pm-2026-12-03@letsdoitdalla
- s.com
-DTSTAMP:20261204T010000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:Waka Flocka Flame
-LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=waka-flocka-flame%7Ctexas
- -live-arlington%7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/texas-live/
-END:VEVENT
-BEGIN:VEVENT
 UID:big-championship-live-|texas-live-1650-east-randol-mill-road-arlington-
  76011|11-00-am-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261204T170000Z
@@ -174,5 +161,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=nye-live-with-kyle-cooke%
 DESCRIPTION:Let the confetti rain as 2027 kicks off with Sickick opening an
  d Kyle Cooke headlining! — More: https://letsdoitdallas.com/venue/texas-
  live/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-vs-new-york|texas-live-1650-east-randol-mill-road-arlington-7601
+ 1|9-00-am-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T150000Z
+DTSTART:20270103T150000Z
+DTEND:20270103T180000Z
+SUMMARY:Dallas vs New York
+LOCATION:Texas Live! · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=dallas-vs-new-york%7Ctexa
+ s-live-1650-east-randol-mill-road-arlington-76011%7C9-00-am
+DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
+ now for the ultimate game day experience. — More: https://letsdoitdallas
+ .com/venue/texas-live/
 END:VEVENT
 END:VCALENDAR

@@ -9,34 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-merry-little-sangria|lost-oak-winery-8101-county-road-802-burleson|2-
- 00-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T200000Z
-DTSTART:20261203T200000Z
-DTEND:20261203T230000Z
-SUMMARY:A Merry Little Sangria
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=a-merry-little-sangria%7C
- lost-oak-winery-8101-county-road-802-burleson%7C2-00-pm
-DESCRIPTION:Unwind with holiday sangria and fire pits every Thursday in Dec
- ember! Make Thursdays your holiday reset. Every Thursday in December\, unw
- ind at Lost Oak Winery with a glass of our Holiday Sangria paired with dar
- k chocolate wafers \; a simple\, cozy treat to sip and savor. Grab a sea 
- — More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:brayden-stewart|hoots-burleson|8-00-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261204T020000Z
-DTSTART:20261204T020000Z
-DTEND:20261204T050000Z
-SUMMARY:Brayden Stewart
-LOCATION:Hoots · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=brayden-stewart%7Choots-b
- urleson%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
 UID:loteria-game-night|lost-oak-winery-8101-county-road-802-burleson|7-00-p
  m-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T010000Z
@@ -208,6 +180,18 @@ DESCRIPTION:It’s time to get ugly… Christmas sweater ugly\, that is! Jo
  10 PM for a night of festive fun\, wine\, and holiday shenanigans! It’s 
  time to break out the tinsel\, tacky sweaters\, flashing lights\, and all 
  the holiday — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:marcy-grace|hoots-burleson|8-30-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T023000Z
+DTSTART:20261212T023000Z
+DTEND:20261212T053000Z
+SUMMARY:Marcy Grace
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=marcy-grace%7Choots-burle
+ son%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
@@ -511,9 +495,9 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=a-sparkling-new-year-at-l
  ost-oak-winery%7Clost-oak-winery-8101-county-road-802-burleson%7C8-00-pm
 DESCRIPTION:Ring in 2027 with style at Lost Oak Winery’s NYE Celebration 
  inside our elegant Event Venue! Dance the night away with a DJ High Octane
- \, strike a pose in the festive photo booth\, and sip your way into the ne
- w year with your favorite Lost Oak wines. Additionally\, we’ll have prem
- iu — More: https://letsdoitdallas.com/city/burleson/
+  \, strike a pose in the festive photo booth\, and sip your way into the n
+ ew year with your favorite Lost Oak wines. Additionally\, we’ll have pre
+ mi — More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
@@ -546,5 +530,21 @@ DESCRIPTION:Experience the magic of the season with a festive candlelight w
  ry glass of wine of your choice before setting off through our vineyards t
  o discover Christmas traditions from around the world. Follow the war — 
  More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-00-pm-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T210000Z
+DTSTART:20270103T210000Z
+DTEND:20270104T000000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-00-pm
+DESCRIPTION:Sundays | 3:00 PM & 4:30 PM Elevate your weekend with an exclus
+ ive\, guided journey through four premium Texas wine & food pairings. Disc
+ over the perfect harmony between iconic seasonal flavors and our award-win
+ ning wines in a beautiful winery setting. Perfect for wine enthusiasts —
+  More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 END:VCALENDAR

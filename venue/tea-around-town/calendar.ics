@@ -10,22 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T140000Z
-DTSTART:20261203T140000Z
-DTEND:20261203T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/venue/tea-around-town/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261204T140000Z
 DTSTART:20261204T140000Z
@@ -497,6 +481,22 @@ DTEND:20270102T170000Z
 SUMMARY:Tea Around Town® Dallas
 LOCATION:Tea Around Town · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/venue/tea-around-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T140000Z
+DTSTART:20270103T140000Z
+DTEND:20270103T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=tea-around-town-dallas%7C
  tea-around-town-646-main-street-dallas-75202%7C8-00-am
 DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  as brings vibrant city views and a cozy afternoon tea experience aboard ou

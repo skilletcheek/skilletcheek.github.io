@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
- 03@letsdoitdallas.com
-DTSTAMP:20261203T200000Z
-DTSTART:20261203T200000Z
-DTEND:20261203T230000Z
+ 04@letsdoitdallas.com
+DTSTAMP:20261204T200000Z
+DTSTART:20261204T200000Z
+DTEND:20261204T230000Z
 SUMMARY:The Nutcracker
 LOCATION:Texas Ballet Theatre · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=the-nutcracker%7Ctexas-ba
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker%7Ctexas-ba
  llet-theatre-richardson%7C2-00-pm-8-00-pm
 DESCRIPTION:Runs Dec 1 – Dec 6. Presented by Texas Ballet Theater\, this 
  timeless holiday classic follows young Clara through a dreamlike journey f
@@ -26,33 +26,20 @@ DESCRIPTION:Runs Dec 1 – Dec 6. Presented by Texas Ballet Theater\, this
  Nut — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-03@let
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-04@let
  sdoitdallas.com
-DTSTAMP:20261203T230000Z
-DTSTART:20261203T230000Z
-DTEND:20261204T020000Z
+DTSTAMP:20261204T230000Z
+DTSTART:20261204T230000Z
+DTEND:20261205T020000Z
 SUMMARY:Vitruvian Lights
 LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=vitruvian-lights%7Cvitruv
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=vitruvian-lights%7Cvitruv
  ian-park-addison%7C5-00-pm-11-00-pm
 DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
  o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
  hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
  70 trees\, creating a festive experience for visitors to enjoy. Guests are
   — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:robyn-schall|addison-improv-addison|7-30-pm-2026-12-03@letsdoitdallas.c
- om
-DTSTAMP:20261204T013000Z
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-SUMMARY:Robyn Schall
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=robyn-schall%7Caddison-im
- prov-addison%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-tribute-to-michael-buble-christmas-at-the-addison|addison-circle-park
@@ -428,6 +415,31 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
+UID:wild-boys|legacy-hall-plano|8-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:Wild Boys
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=wild-boys%7Clegacy-hall-p
+ lano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:aida-rodriguez|mic-drop-comedy-plano-plano|9-30-pm-2026-12-11@letsdoitd
+ allas.com
+DTSTAMP:20261212T033000Z
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Aida Rodriguez
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=aida-rodriguez%7Cmic-drop
+ -comedy-plano-plano%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:chris-o-connor|addison-improv-addison|9-45-pm-2026-12-11@letsdoitdallas
  .com
 DTSTAMP:20261212T034500Z
@@ -553,6 +565,19 @@ SUMMARY:Fiona Cauley
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=fiona-cauley%7Caddison-im
  prov-addison%7C7-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:addison-s-8x8|addison-improv-addison|7-00-pm-2026-12-17@letsdoitdallas.
+ com
+DTSTAMP:20261218T010000Z
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+SUMMARY:Addison's  8x8
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=addison-s-8x8%7Caddison-i
+ mprov-addison%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
 END:VEVENT
@@ -750,6 +775,30 @@ SUMMARY:Marlon Wayans
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
  mprov-addison%7C10-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|7-30-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T013000Z
+DTSTART:20270102T013000Z
+DTEND:20270102T043000Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|9-45-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T034500Z
+DTSTART:20270102T034500Z
+DTEND:20270102T064500Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/plano/
 END:VEVENT

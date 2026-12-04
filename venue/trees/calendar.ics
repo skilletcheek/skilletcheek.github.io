@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d-r-i-dirty-rotten-imbeciles|trees-dallas-dallas|8-00-pm-2026-12-03@let
- sdoitdallas.com
-DTSTAMP:20261204T020000Z
-DTSTART:20261204T020000Z
-DTEND:20261204T050000Z
-SUMMARY:D.R.I. - Dirty Rotten Imbeciles
-LOCATION:Trees - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=d-r-i-dirty-rotten-imbeci
- les%7Ctrees-dallas-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/trees/
-END:VEVENT
-BEGIN:VEVENT
 UID:letdown|trees-dallas|8-00-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T020000Z
 DTSTART:20261205T020000Z
@@ -59,17 +46,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/trees/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-emo-night-tour|trees-dallas|doors-see-listing-2026-12-11@letsdoitda
- llas.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:THE EMO NIGHT TOUR
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-emo-night-tour%7Ctree
- s-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/venue/trees
- /
+UID:the-emo-night-tour-dallas|trees-dallas-dallas|8-00-pm-2026-12-11@letsdo
+ itdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:The Emo Night Tour - Dallas
+LOCATION:Trees - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-emo-night-tour-dallas
+ %7Ctrees-dallas-dallas%7C8-00-pm
+DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
+ las.com/venue/trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:gothcumbia|trees-dallas|doors-see-listing-2026-12-12@letsdoitdallas.com

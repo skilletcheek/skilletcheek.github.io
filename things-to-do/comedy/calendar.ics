@@ -10,58 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:we-own-the-laughs|dallas-comedy-club-mainstage-theater-dallas|7-00-pm-2
- 026-12-03@letsdoitdallas.com
-DTSTAMP:20261204T010000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:We Own the Laughs
-LOCATION:Dallas Comedy Club - Mainstage Theater
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=we-own-the-laughs%7Cdalla
- s-comedy-club-mainstage-theater-dallas%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:jack-fm-presents-josh-wolf|punch-line-irving-irving|7-30-pm-2026-12-03@
- letsdoitdallas.com
-DTSTAMP:20261204T013000Z
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-SUMMARY:JACK-FM Presents: Josh Wolf
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=jack-fm-presents-josh-wol
- f%7Cpunch-line-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:robyn-schall|addison-improv-addison|7-30-pm-2026-12-03@letsdoitdallas.c
- om
-DTSTAMP:20261204T013000Z
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-SUMMARY:Robyn Schall
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=robyn-schall%7Caddison-im
- prov-addison%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:tacarra-williams|arlington-improv-arlington|7-30-pm-2026-12-03@letsdoit
- dallas.com
-DTSTAMP:20261204T013000Z
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-SUMMARY:Tacarra Williams
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=tacarra-williams%7Carling
- ton-improv-arlington%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:jack-fm-presents-josh-wolf|punch-line-irving-irving|7-00-pm-2026-12-04@
  letsdoitdallas.com
 DTSTAMP:20261205T010000Z
@@ -911,6 +859,45 @@ DESCRIPTION:Uncle Lazer: Live in Fort Worth Some comedians play it safe. Un
  t — More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:prime-time-comedy|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2
+ 026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T023000Z
+DTSTART:20261212T023000Z
+DTEND:20261212T053000Z
+SUMMARY:Prime Time Comedy
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=prime-time-comedy%7Cdalla
+ s-comedy-club-mainstage-theater-dallas%7C8-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:adam-hunter|hyena-s-comedy-night-club-fort-worth-fort-worth|9-30-pm-202
+ 6-12-11@letsdoitdallas.com
+DTSTAMP:20261212T033000Z
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Adam Hunter
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=adam-hunter%7Chyena-s-com
+ edy-night-club-fort-worth-fort-worth%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:aida-rodriguez|mic-drop-comedy-plano-plano|9-30-pm-2026-12-11@letsdoitd
+ allas.com
+DTSTAMP:20261212T033000Z
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Aida Rodriguez
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=aida-rodriguez%7Cmic-drop
+ -comedy-plano-plano%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2026-12-11@letsdoitdal
  las.com
 DTSTAMP:20261212T033000Z
@@ -922,6 +909,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=comedy-allstars%7Cpunch-l
  ine-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:matthew-broussard|dallas-comedy-club-mainstage-theater-dallas|9-30-pm-2
+ 026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T033000Z
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Matthew Broussard
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=matthew-broussard%7Cdalla
+ s-comedy-club-mainstage-theater-dallas%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:uncle-lazer-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100
@@ -965,6 +965,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=chris-o-connor%7Caddison-
  improv-addison%7C9-45-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:dustin-ybarra|hyena-s-comedy-nightclub-dallas-dallas|10-00-pm-2026-12-1
+ 1@letsdoitdallas.com
+DTSTAMP:20261212T040000Z
+DTSTART:20261212T040000Z
+DTEND:20261212T070000Z
+SUMMARY:Dustin Ybarra
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=dustin-ybarra%7Chyena-s-c
+ omedy-nightclub-dallas-dallas%7C10-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
@@ -1263,6 +1276,19 @@ DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:addison-s-8x8|addison-improv-addison|7-00-pm-2026-12-17@letsdoitdallas.
+ com
+DTSTAMP:20261218T010000Z
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+SUMMARY:Addison's  8x8
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=addison-s-8x8%7Caddison-i
+ mprov-addison%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|7-30-pm-
  2026-12-17@letsdoitdallas.com
 DTSTAMP:20261218T013000Z
@@ -1326,6 +1352,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=alfred-robles-vatos-with-
  gatos-tour%7Carlington-improv-arlington%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:lucky-poets-open-mic|100-james-collins-boulevard-duncanville|07-30-pm-2
+ 026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Lucky Poets Open Mic
+LOCATION:100 James Collins Boulevard · Duncanville
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=lucky-poets-open-mic%7C10
+ 0-james-collins-boulevard-duncanville%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|9-00-pm-2026-12-18@letsdoitdall
@@ -1923,6 +1961,30 @@ SUMMARY:Ron Taylor
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Carlington-im
  prov-arlington%7C10-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|7-30-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T013000Z
+DTSTART:20270102T013000Z
+DTEND:20270102T043000Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|9-45-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T034500Z
+DTSTART:20270102T034500Z
+DTEND:20270102T064500Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT

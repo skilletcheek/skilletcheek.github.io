@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:robyn-schall|addison-improv-addison|7-30-pm-2026-12-03@letsdoitdallas.c
- om
-DTSTAMP:20261204T013000Z
-DTSTART:20261204T013000Z
-DTEND:20261204T043000Z
-SUMMARY:Robyn Schall
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=robyn-schall%7Caddison-im
- prov-addison%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:natasha-leggero|addison-improv-addison|7-30-pm-2026-12-04@letsdoitdalla
  s.com
 DTSTAMP:20261205T013000Z
@@ -187,6 +174,19 @@ SUMMARY:Fiona Cauley
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=fiona-cauley%7Caddison-im
  prov-addison%7C7-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:addison-s-8x8|addison-improv-addison|7-00-pm-2026-12-17@letsdoitdallas.
+ com
+DTSTAMP:20261218T010000Z
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+SUMMARY:Addison's  8x8
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=addison-s-8x8%7Caddison-i
+ mprov-addison%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/addison-improv/
 END:VEVENT
@@ -384,6 +384,30 @@ SUMMARY:Marlon Wayans
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
  mprov-addison%7C10-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|7-30-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T013000Z
+DTSTART:20270102T013000Z
+DTEND:20270102T043000Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|9-45-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T034500Z
+DTSTART:20270102T034500Z
+DTEND:20270102T064500Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
 END:VEVENT

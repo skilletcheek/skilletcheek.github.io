@@ -11,66 +11,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+ -details-2026-12-04@letsdoitdallas.com
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
 LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=ice-featuring-harry-potte
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=ice-featuring-harry-potte
  r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
 DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
  t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
  rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
   breathtaking frozen displays\, two-story ice slides\, and interactive hol
   — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:mahjong-learn-play|grapevine|12-30-pm-2026-12-03@letsdoitdallas.com
-DTSTAMP:20261203T183000Z
-DTSTART:20261203T183000Z
-DTEND:20261203T213000Z
-SUMMARY:Mahjong: Learn & Play
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=mahjong-learn-play%7Cgrap
- evine%7C12-30-pm
-DESCRIPTION:Learn to Play Mahjong Thursdays 12:30-4:30. Beginners\, please 
- arrive at 12:30. Open play tables available on a first come first serve ba
- sis\, Space is Limited. Ages 18 and up. December 3\, 2026 12:30 PM - 04:30
-  PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:virtual-author-talk-with-helen-scheuerer|grapevine|06-00-pm-2026-12-03@
- letsdoitdallas.com
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T000000Z
-DTEND:20261204T030000Z
-SUMMARY:Virtual Author Talk with Helen Scheuerer
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=virtual-author-talk-with-
- helen-scheuerer%7Cgrapevine%7C06-00-pm
-DESCRIPTION:Join us virtually for a downright intoxicating conversation wit
- h bestselling fantasy author Helen Scheuerer as we delve into her thrillin
- g new novel\, Kiss of the Black Flame. December 3\, 2026 06:00 PM - 11:59 
- PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:47th-annual-parade-of-lights|grapevine|7-00-pm-2026-12-03@letsdoitdalla
- s.com
-DTSTAMP:20261204T010000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:47th Annual Parade of Lights
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-03&e=47th-annual-parade-of-lig
- hts%7Cgrapevine%7C7-00-pm
-DESCRIPTION:The annual Parade of Lights lights up Historic Main Street with
-  more than 100 dazzling lighted floats and marching bands! This family-fri
- endly tradition offers festive fun for all ages and kicks off at 7 p.m. wi
- th Santa Claus making a special appearance on the final float. Come e — 
- More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
@@ -87,22 +40,6 @@ DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \,
  ractive theater with a rotating lineup of North Texas talent\, the experie
  nce unfolds around guests as they explore\, featuring music\, dance\, come
  d — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:lifelong-learners-ages-55-|grapevine|10-00-am-2026-12-04@letsdoitdallas
- .com
-DTSTAMP:20261204T160000Z
-DTSTART:20261204T160000Z
-DTEND:20261204T190000Z
-SUMMARY:Lifelong Learners (Ages 55+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=lifelong-learners-ages-55
- -%7Cgrapevine%7C10-00-am
-DESCRIPTION:Our Lifelong Learners program invites adults ages 55+ to gather
- \, learn\, and create together on the first Friday of each month from 10:0
- 0–11:30 a.m. The library provides all supplies and step-by-step instruct
- ion—just bring your curiosity! No registration required. This month’s 
- act — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:maker-arts-18-|grapevine|10-00-am-2026-12-04@letsdoitdallas.com
@@ -1029,11 +966,11 @@ SUMMARY:Tinker\, Create\, Innovate: 3D Adventure with TinkerCAD
 LOCATION:Grapevine
 URL:https://letsdoitdallas.com/?date=2026-12-14&e=tinker-create-innovate-3d
  -adventure-with-tinkercad%7Cgrapevine%7C05-30-pm
-DESCRIPTION:Who: Ages 8+ When: Monday\, December 14th\, from 5:30 to 6:30 p
- m Where: The Grapevine Library Esports Academy No Registration Required. D
- ecember 14\, 2026 05:30 PM - 06:30 PM Grapevine\, TX 76051 https://www.gra
- pevinetexas.gov/Calendar.aspx?EID=17931/639304516670000000 — More: https
- ://letsdoitdallas.com/district/grapevine/
+DESCRIPTION:Who: Kids/Teens ages 8-16 When: Monday\, December 14th\, from 5
+ :30 to 6:30 pm Where: The Grapevine Library Esports Academy No Registratio
+ n Required. December 14\, 2026 05:30 PM - 06:30 PM Grapevine\, TX 76051 ht
+ tps://www.grapevinetexas.gov/Calendar.aspx?EID=17928/639304509670000000 
+ — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:express-yourself-writers-club-for-adults|grapevine|06-00-pm-2026-12-14@
@@ -1222,6 +1159,21 @@ DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \,
  ractive theater with a rotating lineup of North Texas talent\, the experie
  nce unfolds around guests as they explore\, featuring music\, dance\, come
  d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:maker-arts-18-|grapevine|10-00-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T160000Z
+DTSTART:20261218T160000Z
+DTEND:20261218T190000Z
+SUMMARY:Maker Arts (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=maker-arts-18-%7Cgrapevin
+ e%7C10-00-am
+DESCRIPTION:Bring your own fiber arts project or junk journal and enjoy ope
+ n studio time working alongside others. This open session gives you access
+  to sewing machines\, fiber arts equipment and journal supplies. Open to a
+ dults 18+\, library card in good standing required. December 18\, 2026 1 
+ — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
@@ -1430,5 +1382,21 @@ DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
  od from eight chef-inspired global kitchens as well as specialty crafted c
  ocktails and performances by some of the best local artists and bands — 
  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T140000Z
+DTSTART:20270103T140000Z
+DTEND:20270103T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 END:VCALENDAR

@@ -60,18 +60,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-secret-sisters-with-special-guest-caleb-elliott|the-kessler-theater
- -oak-cliff-dallas|doors-see-listing-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:The Secret Sisters with special guest Caleb Elliott
+UID:the-secret-sisters|the-kessler-theater-dallas|8-00-pm-2026-12-11@letsdo
+ itdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:The Secret Sisters
 LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-secret-sisters-with-s
- pecial-guest-caleb-elliott%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-
- see-listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/venue/the-kessler-theater/
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-secret-sisters%7Cthe-
+ kessler-theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:joshua-ray-walker-plus-a-special-screening-of-thank-you-for-listening-|
