@@ -26,21 +26,6 @@ DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026
  ire — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:senior-christmas-lunch|bedford|11-30-am-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261204T173000Z
-DTSTART:20261204T173000Z
-DTEND:20261204T203000Z
-SUMMARY:Senior Christmas Lunch
-LOCATION:Bedford
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=senior-christmas-lunch%7C
- bedford%7C11-30-am
-DESCRIPTION:Just us for a great Christmas Lunch hosted by the Bedford Senio
- r Activity Center. Must pre-register to attend December 4\, 2026 11:30 AM 
- - 12:30 PM Bedford\, TX 76021 https://bedfordtx.gov/Calendar.aspx?EID=1921
- 3/639305916490000000 — More: https://letsdoitdallas.com/things-to-do/chr
- istmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
  04@letsdoitdallas.com
 DTSTAMP:20261204T200000Z
@@ -366,29 +351,30 @@ DESCRIPTION:family event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
- |7-30-pm-2026-12-04@letsdoitdallas.com
+UID:the-best-christmas-pageant-ever-presented-by-garland-civic-theatre|300-
+ n-fifth-street-garland|07-30-pm-2026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T013000Z
 DTSTART:20261205T013000Z
 DTEND:20261205T043000Z
-SUMMARY:The Nutcracker - Fort Worth
-LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-fort-worth
- %7Ci-m-terrell-performing-arts-center-fort-worth%7C7-30-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- things-to-do/christmas/
+SUMMARY:The Best Christmas Pageant Ever presented by Garland Civic Theatre
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-best-christmas-pagean
+ t-ever-presented-by-garland-civic-theatre%7C300-n-fifth-street-garland%7C0
+ 7-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
- t-garland|07-30-pm-2026-12-04@letsdoitdallas.com
+UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|7-30-pm-2
+ 026-12-04@letsdoitdallas.com
 DTSTAMP:20261205T013000Z
 DTSTART:20261205T013000Z
 DTEND:20261205T043000Z
-SUMMARY:The Nutcracker presented by the Dallas Ballet Company
-LOCATION:300 N Fifth Street · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-presented-
- by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C07-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
+SUMMARY:The Nutcracker - Terrell
+LOCATION:Terrell Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-nutcracker-terrell%7C
+ terrell-performing-arts-center-terrell%7C7-30-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker-w-texas-ballet-theater|margot-and-bill-winspear-opera-ho
@@ -596,15 +582,15 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
- |2-00-pm-2026-12-05@letsdoitdallas.com
+UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|2-00-pm-2
+ 026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T200000Z
 DTSTART:20261205T200000Z
 DTEND:20261205T230000Z
-SUMMARY:The Nutcracker - Fort Worth
-LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-fort-worth
- %7Ci-m-terrell-performing-arts-center-fort-worth%7C2-00-pm
+SUMMARY:The Nutcracker - Terrell
+LOCATION:Terrell Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-terrell%7C
+ terrell-performing-arts-center-terrell%7C2-00-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  things-to-do/christmas/
 END:VEVENT
@@ -787,6 +773,19 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
+ 30-pm-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261206T013000Z
+DTSTART:20261206T013000Z
+DTEND:20261206T043000Z
+SUMMARY:A Christmas Carol - Carrollton
+LOCATION:Carrollton Plaza Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=a-christmas-carol-carroll
+ ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:charles-dickens-a-christmas-carol-presented-by-company-of-rowlett-perfo
  rmers|521-w-state-street-garland|07-30-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T013000Z
@@ -875,15 +874,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-best-christmas-pagean
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|7-30-pm-2
- 026-12-05@letsdoitdallas.com
+UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
+ |7-30-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T013000Z
 DTSTART:20261206T013000Z
 DTEND:20261206T043000Z
-SUMMARY:The Nutcracker - Terrell
-LOCATION:Terrell Performing Arts Center
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-terrell%7C
- terrell-performing-arts-center-terrell%7C7-30-pm
+SUMMARY:The Nutcracker - Fort Worth
+LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-fort-worth
+ %7Ci-m-terrell-performing-arts-center-fort-worth%7C7-30-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  things-to-do/christmas/
 END:VEVENT
@@ -1949,6 +1948,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=71st-annual-christmas-par
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|1-00-pm-2026-12-12@
+ letsdoitdallas.com
+DTSTAMP:20261212T190000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:A Christmas Carol - Fort Worth
+LOCATION:Casa Manana · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-fort-wo
+ rth%7Ccasa-manana-fort-worth%7C1-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:holiday-candlemaking-adults-|6861-w-eldorado-parkway-mckinney|01-00-pm-
  2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T190000Z
@@ -1974,6 +1986,19 @@ DESCRIPTION:Join us for Santa Story Time! December 12\, 2026 01:00 PM - 02:
  00 PM 4700 Drexel DrHighland Park\, TX 75205 https://www.hptx.org/Calendar
  .aspx?EID=5389/639260419920000000 — More: https://letsdoitdallas.com/thi
  ngs-to-do/christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-mckinney|mckinney-performing-arts-center-mckinney|1-3
+ 0-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T193000Z
+DTSTART:20261212T193000Z
+DTEND:20261212T223000Z
+SUMMARY:A Christmas Carol - McKinney
+LOCATION:McKinney Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-mckinne
+ y%7Cmckinney-performing-arts-center-mckinney%7C1-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
