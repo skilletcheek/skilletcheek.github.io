@@ -10,88 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:big-championship-live-|texas-live-1650-east-randol-mill-road-arlington-
- 76011|11-00-am-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261204T170000Z
-DTSTART:20261204T170000Z
-DTEND:20261204T200000Z
-SUMMARY:Big Championship Live!
-LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=big-championship-live-%7C
- texas-live-1650-east-randol-mill-road-arlington-76011%7C11-00-am
-DESCRIPTION:The showdown we’ve all been waiting for—catch every play on
-  our 100-ft screen with arena-level fan energy at — More: https://letsdo
- itdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261204T170000Z
-DTSTART:20261204T170000Z
-DTEND:20261204T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:big-12-football-championship|at-t-stadium-arlington|7-00-pm-2026-12-04@
- letsdoitdallas.com
-DTSTAMP:20261205T010000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Big 12 Football Championship
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=big-12-football-champions
- hip%7Cat-t-stadium-arlington%7C7-00-pm
-DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
- as.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:tacarra-williams|arlington-improv-arlington|7-30-pm-2026-12-04@letsdoit
- dallas.com
-DTSTAMP:20261205T013000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:Tacarra Williams
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=tacarra-williams%7Carling
- ton-improv-arlington%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:tacarra-williams|arlington-improv-arlington|9-45-pm-2026-12-04@letsdoit
- dallas.com
-DTSTAMP:20261205T034500Z
-DTSTART:20261205T034500Z
-DTEND:20261205T064500Z
-SUMMARY:Tacarra Williams
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=tacarra-williams%7Carling
- ton-improv-arlington%7C9-45-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|9-00-am-2026-12-05@
- letsdoitdallas.com
-DTSTAMP:20261205T150000Z
-DTSTART:20261205T150000Z
-DTEND:20261205T180000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C9-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|11-00-am-2026-12-05
  @letsdoitdallas.com
 DTSTAMP:20261205T170000Z
@@ -718,6 +636,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2026-12-12@
+ letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C2-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:army-vs-navy-watch-party|texas-live-1650-east-randol-mill-road-arlingto
  n-76011|2-00-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T200000Z
@@ -732,6 +663,32 @@ DESCRIPTION:Only one college football game for this Saturday. Watch every p
  t/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:stetson-womens-bb-at-ut-arlington-womens-bb|college-park-center-arlingt
+ on|2-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:Stetson Womens BB at UT Arlington Womens BB
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=stetson-womens-bb-at-ut-a
+ rlington-womens-bb%7Ccollege-park-center-arlington%7C2-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2026-12-12@
+ letsdoitdallas.com
+DTSTAMP:20261212T220000Z
+DTSTART:20261212T220000Z
+DTEND:20261213T010000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C4-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arnez-j|arlington-improv-arlington|7-00-pm-2026-12-12@letsdoitdallas.co
  m
 DTSTAMP:20261213T010000Z
@@ -743,6 +700,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=arnez-j%7Carlington-impro
  v-arlington%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-with-the-petersens|arlington-music-hall-arlington|7-30-pm-202
+ 6-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Christmas with the Petersens
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=christmas-with-the-peters
+ ens%7Carlington-music-hall-arlington%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:arnez-j|arlington-improv-arlington|9-30-pm-2026-12-12@letsdoitdallas.co
@@ -1342,15 +1312,16 @@ DESCRIPTION:The 2026 Dallas football season is coming—reserve your table
  .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-york-giants-vs-dallas-cowboys|at-t-stadium-1-at-t-way-arlington-760
- 11|12-00-pm-2027-01-03@letsdoitdallas.com
+UID:dallas-cowboys-vs-new-york-giants|at-t-stadium-arlington|12-00-pm-2027-
+ 01-03@letsdoitdallas.com
 DTSTAMP:20270103T180000Z
 DTSTART:20270103T180000Z
 DTEND:20270103T210000Z
-SUMMARY:New York Giants vs. Dallas Cowboys
+SUMMARY:Dallas Cowboys vs. New York Giants
 LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-03&e=new-york-giants-vs-dallas
- -cowboys%7Cat-t-stadium-1-at-t-way-arlington-76011%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/arlington/
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=dallas-cowboys-vs-new-yor
+ k-giants%7Cat-t-stadium-arlington%7C12-00-pm
+DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
+ as.com/district/arlington/
 END:VEVENT
 END:VCALENDAR

@@ -22,18 +22,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=breakfast-with-santa%7C83
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:frosty-5k|6101-frisco-square-blvd-frisco|08-00-am-2026-12-05@letsdoitda
- llas.com
-DTSTAMP:20261205T140000Z
-DTSTART:20261205T140000Z
-DTEND:20261205T170000Z
-SUMMARY:Frosty 5K
-LOCATION:6101 Frisco Square Blvd
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=frosty-5k%7C6101-frisco-s
- quare-blvd-frisco%7C08-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
  sco|11-00-am-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T170000Z
@@ -342,6 +330,18 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
+ sco|11-00-am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T170000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:Saturday Music Series at Frisco Fresh Market
+LOCATION:9215 John W. Elliott Dr · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=saturday-music-series-at-
+ frisco-fresh-market%7C9215-john-w-elliott-dr-frisco%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-college-classic-saturday|fifth-third-arena-frisco|5-00-pm
  -2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T230000Z
@@ -418,6 +418,19 @@ SUMMARY:Texas Legends vs. Stockton Kings
 LOCATION:Fifth Third Arena · Frisco
 URL:https://letsdoitdallas.com/?date=2026-12-28&e=texas-legends-vs-stockton
  -kings%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-vs-valley-suns|fifth-third-arena-frisco|7-00-pm-2027-01-0
+ 2@letsdoitdallas.com
+DTSTAMP:20270103T010000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
+SUMMARY:Texas Legends vs. Valley Suns
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=texas-legends-vs-valley-s
+ uns%7Cfifth-third-arena-frisco%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT

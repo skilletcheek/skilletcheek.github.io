@@ -10,32 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2026-
- 12-04@letsdoitdallas.com
-DTSTAMP:20261205T013000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:neal-mccoy-ages-18-|billy-bob-s-fort-worth|10-00-pm-2026-12-04@letsdoit
- dallas.com
-DTSTAMP:20261205T040000Z
-DTSTART:20261205T040000Z
-DTEND:20261205T070000Z
-SUMMARY:Neal McCoy - Ages 18+
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=neal-mccoy-ages-18-%7Cbil
- ly-bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
  12-05@letsdoitdallas.com
 DTSTAMP:20261205T193000Z
@@ -606,20 +580,42 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo-1-3-matinee|cowtown-coliseum-121-east-exc
- hange-avenue-fort-worth-76164|1-30-pm-2027-01-03@letsdoitdallas.com
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-02@letsdoitdallas.com
+DTSTAMP:20270103T013000Z
+DTSTART:20270103T013000Z
+DTEND:20270103T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-bellamy-brothers-ages-18-|billy-bob-s-fort-worth|10-00-pm-2027-01-0
+ 2@letsdoitdallas.com
+DTSTAMP:20270103T040000Z
+DTSTART:20270103T040000Z
+DTEND:20270103T070000Z
+SUMMARY:The Bellamy Brothers - Ages 18+
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=the-bellamy-brothers-ages
+ -18-%7Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-03@letsdoitdallas.com
 DTSTAMP:20270103T193000Z
 DTSTART:20270103T193000Z
 DTEND:20270103T223000Z
-SUMMARY:Stockyards Championship Rodeo 1/3 Matinee
+SUMMARY:Stockyards Championship Rodeo
 LOCATION:Cowtown Coliseum · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-03&e=stockyards-championship-r
- odeo-1-3-matinee%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76
- 164%7C1-30-pm
-DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
- historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
- rodeo features timed events such as tie-down roping\, breakaway roping\, t
- eam roping and barrel racing. We also offer the excitement of rough stock 
- — More: https://letsdoitdallas.com/district/stockyards/
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
 END:VEVENT
 END:VCALENDAR

@@ -9,65 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:north-texas-mean-green-men-s-basketball-vs-bradley-braves-mens-basketba
- ll|unt-superpit-denton|see-details-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:North Texas Mean Green Men's Basketball vs. Bradley Braves Mens Bas
- ketball
-LOCATION:UNT Superpit · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=north-texas-mean-green-me
- n-s-basketball-vs-bradley-braves-mens-basketball%7Cunt-superpit-denton%7Cs
- ee-details
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:bradley-at-north-texas|unt-coliseum-super-pit-denton|7-00-pm-2026-12-04
- @letsdoitdallas.com
-DTSTAMP:20261205T010000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Bradley at North Texas
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=bradley-at-north-texas%7C
- unt-coliseum-super-pit-denton%7C7-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:sounds-of-the-holidays-2026|winspear-performance-hall-at-the-murchison-
- performing-arts-center-denton|7-30-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T013000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:Sounds of the Holidays 2026
-LOCATION:Winspear Performance Hall at the Murchison Performing Arts Center 
- · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=sounds-of-the-holidays-20
- 26%7Cwinspear-performance-hall-at-the-murchison-performing-arts-center-den
- ton%7C7-30-pm
-DESCRIPTION:Celebrate the holiday season with the UNT Brass Band\, the Two 
- O'Clock Lab Band\, and Jazz Singers!     Important Links and Information  
-    Program    Please note\, this program is subject to change. Final progr
- am will be available by the day of the performance.      Livestream link 
- — More: https://letsdoitdallas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:rickshaw-billie-s-burger-patrol|rubber-gloves-denton|8-00-pm-2026-12-04
- @letsdoitdallas.com
-DTSTAMP:20261205T020000Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
-SUMMARY:Rickshaw Billie's Burger Patrol
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=rickshaw-billie-s-burger-
- patrol%7Crubber-gloves-denton%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-mississippi-valley-delta-dev
  ils-mens-basketball|unt-superpit-denton|see-details-2026-12-06@letsdoitdal
  las.com
@@ -174,6 +115,48 @@ SUMMARY:Temachii
 LOCATION:Rubber Gloves · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=temachii%7Crubber-gloves-
  denton%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|2-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C2-00-p
+ m
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|7-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C7-00-p
+ m
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:hannah-cohen|rubber-gloves-denton|8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Hannah Cohen
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=hannah-cohen%7Crubber-glo
+ ves-denton%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/denton/
 END:VEVENT

@@ -10,50 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:7th-annual-tour-of-trees-at-trinity-falls|trinity-falls-mckinney|10-00-
- am-5-00-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261204T160000Z
-DTSTART:20261204T160000Z
-DTEND:20261204T190000Z
-SUMMARY:7th Annual Tour of Trees at Trinity Falls
-LOCATION:Trinity Falls · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=7th-annual-tour-of-trees-
- at-trinity-falls%7Ctrinity-falls-mckinney%7C10-00-am-5-00-pm
-DESCRIPTION:Runs Nov 14 – Dec 13. For many North Texas families\, the hol
- iday season doesn’t officially begin until they’ve walked the Tour of 
- Trees. The 7th Annual Tour of Trees at Trinity Falls returns Saturday\, No
- v. 14 through Sunday\, Dec. 13\, inviting visitors to stroll through beaut
- ifull — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T010000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:A Very Stix Christmas
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=a-very-stix-christmas%7Cm
- ckinney%7C7-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
- ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
- th festive events throughout the holiday season. Enjoy Pictures with Santa
- \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
- ight — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:allen-americans-vs-tahoe-knight-monsters|credit-union-of-texas-event-ce
- nter-allen|7-00-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T010000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Allen Americans vs Tahoe Knight Monsters
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=allen-americans-vs-tahoe-
- knight-monsters%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:roy-and-helen-hall-grand-reopening-all-ages-|101-e-hunt-st-mckinney|10-
  00-am-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T160000Z
@@ -440,6 +396,19 @@ DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-christmas-carol-mckinney|mckinney-performing-arts-center-mckinney|4-3
+ 0-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T223000Z
+DTSTART:20261212T223000Z
+DTEND:20261213T013000Z
+SUMMARY:A Christmas Carol - McKinney
+LOCATION:McKinney Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-mckinne
+ y%7Cmckinney-performing-arts-center-mckinney%7C4-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
 UID:caroling-on-the-square-all-ages-|101-e-hunt-st-mckinney|04-30-pm-2026-1
  2-12@letsdoitdallas.com
 DTSTAMP:20261212T223000Z
@@ -450,6 +419,19 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=caroling-on-the-square-al
  l-ages-%7C101-e-hunt-st-mckinney%7C04-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-mckinney|mckinney-performing-arts-center-mckinney|7-0
+ 0-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:A Christmas Carol - McKinney
+LOCATION:McKinney Performing Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-mckinne
+ y%7Cmckinney-performing-arts-center-mckinney%7C7-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-wichita-thunder-white-out-night|credit-union-of-texa
@@ -648,6 +630,30 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2026-12-19@l
+ etsdoitdallas.com
+DTSTAMP:20261219T163000Z
+DTSTART:20261219T163000Z
+DTEND:20261219T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T170000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
 UID:allen-americans-vs-rapid-city-rush-teddy-toss|credit-union-of-texas-eve
  nt-center-allen|7-00-pm-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261220T010000Z
@@ -709,6 +715,19 @@ DTEND:20270102T040000Z
 SUMMARY:Allen Americans vs Savannah Ghost Pirates
 LOCATION:Credit Union of Texas Event Center · Allen
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=allen-americans-vs-savann
+ ah-ghost-pirates%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
+ enter-allen|7-00-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T010000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
+SUMMARY:Allen Americans vs Savannah Ghost Pirates
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=allen-americans-vs-savann
  ah-ghost-pirates%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/

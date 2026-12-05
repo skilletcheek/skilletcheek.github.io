@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:University of North Texas - RTVF and Performing Arts Building 
+ — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at University of North Texas - RTVF and Perform
+ ing Arts Building.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|7-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C7-00-p
+ m
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/university-of-north-texas-rtvf-and-performing-arts-building/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|2-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C2-00-p
+ m
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/university-of-north-texas-rtvf-and-performing-arts-building/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|7-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C7-00-p
+ m
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/university-of-north-texas-rtvf-and-performing-arts-building/
+END:VEVENT
+END:VCALENDAR

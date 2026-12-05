@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
- 30-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T013000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:A Christmas Carol - Carrollton
-LOCATION:Carrollton Plaza Arts Center
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=a-christmas-carol-carroll
- ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/carrollton-plaza-arts-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
  30-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T013000Z
 DTSTART:20261206T013000Z
@@ -56,6 +43,19 @@ DTEND:20261212T043000Z
 SUMMARY:A Christmas Carol - Carrollton
 LOCATION:Carrollton Plaza Arts Center
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=a-christmas-carol-carroll
+ ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/carrollton-plaza-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
+ 30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:A Christmas Carol - Carrollton
+LOCATION:Carrollton Plaza Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-carroll
  ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/carrollton-plaza-arts-center/

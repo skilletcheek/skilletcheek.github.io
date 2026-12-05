@@ -48,18 +48,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/granada-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:a-merry-little-christmas-show-with-ricki-derek|granada-theater-lower-gr
- eenville-dallas|doors-see-listing-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:A Merry Little Christmas Show with Ricki Derek
-LOCATION:Granada Theater · Dallas
+UID:a-merry-little-christmas-carol-dallas|granada-theater-dallas-dallas|8-0
+ 0-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:A Merry Little Christmas Carol - Dallas
+LOCATION:Granada Theater - Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-merry-little-christmas-
- show-with-ricki-derek%7Cgranada-theater-lower-greenville-dallas%7Cdoors-se
- e-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
- enue/granada-theater/
+ carol-dallas%7Cgranada-theater-dallas-dallas%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/granada-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:straight-tequila-night-an-evening-with|granada-theater-lower-greenville

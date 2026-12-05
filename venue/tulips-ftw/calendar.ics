@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-impossibles|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00
- -pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T020000Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
-SUMMARY:The Impossibles
-LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-impossibles%7Ctulips-
- ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
- -ftw/
-END:VEVENT
-BEGIN:VEVENT
 UID:futurebirds|tulips-ftw-fort-worth|8-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T020000Z
 DTSTART:20261206T020000Z
@@ -85,20 +72,16 @@ DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
  -ftw/
 END:VEVENT
 BEGIN:VEVENT
-UID:twen-mini-trees|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00
- -pm-2026-12-12@letsdoitdallas.com
+UID:twen-18-|tulips-ftw-fort-worth|8-00-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T020000Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
-SUMMARY:TWEN + Mini Trees
+SUMMARY:TWEN (18+)
 LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=twen-mini-trees%7Ctulips-
- ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
-DESCRIPTION:Tulips FTW is excited to host TWEN + Mini Trees on December 12t
- h\, 2026 at your local independent venue! Doors 7 pm II Concert 8 pm — E
- verything about TWEN is hands-on. Ian produces\, engineers\, and mixes the
- ir albums. Jane designs every visual element\, from videos\, to posters\, 
- to — More: https://letsdoitdallas.com/venue/tulips-ftw/
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=twen-18-%7Ctulips-ftw-for
+ t-worth%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/tulips-ftw/
 END:VEVENT
 BEGIN:VEVENT
 UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue

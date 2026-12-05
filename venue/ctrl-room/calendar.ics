@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:deejay-al-at-ctrl-room-12-4-26|ctrl-room-dallas|10-00-pm-2026-12-04@let
- sdoitdallas.com
-DTSTAMP:20261205T040000Z
-DTSTART:20261205T040000Z
-DTEND:20261205T070000Z
-SUMMARY:Deejay AL at CTRL Room 12.4.26
-LOCATION:CTRL Room · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=deejay-al-at-ctrl-room-12
- -4-26%7Cctrl-room-dallas%7C10-00-pm
-DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/venue/ctrl-room/
-END:VEVENT
-BEGIN:VEVENT
 UID:missingno-presents-decompression-at-tree-haus-12-5-26|ctrl-room-dallas|
  10-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T040000Z
@@ -31,6 +19,20 @@ LOCATION:CTRL Room · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-05&e=missingno-presents-decomp
  ression-at-tree-haus-12-5-26%7Cctrl-room-dallas%7C10-00-pm
 DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
+UID:crespo-at-ctrl-room|ctrl-room-2511-swiss-ave-dallas|10-00-pm-2-00-am-20
+ 26-12-05@letsdoitdallas.com
+DTSTAMP:20261206T040000Z
+DTSTART:20261206T040000Z
+DTEND:20261206T070000Z
+SUMMARY:CRESPO at CTRL Room
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=crespo-at-ctrl-room%7Cctr
+ l-room-2511-swiss-ave-dallas%7C10-00-pm-2-00-am
+DESCRIPTION:CRESPO with support from Tyler Tamblyn at CTRL Room\, 10 PM to 
+ 2 AM. Free entry with RSVP. 21+. — More: https://letsdoitdallas.com/venu
+ e/ctrl-room/
 END:VEVENT
 BEGIN:VEVENT
 UID:all-girls-all-house-vol-5-at-ctrl-room-12-11-26|ctrl-room-dallas|10-00-

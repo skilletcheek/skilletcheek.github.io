@@ -9,58 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:natasha-leggero|hyena-s-comedy-nightclub-dallas-dallas|7-30-pm-2026-12-
- 04@letsdoitdallas.com
-DTSTAMP:20261205T013000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:Natasha Leggero
-LOCATION:Hyena's Comedy Nightclub - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=natasha-leggero%7Chyena-s
- -comedy-nightclub-dallas-dallas%7C7-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-nightclub-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:asif-ali|hyena-s-comedy-nightclub-dallas-dallas|8-00-pm-2026-12-04@lets
- doitdallas.com
-DTSTAMP:20261205T020000Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
-SUMMARY:Asif Ali
-LOCATION:Hyena's Comedy Nightclub - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=asif-ali%7Chyena-s-comedy
- -nightclub-dallas-dallas%7C8-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-nightclub-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:natasha-leggero|hyena-s-comedy-nightclub-dallas-dallas|9-45-pm-2026-12-
- 04@letsdoitdallas.com
-DTSTAMP:20261205T034500Z
-DTSTART:20261205T034500Z
-DTEND:20261205T064500Z
-SUMMARY:Natasha Leggero
-LOCATION:Hyena's Comedy Nightclub - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=natasha-leggero%7Chyena-s
- -comedy-nightclub-dallas-dallas%7C9-45-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-nightclub-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:asif-ali|hyena-s-comedy-nightclub-dallas-dallas|10-00-pm-2026-12-04@let
- sdoitdallas.com
-DTSTAMP:20261205T040000Z
-DTSTART:20261205T040000Z
-DTEND:20261205T070000Z
-SUMMARY:Asif Ali
-LOCATION:Hyena's Comedy Nightclub - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=asif-ali%7Chyena-s-comedy
- -nightclub-dallas-dallas%7C10-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-nightclub-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:marlon-wayans|hyena-s-comedy-nightclub-dallas-dallas|6-00-pm-2026-12-05
  @letsdoitdallas.com
 DTSTAMP:20261206T000000Z
@@ -187,6 +135,19 @@ SUMMARY:Dustin Ybarra
 LOCATION:Hyena's Comedy Nightclub - Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=dustin-ybarra%7Chyena-s-c
  omedy-nightclub-dallas-dallas%7C10-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dustin-ybarra|hyena-s-comedy-nightclub-dallas-dallas|7-00-pm-2026-12-12
+ @letsdoitdallas.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:Dustin Ybarra
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=dustin-ybarra%7Chyena-s-c
+ omedy-nightclub-dallas-dallas%7C7-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/hyena-s-comedy-nightclub-dallas/
 END:VEVENT

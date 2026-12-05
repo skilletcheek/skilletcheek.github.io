@@ -10,31 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pi-erre-bourne|the-echo-lounge-music-hall-dallas|7-00-pm-2026-12-04@let
- sdoitdallas.com
-DTSTAMP:20261205T010000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Pi'erre Bourne
-LOCATION:The Echo Lounge & Music Hall · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=pi-erre-bourne%7Cthe-echo
- -lounge-music-hall-dallas%7C7-00-pm
-DESCRIPTION:Hip-Hop/Rap event via Ticketmaster. — More: https://letsdoitd
- allas.com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:rl-grime-ages-18-|silo-dallas|9-00-pm-2026-12-04@letsdoitdallas.com
-DTSTAMP:20261205T030000Z
-DTSTART:20261205T030000Z
-DTEND:20261205T060000Z
-SUMMARY:RL GRIME - Ages 18+
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=rl-grime-ages-18-%7Csilo-
- dallas%7C9-00-pm
-DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
- doitdallas.com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:rupaul-ages-18-|silo-dallas|9-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261206T030000Z
 DTSTART:20261206T030000Z
@@ -119,6 +94,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=wooli-ages-18-%7Csilo-dal
  las%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:venna|am-fm-diner-lounge-dallas-dallas|7-00-pm-2026-12-12@letsdoitdalla
+ s.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:Venna
+LOCATION:AM/FM Diner & Lounge - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=venna%7Cam-fm-diner-loung
+ e-dallas-dallas%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/design-district/
 END:VEVENT
 BEGIN:VEVENT
 UID:teddy-bear-party-2026|the-echo-lounge-music-hall-dallas|8-00-pm-2026-12

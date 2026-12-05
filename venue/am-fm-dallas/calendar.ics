@@ -21,6 +21,19 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/am-fm-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:venna|am-fm-diner-lounge-dallas-dallas|7-00-pm-2026-12-12@letsdoitdalla
+ s.com
+DTSTAMP:20261213T010000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:Venna
+LOCATION:AM/FM Diner & Lounge - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=venna%7Cam-fm-diner-loung
+ e-dallas-dallas%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/am-fm-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:rave-jesus|am-fm-dallas-dallas|6-00-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261214T000000Z
 DTSTART:20261214T000000Z

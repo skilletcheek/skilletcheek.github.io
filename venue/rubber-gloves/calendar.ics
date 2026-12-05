@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:rickshaw-billie-s-burger-patrol|rubber-gloves-denton|8-00-pm-2026-12-04
- @letsdoitdallas.com
-DTSTAMP:20261205T020000Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
-SUMMARY:Rickshaw Billie's Burger Patrol
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=rickshaw-billie-s-burger-
- patrol%7Crubber-gloves-denton%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/rubber-gloves/
-END:VEVENT
-BEGIN:VEVENT
 UID:magnolia-and-johnson-electric-co-|rubber-gloves-denton|8-00-pm-2026-12-
  06@letsdoitdallas.com
 DTSTAMP:20261207T020000Z
@@ -55,6 +42,18 @@ SUMMARY:Temachii
 LOCATION:Rubber Gloves · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-11&e=temachii%7Crubber-gloves-
  denton%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/rubber-gloves/
+END:VEVENT
+BEGIN:VEVENT
+UID:hannah-cohen|rubber-gloves-denton|8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Hannah Cohen
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=hannah-cohen%7Crubber-glo
+ ves-denton%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/rubber-gloves/
 END:VEVENT

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-music-of-johnny-mathis|casa-manana-fort-worth|8-00-pm-2026-12-04@le
- tsdoitdallas.com
-DTSTAMP:20261205T020000Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
-SUMMARY:The Music of Johnny Mathis
-LOCATION:Casa Manana · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=the-music-of-johnny-mathi
- s%7Ccasa-manana-fort-worth%7C8-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/casa-manana/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|1-00-pm-2026-12-05@
  letsdoitdallas.com
 DTSTAMP:20261205T190000Z
@@ -161,6 +148,19 @@ SUMMARY:A Christmas Carol - Fort Worth
 LOCATION:Casa Manana · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-fort-wo
  rth%7Ccasa-manana-fort-worth%7C1-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/casa-manana/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|5-00-pm-2026-12-12@
+ letsdoitdallas.com
+DTSTAMP:20261212T230000Z
+DTSTART:20261212T230000Z
+DTEND:20261213T020000Z
+SUMMARY:A Christmas Carol - Fort Worth
+LOCATION:Casa Manana · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-fort-wo
+ rth%7Ccasa-manana-fort-worth%7C5-00-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/casa-manana/
 END:VEVENT

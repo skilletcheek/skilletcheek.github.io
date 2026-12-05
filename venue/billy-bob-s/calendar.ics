@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:neal-mccoy-ages-18-|billy-bob-s-fort-worth|10-00-pm-2026-12-04@letsdoit
- dallas.com
-DTSTAMP:20261205T040000Z
-DTSTART:20261205T040000Z
-DTEND:20261205T070000Z
-SUMMARY:Neal McCoy - Ages 18+
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-04&e=neal-mccoy-ages-18-%7Cbil
- ly-bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
 UID:dustin-lynch-ages-18-|billy-bob-s-fort-worth|10-00-pm-2026-12-05@letsdo
  itdallas.com
 DTSTAMP:20261206T040000Z
@@ -221,6 +208,19 @@ SUMMARY:Chris Cagle (18 and Over)
 LOCATION:Billy Bob's · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=chris-cagle-18-and-over-%
  7Cbilly-bob-s-fort-worth%7C10-01-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-bellamy-brothers-ages-18-|billy-bob-s-fort-worth|10-00-pm-2027-01-0
+ 2@letsdoitdallas.com
+DTSTAMP:20270103T040000Z
+DTSTART:20270103T040000Z
+DTEND:20270103T070000Z
+SUMMARY:The Bellamy Brothers - Ages 18+
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=the-bellamy-brothers-ages
+ -18-%7Cbilly-bob-s-fort-worth%7C10-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/venue/billy-bob-s/
 END:VEVENT
