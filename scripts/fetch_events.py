@@ -4133,16 +4133,18 @@ def write_advertise():
         kicker = "/ FOUNDING PARTNERS — ALL CLAIMED"
         hero_h1 = "All three founding spots are taken."
         hero_sub = ("The founding round is closed. If you want the pinned slot when "
-                    "one opens up, tell us and you'll get first refusal — and "
-                    "founding rates when we do start charging.")
+                    "one opens up, tell us and you'll get first refusal.")
         cta_label = "GET ON THE LIST →"
     else:
         seat_word = "spot" if remaining == 1 else "spots"
         kicker = "/ FOUNDING PARTNERS — %d %s LEFT" % (remaining, seat_word.upper())
-        hero_h1 = "Own the top of Dallas for 90 days. Free."
-        hero_sub = ("We're giving the pinned #1 slot to %s DFW %s at no charge. "
-                    "No card, no contract, no auto-renew. We're new, and we'd rather "
-                    "prove this works than talk you into it." % (word, "venue" if remaining == 1 else "venues"))
+        # No free period since 2026-12-05: the founding rate is the price from
+        # the first day (it used to apply only after 90 free days).
+        hero_h1 = ("Own the top of Dallas for %s a month." % _html.escape(rate)
+                   if rate else "Own the top of Dallas.")
+        hero_sub = ("The pinned #1 slot, on the nights you pick, for %s DFW %s at "
+                    "the founding rate. We're new, and we'd rather prove this works "
+                    "than talk you into it." % (word, "venue" if remaining == 1 else "venues"))
         cta_label = "CLAIM A FOUNDING SPOT →"
 
     # Naming the post-trial price beats "founding rates" as a vague promise —
@@ -4150,13 +4152,11 @@ def write_advertise():
     # anyone who has been sold to before, and it invites the question anyway.
     if rate:
         after_copy = (
-            "After 90 days there's no obligation and nothing auto-charges. If you "
-            "want to keep the spot it's <strong>%s a month, locked for %s</strong> "
-            "— that's the founding rate, and it doesn't move on you later."
+            "The spot is <strong>%s a month, locked for %s</strong> — that's the "
+            "founding rate, and it doesn't move on you later."
             % (_html.escape(rate), _html.escape(rate_lock)))
     else:
-        after_copy = ("After 90 days there's no obligation and nothing auto-charges. "
-                      "If you want to keep the spot, founding partners keep founding rates.")
+        after_copy = "Email us for the founding rate."
 
     email = _config_value("contactEmail") or "hello@letsdoitdallas.com"
     endpoint = _config_value("advertiseEndpoint")
@@ -4179,9 +4179,11 @@ def write_advertise():
     else:
         form = f'<a class="a-cta" href="{mailto}">{cta_label}</a>'
 
-    title = "Advertise on Lets Do It Dallas — Founding Partners, Free for 90 Days"
-    desc = ("Three DFW venues get the pinned top spot on Lets Do It Dallas free "
-            "for 90 days. No card, no contract.")
+    title = ("Advertise on Lets Do It Dallas — Founding Partners, %s a Month" % rate
+             if rate else "Advertise on Lets Do It Dallas — Founding Partners")
+    desc = ("The pinned top spot on Lets Do It Dallas, on the nights you pick, "
+            + ("at the founding rate of %s a month." % rate if rate else "at the founding rate."))
+    title, desc = _html.escape(title), _html.escape(desc)
 
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"/>
@@ -4268,16 +4270,15 @@ def write_advertise():
 
 <section class="a-sec"><div class="wrap">
   <div class="a-lead">/ STRAIGHT TALK</div>
-  <h2>Why it's free, honestly.</h2>
+  <h2>Why it's priced this low, honestly.</h2>
   <div class="a-note">
   <p style="margin-top:0">We're not going to quote you a traffic number. The site
   launched in July 2026 and we only turned on analytics a few days later, so we
   don't have meaningful audience data yet — and making one up for a page aimed
   at people who run real businesses isn't something we're willing to do.</p>
-  <p>That's the entire reason the first three spots cost nothing. You'd be
-  taking a chance on reach we can't prove, so you shouldn't be paying for it.
-  If it sends you people, you'll know, and we can talk about what's fair after
-  that. If it doesn't, you've lost an email.</p>
+  <p>That's the reason the founding spots are priced low and the rate is
+  locked: you'd be taking a chance on reach we can't prove, so it shouldn't
+  cost much to find out. If it sends you people, you'll know.</p>
   <p style="margin-bottom:0">What we can tell you is exactly what's above:
   what's listed, how often it updates, and where it shows up in search.</p>
   </div>
@@ -4285,11 +4286,11 @@ def write_advertise():
 
 <section class="a-sec"><div class="wrap">
   <div class="a-lead">/ WHAT WE ASK</div>
-  <h2>Three things, none of them money.</h2>
+  <h2>Besides the monthly rate, three things.</h2>
   <ul class="a-ask">
     <li>Your name and logo on this page as a founding partner, so the venues
     after you can see someone went first.</li>
-    <li>A sentence at the end of the 90 days about how it actually went —
+    <li>A sentence after your first 90 days about how it actually went —
     good or bad. We'll publish it either way.</li>
     <li>Tell us when something's wrong. Wrong showtime, dead link, a night we
     missed. You know your calendar better than any feed does.</li>

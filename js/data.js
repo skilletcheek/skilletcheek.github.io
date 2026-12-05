@@ -69,8 +69,7 @@ const CATEGORIES = {
  *  #1 revenue product — sell a pinned spot to a local venue or event.
  *
  *  HOW TO SELL ONE (copy the template below):
- *    • Suggested pricing: $50–$150/mo for a category-day pin, $150–$300/mo
- *      for an always-on top spot. Charge more for weekends.
+ *    • The price is on /advertise/ (founding_rate in partners.json).
  *    • `sponsorUntil` auto-expires the placement (YYYY-MM-DD) so you never
  *      have to remember to pull it down when their month ends.
  *    • `recur` controls which days it shows (same rules as ACTIVITIES below).

@@ -3,6 +3,6 @@
   "seats": 3,
   "founding_rate": "$50",
   "founding_rate_lock": "six months",
-  "founding_rate_note": "Per month after the free 90 days, locked for the period in founding_rate_lock. Set at $50 deliberately: it sits under the threshold where a venue manager needs sign-off from an owner, which is where small local ad deals usually stall. It's also roughly two tickets, so it stays defensible even if traffic comes in modest. Lock is six months rather than twelve — the price is easy to live with, but committing for a year before knowing what the slot is worth was the actual risk, and halving it is unlikely to cost a single yes. Do NOT publish a standard (non-founding) rate until Cloudflare Analytics can justify one — planned internally around $125-150, to be set at the 90-day mark. Leaving founding_rate empty reverts the page to the older vague 'founding rates' wording.",
+  "founding_rate_note": "Per month from the first day (the free 90 days were dropped on 2026-12-05), locked for the period in founding_rate_lock. Leaving founding_rate empty makes the page say 'Email us for the founding rate.' instead of a price.",
   "partners": []
 }
