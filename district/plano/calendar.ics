@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:saturday-make-take-crafts|505-travis-street-coppell|09-00-am-2026-12-05
- @letsdoitdallas.com
-DTSTAMP:20261205T150000Z
-DTSTART:20261205T150000Z
-DTEND:20261205T180000Z
-SUMMARY:Saturday Make & Take Crafts
-LOCATION:505 Travis Street · Coppell
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=saturday-make-take-crafts
- %7C505-travis-street-coppell%7C09-00-am
-DESCRIPTION:How about a fun\, creative start to your weekend? Bring your fa
- mily to the Coppell Arts Center on the first Saturday of every month for a
-  FREE make-and-take craft! Stop by anytime between 9 AM to 12 PM to create
-  your craft. Kids will receive a do-it-yourself craft kit that they ca —
-  More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
 UID:thewellnessblend-sisters-exclusive-aufguss-performances-at-worldsprings
  -dallas|worldsprings-3240-plano-pkwy-the-colony-75056|11-30-am-2026-12-05@
  letsdoitdallas.com
@@ -72,19 +56,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-05&e=family-magic-comedy-for-a
  ll-ages%7Caddison-improv-addison%7C2-00-pm
 DESCRIPTION:Magic & Illusion event via Ticketmaster. — More: https://lets
  doitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:royale-ballet-dance-academy-w-the-nutcracker|eisemann-center-richardson
- |2-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:Royale Ballet Dance Academy w/ The Nutcracker
-LOCATION:Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=royale-ballet-dance-acade
- my-w-the-nutcracker%7Ceisemann-center-richardson%7C2-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:dorothy-shaw-bell-choir-at-the-addison|addison-circle-park-addison|4-30
@@ -431,6 +402,31 @@ DESCRIPTION:Experience the high-kicking choreography and holiday magic of T
  — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
+UID:le-freak|legacy-hall-plano|8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Le Freak
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=le-freak%7Clegacy-hall-pl
+ ano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:aida-rodriguez|mic-drop-comedy-plano-plano|9-30-pm-2026-12-12@letsdoitd
+ allas.com
+DTSTAMP:20261213T033000Z
+DTSTART:20261213T033000Z
+DTEND:20261213T063000Z
+SUMMARY:Aida Rodriguez
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=aida-rodriguez%7Cmic-drop
+ -comedy-plano-plano%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:chris-o-connor|addison-improv-addison|9-30-pm-2026-12-12@letsdoitdallas
  .com
 DTSTAMP:20261213T033000Z
@@ -605,6 +601,18 @@ SUMMARY:Flip Phone: Lord of the Rings Yule Drag Brunch
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-20&e=flip-phone-lord-of-the-ri
  ngs-yule-drag-brunch%7Caddison-improv-addison%7C2-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:coldplay-2|addison-improv-addison|7-00-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261221T010000Z
+DTSTART:20261221T010000Z
+DTEND:20261221T040000Z
+SUMMARY:Coldplay 2
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=coldplay-2%7Caddison-impr
+ ov-addison%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
 END:VEVENT

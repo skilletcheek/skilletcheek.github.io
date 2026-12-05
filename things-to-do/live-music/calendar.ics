@@ -1413,22 +1413,6 @@ DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/things-to-d
  o/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:joshua-ray-walker-plus-a-special-screening-of-thank-you-for-listening-|
- the-kessler-theater-oak-cliff-dallas|doors-see-listing-2026-12-12@letsdoit
- dallas.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Joshua Ray Walker\, plus a special screening of "Thank You For List
- ening"
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=joshua-ray-walker-plus-a-
- special-screening-of-thank-you-for-listening-%7Cthe-kessler-theater-oak-cl
- iff-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
  -main-st-building-b-keller-76248|11-00-am-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T170000Z
@@ -1625,6 +1609,19 @@ DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:edgewater-and-the-feds|the-studio-at-the-bomb-factory-dallas|8-00-pm-20
+ 26-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Edgewater and The Feds
+LOCATION:The Studio at the Bomb Factory · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=edgewater-and-the-feds%7C
+ the-studio-at-the-bomb-factory-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:hannah-cohen|rubber-gloves-denton|8-00-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T020000Z
 DTSTART:20261213T020000Z
@@ -1633,6 +1630,31 @@ SUMMARY:Hannah Cohen
 LOCATION:Rubber Gloves · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=hannah-cohen%7Crubber-glo
  ves-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:joshua-ray-walker|the-kessler-theater-dallas|8-00-pm-2026-12-12@letsdoi
+ tdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Joshua Ray Walker
+LOCATION:The Kessler Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=joshua-ray-walker%7Cthe-k
+ essler-theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:le-freak|legacy-hall-plano|8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Le Freak
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=le-freak%7Clegacy-hall-pl
+ ano%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
@@ -1649,6 +1671,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=molly-x-marty-guitars-on-
  s%7C8-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:pecos-the-rooftops|silver-saloon-terrell|8-00-pm-2026-12-12@letsdoitdal
+ las.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Pecos & The Rooftops
+LOCATION:Silver Saloon · Terrell
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=pecos-the-rooftops%7Csilv
+ er-saloon-terrell%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:scott-bradlee-s-postmodern-jukebox|texas-trust-cu-theatre-grand-prairie
@@ -1676,6 +1711,18 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:trauma-ray|rubber-gloves-denton|8-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Trauma Ray
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=trauma-ray%7Crubber-glove
+ s-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:rushmore-w-texas-floyd|fat-daddy-s-mansfield-781-west-debbie-lane-mansf
  ield-76063|8-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T023000Z
@@ -1687,6 +1734,45 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=rushmore-w-texas-floyd%7C
  fat-daddy-s-mansfield-781-west-debbie-lane-mansfield-76063%7C8-30-pm
 DESCRIPTION:$10 Cover Charge — More: https://letsdoitdallas.com/things-to
  -do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:frank-reyes|las-lomas-irving-banquet-halls-event-center-irving|9-00-pm-
+ 2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T030000Z
+DTSTART:20261213T030000Z
+DTEND:20261213T060000Z
+SUMMARY:Frank Reyes
+LOCATION:Las Lomas Irving Banquet Halls Event Center
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=frank-reyes%7Clas-lomas-i
+ rving-banquet-halls-event-center-irving%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:only-fire-21-|it-ll-do-club-dallas|9-00-pm-2026-12-12@letsdoitdallas.co
+ m
+DTSTAMP:20261213T030000Z
+DTSTART:20261213T030000Z
+DTEND:20261213T060000Z
+SUMMARY:Only Fire (21+)
+LOCATION:It'll Do Club · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=only-fire-21-%7Cit-ll-do-
+ club-dallas%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:grieves|ferris-wheelers-backyard-and-bbq-dallas|9-30-pm-2026-12-12@lets
+ doitdallas.com
+DTSTAMP:20261213T033000Z
+DTSTART:20261213T033000Z
+DTEND:20261213T063000Z
+SUMMARY:Grieves
+LOCATION:Ferris Wheelers Backyard and BBQ · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=grieves%7Cferris-wheelers
+ -backyard-and-bbq-dallas%7C9-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-with-clarence|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|

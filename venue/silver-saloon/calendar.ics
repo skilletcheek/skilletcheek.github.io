@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Silver Saloon — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Silver Saloon.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:randy-rogers-band|silver-saloon-terrell|8-00-pm-2026-12-05@letsdoitdall
+ as.com
+DTSTAMP:20261206T020000Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Randy Rogers Band
+LOCATION:Silver Saloon · Terrell
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=randy-rogers-band%7Csilve
+ r-saloon-terrell%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/silver-saloon/
+END:VEVENT
+BEGIN:VEVENT
+UID:redferrin|silver-saloon-terrell|8-00-pm-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261212T020000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:Redferrin
+LOCATION:Silver Saloon · Terrell
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=redferrin%7Csilver-saloon
+ -terrell%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/silver-saloon/
+END:VEVENT
+BEGIN:VEVENT
+UID:pecos-the-rooftops|silver-saloon-terrell|8-00-pm-2026-12-12@letsdoitdal
+ las.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Pecos & The Rooftops
+LOCATION:Silver Saloon · Terrell
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=pecos-the-rooftops%7Csilv
+ er-saloon-terrell%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/silver-saloon/
+END:VEVENT
+END:VCALENDAR

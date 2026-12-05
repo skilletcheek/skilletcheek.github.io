@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:breakfast-with-santa|8300-mckinney-rd-frisco|08-00-am-2026-12-05@letsdo
- itdallas.com
-DTSTAMP:20261205T140000Z
-DTSTART:20261205T140000Z
-DTEND:20261205T170000Z
-SUMMARY:Breakfast with Santa
-LOCATION:8300 McKinney Rd · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=breakfast-with-santa%7C83
- 00-mckinney-rd-frisco%7C08-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-dallas-holiday-parade|downtown-dallas-dallas|8-30-am-11-00-am-2026
  -12-05@letsdoitdallas.com
 DTSTAMP:20261205T143000Z
@@ -52,30 +40,6 @@ DESCRIPTION:Celebrate the start of the holiday season at The Clearfork Holi
  ic\, and plenty of festive fun. Enjoy performances by Michael Mangrum and 
  the Standard Time Jazz Band while browsing the market with family and pet 
  — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:hometown-holiday-marketplace|1400-academy-way-desoto|10-00-am-2026-12-0
- 5@letsdoitdallas.com
-DTSTAMP:20261205T160000Z
-DTSTART:20261205T160000Z
-DTEND:20261205T190000Z
-SUMMARY:Hometown Holiday Marketplace
-LOCATION:1400 Academy Way · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=hometown-holiday-marketpl
- ace%7C1400-academy-way-desoto%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-wellness-expo|450-n-highway-suite-300-cedar-hill|11-00-am-202
- 6-12-05@letsdoitdallas.com
-DTSTAMP:20261205T170000Z
-DTSTART:20261205T170000Z
-DTEND:20261205T200000Z
-SUMMARY:Christmas Wellness Expo
-LOCATION:450 N. Highway Suite 300 · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=christmas-wellness-expo%7
- C450-n-highway-suite-300-cedar-hill%7C11-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-in-the-stockyards|fort-worth|11-00-am-8-00-pm-2026-12-05@lets
@@ -109,18 +73,6 @@ DESCRIPTION:A seasonal three-course seated tea in the DeGolyer Tea Room of
  the Pudding: roasted chestnut bisque\, savory tea sandwiches and holiday s
  weets\, with holiday teas. Ages 10 and up\; reservations required. — Mor
  e: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-at-the-house|604-w-broad-st-mansfield|11-00-am-2026-12-05@letsd
- oitdallas.com
-DTSTAMP:20261205T170000Z
-DTSTART:20261205T170000Z
-DTEND:20261205T200000Z
-SUMMARY:Holiday at the House
-LOCATION:604 W. Broad St. · Mansfield
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=holiday-at-the-house%7C60
- 4-w-broad-st-mansfield%7C11-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:take-a-selfie-with-the-grinch|nfm-5600-nebraska-furniture-mart-dr-the-c
@@ -186,19 +138,6 @@ DESCRIPTION:Galleria Dallas hosts one of Texas’ most spectacular holiday
   — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|1-00-pm-2026-12-05@
- letsdoitdallas.com
-DTSTAMP:20261205T190000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
-SUMMARY:A Christmas Carol - Fort Worth
-LOCATION:Casa Manana · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=a-christmas-carol-fort-wo
- rth%7Ccasa-manana-fort-worth%7C1-00-pm
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
  1-30-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T193000Z
@@ -213,32 +152,6 @@ DESCRIPTION:Saturdays | 1:30 PM & 3:00 PM Elevate your weekend with an excl
  scover the perfect harmony between iconic seasonal flavors and our award-w
  inning wines in a beautiful winery setting. Perfect for wine enthusias —
   More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-christmas-carol|wyly-theatre-dallas|2-00-pm-2026-12-05@letsdoitdallas
- .com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wyly Theatre · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=a-christmas-carol%7Cwyly-
- theatre-dallas%7C2-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:avant-chamber-ballet-the-nutcracker|moody-performance-hall-dallas|2-00-
- pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:Avant Chamber Ballet - The Nutcracker
-LOCATION:Moody Performance Hall · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=avant-chamber-ballet-the-
- nutcracker%7Cmoody-performance-hall-dallas%7C2-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holiday-high-tea-series-|-come-tea-us-x-champions-social-club|da
@@ -258,32 +171,6 @@ DESCRIPTION:Come Tea Us and Champions Social Club are hosting four themed H
  — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:royale-ballet-dance-academy-w-the-nutcracker|eisemann-center-richardson
- |2-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:Royale Ballet Dance Academy w/ The Nutcracker
-LOCATION:Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=royale-ballet-dance-acade
- my-w-the-nutcracker%7Ceisemann-center-richardson%7C2-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-terrell|terrell-performing-arts-center-terrell|2-00-pm-2
- 026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:The Nutcracker - Terrell
-LOCATION:Terrell Performing Arts Center
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-terrell%7C
- terrell-performing-arts-center-terrell%7C2-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
  t-garland|02-00-pm-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T200000Z
@@ -294,54 +181,6 @@ LOCATION:300 N Fifth Street · Garland
 URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-presented-
  by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C02-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-w-texas-ballet-theater|margot-and-bill-winspear-opera-ho
- use-dallas|2-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:The Nutcracker w/ Texas Ballet Theater
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-w-texas-ba
- llet-theater%7Cmargot-and-bill-winspear-opera-house-dallas%7C2-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-maker-fest-ages-18-|west-garland-library-garland|02-30-pm-2026-
- 12-05@letsdoitdallas.com
-DTSTAMP:20261205T203000Z
-DTSTART:20261205T203000Z
-DTEND:20261205T233000Z
-SUMMARY:Holiday Maker Fest (Ages 18+)
-LOCATION:West Garland Library
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=holiday-maker-fest-ages-1
- 8-%7Cwest-garland-library-garland%7C02-30-pm
-DESCRIPTION:2:30 p.m.\; Celebrate the holiday season with a festive craftin
- g experience. Adults are invited to create their own holiday ornaments and
-  decorations at multiple hands-on stations. Each station offers the tools\
- , materials and step-by-step instructions needed to make a unique seaso 
- — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-maker-fest-diamond-painting-ages-18-festival-maker-navide-o-pin
- tura-con-diamantes-a-os-18-de-la-biblioteca-south-garland|south-garland-li
- brary-garland|02-30-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T203000Z
-DTSTART:20261205T203000Z
-DTEND:20261205T233000Z
-SUMMARY:Holiday Maker Fest: Diamond Painting (Ages 18+) / Festival Maker Na
- videño: Pintura con Diamantes (Años 18+) de la Biblioteca South Garland
-LOCATION:South Garland Library
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=holiday-maker-fest-diamon
- d-painting-ages-18-festival-maker-navide-o-pintura-con-diamantes-a-os-18-d
- e-la-biblioteca-south-garland%7Csouth-garland-library-garland%7C02-30-pm
-DESCRIPTION:2:30 p.m.\; Get into the holiday spirit with a relaxing afterno
- on of diamond painting! Decorate a festive holiday ornament with colorful 
- sparkling “diamonds” to create a unique piece to take home. All suppli
- es will be provided. Enjoy holiday cookies and hot cocoa while you create!
-  — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:denton-holiday-lighting-festival|denton|3-00-pm-9-00-pm-2026-12-05@lets

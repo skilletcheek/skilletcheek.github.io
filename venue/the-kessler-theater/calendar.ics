@@ -60,20 +60,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:joshua-ray-walker-plus-a-special-screening-of-thank-you-for-listening-|
- the-kessler-theater-oak-cliff-dallas|doors-see-listing-2026-12-12@letsdoit
- dallas.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Joshua Ray Walker\, plus a special screening of "Thank You For List
- ening"
+UID:joshua-ray-walker|the-kessler-theater-dallas|8-00-pm-2026-12-12@letsdoi
+ tdallas.com
+DTSTAMP:20261213T020000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Joshua Ray Walker
 LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=joshua-ray-walker-plus-a-
- special-screening-of-thank-you-for-listening-%7Cthe-kessler-theater-oak-cl
- iff-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/venue/the-kessler-theater/
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=joshua-ray-walker%7Cthe-k
+ essler-theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:matt-hillyer|the-kessler-dallas|8-00-pm-2026-12-13@letsdoitdallas.com

@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:hometown-holiday-marketplace|1400-academy-way-desoto|10-00-am-2026-12-0
- 5@letsdoitdallas.com
-DTSTAMP:20261205T160000Z
-DTSTART:20261205T160000Z
-DTEND:20261205T190000Z
-SUMMARY:Hometown Holiday Marketplace
-LOCATION:1400 Academy Way · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=hometown-holiday-marketpl
- ace%7C1400-academy-way-desoto%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:mental-health-first-aid-workshop|211-e-pleasant-run-rd-desoto|10-00-am-
  2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T160000Z
@@ -30,30 +18,6 @@ SUMMARY:Mental Health First Aid Workshop
 LOCATION:211 E. Pleasant Run Rd. · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-05&e=mental-health-first-aid-w
  orkshop%7C211-e-pleasant-run-rd-desoto%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:cuentos-stories-bilingual-storytime|desoto|01-00-pm-2026-12-05@letsdoit
- dallas.com
-DTSTAMP:20261205T190000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
-SUMMARY:Cuentos & Stories - Bilingual Storytime
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=cuentos-stories-bilingual
- -storytime%7Cdesoto%7C01-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:local-author-event-diamond-dallas|211-e-pleasant-run-rd-desoto|01-00-pm
- -2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T190000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
-SUMMARY:Local Author Event – Diamond Dallas
-LOCATION:211 E. Pleasant Run Rd. · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=local-author-event-diamon
- d-dallas%7C211-e-pleasant-run-rd-desoto%7C01-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 BEGIN:VEVENT
