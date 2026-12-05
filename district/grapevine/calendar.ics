@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
+ -details-2026-12-05@letsdoitdallas.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
+LOCATION:Gaylord Texan · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=ice-featuring-harry-potte
+ r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
+DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
+ t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
+ rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
+  breathtaking frozen displays\, two-story ice slides\, and interactive hol
+  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
  e-76051|8-00-am-2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T140000Z

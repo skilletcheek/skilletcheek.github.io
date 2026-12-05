@@ -1168,6 +1168,18 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:lucky-poets-open-mic|100-james-collins-boulevard-duncanville|07-30-pm-2
+ 026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Lucky Poets Open Mic
+LOCATION:100 James Collins Boulevard · Duncanville
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=lucky-poets-open-mic%7C10
+ 0-james-collins-boulevard-duncanville%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|9-00-pm-2026-12-18@letsdoitdall
  as.com
 DTSTAMP:20261219T030000Z
@@ -1839,5 +1851,22 @@ URL:https://letsdoitdallas.com/?date=2027-01-02&e=ismo-live-%7Caddison-impr
  ov-addison%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2027-01-04@letsdoitdallas.com
+DTSTAMP:20270105T020000Z
+DTSTART:20270105T020000Z
+DTEND:20270105T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-04&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 END:VCALENDAR

@@ -9,6 +9,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:candy-cane-course|audubon-park-garland|9-00-am-12-00-pm-2026-12-05@lets
+ doitdallas.com
+DTSTAMP:20261205T150000Z
+DTSTART:20261205T150000Z
+DTEND:20261205T180000Z
+SUMMARY:Candy Cane Course
+LOCATION:Audubon Park · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-05&e=candy-cane-course%7Caudub
+ on-park-garland%7C9-00-am-12-00-pm
+DESCRIPTION:Enjoy a fun\, family-friendly race featuring 5K and 10K options
+ \, a kids dash\, custom medals\, designer race shirts\, chip timing\, free
+  photos\, and post-race treats. Whether running for a personal best or sim
+ ply for fun\, participants of all ages and fitness levels are welcome! Wit
+ h l — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
 UID:spring-creek-model-railroad-club-show|central-library-garland|10-00-am-
  2026-12-05@letsdoitdallas.com
 DTSTAMP:20261205T160000Z
@@ -23,22 +39,6 @@ DESCRIPTION:10:00 a.m.\; The Spring Creek Model Railroad Club was started i
  ular layouts. The present “C” shaped layout\, 40 feet by 32 feet\, has
   almost 300 feet of dual mainline track with multiple remote switching are
  as — More: https://letsdoitdallas.com/city/garland/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-bead-creations|north-garland-library-garland|10-30-am-2026-12-0
- 5@letsdoitdallas.com
-DTSTAMP:20261205T163000Z
-DTSTART:20261205T163000Z
-DTEND:20261205T193000Z
-SUMMARY:Holiday Bead Creations
-LOCATION:North Garland Library
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=holiday-bead-creations%7C
- north-garland-library-garland%7C10-30-am
-DESCRIPTION:10:30 a.m.\; Families can make beaded holiday and winter-themed
-  ornaments using colorful beads and festive patterns. Enjoy hot cocoa whil
- e you craft. December 5\, 2026 10:30 AM - 11:30 AM 3845 N. Garland Ave.Gar
- land\, TX 75040 https://www.garlandtx.gov/Calendar.aspx?EID=13535/639311 
- — More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
