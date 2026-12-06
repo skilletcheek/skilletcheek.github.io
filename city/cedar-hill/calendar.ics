@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|03-00-pm-2026-12
- -05@letsdoitdallas.com
-DTSTAMP:20261205T210000Z
-DTSTART:20261205T210000Z
-DTEND:20261206T000000Z
-SUMMARY:Volleyball: Open Play
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=volleyball-open-play%7C31
- 0-e-parkerville-road-cedar-hill%7C03-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:mahjong-open-play|310-e-parkerville-road-cedar-hill|01-00-pm-2026-12-06
  @letsdoitdallas.com
 DTSTAMP:20261206T190000Z
@@ -954,6 +942,34 @@ SUMMARY:Volleyball: Open Play
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-19&e=volleyball-open-play%7C31
  0-e-parkerville-road-cedar-hill%7C03-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:mahjong-open-play|310-e-parkerville-road-cedar-hill|01-00-pm-2026-12-20
+ @letsdoitdallas.com
+DTSTAMP:20261220T190000Z
+DTSTART:20261220T190000Z
+DTEND:20261220T220000Z
+SUMMARY:Mahjong: Open Play
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=mahjong-open-play%7C310-e
+ -parkerville-road-cedar-hill%7C01-00-pm
+DESCRIPTION:Join us every Sunday afternoon for an open play Mahjong program
+  at the Alan E. Sims Recreation Center! December 20\, 2026 01:00 PM - 05:0
+ 0 PM 310 E. Parkerville RoadCedar Hill\, TX 75104 https://www.cedarhilltx.
+ com/Calendar.aspx?EID=19105/639148837140000000 — More: https://letsdoitd
+ allas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:sparkz-cheerleading|310-e-parkerville-road-cedar-hill|04-00-pm-2026-12-
+ 20@letsdoitdallas.com
+DTSTAMP:20261220T220000Z
+DTSTART:20261220T220000Z
+DTEND:20261221T010000Z
+SUMMARY:Sparkz Cheerleading
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=sparkz-cheerleading%7C310
+ -e-parkerville-road-cedar-hill%7C04-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

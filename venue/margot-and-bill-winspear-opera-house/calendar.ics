@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:the-nutcracker-w-texas-ballet-theater|margot-and-bill-winspear-opera-ho
- use-dallas|8-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261206T020000Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:The Nutcracker w/ Texas Ballet Theater
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-nutcracker-w-texas-ba
- llet-theater%7Cmargot-and-bill-winspear-opera-house-dallas%7C8-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/margot-and-bill-winspear-opera-house/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-w-texas-ballet-theater|margot-and-bill-winspear-opera-ho
  use-dallas|2-00-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261206T200000Z
 DTSTART:20261206T200000Z
@@ -57,6 +44,19 @@ SUMMARY:Lil Kim - Hard Core Symphony
 LOCATION:Margot and Bill Winspear Opera House · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=lil-kim-hard-core-symphon
  y%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-taste-of-ireland-a-celtic-christmas|margot-and-bill-winspear-opera-ho
+ use-dallas|7-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261214T010000Z
+DTSTART:20261214T010000Z
+DTEND:20261214T040000Z
+SUMMARY:A Taste of Ireland - A Celtic Christmas
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=a-taste-of-ireland-a-celt
+ ic-christmas%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/margot-and-bill-winspear-opera-house/
 END:VEVENT

@@ -35,6 +35,19 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/american-airlines-center/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-mavericks-vs-portland-trail-blazers|american-airlines-center-dal
+ las|7-00-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T010000Z
+DTSTART:20261211T010000Z
+DTEND:20261211T040000Z
+SUMMARY:Dallas Mavericks vs. Portland Trail Blazers
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=dallas-mavericks-vs-portl
+ and-trail-blazers%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-stars-vs-st-louis-blues|american-airlines-center-dallas|7-00-pm-
  2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T010000Z

@@ -9,45 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:family-magic-comedy-for-all-ages|addison-improv-addison|2-00-pm-2026-12
- -05@letsdoitdallas.com
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:Family Magic & Comedy For All Ages
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=family-magic-comedy-for-a
- ll-ages%7Caddison-improv-addison%7C2-00-pm
-DESCRIPTION:Magic & Illusion event via Ticketmaster. — More: https://lets
- doitdallas.com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:natasha-leggero|addison-improv-addison|7-00-pm-2026-12-05@letsdoitdalla
- s.com
-DTSTAMP:20261206T010000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
-SUMMARY:Natasha Leggero
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=natasha-leggero%7Caddison
- -improv-addison%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:natasha-leggero|addison-improv-addison|9-30-pm-2026-12-05@letsdoitdalla
- s.com
-DTSTAMP:20261206T033000Z
-DTSTART:20261206T033000Z
-DTEND:20261206T063000Z
-SUMMARY:Natasha Leggero
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=natasha-leggero%7Caddison
- -improv-addison%7C9-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:addisons-a-list|addison-improv-addison|7-00-pm-2026-12-06@letsdoitdalla
  s.com
 DTSTAMP:20261207T010000Z
@@ -418,6 +379,18 @@ SUMMARY:Ismo: Live!
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=ismo-live-%7Caddison-impr
  ov-addison%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|7-30-pm-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270104T013000Z
+DTSTART:20270104T013000Z
+DTEND:20270104T043000Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=ismo-live-%7Caddison-impr
+ ov-addison%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
 END:VEVENT

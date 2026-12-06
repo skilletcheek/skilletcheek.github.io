@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jack-fm-presents-josh-wolf|punch-line-irving-irving|7-00-pm-2026-12-05@
- letsdoitdallas.com
-DTSTAMP:20261206T010000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
-SUMMARY:JACK-FM Presents: Josh Wolf
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=jack-fm-presents-josh-wol
- f%7Cpunch-line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:jack-fm-presents-josh-wolf|punch-line-irving-irving|9-15-pm-2026-12-05@
- letsdoitdallas.com
-DTSTAMP:20261206T031500Z
-DTSTART:20261206T031500Z
-DTEND:20261206T061500Z
-SUMMARY:JACK-FM Presents: Josh Wolf
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=jack-fm-presents-josh-wol
- f%7Cpunch-line-irving-irving%7C9-15-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:comedy-allstars|punch-line-irving-irving|7-00-pm-2026-12-06@letsdoitdal
  las.com
 DTSTAMP:20261207T010000Z
@@ -381,6 +355,19 @@ SUMMARY:Ruby Setnik
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=ruby-setnik%7Cpunch-line-
  irving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ruby-setnik|punch-line-irving-irving|7-00-pm-2027-01-03@letsdoitdallas.
+ com
+DTSTAMP:20270104T010000Z
+DTSTART:20270104T010000Z
+DTEND:20270104T040000Z
+SUMMARY:Ruby Setnik
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=ruby-setnik%7Cpunch-line-
+ irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

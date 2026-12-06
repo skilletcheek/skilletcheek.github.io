@@ -11,51 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261205T140000Z
-DTSTART:20261205T140000Z
-DTEND:20261205T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-dallas-holiday-parade|downtown-dallas-dallas|8-30-am-11-00-am-2026
- -12-05@letsdoitdallas.com
-DTSTAMP:20261205T143000Z
-DTSTART:20261205T143000Z
-DTEND:20261205T173000Z
-SUMMARY:2026 DALLAS HOLIDAY Parade
-LOCATION:Downtown Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=2026-dallas-holiday-parad
- e%7Cdowntown-dallas-dallas%7C8-30-am-11-00-am
-DESCRIPTION:Celebrate the season at the annual Dallas Holiday Parade\, a be
- loved holiday tradition bringing festive floats\, larger-than-life balloon
- s\, marching bands\, and entertainment to Downtown Dallas. As the city's l
- argest one-day outdoor event\, the parade draws thousands of families each
-  — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:ali-wong-live|music-hall-at-fair-park-dallas|8-00-pm-2026-12-05@letsdoi
- tdallas.com
-DTSTAMP:20261206T020000Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:Ali Wong Live
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=ali-wong-live%7Cmusic-hal
- l-at-fair-park-dallas%7C8-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261206T140000Z
 DTSTART:20261206T140000Z
@@ -198,6 +153,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-10&e=beartooth-pure-ecstasy-wo
  rld-tour%7Csouth-side-ballroom-dallas%7C6-30-pm
 DESCRIPTION:Metal event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-mavericks-vs-portland-trail-blazers|american-airlines-center-dal
+ las|7-00-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261211T010000Z
+DTSTART:20261211T010000Z
+DTEND:20261211T040000Z
+SUMMARY:Dallas Mavericks vs. Portland Trail Blazers
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=dallas-mavericks-vs-portl
+ and-trail-blazers%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:face-to-face-celebrating-35-years|longhorn-ballroom-backyard-amphitheat
@@ -1371,6 +1339,19 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:true-colors|gilley-s-dallas-dallas|9-00-pm-2026-12-31@letsdoitdallas.co
+ m
+DTSTAMP:20270101T030000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T060000Z
+SUMMARY:True Colors
+LOCATION:Gilley's Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=true-colors%7Cgilley-s-da
+ llas-dallas%7C9-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270101T140000Z
@@ -1497,6 +1478,19 @@ DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-00-p
+ m-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270104T010000Z
+DTSTART:20270104T010000Z
+DTEND:20270104T040000Z
+SUMMARY:The Phantom of the Opera (Touring)
+LOCATION:Music Hall At Fair Park · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=the-phantom-of-the-opera-
+ touring-%7Cmusic-hall-at-fair-park-dallas%7C7-00-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2027-01-04@letsdoitdallas.com
 DTSTAMP:20270104T140000Z
@@ -1523,5 +1517,34 @@ LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-04&e=stars-vs-red-wings%7Camer
  ican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
+ ee-listing-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Two Step Tuesdays with Raised Right Men
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=two-step-tuesdays-with-ra
+ ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270105T140000Z
+DTSTART:20270105T140000Z
+DTEND:20270105T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

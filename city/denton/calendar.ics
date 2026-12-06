@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:denton-holiday-lighting-festival|denton|3-00-pm-9-00-pm-2026-12-05@lets
- doitdallas.com
-DTSTAMP:20261205T210000Z
-DTSTART:20261205T210000Z
-DTEND:20261206T000000Z
-SUMMARY:Denton Holiday Lighting Festival
-LOCATION:Denton
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=denton-holiday-lighting-f
- estival%7Cdenton%7C3-00-pm-9-00-pm
-DESCRIPTION:Celebrate the season at the 39th annual Denton Holiday Lighting
-  Festival\, a free community celebration featuring live music\, dance perf
- ormances\, holiday shopping\, and family-friendly activities. Enjoy festiv
- e performances by local groups\, browse the Mistletoe Market\, and take pa
- r — More: https://letsdoitdallas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-mississippi-valley-delta-dev
  ils-mens-basketball|unt-superpit-denton|see-details-2026-12-06@letsdoitdal
  las.com
@@ -185,6 +169,49 @@ SUMMARY:Trauma Ray
 LOCATION:Rubber Gloves · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=trauma-ray%7Crubber-glove
  s-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|12-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T180000Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C12-00-
+ pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
+ s-building-denton|4-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T220000Z
+DTSTART:20261213T220000Z
+DTEND:20261214T010000Z
+SUMMARY:The Nutcracker - Denton
+LOCATION:University of North Texas - RTVF and Performing Arts Building · D
+ enton
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-nutcracker-denton%7Cu
+ niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C4-00-p
+ m
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:teenage-bottlerocket|rubber-gloves-denton|8-00-pm-2026-12-13@letsdoitda
+ llas.com
+DTSTAMP:20261214T020000Z
+DTSTART:20261214T020000Z
+DTEND:20261214T050000Z
+SUMMARY:Teenage Bottlerocket
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=teenage-bottlerocket%7Cru
+ bber-gloves-denton%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/denton/
 END:VEVENT

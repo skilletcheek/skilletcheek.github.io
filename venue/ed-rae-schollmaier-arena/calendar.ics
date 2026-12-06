@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ncaa-womens-volleyball-second-round-4-tcu-vs-5-texas-|ed-rae-schollmaie
- r-arena-fort-worth|7-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261206T010000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
-SUMMARY:NCAA Womens Volleyball - Second Round (#4 TCU vs #5 Texas)
-LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=ncaa-womens-volleyball-se
- cond-round-4-tcu-vs-5-texas-%7Ced-rae-schollmaier-arena-fort-worth%7C7-00-
- pm
-DESCRIPTION:womens college volleyball event via SeatGeek. — More: https:/
- /letsdoitdallas.com/venue/ed-rae-schollmaier-arena/
-END:VEVENT
-BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-alabama-state-hornets-mens-basketba
  ll|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-08@letsdoit
  dallas.com
@@ -65,6 +51,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=tcu-horned-frogs-mens-bas
  ort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:penn-state-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-wor
+ th|2-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T200000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:Penn State Womens BB at TCU Womens BB
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=penn-state-womens-bb-at-t
+ cu-womens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C2-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-holy-cross-crusaders-mens-basketbal

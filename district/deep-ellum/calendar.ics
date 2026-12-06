@@ -10,57 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:taken-by-tides|puzzles-deep-ellum-dallas|7-00-pm-2026-12-05@letsdoitdal
- las.com
-DTSTAMP:20261206T010000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
-SUMMARY:Taken by Tides
-LOCATION:Puzzles Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=taken-by-tides%7Cpuzzles-
- deep-ellum-dallas%7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:upon-a-burning-body|trees-dallas|7-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261206T010000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
-SUMMARY:Upon a Burning Body
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=upon-a-burning-body%7Ctre
- es-dallas%7C7-00-pm
-DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:babe-haven-spaced-scarlet-demore|three-links-deep-ellum-dallas|8-00-pm-
- 2026-12-05@letsdoitdallas.com
-DTSTAMP:20261206T020000Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:Babe Haven\, Spaced\, Scarlet Demore
-LOCATION:Three Links Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=babe-haven-spaced-scarlet
- -demore%7Cthree-links-deep-ellum-dallas%7C8-00-pm
-DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:riot|the-studio-at-the-bomb-factory-dallas|9-00-pm-2026-12-05@letsdoitd
- allas.com
-DTSTAMP:20261206T030000Z
-DTSTART:20261206T030000Z
-DTEND:20261206T060000Z
-SUMMARY:Riot
-LOCATION:The Studio at the Bomb Factory · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=riot%7Cthe-studio-at-the-
- bomb-factory-dallas%7C9-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:eyes-set-to-kill-sicksense-twist-it-moonstone|three-links-deep-ellum-da
  llas|7-00-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261207T010000Z
@@ -85,6 +34,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-06&e=beats-antique%7Cdeep-ellu
  m-art-co-dallas%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:beats-antique|deep-ellum-art-company-dallas|8-00-pm-11-00-pm-2026-12-06
+ @letsdoitdallas.com
+DTSTAMP:20261207T020000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Beats Antique
+LOCATION:Deep Ellum Art Company · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-06&e=beats-antique%7Cdeep-ellu
+ m-art-company-dallas%7C8-00-pm-11-00-pm
+DESCRIPTION:Catch Beats Antique on the Metamorphosis Tour at Deep Ellum Art
+  Company for an immersive night blending music\, art\, and theatrical perf
+ ormance. Known for its genre-defying sound and imaginative stage productio
+ ns\, the group brings together captivating costumes\, masks\, movement\, a
+ n — More: https://letsdoitdallas.com/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:westside-boogie|trees-dallas-dallas|8-00-pm-2026-12-06@letsdoitdallas.c
@@ -211,6 +176,18 @@ LOCATION:The Bomb Factory · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-13&e=2026-oneus-world-tour-ful
  l-moon%7Cthe-bomb-factory-dallas%7C7-30-pm
 DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:dizzy-sunfist|trees-dallas-dallas|8-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261214T020000Z
+DTSTART:20261214T020000Z
+DTEND:20261214T050000Z
+SUMMARY:Dizzy Sunfist
+LOCATION:Trees - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=dizzy-sunfist%7Ctrees-dal
+ las-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT

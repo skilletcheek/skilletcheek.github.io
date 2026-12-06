@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-spazmatics|legacy-hall-plano|9-00-pm-2026-12-05@letsdoitdallas.com
-DTSTAMP:20261206T030000Z
-DTSTART:20261206T030000Z
-DTEND:20261206T060000Z
-SUMMARY:The Spazmatics
-LOCATION:Legacy Hall · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-05&e=the-spazmatics%7Clegacy-h
- all-plano%7C9-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/legacy-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:tag-team|legacy-hall-plano|8-00-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261207T020000Z
 DTSTART:20261207T020000Z
@@ -66,6 +54,19 @@ SUMMARY:Le Freak
 LOCATION:Legacy Hall · Plano
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=le-freak%7Clegacy-hall-pl
  ano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/legacy-hall/
+END:VEVENT
+BEGIN:VEVENT
+UID:emerald-city-band|legacy-hall-plano|3-00-pm-2026-12-13@letsdoitdallas.c
+ om
+DTSTAMP:20261213T210000Z
+DTSTART:20261213T210000Z
+DTEND:20261214T000000Z
+SUMMARY:Emerald City Band
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=emerald-city-band%7Clegac
+ y-hall-plano%7C3-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/legacy-hall/
 END:VEVENT
