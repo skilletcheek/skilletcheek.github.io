@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-nutcracker-w-texas-ballet-theater|margot-and-bill-winspear-opera-ho
- use-dallas|2-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:The Nutcracker w/ Texas Ballet Theater
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=the-nutcracker-w-texas-ba
- llet-theater%7Cmargot-and-bill-winspear-opera-house-dallas%7C2-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/margot-and-bill-winspear-opera-house/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-string-quartet-dallas|margot-and-bill-winspear-opera-house-dalla
  s|7-30-pm-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261212T013000Z
@@ -57,6 +44,19 @@ SUMMARY:A Taste of Ireland - A Celtic Christmas
 LOCATION:Margot and Bill Winspear Opera House · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-13&e=a-taste-of-ireland-a-celt
  ic-christmas%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:matteo-bocelli|margot-and-bill-winspear-opera-house-dallas|7-30-pm-2026
+ -12-14@letsdoitdallas.com
+DTSTAMP:20261215T013000Z
+DTSTART:20261215T013000Z
+DTEND:20261215T043000Z
+SUMMARY:Matteo Bocelli
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=matteo-bocelli%7Cmargot-a
+ nd-bill-winspear-opera-house-dallas%7C7-30-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/margot-and-bill-winspear-opera-house/
 END:VEVENT

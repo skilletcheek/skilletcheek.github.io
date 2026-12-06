@@ -40,22 +40,6 @@ DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
  live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:dallas-symphony-orchestra-presents-disney-s-the-muppet-christmas-carol-
- in-concert-live-to-film|morton-meyerson-symphony-center-dallas|2-00-pm-202
- 6-12-06@letsdoitdallas.com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:Dallas Symphony Orchestra Presents Disney's The Muppet Christmas Ca
- rol in Concert Live to Film
-LOCATION:Morton Meyerson Symphony Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=dallas-symphony-orchestra
- -presents-disney-s-the-muppet-christmas-carol-in-concert-live-to-film%7Cmo
- rton-meyerson-symphony-center-dallas%7C2-00-pm
-DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
- las.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:biscuits-and-jams-presents-dos-borrachos|tannahill-s-music-hall-lounge-
  fort-worth|6-00-pm-2026-12-06@letsdoitdallas.com
 DTSTAMP:20261207T000000Z
@@ -1514,15 +1498,15 @@ DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:holiday-hootenanny-|poor-david-s-pub-dallas|doors-see-listing-2026-12-1
- 3@letsdoitdallas.com
+UID:poor-david-s-holiday-hootenanny-|poor-david-s-pub-dallas|doors-see-list
+ ing-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Holiday Hootenanny!
+SUMMARY:Poor David's Holiday Hootenanny!
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=holiday-hootenanny-%7Cpoo
- r-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=poor-david-s-holiday-hoot
+ enanny-%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  things-to-do/live-music/
 END:VEVENT
@@ -1753,19 +1737,6 @@ DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s
  ttps://letsdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:a-john-waters-christmas|the-kessler-theater-oak-cliff-dallas|doors-see-
- listing-2026-12-14@letsdoitdallas.com
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:A John Waters Christmas
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=a-john-waters-christmas%7
- Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:whitechapel-20th-anniversary-tour|house-of-blues-dallas-dallas|6-00-pm-
  2026-12-14@letsdoitdallas.com
 DTSTAMP:20261215T000000Z
@@ -1777,6 +1748,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-14&e=whitechapel-20th-annivers
  ary-tour%7Chouse-of-blues-dallas-dallas%7C6-00-pm
 DESCRIPTION:Metal event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:matteo-bocelli|margot-and-bill-winspear-opera-house-dallas|7-30-pm-2026
+ -12-14@letsdoitdallas.com
+DTSTAMP:20261215T013000Z
+DTSTART:20261215T013000Z
+DTEND:20261215T043000Z
+SUMMARY:Matteo Bocelli
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=matteo-bocelli%7Cmargot-a
+ nd-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:honky-tonk-tuesday-with-cory-cross|poor-david-s-pub-dallas|doors-see-li
@@ -1834,6 +1818,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-15&e=dallas-symphony-orchestra
  m
 DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
  las.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:shaun-cassidy|arlington-music-hall-arlington|7-30-pm-2026-12-15@letsdoi
+ tdallas.com
+DTSTAMP:20261216T013000Z
+DTSTART:20261216T013000Z
+DTEND:20261216T043000Z
+SUMMARY:Shaun Cassidy
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=shaun-cassidy%7Carlington
+ -music-hall-arlington%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:temptations|margot-and-bill-winspear-opera-house-dallas|7-30-pm-2026-12

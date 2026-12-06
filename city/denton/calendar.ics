@@ -25,19 +25,6 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
-UID:mississippi-valley-state-at-north-texas|unt-coliseum-super-pit-denton|3
- -00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T210000Z
-DTSTART:20261206T210000Z
-DTEND:20261207T000000Z
-SUMMARY:Mississippi Valley State at North Texas
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=mississippi-valley-state-
- at-north-texas%7Cunt-coliseum-super-pit-denton%7C3-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:magnolia-and-johnson-electric-co-|rubber-gloves-denton|8-00-pm-2026-12-
  06@letsdoitdallas.com
 DTSTAMP:20261207T020000Z
@@ -229,6 +216,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=north-texas-mean-green-me
  see-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:winthrop-at-north-texas|unt-coliseum-super-pit-denton|7-00-pm-2026-12-1
+ 6@letsdoitdallas.com
+DTSTAMP:20261217T010000Z
+DTSTART:20261217T010000Z
+DTEND:20261217T040000Z
+SUMMARY:Winthrop at North Texas
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=winthrop-at-north-texas%7
+ Cunt-coliseum-super-pit-denton%7C7-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-bethune-cookman-wildcats-men

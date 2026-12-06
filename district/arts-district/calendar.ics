@@ -10,48 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-christmas-carol|wyly-theatre-dallas|2-00-pm-2026-12-06@letsdoitdallas
- .com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wyly Theatre · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=a-christmas-carol%7Cwyly-
- theatre-dallas%7C2-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-symphony-orchestra-presents-disney-s-the-muppet-christmas-carol-
- in-concert-live-to-film|morton-meyerson-symphony-center-dallas|2-00-pm-202
- 6-12-06@letsdoitdallas.com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:Dallas Symphony Orchestra Presents Disney's The Muppet Christmas Ca
- rol in Concert Live to Film
-LOCATION:Morton Meyerson Symphony Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=dallas-symphony-orchestra
- -presents-disney-s-the-muppet-christmas-carol-in-concert-live-to-film%7Cmo
- rton-meyerson-symphony-center-dallas%7C2-00-pm
-DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
- las.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-w-texas-ballet-theater|margot-and-bill-winspear-opera-ho
- use-dallas|2-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:The Nutcracker w/ Texas Ballet Theater
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=the-nutcracker-w-texas-ba
- llet-theater%7Cmargot-and-bill-winspear-opera-house-dallas%7C2-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-christmas-carol|wyly-theatre-dallas|7-30-pm-2026-12-09@letsdoitdallas
  .com
 DTSTAMP:20261210T013000Z
@@ -245,6 +203,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-14&e=dallas-symphony-orchestra
  -family-christmas-pops%7Cmorton-meyerson-symphony-center-dallas%7C2-00-pm
 DESCRIPTION:classical event via SeatGeek. — More: https://letsdoitdallas.
  com/district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:matteo-bocelli|margot-and-bill-winspear-opera-house-dallas|7-30-pm-2026
+ -12-14@letsdoitdallas.com
+DTSTAMP:20261215T013000Z
+DTSTART:20261215T013000Z
+DTEND:20261215T043000Z
+SUMMARY:Matteo Bocelli
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=matteo-bocelli%7Cmargot-a
+ nd-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/arts-district/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-symphony-orchestra-presets-brassy-holidays|morton-meyerson-symph

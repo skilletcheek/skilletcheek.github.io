@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:st-louis-city-sc-at-fc-dallas-western-conference-semifinals|toyota-stad
- ium-frisco|2-30-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T203000Z
-DTSTART:20261206T203000Z
-DTEND:20261206T233000Z
-SUMMARY:St. Louis City SC at FC Dallas: Western Conference Semifinals
-LOCATION:Toyota Stadium · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=st-louis-city-sc-at-fc-da
- llas-western-conference-semifinals%7Ctoyota-stadium-frisco%7C2-30-pm
-DESCRIPTION:Soccer event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:bowling|frisco|01-00-pm-2026-12-08@letsdoitdallas.com
 DTSTAMP:20261208T190000Z
 DTSTART:20261208T190000Z
@@ -131,19 +118,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=texas-legends-vs-birmingh
  am-squadron%7Cfifth-third-arena-frisco%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:tbd-at-fc-dallas-mls-cup-conference-finals|toyota-stadium-frisco|3-30-a
- m-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T093000Z
-DTSTART:20261212T093000Z
-DTEND:20261212T123000Z
-SUMMARY:TBD at FC Dallas - MLS Cup Conference Finals
-LOCATION:Toyota Stadium · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=tbd-at-fc-dallas-mls-cup-
- conference-finals%7Ctoyota-stadium-frisco%7C3-30-am
-DESCRIPTION:mls event via SeatGeek. — More: https://letsdoitdallas.com/di
- strict/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:usa-football-nations-cup|ford-center-frisco|8-30-am-2026-12-12@letsdoit
@@ -256,15 +230,16 @@ URL:https://letsdoitdallas.com/?date=2026-12-15&e=bowling%7Cfrisco%7C01-00-
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:frisco-football-classic|the-ford-center-at-the-star-frisco|8-00-pm-2026
- -12-15@letsdoitdallas.com
+UID:frisco-football-classic-north-texas-mean-green-vs-buffalo-bulls|the-for
+ d-center-at-the-star-frisco|8-00-pm-2026-12-15@letsdoitdallas.com
 DTSTAMP:20261216T020000Z
 DTSTART:20261216T020000Z
 DTEND:20261216T050000Z
-SUMMARY:Frisco Football Classic
+SUMMARY:Frisco Football Classic: North Texas Mean Green vs Buffalo Bulls
 LOCATION:The Ford Center at the Star · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=frisco-football-classic%7
- Cthe-ford-center-at-the-star-frisco%7C8-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=frisco-football-classic-n
+ orth-texas-mean-green-vs-buffalo-bulls%7Cthe-ford-center-at-the-star-frisc
+ o%7C8-00-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/frisco/
 END:VEVENT
@@ -372,15 +347,15 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:frisco-bowl|the-ford-center-at-the-star-frisco|8-00-pm-2026-12-23@letsd
- oitdallas.com
+UID:frisco-bowl-liberty-vs-new-mexico|the-ford-center-at-the-star-frisco|8-
+ 00-pm-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261224T020000Z
 DTSTART:20261224T020000Z
 DTEND:20261224T050000Z
-SUMMARY:Frisco Bowl
+SUMMARY:Frisco Bowl: Liberty vs New Mexico
 LOCATION:The Ford Center at the Star · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=frisco-bowl%7Cthe-ford-ce
- nter-at-the-star-frisco%7C8-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=frisco-bowl-liberty-vs-ne
+ w-mexico%7Cthe-ford-center-at-the-star-frisco%7C8-00-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/frisco/
 END:VEVENT

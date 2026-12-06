@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:royal-dance-ballet-academy-the-nutcracker-richardson|bank-of-america-th
- eatre-at-eisemann-center-richardson|2-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T200000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:Royal Dance Ballet Academy - The Nutcracker - Richardson
-LOCATION:Bank of America Theatre at Eisemann Center · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=royal-dance-ballet-academ
- y-the-nutcracker-richardson%7Cbank-of-america-theatre-at-eisemann-center-r
- ichardson%7C2-00-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- city/richardson/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
  06@letsdoitdallas.com
 DTSTAMP:20261206T200000Z
@@ -121,5 +107,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-13&e=dallas-repertoire-ballet-
  0-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  city/richardson/
+END:VEVENT
+BEGIN:VEVENT
+UID:canadian-brass-richardson|eisemann-center-richardson|7-30-pm-2026-12-14
+ @letsdoitdallas.com
+DTSTAMP:20261215T013000Z
+DTSTART:20261215T013000Z
+DTEND:20261215T043000Z
+SUMMARY:Canadian Brass - Richardson
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=canadian-brass-richardson
+ %7Ceisemann-center-richardson%7C7-30-pm
+DESCRIPTION:orchestral event via SeatGeek. — More: https://letsdoitdallas
+ .com/city/richardson/
 END:VEVENT
 END:VCALENDAR
