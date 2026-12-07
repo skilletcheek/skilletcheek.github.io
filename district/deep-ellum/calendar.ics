@@ -10,61 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:eyes-set-to-kill-sicksense-twist-it-moonstone|three-links-deep-ellum-da
- llas|7-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261207T010000Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:Eyes Set To Kill\, Sicksense\, Twist It\, Moonstone
-LOCATION:Three Links Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=eyes-set-to-kill-sicksens
- e-twist-it-moonstone%7Cthree-links-deep-ellum-dallas%7C7-00-pm
-DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:beats-antique|deep-ellum-art-co-dallas|8-00-pm-2026-12-06@letsdoitdalla
- s.com
-DTSTAMP:20261207T020000Z
-DTSTART:20261207T020000Z
-DTEND:20261207T050000Z
-SUMMARY:Beats Antique
-LOCATION:Deep Ellum Art Co. · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=beats-antique%7Cdeep-ellu
- m-art-co-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:beats-antique|deep-ellum-art-company-dallas|8-00-pm-11-00-pm-2026-12-06
- @letsdoitdallas.com
-DTSTAMP:20261207T020000Z
-DTSTART:20261207T020000Z
-DTEND:20261207T050000Z
-SUMMARY:Beats Antique
-LOCATION:Deep Ellum Art Company · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=beats-antique%7Cdeep-ellu
- m-art-company-dallas%7C8-00-pm-11-00-pm
-DESCRIPTION:Catch Beats Antique on the Metamorphosis Tour at Deep Ellum Art
-  Company for an immersive night blending music\, art\, and theatrical perf
- ormance. Known for its genre-defying sound and imaginative stage productio
- ns\, the group brings together captivating costumes\, masks\, movement\, a
- n — More: https://letsdoitdallas.com/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:westside-boogie|trees-dallas-dallas|8-00-pm-2026-12-06@letsdoitdallas.c
- om
-DTSTAMP:20261207T020000Z
-DTSTART:20261207T020000Z
-DTEND:20261207T050000Z
-SUMMARY:Westside Boogie
-LOCATION:Trees - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=westside-boogie%7Ctrees-d
- allas-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:rexv2|club-dada-dallas|7-00-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261210T010000Z
 DTSTART:20261210T010000Z
@@ -202,6 +147,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=miniature-tigers%7Cthe-st
  udio-at-the-bomb-factory-dallas%7C8-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:wishy|club-dada-dallas|8-00-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T020000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
+SUMMARY:Wishy
+LOCATION:Club Dada · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=wishy%7Cclub-dada-dallas%
+ 7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:lemon-twigs-love-of-my-life|trees-dallas|doors-see-listing-2026-12-18@l

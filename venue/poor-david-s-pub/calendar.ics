@@ -61,17 +61,16 @@ DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
-UID:grits-holiday-show-|poor-david-s-pub-dallas|doors-see-listing-2026-12-1
- 6@letsdoitdallas.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:GRITS Holiday Show!
+UID:grits|poor-david-s-pub-dallas|8-00-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T020000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
+SUMMARY:Grits
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=grits-holiday-show-%7Cpoo
- r-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- venue/poor-david-s-pub/
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=grits%7Cpoor-david-s-pub-
+ dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
 UID:shed-g-friends-ugly-sweater-comedy-show|poor-david-s-pub-dallas|doors-s

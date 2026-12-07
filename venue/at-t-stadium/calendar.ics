@@ -9,45 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|12-00-pm-2026-12-07
- @letsdoitdallas.com
-DTSTAMP:20261207T180000Z
-DTSTART:20261207T180000Z
-DTEND:20261207T210000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C12-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/venue/at-t-stadium/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2026-12-07@
- letsdoitdallas.com
-DTSTAMP:20261207T200000Z
-DTSTART:20261207T200000Z
-DTEND:20261207T230000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C2-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/venue/at-t-stadium/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2026-12-07@
- letsdoitdallas.com
-DTSTAMP:20261207T220000Z
-DTSTART:20261207T220000Z
-DTEND:20261208T010000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C4-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/venue/at-t-stadium/
-END:VEVENT
-BEGIN:VEVENT
 UID:at-t-stadium-owner-s-experience-tour|at-t-stadium-arlington|10-00-am-20
  26-12-08@letsdoitdallas.com
 DTSTAMP:20261208T160000Z
@@ -412,6 +373,19 @@ DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
  om/venue/at-t-stadium/
 END:VEVENT
 BEGIN:VEVENT
+UID:uil-state-championships-3a-dii-2a-di-3adi|at-t-stadium-arlington|11-00-
+ am-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T170000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T200000Z
+SUMMARY:UIL State Championships 3A DII\, 2A DI\, 3ADI
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=uil-state-championships-3
+ a-dii-2a-di-3adi%7Cat-t-stadium-arlington%7C11-00-am
+DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
+ om/venue/at-t-stadium/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-cowboys-youth-holiday-camps|at-t-stadium-1-at-t-way-arlington-76
  011|9-00-am-2026-12-22@letsdoitdallas.com
 DTSTAMP:20261222T150000Z
@@ -453,16 +427,17 @@ DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
  as.com/venue/at-t-stadium/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic|at-t-sta
- dium-arlington|see-details-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic
+UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic-tbd-vs-n
+ otre-dame|at-t-stadium-arlington|11-00-am-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T170000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic: TBD
+  vs Notre Dame
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=2027-cfp-quarterfinal-at-
- the-91st-goodyear-cotton-bowl-classic%7Cat-t-stadium-arlington%7Csee-detai
- ls
+ the-91st-goodyear-cotton-bowl-classic-tbd-vs-notre-dame%7Cat-t-stadium-arl
+ ington%7C11-00-am
 DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
  as.com/venue/at-t-stadium/
 END:VEVENT

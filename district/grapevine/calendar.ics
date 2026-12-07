@@ -11,66 +11,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+ -details-2026-12-07@letsdoitdallas.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
 LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=ice-featuring-harry-potte
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=ice-featuring-harry-potte
  r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
 DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
  t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
  rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
   breathtaking frozen displays\, two-story ice slides\, and interactive hol
   — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
- e-76051|8-00-am-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T140000Z
-DTSTART:20261206T140000Z
-DTEND:20261206T170000Z
-SUMMARY:Phenomenomaly at Meow Wolf
-LOCATION:Meow Wolf · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=phenomenomaly-at-meow-wol
- f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
-DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
- a live immersive performance series inside The Real Unreal . Blending inte
- ractive theater with a rotating lineup of North Texas talent\, the experie
- nce unfolds around guests as they explore\, featuring music\, dance\, come
- d — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-best-christmas-pageant-ever|runway-theatre-215-n-dooley-street-grap
- evine-76051|3-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T210000Z
-DTSTART:20261206T210000Z
-DTEND:20261207T000000Z
-SUMMARY:The Best Christmas Pageant Ever
-LOCATION:Runway Theatre · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=the-best-christmas-pagean
- t-ever%7Crunway-theatre-215-n-dooley-street-grapevine-76051%7C3-00-pm
-DESCRIPTION:The story only a community could tell. What happens when the wo
- rst kids in town hijack the annual Christmas pageant? Unexpected magic. To
- tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
- ut they just might help everyone rediscover what this season is all ab —
-  More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:stem-lab-18-|grapevine|10-00-am-2026-12-07@letsdoitdallas.com
-DTSTAMP:20261207T160000Z
-DTSTART:20261207T160000Z
-DTEND:20261207T190000Z
-SUMMARY:STEM Lab (18+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=stem-lab-18-%7Cgrapevine%
- 7C10-00-am
-DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
- at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
- ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
- edgeable staff will be available to provide guidance\, tips\, and support 
- as — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:after-school-cinema-snacks|grapevine-public-library-1201-municipal-way-
@@ -799,6 +752,19 @@ DESCRIPTION:Come make a fun card with Kari and learn some cardmaking techni
  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-texas-tenors-grapevine|palace-arts-center-grapevine|7-30-pm-2026-12
+ -16@letsdoitdallas.com
+DTSTAMP:20261217T013000Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:The Texas Tenors - Grapevine
+LOCATION:Palace Arts Center · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=the-texas-tenors-grapevin
+ e%7Cpalace-arts-center-grapevine%7C7-30-pm
+DESCRIPTION:classical event via SeatGeek. — More: https://letsdoitdallas.
+ com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:music-movement-storytime|grapevine|10-30-am-2026-12-17@letsdoitdallas.c
  om
 DTSTAMP:20261217T163000Z
@@ -1203,6 +1169,115 @@ DESCRIPTION:The story only a community could tell. What happens when the wo
  tal chaos. And a whole lot of laughs. The Herdman siblings may be wild\, b
  ut they just might help everyone rediscover what this season is all ab —
   More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:stem-lab-18-|grapevine|10-00-am-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T160000Z
+DTSTART:20261221T160000Z
+DTEND:20261221T190000Z
+SUMMARY:STEM Lab (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=stem-lab-18-%7Cgrapevine%
+ 7C10-00-am
+DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
+ at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
+ ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
+ edgeable staff will be available to provide guidance\, tips\, and support 
+ as — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:pop-up-holiday-gift-wrapping-station|1201-municipal-way-grapevine|10-30
+ -am-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T163000Z
+DTSTART:20261221T163000Z
+DTEND:20261221T193000Z
+SUMMARY:Pop-up Holiday Gift Wrapping Station
+LOCATION:1201 Municipal Way · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=pop-up-holiday-gift-wrapp
+ ing-station%7C1201-municipal-way-grapevine%7C10-30-am
+DESCRIPTION:Runs Dec 21 – Dec 22. Join us for some last minute holiday gi
+ ft wrapping! A self-serve holiday gift wrapping station will be available 
+ in the library while supplies last. Children must be accompanied by an adu
+ lt. December 21\, 2026 - December 22\, 2026 10:30 AM - 07:30 PM 1201 Muni 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:junk-journaling-club-ages-7-12-|grapevine|11-00-am-2026-12-21@letsdoitd
+ allas.com
+DTSTAMP:20261221T170000Z
+DTSTART:20261221T170000Z
+DTEND:20261221T200000Z
+SUMMARY:Junk Journaling Club (Ages 7-12)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=junk-journaling-club-ages
+ -7-12-%7Cgrapevine%7C11-00-am
+DESCRIPTION:Unleash your creativity at our Junk Journaling Club! Designed f
+ or children ages 7-12\, this hands-on club invites participants to create 
+ unique\, personalized journals using recycled papers\, craft supplies\, an
+ d found objects. Learn techniques like layering\, collage\, and embellishm
+ e — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-school-cinema-snacks|grapevine-public-library-1201-municipal-way-
+ grapevine|04-30-pm-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T223000Z
+DTSTART:20261221T223000Z
+DTEND:20261222T013000Z
+SUMMARY:After-School Cinema & Snacks
+LOCATION:Grapevine Public Library
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=after-school-cinema-snack
+ s%7Cgrapevine-public-library-1201-municipal-way-grapevine%7C04-30-pm
+DESCRIPTION:Kick back after school\, bring your favorite snacks\, and enjoy
+  a movie with friends! For teens ages 13 and up. December 21\, 2026 04:30 
+ PM - 06:00 PM Grapevine Public Library 1201 Municipal WayGrapevine\, TX 76
+ 051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17660/63921035423000 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:code-play-build-night|grapevine|05-00-pm-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T230000Z
+DTSTART:20261221T230000Z
+DTEND:20261222T020000Z
+SUMMARY:Code\, Play\, Build Night
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=code-play-build-night%7Cg
+ rapevine%7C05-00-pm
+DESCRIPTION:Who: Ages 8+ What: Dive into our dual Code\, Play\, Build Night
+ ! Fire up the PCs for open gaming and creative coding sessions\, or head o
+ ver to the robot zone and take the new Sphero Indi robots for a spin. Prog
+ ram them to navigate courses\, solve challenges\, light up with color\, an
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:knit-crochet-circle|grapevine|05-30-pm-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T233000Z
+DTSTART:20261221T233000Z
+DTEND:20261222T023000Z
+SUMMARY:Knit & Crochet Circle
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=knit-crochet-circle%7Cgra
+ pevine%7C05-30-pm
+DESCRIPTION:Looking for a cozy way to unwind and connect with fellow yarn e
+ nthusiasts? Join us Mondays for our casual Knit & Crochet Circle! Whether 
+ you're a seasoned pro or just picking up your first set of needles or hook
+ s\, this is the perfect opportunity to share your latest projects\, swa 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:pop-up-holiday-gift-wrapping-station|1201-municipal-way-grapevine|10-30
+ -am-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T163000Z
+DTSTART:20261222T163000Z
+DTEND:20261222T193000Z
+SUMMARY:Pop-up Holiday Gift Wrapping Station
+LOCATION:1201 Municipal Way · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=pop-up-holiday-gift-wrapp
+ ing-station%7C1201-municipal-way-grapevine%7C10-30-am
+DESCRIPTION:Runs Dec 21 – Dec 22. Join us for some last minute holiday gi
+ ft wrapping! A self-serve holiday gift wrapping station will be available 
+ in the library while supplies last. Children must be accompanied by an adu
+ lt. December 21\, 2026 - December 22\, 2026 10:30 AM - 07:30 PM 1201 Muni 
+ — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin

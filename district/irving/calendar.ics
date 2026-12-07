@@ -10,65 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T180000Z
-DTSTART:20261206T180000Z
-DTEND:20261206T210000Z
-SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
-LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=holiday-tea-with-santa-at
- -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
- 2-00-pm-3-00-pm
-DESCRIPTION:A treasured family tradition awaits at Holiday Tea with Santa a
- t The Ritz-Carlton Dallas\, Las Colinas. Enjoy a festive tea service featu
- ring seasonal savories\, sweets\, bubbles – an experience for all ages. 
- Throughout the experience\, children will enjoy visits from Santa Claus an
- d — More: https://letsdoitdallas.com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:fly-queens-drag-brunch-holiday-extravaganza|mesa-mezcal-irving|1-00-pm-
- 3-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T190000Z
-DTSTART:20261206T190000Z
-DTEND:20261206T220000Z
-SUMMARY:Fly Queens Drag Brunch: Holiday Extravaganza
-LOCATION:Mesa Mezcal · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=fly-queens-drag-brunch-ho
- liday-extravaganza%7Cmesa-mezcal-irving%7C1-00-pm-3-00-pm
-DESCRIPTION:Celebrate the holidays with an afternoon of drag\, brunch\, and
-  festive fun at Mesa Mezcal’s Fly Queens Drag Brunch: Holiday Extravagan
- za! Hosted by Liquor Mini\, the show features performances by Loretta Arma
- ni Mack\, Kristie Onassis Davenport\, and Edna Anderson\, with music by DJ
-  Al — More: https://letsdoitdallas.com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:comedy-allstars|punch-line-irving-irving|7-00-pm-2026-12-06@letsdoitdal
- las.com
-DTSTAMP:20261207T010000Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:Comedy Allstars
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=comedy-allstars%7Cpunch-l
- ine-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:keropi-s-nchez-remastered-en-espa-ol-|punch-line-irving-irving|7-00-pm-
- 2026-12-06@letsdoitdallas.com
-DTSTAMP:20261207T010000Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:Keropi Sánchez: Remastered (en Español)
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=keropi-s-nchez-remastered
- -en-espa-ol-%7Cpunch-line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:extreme-dwarfanator-wrestling|hangout-restaurant-sports-club-irving|6-3
  0-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261210T003000Z
@@ -209,6 +150,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-13&e=jessica-michelle-singleto
  n%7Cpunch-line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:jimmy-earll|punch-line-dallas-irvine-irving|7-30-pm-2026-12-16@letsdoit
+ dallas.com
+DTSTAMP:20261217T013000Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:Jimmy Earll
+LOCATION:Punch Line Dallas - Irvine · Irving
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=jimmy-earll%7Cpunch-line-
+ dallas-irvine-irving%7C7-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/irving/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-bad-parenting-comedy-tour|punch-line-irving-irving|7-30-pm-2026-12-

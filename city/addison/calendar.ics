@@ -9,33 +9,36 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dorothy-shaw-bell-choir-at-the-addison|addison-circle-park-addison|3-00
- -pm-5-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T210000Z
-DTSTART:20261206T210000Z
-DTEND:20261207T000000Z
-SUMMARY:Dorothy Shaw Bell Choir at The Addison
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-07@let
+ sdoitdallas.com
+DTSTAMP:20261207T230000Z
+DTSTART:20261207T230000Z
+DTEND:20261208T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:storytime-with-mrs-claus-in-addison-circle|addison-circle-park-addison|
+ 10-30-am-11-00-am-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261208T163000Z
+DTSTART:20261208T163000Z
+DTEND:20261208T193000Z
+SUMMARY:Storytime with Mrs. Claus in Addison Circle
 LOCATION:Addison Circle Park
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=dorothy-shaw-bell-choir-a
- t-the-addison%7Caddison-circle-park-addison%7C3-00-pm-5-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=storytime-with-mrs-claus-
+ in-addison-circle%7Caddison-circle-park-addison%7C10-30-am-11-00-am
 DESCRIPTION:Addison is turning up the holiday magic this December with the 
  debut of A Merry Month of Everything\, a celebration that will transform A
  ddison Circle Park and the surrounding district into a holiday destination
-  filled with lights\, entertainment and festive experiences. Celebrate —
+  filled with lights\, entertainment and festive experiences. Join Mrs. —
   More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
-UID:addisons-a-list|addison-improv-addison|7-00-pm-2026-12-06@letsdoitdalla
- s.com
-DTSTAMP:20261207T010000Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:Addisons A-List
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=addisons-a-list%7Caddison
- -improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/city/addison/
 END:VEVENT
 BEGIN:VEVENT
 UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas

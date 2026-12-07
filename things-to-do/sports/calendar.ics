@@ -10,107 +10,52 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:north-texas-mean-green-men-s-basketball-vs-mississippi-valley-delta-dev
- ils-mens-basketball|unt-superpit-denton|see-details-2026-12-06@letsdoitdal
- las.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:North Texas Mean Green Men's Basketball vs. Mississippi Valley Delt
- a Devils Mens Basketball
-LOCATION:UNT Superpit · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=north-texas-mean-green-me
- n-s-basketball-vs-mississippi-valley-delta-devils-mens-basketball%7Cunt-su
- perpit-denton%7Csee-details
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
+UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
+ -2026-12-07@letsdoitdallas.com
+DTSTAMP:20261207T140000Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Vanta Athletics
+LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=vanta-athletics%7C12th-fl
+ oor-parking-plaza-of-the-americas-dallas%7C8-00-am
+DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
+ tion brings soccer\, basketball\, and community together 12 stories above 
+ the city. With pickup games\, tournaments\, training sessions\, events\, a
+ nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
+ hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:ls-hoops-with-heart-weekend-ii|ariat-arena-1911-montgomery-street-fort-
- worth-76107|12-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T180000Z
-DTSTART:20261206T180000Z
-DTEND:20261206T210000Z
-SUMMARY:LS² – Hoops with Heart – Weekend II
-LOCATION:Ariat Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=ls-hoops-with-heart-weeke
- nd-ii%7Cariat-arena-1911-montgomery-street-fort-worth-76107%7C12-00-pm
-DESCRIPTION:The final game of the LS² – Hoops with Heart – Weekend II 
- is on Sunday\, December 6\, 2026 at Ariat Arena between Texas and TCU. Tic
- kets are on sale via Ticketmaster.com . Looking for group tickets? Email g
- roupsales@ariatarena.com or call 817-402-9100 for tickets for groups of 9+
- . — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo-tickets|fort-worth|1-30-pm-2026-12-06@let
- sdoitdallas.com
-DTSTAMP:20261206T193000Z
-DTSTART:20261206T193000Z
-DTEND:20261206T223000Z
-SUMMARY:Stockyards Championship Rodeo Tickets
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=stockyards-championship-r
- odeo-tickets%7Cfort-worth%7C1-30-pm
-DESCRIPTION:Runs Dec 4 – Dec 27. Experience an authentic Texas rodeo at t
- he Stockyards Championship Rodeo\, held year-round at the historic Cowtown
-  Coliseum in Fort Worth. Watch exciting rodeo events\, including bull ridi
- ng\, bronc riding\, barrel racing\, team roping\, and more\, all inside th
- e ic — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:lone-star-series-texas-vs-tcu|ariat-arena-fort-worth|4-00-pm-2026-12-06
- @letsdoitdallas.com
-DTSTAMP:20261206T220000Z
-DTSTART:20261206T220000Z
-DTEND:20261207T010000Z
-SUMMARY:Lone Star Series: Texas vs TCU
-LOCATION:Ariat Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=lone-star-series-texas-vs
- -tcu%7Cariat-arena-fort-worth%7C4-00-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:suites-ls-hoops-with-heart-weekend-ii|ariat-arena-fort-worth|4-00-pm-20
- 26-12-06@letsdoitdallas.com
-DTSTAMP:20261206T220000Z
-DTSTART:20261206T220000Z
-DTEND:20261207T010000Z
-SUMMARY:Suites: LS² - Hoops with Heart - Weekend II
-LOCATION:Ariat Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=suites-ls-hoops-with-hear
- t-weekend-ii%7Cariat-arena-fort-worth%7C4-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:extreme-dwarfanator-wrestling|longhorn-icehouse-dallas|5-00-pm-2026-12-
- 06@letsdoitdallas.com
-DTSTAMP:20261206T230000Z
-DTSTART:20261206T230000Z
-DTEND:20261207T020000Z
-SUMMARY:Extreme Dwarfanator Wrestling
-LOCATION:Longhorn Icehouse · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=extreme-dwarfanator-wrest
- ling%7Clonghorn-icehouse-dallas%7C5-00-pm
-DESCRIPTION:Wrestling event via Ticketmaster. — More: https://letsdoitdal
- las.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:national-jeopardy-bar-league-returns-october-4th-|multiple-locations-da
- llas|7-00-pm-10-00-pm-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261207T010000Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:National Jeopardy! Bar League Returns October 4th!
-LOCATION:Multiple locations · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=national-jeopardy-bar-lea
- gue-returns-october-4th-%7Cmultiple-locations-dallas%7C7-00-pm-10-00-pm
-DESCRIPTION:Runs Oct 4 – Dec 13. Get your team together! Jeopardy! Bar Le
- ague is back for a new 10-week season\, starting October 4th and bringing 
- the excitement of the iconic TV game show to participating venues across t
- he country. With 200+ prizes worth over $18\,000 in value\, there are more
+UID:swing-for-the-arts-golf-tournament|farmers-branch|9-00-am-3-00-pm-2026-
+ 12-07@letsdoitdallas.com
+DTSTAMP:20261207T150000Z
+DTSTART:20261207T150000Z
+DTEND:20261207T180000Z
+SUMMARY:Swing for the Arts Golf Tournament
+LOCATION:Farmers Branch
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=swing-for-the-arts-golf-t
+ ournament%7Cfarmers-branch%7C9-00-am-3-00-pm
+DESCRIPTION:Tee off for a great cause! We invite you to spend an incredible
+  day on the links supporting Junior Players\, the arts\, and the youth of 
+ North Texas. Whether you are an avid golfer or just out for fun\, come enj
+ oy 18 holes of championship golf\, friendly contests\, and community spiri
   — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:legacy-of-the-longhorn-12-7|cowtown-coliseum-121-east-exchange-avenue-f
+ ort-worth-76164|12-30-pm-2026-12-07@letsdoitdallas.com
+DTSTAMP:20261207T183000Z
+DTSTART:20261207T183000Z
+DTEND:20261207T213000Z
+SUMMARY:Legacy of the Longhorn 12/7
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-07&e=legacy-of-the-longhorn-12
+ -7%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C12-30-pm
+DESCRIPTION:Event Details “ Where the World Meets the West\, Cowtown Coli
+ seum welcomes its newest show\, Legacy of the Longhorn\, beginning at 12:3
+ 0 PM\, Monday – Thursday. In partnership with the Fort Worth Herd\, this
+  exciting new production celebrates the grit\, tradition\, and spirit of t
+ he Ame — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-vs-seattle|texas-live-1650-east-randol-mill-road-arlington-76011
@@ -125,22 +70,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-07&e=dallas-vs-seattle%7Ctexas
 DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
  now for the ultimate game day experience. — More: https://letsdoitdallas
  .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:tcu-horned-frogs-mens-basketball-vs-alabama-state-hornets-mens-basketba
- ll|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-08@letsdoit
- dallas.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:TCU Horned Frogs Mens Basketball vs. Alabama State Hornets Mens Bas
- ketball
-LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=tcu-horned-frogs-mens-bas
- ketball-vs-alabama-state-hornets-mens-basketball%7Ced-and-rae-schollmaier-
- arena-fort-worth%7Csee-details
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-wings-select-a-seat|american-airlines-center-2500-victory-ave-da
@@ -166,6 +95,22 @@ LOCATION:Moody Coliseum · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-08&e=smu-mustangs-mens-basketb
  all-vs-texas-san-antonio-roadrunners-mens-basketball%7Cmoody-coliseum-dall
  as%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-alabama-state-hornets-mens-basketba
+ ll|ed-and-rae-schollmaier-arena-fort-worth|7-00-pm-2026-12-08@letsdoitdall
+ as.com
+DTSTAMP:20261209T010000Z
+DTSTART:20261209T010000Z
+DTEND:20261209T040000Z
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Alabama State Hornets Mens Bas
+ ketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=tcu-horned-frogs-mens-bas
+ ketball-vs-alabama-state-hornets-mens-basketball%7Ced-and-rae-schollmaier-
+ arena-fort-worth%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
@@ -261,21 +206,6 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:tcu-horned-frogs-mens-basketball-vs-clemson-tigers-mens-basketball|ed-a
- nd-rae-schollmaier-arena-fort-worth|see-details-2026-12-12@letsdoitdallas.
- com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:TCU Horned Frogs Mens Basketball vs. Clemson Tigers Mens Basketball
-LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=tcu-horned-frogs-mens-bas
- ketball-vs-clemson-tigers-mens-basketball%7Ced-and-rae-schollmaier-arena-f
- ort-worth%7Csee-details
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-football-nations-cup|ford-center-frisco|8-30-am-2026-12-12@letsdoit
  dallas.com
 DTSTAMP:20261212T143000Z
@@ -340,6 +270,20 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=stetson-womens-bb-at-ut-a
  rlington-womens-bb%7Ccollege-park-center-arlington%7C2-00-pm
 DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
  tsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-clemson-tigers-mens-basketball|ed-a
+ nd-rae-schollmaier-arena-fort-worth|3-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T213000Z
+DTSTART:20261212T213000Z
+DTEND:20261213T003000Z
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Clemson Tigers Mens Basketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=tcu-horned-frogs-mens-bas
+ ketball-vs-clemson-tigers-mens-basketball%7Ced-and-rae-schollmaier-arena-f
+ ort-worth%7C3-30-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-wichita-thunder-white-out-night|credit-union-of-texa
@@ -580,6 +524,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=winthrop-at-north-texas%7
  Cunt-coliseum-super-pit-denton%7C7-00-pm
 DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:uil-state-championships-3a-dii-2a-di-3adi|at-t-stadium-arlington|11-00-
+ am-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T170000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T200000Z
+SUMMARY:UIL State Championships 3A DII\, 2A DI\, 3ADI
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=uil-state-championships-3
+ a-dii-2a-di-3adi%7Cat-t-stadium-arlington%7C11-00-am
+DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
+ om/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:wpra-national-breakaway-finals|will-rogers-center-3401-lancaster-ave-fo
@@ -834,18 +791,17 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:lockheed-martin-armed-forces-bowl|amon-g-carter-stadium-2850-stadium-dr
- ive-fort-worth-76109|4-30-pm-2026-12-23@letsdoitdallas.com
+UID:armed-forces-bowl-utsa-vs-air-force|amon-g-carter-stadium-fort-worth|4-
+ 30-pm-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T223000Z
 DTSTART:20261223T223000Z
 DTEND:20261224T013000Z
-SUMMARY:Lockheed Martin Armed Forces Bowl
-LOCATION:Amon G Carter Stadium · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=lockheed-martin-armed-for
- ces-bowl%7Camon-g-carter-stadium-2850-stadium-drive-fort-worth-76109%7C4-3
- 0-pm
-DESCRIPTION:Wednesday\, Dec 23\, 2026 / 4:30pm Amon Carter Stadium (TCU Cam
- pus) Teams TBD — More: https://letsdoitdallas.com/things-to-do/sports/
+SUMMARY:Armed Forces Bowl: UTSA vs Air Force
+LOCATION:Amon G. Carter Stadium · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=armed-forces-bowl-utsa-vs
+ -air-force%7Camon-g-carter-stadium-fort-worth%7C4-30-pm
+DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
+ as.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:frisco-bowl-liberty-vs-new-mexico|the-ford-center-at-the-star-frisco|8-
@@ -1047,16 +1003,17 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic|at-t-sta
- dium-arlington|see-details-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic
+UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic-tbd-vs-n
+ otre-dame|at-t-stadium-arlington|11-00-am-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T170000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic: TBD
+  vs Notre Dame
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=2027-cfp-quarterfinal-at-
- the-91st-goodyear-cotton-bowl-classic%7Cat-t-stadium-arlington%7Csee-detai
- ls
+ the-91st-goodyear-cotton-bowl-classic-tbd-vs-notre-dame%7Cat-t-stadium-arl
+ ington%7C11-00-am
 DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
  as.com/things-to-do/sports/
 END:VEVENT
@@ -1100,18 +1057,17 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:servpro-first-responders-bowl|gerald-j-ford-stadium-5800-ownby-drive-da
- llas-75205|2-30-pm-2027-01-02@letsdoitdallas.com
+UID:servpro-first-responder-bowl-memphis-vs-louisiana-tech|gerald-ford-stad
+ ium-dallas|2-30-pm-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270102T203000Z
 DTSTART:20270102T203000Z
 DTEND:20270102T233000Z
-SUMMARY:ServPro First Responders Bowl
-LOCATION:Gerald J Ford Stadium · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-02&e=servpro-first-responders-
- bowl%7Cgerald-j-ford-stadium-5800-ownby-drive-dallas-75205%7C2-30-pm
-DESCRIPTION:Saturday\, January 2\, 2027 / 2:30pm Gerald J Ford Stadium (SMU
-  campus) Teams TBD — More: https://letsdoitdallas.com/things-to-do/sport
- s/
+SUMMARY:SERVPRO First Responder Bowl: Memphis vs Louisiana Tech
+LOCATION:Gerald Ford Stadium · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=servpro-first-responder-b
+ owl-memphis-vs-louisiana-tech%7Cgerald-ford-stadium-dallas%7C2-30-pm
+DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
+ as.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
@@ -1206,15 +1162,47 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-red-wings|american-airlines-center-2500-victory-ave-dallas-752
- 19|7-00-pm-2027-01-04@letsdoitdallas.com
+UID:dallas-stars-vs-detroit-red-wings|american-airlines-center-dallas|7-00-
+ pm-2027-01-04@letsdoitdallas.com
 DTSTAMP:20270105T010000Z
 DTSTART:20270105T010000Z
 DTEND:20270105T040000Z
-SUMMARY:Stars vs. Red Wings
+SUMMARY:Dallas Stars vs. Detroit Red Wings
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-04&e=stars-vs-red-wings%7Camer
- ican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+URL:https://letsdoitdallas.com/?date=2027-01-04&e=dallas-stars-vs-detroit-r
+ ed-wings%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-arizona-state-sun-devils-mens-baske
+ tball|ed-and-rae-schollmaier-arena-fort-worth|see-details-2027-01-05@letsd
+ oitdallas.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Arizona State Sun Devils Mens 
+ Basketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=tcu-horned-frogs-mens-bas
+ ketball-vs-arizona-state-sun-devils-mens-basketball%7Ced-and-rae-schollmai
+ er-arena-fort-worth%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:smu-mustangs-mens-basketball-vs-wake-forest-demon-deacons-mens-basketba
+ ll|moody-coliseum-dallas|6-00-pm-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T000000Z
+DTEND:20270106T030000Z
+SUMMARY:SMU Mustangs Mens Basketball vs. Wake Forest Demon Deacons Mens Bas
+ ketball
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=smu-mustangs-mens-basketb
+ all-vs-wake-forest-demon-deacons-mens-basketball%7Cmoody-coliseum-dallas%7
+ C6-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

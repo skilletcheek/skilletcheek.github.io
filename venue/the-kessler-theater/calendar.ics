@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:boco-music-school-2026-winter-recital|the-kessler-theater-oak-cliff-dal
- las|doors-see-listing-2026-12-06@letsdoitdallas.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:BOCO Music School 2026 Winter Recital
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-06&e=boco-music-school-2026-wi
- nter-recital%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/venue/the-kessler-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:jack-ingram|the-kessler-theater-dallas|8-00-pm-2026-12-10@letsdoitdalla
  s.com
 DTSTAMP:20261211T020000Z
@@ -100,6 +87,32 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=a-holiday-ramble-carolyn-
  allas%7Cdoors-see-listing
 DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
  om/venue/the-kessler-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:home-for-the-holidays-dallas|the-kessler-theater-dallas|8-00-pm-2026-12
+ -16@letsdoitdallas.com
+DTSTAMP:20261217T020000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
+SUMMARY:Home for the Holidays - Dallas
+LOCATION:The Kessler Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=home-for-the-holidays-dal
+ las%7Cthe-kessler-theater-dallas%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:kevin-russell|the-kessler-theater-dallas|8-00-pm-2026-12-16@letsdoitdal
+ las.com
+DTSTAMP:20261217T020000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
+SUMMARY:Kevin Russell
+LOCATION:The Kessler Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=kevin-russell%7Cthe-kessl
+ er-theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:hayes-carll-grateful-for-christmas-tour-night-1|the-kessler-theater-oak
