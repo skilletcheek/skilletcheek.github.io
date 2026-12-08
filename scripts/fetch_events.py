@@ -3108,7 +3108,7 @@ def _weekend_listing(events, sat) -> str:
         # No time goes last; before 5 AM is the end of a night, not the start.
         return (t is None, t is not None and t < 300, t or 0, e["name"].lower())
 
-    jumps, sections = [], []
+    jumps, sections, listed = [], [], []
     for d in (sat, sat + timedelta(days=1)):
         iso, name = d.strftime("%Y-%m-%d"), d.strftime("%A")
         shows = {}
@@ -3123,6 +3123,7 @@ def _weekend_listing(events, sat) -> str:
             when = ", ".join(times[:3]) + (f" +{len(times) - 3} more" if len(times) > 3 else "")
             (city if is_civic(group[0]) else main).append(_hub_row(group[0], when=when))
         anchor = name.lower()
+        listed.append(d)
         jumps.append(f'<a href="#{anchor}">{name} ({len(shows)})</a>')
         block = (f'<h2 class="k" id="{anchor}">/ {name.upper()}, '
                  f'{_short_day(d).upper()}</h2>')
@@ -3134,8 +3135,12 @@ def _weekend_listing(events, sat) -> str:
         sections.append(block)
     if not sections:
         return ""
-    intro = (f"<p>Things to do in Dallas, Fort Worth and the suburbs on Saturday and "
-             f"Sunday, {_weekend_span(sat)}.<br/>Jump to {' · '.join(jumps)}</p>")
+    if len(listed) > 1:
+        when = (f"Saturday and Sunday, {_weekend_span(sat)}.<br/>"
+                f"Jump to {' · '.join(jumps)}")
+    else:
+        when = f"{listed[0].strftime('%A')}, {_short_day(listed[0])}."
+    intro = f"<p>Things to do in Dallas, Fort Worth and the suburbs on {when}</p>"
     return intro + "\n" + "\n".join(sections)
 
 
@@ -5365,6 +5370,21 @@ def _short_day(d) -> str:
     return f"{d.strftime('%b')} {d.day}"
 
 
+def _this_weekend(now):
+    """(Saturday, {ISO dates still to come}, label) for /this-weekend/.
+
+    On a Sunday that is today alone. It used to jump to next weekend, so the
+    page people searched on Sunday listed nothing they could still go to; the
+    homepage's nextWeekend() (js/app.js) already stayed on the day.
+    """
+    if now.weekday() == 6:
+        return (now - timedelta(days=1), {now.strftime("%Y-%m-%d")},
+                f"Sun, {_short_day(now)}")
+    sat = now + timedelta(days=(5 - now.weekday()) % 7)
+    days = {d.strftime("%Y-%m-%d") for d in (sat, sat + timedelta(days=1))}
+    return sat, days, _weekend_span(sat)
+
+
 def _weekend_span(sat) -> str:
     """"Nov 28–29", or "Jan 31–Feb 1" across a month end."""
     sun = sat + timedelta(days=1)
@@ -5453,9 +5473,7 @@ def write_hubs(events):
          "pop-ups and nightlife, refreshed every night.",
          tonight, "/?view=tonight", "TONIGHT IN DALLAS–FORT WORTH", "TIME HUB")
 
-    sat = now + timedelta(days=(5 - now.weekday()) % 7)
-    wknd = {sat.strftime("%Y-%m-%d"), (sat + timedelta(days=1)).strftime("%Y-%m-%d")}
-    ws = _weekend_span(sat)
+    sat, wknd, ws = _this_weekend(now)
     weekend = [e for e in events if e["date"] in wknd]
     emit("this-weekend", _fit_title(
              f"Things to Do in Dallas This Weekend ({ws}) | DFW",

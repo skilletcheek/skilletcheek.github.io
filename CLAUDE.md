@@ -147,7 +147,9 @@ more pages than it kept, on the same reasoning as `COLLAPSE_GUARD_RATIO`.
 
 `/this-weekend/` has its own listing (`_weekend_listing()`, since
 2026-12-08): Saturday and Sunday headed separately, **every** listing, shows
-first and city-calendar programs under a sub-heading. The shared 60-title A-Z
+first and city-calendar programs under a sub-heading. **On a Sunday it lists
+that day alone** (`_this_weekend()`), as the homepage's `nextWeekend()` does;
+it used to jump to next weekend. The shared 60-title A-Z
 list stopped partway through Saturday on a 167-title weekend. The other hubs
 and venue pages still list one row per title, up to `LIST_MAX` (400, was 60
 until 2026-12-08), and say how many are left out if it is ever reached.

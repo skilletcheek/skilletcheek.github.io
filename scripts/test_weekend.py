@@ -66,6 +66,18 @@ def main():
           (["Zumba"], False))
     check("a 2 AM set does not open the day", names(shows)[-1], "After Hours")
     check("an empty weekend renders nothing", F._weekend_listing([], SAT), "")
+    print("\nwhich weekend")
+    for label, day, dates, text in [
+            ("midweek looks ahead", 8, ["2026-12-12", "2026-12-13"], "Dec 12–13"),
+            ("Saturday is this one", 12, ["2026-12-12", "2026-12-13"], "Dec 12–13"),
+            ("Sunday is today alone", 13, ["2026-12-13"], "Sun, Dec 13"),
+            ("Monday moves on", 14, ["2026-12-19", "2026-12-20"], "Dec 19–20")]:
+        _sat, got, span = F._this_weekend(datetime(2026, 12, day, tzinfo=timezone.utc))
+        check(label, (sorted(got), span), (dates, text))
+    sunday = F._weekend_listing([row("Sunday Market", date="2026-12-13")], SAT)
+    check("a one-day listing does not promise Saturday",
+          ("on Sunday, Dec 13." in sunday, "Saturday" in sunday), (True, False))
+
     print("\nthe other list pages")
     many = [row(f"Show {n:03d}") for n in range(F.LIST_MAX)]
     check("lists far past 60 titles",
