@@ -3231,6 +3231,15 @@ def _nearby_venues(slug, city, district, limit=6):
     return same[:limit]
 
 
+def _venue_facts() -> dict:
+    """`venue_facts` in feeds.json: slug -> hand-checked {street, zip, about,
+    url}, all optional, shown on that venue's page whether or not it has shows."""
+    try:
+        return json.loads(FEEDS_FILE.read_text()).get("venue_facts", {})
+    except (OSError, ValueError):
+        return {}
+
+
 def _venue_html(name, city, street, canonical, events, slug, district,
                 cal_url=None, keep_indexed=False):
     """Venue page: the long-tail surface the site otherwise has none of.
@@ -3242,12 +3251,33 @@ def _venue_html(name, city, street, canonical, events, slug, district,
     Carries a Place node alongside the event ItemList so the venue reads as an
     entity rather than just a list.
     """
+    facts = _venue_facts().get(slug, {})
+    street = facts.get("street") or street
     place = {"@context": "https://schema.org", "@type": "Place", "name": name,
              "url": canonical,
              "address": {"@type": "PostalAddress", "addressRegion": "TX",
                          **({"streetAddress": street} if street else {}),
+                         **({"postalCode": facts["zip"]} if facts.get("zip") else {}),
                          **({"addressLocality": city} if city else {})}}
     esc_name = _html.escape(name)
+    about = ""
+    address = ""
+    if facts:
+        if facts.get("street"):
+            address = ", ".join(x for x in (facts["street"], city, "TX") if x)
+            address += f" {facts['zip']}" if facts.get("zip") else ""
+        bits = []
+        if address:
+            maps = ("https://www.google.com/maps/search/?api=1&query="
+                    + urllib.parse.quote(f"{name}, {address}"))
+            bits += [_html.escape(address),
+                     f'<a href="{_html.escape(maps)}" rel="noopener">Directions ↗</a>']
+        if str(facts.get("url") or "").startswith("https://"):
+            bits.append(f'<a href="{_html.escape(facts["url"])}" rel="noopener">'
+                        'Official site ↗</a>')
+        lines = ([_html.escape(facts["about"])] if facts.get("about") else [])
+        lines += [" · ".join(bits)] if bits else []
+        about = f"<p>{'<br/>'.join(lines)}</p>\n" if lines else ""
     # The <h1> already carries the name; this line adds only what it doesn't.
     where = " · ".join(([_html.escape(city)] if city else []) + [f"{len(events)} UPCOMING"])
     # Google truncates SERP titles at ~60 characters. "{Venue} Events —
@@ -3289,6 +3319,9 @@ def _venue_html(name, city, street, canonical, events, slug, district,
                     f"{f' in {_html.escape(city)}' if city and city.lower() not in name.lower() else ''}: nothing on "
                     f"the calendar right now. New shows are listed here the "
                     f"night they are announced.")
+            if address:
+                desc = (f"{esc_name}, {_html.escape(address)}. Directions, and "
+                        "upcoming shows listed the night they are announced.")
         rows = (f"<li>No shows on the calendar for the next {DAYS_AHEAD} days."
                 f" New dates show up here the night they are announced"
                 f" — or try the venues nearby.</li>")
@@ -3351,7 +3384,7 @@ def _venue_html(name, city, street, canonical, events, slug, district,
 {breadcrumb}
 <h1>{esc_name}</h1>
 <p class="k">{where}</p>
-<a class="cta" href="/?q={urllib.parse.quote(name)}">( OPEN THE LIVE RADAR ↗ )</a>
+{about}<a class="cta" href="/?q={urllib.parse.quote(name)}">( OPEN THE LIVE RADAR ↗ )</a>
 {subscribe}
 <ul>{rows}</ul>
 {nearby}

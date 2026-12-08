@@ -80,6 +80,14 @@
  "_singles_note": "Evaluated 2026-08-27 against three lookalikes for a DFW singles/speed-dating source: CitySwoon, MyCheekyDate, TheFun.Singles. All three carry SOME JSON-LD on their Dallas landing page (Organization/WebSite/BreadcrumbList) but no @type Event anywhere -- don't re-add them expecting a different result unless their markup changes. speeddatingdallas.com is the one that actually embeds real, dated Event objects (8 upcoming at last check, $25-35, real DFW venues) with no API key needed.",
  "_club_note": "club_pages: night clubs whose OWN site lists dated, ticketed nights as schema.org Event microdata (itemtype=\"https://schema.org/Event\" with itemprop attributes -- NOT JSON-LD). fetch_club_pages() parses the listing page; add {url, venue}. venue is the display name and should match how the club appears elsewhere (Eventbrite lists 'Ctrl Room'). Evaluated 2026-11-15: CTRL Room (ctrlroomdallas.com; citizendallas.com serves the same page) and Candleroom share one Webflow template fed by speakeasygo.com and both parse. Checked and NOT usable that day, so nobody re-probes them: It'll Do Club (Squarespace, sells on Eventbrite -- already arrives through eventbrite.json), Club Vivo (links out to tixr.com, which 403s the fetcher), Round-Up Saloon (posh.vip links only), Cowboys Dancehall (its JSON-LD Events are standing birthday-package promos, not nights), Station 4, Sue Ellen's, Stars and Spirits, Green Light Social, Bottled Blonde (no dated listing in the served HTML). SILO's nights already arrive from Ticketmaster.",
  "_venue_keep_indexed_note": "venue_keep_indexed: venue-page slugs that stay INDEXABLE, in the sitemap and undeleted while they list nothing (see _keep_indexed_venues() in fetch_events.py). Normal rule: a venue page with no upcoming events is noindexed and deleted 90 days after its last show. Add a slug only on Search Console evidence that people search for the room by name. rodeo-west-dallas: 644 impressions in Nov 1-28 2026 at position ~11, ~460 of them for 'rodeo west' and spellings, while its ticketing feed carries 1-3 shows a month. Check candidates against the audit's Pages table; do not add a room just because it is big. A slug that matches no published page prints a WARNING in the nightly log.",
+ "_venue_facts_note": "venue_facts: venue-page slug -> {street, zip, about, url}, all optional, printed on that venue's page. Hand-checked facts only; add `url` only for a site or page the venue itself runs. rodeo-west-dallas: address checked 2026-12-08 against Songkick and Apple Maps; no site or social page could be confirmed as the venue's own.",
+ "venue_facts": {
+  "rodeo-west-dallas": {
+   "street": "704 S Walton Walker Blvd",
+   "zip": "75211",
+   "about": "Rodeo West Dallas is a dance hall and night club in Dallas."
+  }
+ },
  "venue_keep_indexed": [
   "rodeo-west-dallas"
  ],

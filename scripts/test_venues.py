@@ -60,6 +60,29 @@ def head(root, slug):
     return f.read_text().split("</head>")[0] if f.exists() else None
 
 
+def test_venue_facts():
+    print("venue_facts: hand-checked address on the page")
+    saved = F._venue_facts
+    F._venue_facts = lambda: {"pinned-hall": {"street": "1 Main St", "zip": "75001",
+                                              "url": "javascript:alert(1)"}}
+    try:
+        _urls, root = run({"pinned-hall": reg("Pinned Hall", RECENT),
+                           "plain-hall": reg("Plain Hall", RECENT)}, ["pinned-hall"])
+    finally:
+        F._venue_facts = saved
+    page = (root / "venue" / "pinned-hall" / "index.html").read_text()
+    top, body = page.split("</head>")
+    check("shows the address and a directions link",
+          ("1 Main St, Dallas, TX 75001" in body, "Directions ↗" in body), (True, True))
+    check("puts it in the description and the Place markup",
+          ('content="Pinned Hall, 1 Main St' in top, '"postalCode": "75001"' in top),
+          (True, True))
+    check("a non-https url is not linked", "Official site" in body, False)
+    check("a venue without facts gets none",
+          "Directions" in (root / "venue" / "plain-hall" / "index.html").read_text(), False)
+    print()
+
+
 def test_keep_indexed():
     print("venue_keep_indexed: a searched-for room stays up and indexable")
     registry = {"pinned-hall": reg("Pinned Hall", RECENT),
@@ -109,6 +132,7 @@ def test_keep_indexed():
 
 
 def main():
+    test_venue_facts()
     test_keep_indexed()
     if FAILURES:
         print(f"\n{len(FAILURES)} FAILED: {FAILURES}")

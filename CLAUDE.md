@@ -135,6 +135,10 @@ nobody searches is exactly what the rule is there to stop. A slug that matches
 no published page prints a `WARNING` in the nightly log, since a typo looks
 the same as a working entry. `scripts/test_venues.py` covers it.
 
+**`venue_facts` in `feeds.json`** (since 2026-12-08) puts a hand-checked
+address, directions link and one line about the room on a venue page, for
+pages that rank while empty. Read `_venue_facts_note` before adding one.
+
 After the grace period `write_venues()` **deletes** the directory
 (`_prune_stale_venues()`). Without it a venue that went
 quiet kept serving a 200 while dropping out of the sitemap and every listing —
