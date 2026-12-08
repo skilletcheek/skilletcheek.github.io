@@ -137,7 +137,8 @@ the same as a working entry. `scripts/test_venues.py` covers it.
 
 **`venue_facts` in `feeds.json`** (since 2026-12-08) puts a hand-checked
 address, directions link and one line about the room on a venue page, for
-pages that rank while empty. Read `_venue_facts_note` before adding one.
+pages that rank while empty. Its `aka` puts the name people search ("Bass
+Hall") at the front of the title. Read `_venue_facts_note` before adding one.
 
 After the grace period `write_venues()` **deletes** the directory
 (`_prune_stale_venues()`). Without it a venue that went

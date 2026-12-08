@@ -3261,8 +3261,9 @@ def _nearby_venues(slug, city, district, limit=6):
 
 
 def _venue_facts() -> dict:
-    """`venue_facts` in feeds.json: slug -> hand-checked {street, zip, about,
-    url}, all optional, shown on that venue's page whether or not it has shows."""
+    """`venue_facts` in feeds.json: slug -> hand-checked {aka, street, zip,
+    about, url}, all optional, used on that venue's page whether or not it has
+    shows. `aka` is the name people actually search; it leads the title."""
     try:
         return json.loads(FEEDS_FILE.read_text()).get("venue_facts", {})
     except (OSError, ValueError):
@@ -3327,7 +3328,14 @@ def _venue_html(name, city, street, canonical, events, slug, district,
         f"{esc_name} Upcoming Events{in_city}",
         f"{esc_name} Upcoming Events",
         f"{esc_name} Events")
-    desc = (f"{esc_name} schedule: upcoming shows and events"
+    aka = _html.escape(facts.get("aka") or "")
+    if aka:
+        place["alternateName"] = facts["aka"]
+        title = _fit_title(
+            f"{aka} Schedule — {esc_name}{f', {_html.escape(city)}' if city else ''}",
+            f"{aka} Schedule & Upcoming Events{in_city}",
+            f"{aka} Schedule{in_city}")
+    desc = (f"{f'{aka} ({esc_name})' if aka else esc_name} schedule: upcoming shows and events"
             f"{f' in {_html.escape(city)}' if city else ''}, with dates, times and "
             "ticket links, refreshed nightly.")
     rows = _list_rows(events, f"/?q={urllib.parse.quote(name)}",

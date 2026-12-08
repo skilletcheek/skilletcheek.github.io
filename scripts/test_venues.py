@@ -83,6 +83,26 @@ def test_venue_facts():
     print()
 
 
+def test_venue_aka():
+    print("venue_facts aka: the searched-for name leads the title")
+    saved = F._venue_facts
+    F._venue_facts = lambda: {"long-performance-hall": {"aka": "Short Hall"}}
+    try:
+        _urls, root = run({"long-performance-hall": reg("Long Performance Hall", RECENT),
+                           "plain-hall": reg("Plain Hall", RECENT)}, [])
+    finally:
+        F._venue_facts = saved
+    page = (root / "venue" / "long-performance-hall" / "index.html").read_text()
+    check("title and markup carry it",
+          ("<title>Short Hall Schedule" in page, '"alternateName": "Short Hall"' in page),
+          (True, True))
+    check("the full name stays the heading", "<h1>Long Performance Hall</h1>" in page, True)
+    check("another venue's title is unchanged",
+          "<title>Plain Hall Schedule &" in (root / "venue" / "plain-hall" / "index.html").read_text(),
+          True)
+    print()
+
+
 def test_keep_indexed():
     print("venue_keep_indexed: a searched-for room stays up and indexable")
     registry = {"pinned-hall": reg("Pinned Hall", RECENT),
@@ -133,6 +153,7 @@ def test_keep_indexed():
 
 def main():
     test_venue_facts()
+    test_venue_aka()
     test_keep_indexed()
     if FAILURES:
         print(f"\n{len(FAILURES)} FAILED: {FAILURES}")
