@@ -2947,6 +2947,11 @@ li span{display:block;font-family:ui-monospace,monospace;font-size:11px;color:#8
 _PAGE_CHANGED = {}
 
 
+# Links to a filtered view of the homepage (/?date=, /?q=, /?city= ...). They
+# are for readers; to a crawler each is another copy of "/".
+_FILTER_LINK = re.compile(r'(<a\b[^>]*\bhref="/\?[^"]*")(?![^>]*\brel=)')
+
+
 def _write_page(path: str, html: str) -> str:
     """Write a generated page, recording whether its bytes actually changed.
 
@@ -2958,6 +2963,10 @@ def _write_page(path: str, html: str) -> str:
 
     Returns the canonical URL, so callers can append it to the sitemap list.
     """
+    # Here, so every generated page gets it, old ended event pages included.
+    # The 2026-12-08 Search Console check found 141 of 146 "Page with
+    # redirect" URLs were these links, about 1,250 of them across the site.
+    html = _FILTER_LINK.sub(r'\1 rel="nofollow"', html)
     d = ROOT / path if path else ROOT
     d.mkdir(parents=True, exist_ok=True)
     f = d / "index.html"
@@ -3909,7 +3918,7 @@ def _mark_ended(page: str, last: str) -> str:
                   lambda m: m.group(1) + "\n" + notice, page, count=1, flags=re.S)
     page = page.replace("( TICKETS &amp; DETAILS ↗ )", "( EVENT DETAILS ↗ )")
     page = re.sub(r' · <a href="[^"]*" rel="noopener">tickets ↗</a>', "", page)
-    return re.sub(r'<a class="cta" href="/\?date=[^"]*">\( SEE WHAT ELSE IS ON THAT DAY ↗ \)</a>',
+    return re.sub(r'<a class="cta" href="/\?date=[^"]*"[^>]*>\( SEE WHAT ELSE IS ON THAT DAY ↗ \)</a>',
                   '<a class="cta" href="/this-weekend/">( SEE WHAT’S ON THIS WEEKEND ↗ )</a>',
                   page)
 

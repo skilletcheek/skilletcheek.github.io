@@ -8,6 +8,7 @@ in for the repo root, so the real event/ pages are never touched.
 """
 
 import pathlib
+import re
 import sys
 import tempfile
 from datetime import datetime, timedelta, timezone
@@ -91,6 +92,19 @@ def main():
     F.ROOT = pathlib.Path(tempfile.mkdtemp())
     F.EVENT_REGISTRY = F.ROOT / "event" / "pages.json"
     try:
+        links = publish("Link Check", [3])
+        page = (F.ROOT / "event" / links[0] / "index.html").read_text()
+        print("links to the homepage's filtered views")
+        check("are nofollow", re.findall(r'<a\b[^>]*href="/\?[^>]*>', page)
+              and all('rel="nofollow"' in a for a in re.findall(r'<a\b[^>]*href="/\?[^>]*>', page)),
+              True)
+        check("ordinary internal links are left alone",
+              'href="/event/" rel="nofollow"' in page or 'href="/tonight/" rel="nofollow"' in page,
+              False)
+        (F.ROOT / "event" / links[0] / "index.html").unlink()
+        (F.ROOT / "event" / links[0]).rmdir()
+        print()
+
         past = publish("Past & Gone", [-9, -8])
         old = publish("Long Ago", [-(F.EVENT_GRACE_DAYS + 1)])
         dropped = publish("Cancelled Show", [6])

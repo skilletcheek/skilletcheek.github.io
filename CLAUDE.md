@@ -233,6 +233,12 @@ refusal to build the *daily post* out of the same images. The `/venue/` and
 `/city/` directories, `/advertise/` and `/submit/` keep the site card: they are
 not listings, so there is no "top event" whose art would mean anything.
 
+**Links to a filtered homepage (`/?date=`, `/?q=`, `/?city=` …) are
+`rel="nofollow"`**, added by `_write_page()` (since 2026-12-08). Each is a copy
+of `/` to a crawler, and they were 141 of 146 "Page with redirect" URLs. A new
+link of that shape needs nothing extra. `feed.xml` and `calendar.ics` still
+use `?e=` permalinks.
+
 Those links must be in the **served HTML**, not rendered by `app.js`. Google
 defers JS rendering to a second queue and a new domain does not get to the
 front of it — that is why the district block in index.html is generated into
