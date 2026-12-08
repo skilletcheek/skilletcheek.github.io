@@ -9,30 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:baby-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-12-0
- 8@letsdoitdallas.com
-DTSTAMP:20261208T160000Z
-DTSTART:20261208T160000Z
-DTEND:20261208T190000Z
-SUMMARY:Baby Story Time
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=baby-story-time%7C1400-ma
- in-street-suite-130-southlake%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
-UID:preschool-open-play|1400-main-street-suite-130-southlake|11-15-am-2026-
- 12-08@letsdoitdallas.com
-DTSTAMP:20261208T171500Z
-DTSTART:20261208T171500Z
-DTEND:20261208T201500Z
-SUMMARY:Preschool Open Play
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=preschool-open-play%7C140
- 0-main-street-suite-130-southlake%7C11-15-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
 UID:toddler-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-1
  2-09@letsdoitdallas.com
 DTSTAMP:20261209T160000Z
@@ -93,6 +69,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-15&e=preschool-open-play%7C140
 DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
 END:VEVENT
 BEGIN:VEVENT
+UID:old-dragon-stadium-park-task-force-meeting|1400-main-street-southlake|0
+ 6-00-pm-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T000000Z
+DTEND:20261216T030000Z
+SUMMARY:Old Dragon Stadium Park Task Force meeting
+LOCATION:1400 Main Street · Southlake
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=old-dragon-stadium-park-t
+ ask-force-meeting%7C1400-main-street-southlake%7C06-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
+END:VEVENT
+BEGIN:VEVENT
 UID:sounds-of-the-season|whites-chapel-methodist-church-185-s-white-chapel-
  blvd-southlake-76092|7-00-pm-2026-12-15@letsdoitdallas.com
 DTSTAMP:20261216T010000Z
@@ -130,6 +118,30 @@ DTEND:20261216T201500Z
 SUMMARY:Preschool Open Play
 LOCATION:1400 Main Street · Southlake
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=preschool-open-play%7C140
+ 0-main-street-suite-130-southlake%7C11-15-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-12-2
+ 2@letsdoitdallas.com
+DTSTAMP:20261222T160000Z
+DTSTART:20261222T160000Z
+DTEND:20261222T190000Z
+SUMMARY:Baby Story Time
+LOCATION:1400 Main Street · Southlake
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=baby-story-time%7C1400-ma
+ in-street-suite-130-southlake%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
+END:VEVENT
+BEGIN:VEVENT
+UID:preschool-open-play|1400-main-street-suite-130-southlake|11-15-am-2026-
+ 12-22@letsdoitdallas.com
+DTSTAMP:20261222T171500Z
+DTSTART:20261222T171500Z
+DTEND:20261222T201500Z
+SUMMARY:Preschool Open Play
+LOCATION:1400 Main Street · Southlake
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=preschool-open-play%7C140
  0-main-street-suite-130-southlake%7C11-15-am
 DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
 END:VEVENT

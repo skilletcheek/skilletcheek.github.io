@@ -10,35 +10,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:maker-arts-18-|grapevine|10-00-am-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T160000Z
-DTSTART:20261208T160000Z
-DTEND:20261208T190000Z
-SUMMARY:Maker Arts (18+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=maker-arts-18-%7Cgrapevin
- e%7C10-00-am
-DESCRIPTION:Bring your own fiber arts project or junk journal and enjoy ope
- n studio time working alongside others. This open session gives you access
-  to sewing machines\, fiber arts equipment and journal supplies. Open to a
- dults 18+\, library card in good standing required. December 8\, 2026 10 
- — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:storytime-for-toddlers-preschoolers|grapevine|10-30-am-2026-12-08@letsd
- oitdallas.com
-DTSTAMP:20261208T163000Z
-DTSTART:20261208T163000Z
-DTEND:20261208T193000Z
-SUMMARY:Storytime for Toddlers/Preschoolers
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=storytime-for-toddlers-pr
- eschoolers%7Cgrapevine%7C10-30-am
-DESCRIPTION:Books\, songs\, parachutes and more! Toddlers/Preschoolers are 
- welcome and no registrations is needed. (This is a Ticketed Program\; plea
- se stop at the Children's Desk 15 minutes before the program to receive ti
- ckets. 1 per attendee.) December 8\, 2026 10:30 AM - 11:00 AM Grapevine\, 
- — More: https://letsdoitdallas.com/district/grapevine/
+UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
+ -details-2026-12-08@letsdoitdallas.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
+LOCATION:Gaylord Texan · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-08&e=ice-featuring-harry-potte
+ r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
+DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
+ t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
+ rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
+  breathtaking frozen displays\, two-story ice slides\, and interactive hol
+  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:virtual-author-talk-with-ana-hebra-flaster|grapevine|01-00-pm-2026-12-0
@@ -913,11 +898,11 @@ LOCATION:Grapevine Public Library
 URL:https://letsdoitdallas.com/?date=2026-12-19&e=elf-on-the-library-shelf-
  craft-party%7Cgrapevine-public-library-1201-municipal-way-grapevine%7C02-0
  0-pm
-DESCRIPTION:Make all kinds of Christmas crafts during this fun and festive 
- come & go event! December 19\, 2026 02:00 PM - 05:00 PM Grapevine Public L
- ibrary 1201 Municipal WayGrapevine\, TX 76051 https://www.grapevinetexas.g
- ov/Calendar.aspx?EID=17952/639309889210000000 — More: https://letsdoitda
- llas.com/district/grapevine/
+DESCRIPTION:A come & go event with lots of crafts\, face painting\, Christm
+ as Carol karaoke where you can sing\, hum\, or kazoo-along\, and pop-up ap
+ pearances by a pesky old Scrooge puppet! The therapy dogs and the yo-yo cl
+ ub will also be here\, so look forward to an an afternoon of festive fun! 
+ D — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:read-to-a-furry-friend|grapevine|02-30-pm-2026-12-19@letsdoitdallas.com
@@ -1187,6 +1172,21 @@ DESCRIPTION:Looking for a cozy way to unwind and connect with fellow yarn e
  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
+UID:maker-arts-18-|grapevine|10-00-am-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T160000Z
+DTSTART:20261222T160000Z
+DTEND:20261222T190000Z
+SUMMARY:Maker Arts (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=maker-arts-18-%7Cgrapevin
+ e%7C10-00-am
+DESCRIPTION:Bring your own fiber arts project or junk journal and enjoy ope
+ n studio time working alongside others. This open session gives you access
+  to sewing machines\, fiber arts equipment and journal supplies. Open to a
+ dults 18+\, library card in good standing required. December 22\, 2026 1 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:pop-up-holiday-gift-wrapping-station|1201-municipal-way-grapevine|10-30
  -am-2026-12-22@letsdoitdallas.com
 DTSTAMP:20261222T163000Z
@@ -1201,6 +1201,83 @@ DESCRIPTION:Runs Dec 21 – Dec 22. Join us for some last minute holiday gi
  in the library while supplies last. Children must be accompanied by an adu
  lt. December 21\, 2026 - December 22\, 2026 10:30 AM - 07:30 PM 1201 Muni 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:storytime-for-toddlers-preschoolers|grapevine|10-30-am-2026-12-22@letsd
+ oitdallas.com
+DTSTAMP:20261222T163000Z
+DTSTART:20261222T163000Z
+DTEND:20261222T193000Z
+SUMMARY:Storytime for Toddlers/Preschoolers
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=storytime-for-toddlers-pr
+ eschoolers%7Cgrapevine%7C10-30-am
+DESCRIPTION:Books\, songs\, parachutes and more! Toddlers/Preschoolers are 
+ welcome and no registrations is needed. (This is a Ticketed Program\; plea
+ se stop at the Children's Desk 15 minutes before the program to receive ti
+ ckets. 1 per attendee.) December 22\, 2026 10:30 AM - 11:00 AM Grapevine\,
+  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:kids-crochet-club-ages-7-12-|grapevine|01-30-pm-2026-12-22@letsdoitdall
+ as.com
+DTSTAMP:20261222T193000Z
+DTSTART:20261222T193000Z
+DTEND:20261222T223000Z
+SUMMARY:Kids Crochet Club (ages 7-12)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=kids-crochet-club-ages-7-
+ 12-%7Cgrapevine%7C01-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:magic-class-with-brett-roberts-middle-high-school-ages-|grapevine-publi
+ c-library-1201-municipal-way-grapevine|02-00-pm-2026-12-22@letsdoitdallas.
+ com
+DTSTAMP:20261222T200000Z
+DTSTART:20261222T200000Z
+DTEND:20261222T230000Z
+SUMMARY:Magic Class with Brett Roberts (middle/high school ages)
+LOCATION:Grapevine Public Library
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=magic-class-with-brett-ro
+ berts-middle-high-school-ages-%7Cgrapevine-public-library-1201-municipal-w
+ ay-grapevine%7C02-00-pm
+DESCRIPTION:Instead of watching a magic show\, learn how to do some easy ma
+ gic tricks to impress your friends and family! For middle/high school ages
+ . December 22\, 2026 02:00 PM - 03:00 PM Grapevine Public Library 1201 Mun
+ icipal WayGrapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.a 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-22@letsdoitdall
+ as.com
+DTSTAMP:20261222T223000Z
+DTSTART:20261222T223000Z
+DTEND:20261223T013000Z
+SUMMARY:Open Practice and Play Night
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=open-practice-and-play-ni
+ ght%7Cgrapevine%7C04-30-pm
+DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
+  ranked play. Ages 12 and up. December 22\, 2026 04:30 PM - 07:00 PM Grape
+ vine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=18106/639
+ 317341370000000 — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:dnd-mini-adventures-registration-required-|grapevine|05-00-pm-2026-12-2
+ 2@letsdoitdallas.com
+DTSTAMP:20261222T230000Z
+DTSTART:20261222T230000Z
+DTEND:20261223T020000Z
+SUMMARY:DnD Mini Adventures! (REGISTRATION REQUIRED)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=dnd-mini-adventures-regis
+ tration-required-%7Cgrapevine%7C05-00-pm
+DESCRIPTION:Welcome to the realms of Dungeons and Dragons! Here at the Grap
+ evine Public Library\, you will be embarking on a quick journey. Register 
+ for the session and we will be looking forward to having you at the table!
+  For teens 13 and up. REGISTRATION IS REQUIRED. Make sure your level 3 —
+  More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin

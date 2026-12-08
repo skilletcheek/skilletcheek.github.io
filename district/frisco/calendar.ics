@@ -10,17 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bowling|frisco|01-00-pm-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T190000Z
-DTSTART:20261208T190000Z
-DTEND:20261208T220000Z
-SUMMARY:Bowling
-LOCATION:Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=bowling%7Cfrisco%7C01-00-
- pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:merry-main-street|6101-frisco-square-blvd-frisco|05-00-pm-2026-12-08@le
  tsdoitdallas.com
 DTSTAMP:20261208T230000Z
@@ -345,6 +334,17 @@ URL:https://letsdoitdallas.com/?date=2026-12-21&e=donate-to-american-heart-
  59-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:bowling|frisco|01-00-pm-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T190000Z
+DTSTART:20261222T190000Z
+DTEND:20261222T220000Z
+SUMMARY:Bowling
+LOCATION:Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=bowling%7Cfrisco%7C01-00-
+ pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:frisco-bowl-liberty-vs-new-mexico|the-ford-center-at-the-star-frisco|8-
