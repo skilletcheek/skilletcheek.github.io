@@ -683,6 +683,12 @@ as real HTML — ~650 pages, ~5 MB, byte-stable across identical builds.
   link beside it. The pages themselves are written after the venues, so they
   can link venue pages. Reorder that and the links silently vanish, the same
   trap as `write_venues()`.
+- **The search description is built from the listing**
+  (`_event_meta_description()`, since 2026-12-08): day, time and place, "Free."
+  only when `cost` is 0, then the source's own words. `_event_about()` strips
+  what sources wrap around them (the CivicPlus date/address/URL trailer,
+  "event via SeatGeek" filler) for both the description and the page body.
+  Never promise a ticket link there: many rows are free city programs.
 - **Lifecycle:** a page exists while its show has an upcoming date. When the
   last listed date passes, `_mark_ended()` edits the published HTML once
   ("This date has passed", links to the venue, this weekend and tonight, no

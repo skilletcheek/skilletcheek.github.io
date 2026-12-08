@@ -3594,6 +3594,63 @@ def _date_span(rows) -> str:
     return f"{_day_label(first, False)} – {_day_label(last, False)}"
 
 
+_MONTHS = ("January|February|March|April|May|June|July|August|September|October|"
+           "November|December")
+# What sources put around the actual words: CivicPlus ends a description with
+# "<date> <time> - <time> <address> <url>", Garland opens with "11:00 a.m.;",
+# some feeds with "Event Details" or the date.
+_ABOUT_TRAILER = re.compile(rf"\s*\b(?:{_MONTHS}) \d{{1,2}}, \d{{4}},? \d{{1,2}}:\d\d [AP]M\b.*$")
+_ABOUT_LEAD = re.compile(
+    rf"^(?:\d{{1,2}}(?::\d\d)?\s*[ap]\.m\.\s*;\s*|Event Details\b:?\s*"
+    rf"|(?:\w+day, )?(?:{_MONTHS}) \d{{1,2}}, \d{{4}}\s*[•|]\s*\d{{1,2}}:\d\d\s*[ap]m\s+)",
+    re.I)
+# Ticketmaster and SeatGeek rows with nothing to say.
+_ABOUT_FILLER = re.compile(r".{0,40} event via \w+\.")
+
+
+def _event_about(rows) -> str:
+    """The source's own words about the show, or "" when it has none."""
+    for r in rows:
+        text = " ".join((r.get("description") or "").split())
+        text = _ABOUT_TRAILER.sub("", text)
+        text = _ABOUT_LEAD.sub("", re.sub(r"https?://\S+", "", text)).strip()
+        if text and not _ABOUT_FILLER.fullmatch(text):
+            return text
+    return ""
+
+
+def _clip(text, limit) -> str:
+    if len(text) <= limit:
+        return text
+    return text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–—") + "…"
+
+
+def _event_meta_description(rows, where) -> str:
+    """The search snippet: when, where, free if it is, then the source's words.
+
+    Until the 2026-12-08 Search Console audit this repeated the title and ended
+    "Time, location and ticket link." on every page, free library programs
+    included; pages at positions 7-12 were clicked 0.6% of the time.
+    """
+    when = _date_span(rows)
+    times = {r.get("time") or "" for r in rows}
+    if len(times) == 1:
+        t = re.fullmatch(r"0?(\d{1,2}):(\d\d)\s*([AP]M)", times.pop())
+        # 11:59 PM and midnight are placeholders for "no time yet".
+        if t and t.group(0) not in ("11:59 PM", "12:00 AM"):
+            when += f", {t[1]}{'' if t[2] == '00' else ':' + t[2]} {t[3]}"
+    if len(rows) > 1:
+        when += f" ({len(rows)} dates)"
+    lead = f"{when} at {where}."
+    if all(r.get("cost") == 0 for r in rows):
+        lead += " Free."
+    about = _event_about(rows)
+    room = 158 - len(lead) - 1
+    if about and room >= 40:
+        return f"{lead} {_clip(about, room)}"
+    return _clip(f"{lead} {rows[0]['name']}: times, location and details.", 158)
+
+
 def _event_html(slug, rows) -> str:
     e = rows[0]
     name = e["name"]
@@ -3616,12 +3673,10 @@ def _event_html(slug, rows) -> str:
           if city and city.lower() not in name.lower() else []),
         f"{esc_name} — {span}",
         esc_name)
-    desc = _html.escape(
-        f"{name} at {place}{', ' + city if city and city.lower() not in place.lower() else ''}"
-        f" — {span}. "
-        + (f"{len(rows)} dates, with times and ticket links."
-           if len(rows) > 1 else "Time, location and ticket link."),
-        quote=True)
+    where = place.replace(" · ", ", ")
+    if city and city.lower() not in where.lower():
+        where += f", {city}"
+    desc = _html.escape(_event_meta_description(rows, where), quote=True)
     canonical = f"{SITE}/event/{slug}/"
     district = _slugify_matches(e.get("area", ""))
     d_label = next((l for s, l, _m in DISTRICTS if s == district), None)
@@ -3648,9 +3703,7 @@ def _event_html(slug, rows) -> str:
            and r.get("url") != e.get("url") else "")
         + '</span></li>'
         for r in rows[:60])
-    about = (e.get("description") or "").strip()
-    if len(about) > 600:
-        about = about[:600].rsplit(" ", 1)[0] + "…"
+    about = _clip(_event_about(rows), 600)
     about_html = f"<p>{_html.escape(about)}</p>" if about else ""
     tickets = (f'<a class="cta" href="{_html.escape(e["url"], quote=True)}" rel="noopener">'
                f'( TICKETS &amp; DETAILS ↗ )</a>'

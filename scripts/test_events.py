@@ -55,7 +55,38 @@ def publish(name, offsets):
     return slug, {"name": name, "last": rows[-1]["date"]}
 
 
+def meta(rows):
+    return F._event_meta_description(rows, "Test Hall, Dallas")
+
+
+def test_descriptions():
+    print("search descriptions are built from the listing")
+    base = row("Story Time", 3)
+    city = dict(base, cost=0, description="Rhymes, songs and movement for little ones. "
+                "December 8, 2026 11:30 AM - 12:30 PM Lancaster, TX 75146 "
+                "https://www.example.gov/Calendar.aspx?EID=1/2")
+    d = meta([city])
+    check("leads with day, time and place",
+          d.startswith(f"{F._date_span([city])}, 7 PM at Test Hall, Dallas."), True)
+    check("says free, keeps the words, drops the city-calendar trailer",
+          (" Free. Rhymes, songs" in d, "75146" in d or "http" in d), (True, False))
+    d = meta([dict(base, description="concert event via SeatGeek.")])
+    check("filler is not quoted, price is not invented, no ticket promise",
+          ("via SeatGeek" in d, "Free." in d, "ticket" in d), (False, False, False))
+    d = meta([dict(base, description="11:00 a.m.; " + "A long evening of music. " * 20)])
+    check("strips a leading time and stays snippet-sized",
+          ("a.m.;" in d, len(d) <= 158, d.endswith("…")), (False, True, True))
+    d = meta([dict(base, time="11:59 PM", description="Event Details")])
+    check("a placeholder time and a bare label are left out",
+          ("11:59" in d, "Event Details" in d), (False, False))
+    d = meta([row("Run", 3), dict(row("Run", 4), time="2:00 PM")])
+    check("a run with differing times gives the count, not a time",
+          ("(2 dates)" in d, " PM" in d), (True, False))
+    print()
+
+
 def main():
+    test_descriptions()
     saved = (F.ROOT, F.EVENT_REGISTRY)
     F.ROOT = pathlib.Path(tempfile.mkdtemp())
     F.EVENT_REGISTRY = F.ROOT / "event" / "pages.json"
