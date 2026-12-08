@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Tests for the /this-weekend/ listing (_weekend_listing in fetch_events.py).
+"""Tests for the listing pages: _weekend_listing() and _list_rows() in
+fetch_events.py.
 
     python3 scripts/test_weekend.py
 
@@ -65,6 +66,15 @@ def main():
           (["Zumba"], False))
     check("a 2 AM set does not open the day", names(shows)[-1], "After Hours")
     check("an empty weekend renders nothing", F._weekend_listing([], SAT), "")
+    print("\nthe other list pages")
+    many = [row(f"Show {n:03d}") for n in range(F.LIST_MAX)]
+    check("lists far past 60 titles",
+          len(names(F._list_rows(many[:183], "/?x=1"))), 183)
+    check("at the ceiling nothing is said to be missing",
+          "more on the live radar" in F._list_rows(many, "/?x=1"), False)
+    over = F._list_rows(many + [row("One More"), row("Two More")], "/?x=1")
+    check("past it, the page says how many are left and where",
+          ('href="/?x=1">2 more on the live radar' in over, "Two More" in over), (True, False))
     print(f"\n{len(FAILURES)} failure(s)")
     return 1 if FAILURES else 0
 

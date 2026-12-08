@@ -149,7 +149,8 @@ more pages than it kept, on the same reasoning as `COLLAPSE_GUARD_RATIO`.
 2026-12-08): Saturday and Sunday headed separately, **every** listing, shows
 first and city-calendar programs under a sub-heading. The shared 60-title A-Z
 list stopped partway through Saturday on a 167-title weekend. The other hubs
-still use that list and its cap.
+and venue pages still list one row per title, up to `LIST_MAX` (400, was 60
+until 2026-12-08), and say how many are left out if it is ever reached.
 
 A hub page with **no listings** is written and stays linked from `_site_nav()`,
 but gets `robots: noindex,follow` and is held out of the sitemap until it has

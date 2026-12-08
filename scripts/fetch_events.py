@@ -3030,6 +3030,23 @@ def _fmt_day(iso):
         return iso
 
 
+# A safety ceiling for hub and venue lists, not an editorial limit. It was 60
+# until 2026-12-08, which cut Live Music off at a third of its 183 titles and
+# hid shows from five hubs with nothing on the page saying so.
+LIST_MAX = 400
+
+
+def _list_rows(events, link, **row) -> str:
+    """<li> rows for a hub or venue page, one per title. Past LIST_MAX the last
+    row says how many are left out and links `link`, where they all are."""
+    groups = _group_repeats(events)
+    rows = [_hub_row(e, count=n, last=last, **row) for e, n, last in groups[:LIST_MAX]]
+    if len(groups) > LIST_MAX:
+        rows.append(f'<li><a href="{_html.escape(link)}">{len(groups) - LIST_MAX} more '
+                    'on the live radar ↗</a></li>')
+    return "\n".join(rows)
+
+
 def _group_repeats(events):
     """Collapse a repeated title into one entry carrying its date range.
 
@@ -3124,9 +3141,7 @@ def _weekend_listing(events, sat) -> str:
 
 def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
               cal_url=None, extra="", listing=""):
-    rows = "\n".join(_hub_row(e, count=n, last=last)
-                     for e, n, last in _group_repeats(events)[:60]) \
-        or "<li>Fresh listings load nightly — check the live radar.</li>"
+    rows = _list_rows(events, app_link) or "<li>Fresh listings load nightly — check the live radar.</li>"
     # A hub with no listings is boilerplate plus nav — there is nothing on it to
     # index, and asking anyway is how 41 URLs ended up in "Discovered/Crawled -
     # currently not indexed". Say so honestly instead; `follow` keeps the crawl
@@ -3301,8 +3316,8 @@ def _venue_html(name, city, street, canonical, events, slug, district,
     desc = (f"{esc_name} schedule: upcoming shows and events"
             f"{f' in {_html.escape(city)}' if city else ''}, with dates, times and "
             "ticket links, refreshed nightly.")
-    rows = "\n".join(_hub_row(e, omit_venue=_venue_slug(name), count=n, last=lst)
-                     for e, n, lst in _group_repeats(events)[:60])
+    rows = _list_rows(events, f"/?q={urllib.parse.quote(name)}",
+                      omit_venue=_venue_slug(name))
     # A dormant page (published before, nothing listed now -- see
     # VENUE_GRACE_DAYS) says so plainly and is noindexed like an empty hub,
     # but keeps its URL, its links and its place in /venue/ so it comes back
