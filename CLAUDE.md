@@ -22,6 +22,8 @@ strategy, or anything else you wouldn't publish at letsdoitdallas.com/<file>.
 ## Layout
 
     index.html              the app (single page)
+    404.html                hand-maintained "page not found"; Pages serves it at
+                                  any missing address, so links start with "/"
     css/styles.css
     js/data.js              CONFIG + curated events + SPONSORED + DISTRICTS/ITINERARIES
     js/sources.js           browser-side feed loading + dedupe
