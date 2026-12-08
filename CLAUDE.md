@@ -36,6 +36,7 @@ strategy, or anything else you wouldn't publish at letsdoitdallas.com/<file>.
     scripts/test_dedupe.py         hand-run: same, for dedupe()
     scripts/test_venues.py         hand-run: same, for write_venues() dormant rules
     scripts/test_events.py         hand-run: same, for ended event pages
+    scripts/test_weekend.py        hand-run: same, for the /this-weekend/ listing
     scripts/test_social_post.py    hand-run: same-day pick rules (needs Pillow)
     scripts/notify_submitter.py  hand-run: "your event is live" mail
     scripts/venue_outreach.py    hand-run: "we built you a page" mail
@@ -139,6 +140,12 @@ After the grace period `write_venues()` **deletes** the directory
 quiet kept serving a 200 while dropping out of the sitemap and every listing —
 an orphan Google can never confirm. It refuses to prune when it would delete
 more pages than it kept, on the same reasoning as `COLLAPSE_GUARD_RATIO`.
+
+`/this-weekend/` has its own listing (`_weekend_listing()`, since
+2026-12-08): Saturday and Sunday headed separately, **every** listing, shows
+first and city-calendar programs under a sub-heading. The shared 60-title A-Z
+list stopped partway through Saturday on a 167-title weekend. The other hubs
+still use that list and its cap.
 
 A hub page with **no listings** is written and stays linked from `_site_nav()`,
 but gets `robots: noindex,follow` and is held out of the sitemap until it has

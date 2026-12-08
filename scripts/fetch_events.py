@@ -2983,7 +2983,7 @@ def _published_lastmods() -> dict:
         return {}
 
 
-def _hub_row(e, omit_venue=None, count=1, last=None):
+def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     """One listing line. Everything from a feed is escaped.
 
     107 of the current 541 names carry a bare "&" ("County Line Records & WMG
@@ -3000,7 +3000,10 @@ def _hub_row(e, omit_venue=None, count=1, last=None):
     # find the page the canonical name built, or the venue link silently drops.
     slug = _venue_slug(_canonical_venue(venue)) if venue else None
     ev = _event_slug(e)
-    if count > 1 and last and last != e["date"]:
+    if when is not None:
+        # A list already headed with its day: only the time is left to say.
+        bits = [_html.escape(when)] if when else []
+    elif count > 1 and last and last != e["date"]:
         bits = [f'{count} dates', f'{_fmt_day(e["date"])} – {_fmt_day(last)}']
     else:
         bits = [e["date"], _html.escape(e["time"])]
@@ -3052,8 +3055,75 @@ def _group_repeats(events):
     return [tuple(seen[k]) for k in order]
 
 
+def _city_calendar_hosts() -> set:
+    """Hosts of the city calendars in feeds.json (library, parks and city
+    programs), without "www."."""
+    try:
+        sites = json.loads(FEEDS_FILE.read_text()).get("civicplus_sites", [])
+    except (OSError, ValueError):
+        return set()
+    return {urllib.parse.urlparse("//" + c["site"].split("//")[-1]).netloc
+            .removeprefix("www.") for c in sites}
+
+
+def _weekend_listing(events, sat) -> str:
+    """/this-weekend/: Saturday and Sunday under their own headings, every
+    listing shown.
+
+    It was one A-Z list capped at 60 titles, which on a 167-title weekend
+    stopped partway through Saturday: no Sunday-only event appeared at all.
+    Within a day, shows and festivals come first in start-time order and city
+    calendar programs follow under their own heading: strict time order opened
+    the page on a 2 AM club night and a CPR class. A title is merged only with
+    itself at the same place that day, so two libraries' story times stay two
+    lines.
+    """
+    civic = _city_calendar_hosts()
+
+    def is_civic(e):
+        # fetch_civicplus() names the publishing calendar as organizer; its
+        # event links do not always use that same domain.
+        site = (e.get("organizer") or {}).get("url") or e.get("url") or ""
+        return urllib.parse.urlparse(site).netloc.removeprefix("www.") in civic
+
+    def order(e):
+        t = _time_minutes(e.get("time"))
+        # No time goes last; before 5 AM is the end of a night, not the start.
+        return (t is None, t is not None and t < 300, t or 0, e["name"].lower())
+
+    jumps, sections = [], []
+    for d in (sat, sat + timedelta(days=1)):
+        iso, name = d.strftime("%Y-%m-%d"), d.strftime("%A")
+        shows = {}
+        for e in sorted((e for e in events if e["date"] == iso), key=order):
+            shows.setdefault((e["name"].strip().lower(), e["area"]), []).append(e)
+        if not shows:
+            continue
+        main, city = [], []
+        for group in shows.values():
+            times = list(dict.fromkeys((g.get("time") or "").lstrip("0") for g in group))
+            times = [t for t in times if t]
+            when = ", ".join(times[:3]) + (f" +{len(times) - 3} more" if len(times) > 3 else "")
+            (city if is_civic(group[0]) else main).append(_hub_row(group[0], when=when))
+        anchor = name.lower()
+        jumps.append(f'<a href="#{anchor}">{name} ({len(shows)})</a>')
+        block = (f'<h2 class="k" id="{anchor}">/ {name.upper()}, '
+                 f'{_short_day(d).upper()}</h2>')
+        if main:
+            block += "\n<ul>" + "\n".join(main) + "</ul>"
+        if city:
+            block += (f'\n<h3 class="k">/ {name.upper()} — LIBRARIES, PARKS &amp; CITY '
+                      'PROGRAMS</h3>\n<ul>' + "\n".join(city) + "</ul>")
+        sections.append(block)
+    if not sections:
+        return ""
+    intro = (f"<p>Things to do in Dallas, Fort Worth and the suburbs on Saturday and "
+             f"Sunday, {_weekend_span(sat)}.<br/>Jump to {' · '.join(jumps)}</p>")
+    return intro + "\n" + "\n".join(sections)
+
+
 def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
-              cal_url=None, extra=""):
+              cal_url=None, extra="", listing=""):
     rows = "\n".join(_hub_row(e, count=n, last=last)
                      for e, n, last in _group_repeats(events)[:60]) \
         or "<li>Fresh listings load nightly — check the live radar.</li>"
@@ -3092,7 +3162,7 @@ def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
 <h1>{heading}</h1>
 <a class="cta" href="{app_link}">( OPEN THE LIVE RADAR ↗ )</a>
 {subscribe}
-<ul>{rows}</ul>
+{listing or f"<ul>{rows}</ul>"}
 {extra}
 {_site_nav(f"/{path}/")}
 </body></html>"""
@@ -5298,7 +5368,7 @@ def write_hubs(events):
     empty_hubs = []
 
     def emit(path, title, desc, evs, app_link, heading, note, calendar=False,
-             extra=""):
+             extra="", listing=""):
         # Always written and always linked from _site_nav(), so nothing here
         # ever becomes an orphan — but a hub with no listings stays out of the
         # sitemap and carries noindex (see _hub_html). It rejoins both the
@@ -5316,7 +5386,7 @@ def write_hubs(events):
                              desc, evs) if calendar else None
         url = _write_page(path, _hub_html(
             title, desc, f"{SITE}/{path}/", evs, app_link, heading, note, path,
-            cal_url=cal, extra=extra))
+            cal_url=cal, extra=extra, listing=listing))
         (pages if evs else empty_hubs).append(url)
 
     # Titles lead with "Dallas" and carry the date. The 2026-11-25 Search
@@ -5338,12 +5408,14 @@ def write_hubs(events):
     sat = now + timedelta(days=(5 - now.weekday()) % 7)
     wknd = {sat.strftime("%Y-%m-%d"), (sat + timedelta(days=1)).strftime("%Y-%m-%d")}
     ws = _weekend_span(sat)
+    weekend = [e for e in events if e["date"] in wknd]
     emit("this-weekend", _fit_title(
              f"Things to Do in Dallas This Weekend ({ws}) | DFW",
              f"Things to Do in Dallas This Weekend ({ws})"),
          f"This weekend in Dallas–Fort Worth, {ws}: festivals, markets, "
          "concerts and shows, refreshed every night.",
-         [e for e in events if e["date"] in wknd], "/?view=weekend", "THIS WEEKEND IN DFW", "TIME HUB")
+         weekend, "/?view=weekend", "THINGS TO DO IN DALLAS THIS WEEKEND", "TIME HUB",
+         listing=_weekend_listing(weekend, sat))
 
     # /free-events/ is the site's most-shown page (638 impressions) at
     # position ~42: a ranking problem more than a title one. The searches it

@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Tests for the /this-weekend/ listing (_weekend_listing in fetch_events.py).
+
+    python3 scripts/test_weekend.py
+
+Stdlib only, no network, writes nothing.
+"""
+
+import pathlib
+import re
+import sys
+from datetime import datetime, timezone
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import fetch_events as F                                        # noqa: E402
+
+FAILURES = []
+SAT = datetime(2026, 12, 12, tzinfo=timezone.utc)
+
+
+def check(label, got, want):
+    if got == want:
+        print(f"  PASS  {label}")
+    else:
+        print(f"  FAIL  {label}\n          got:  {got!r}\n          want: {want!r}")
+        FAILURES.append(label)
+
+
+def row(name, date="2026-12-12", time="7:00 PM", area="Test Hall, Dallas",
+        url="https://example.com/e"):
+    return {"name": name, "date": date, "time": time, "area": area, "url": url}
+
+
+def names(html):
+    return re.findall(r"<strong>(.*?)</strong>", html)
+
+
+def main():
+    civic = sorted(F._city_calendar_hosts())[0]
+    events = [row(f"Concert {n:02d}") for n in range(70)]
+    events += [dict(row("Zumba", time="09:00 AM", url="https://other.example/Calendar.aspx"),
+                    organizer={"name": "City of Test", "url": f"https://www.{civic}"}),
+               row("After Hours", time="2:00 AM"),
+               row("Matinee", time="2:00 PM"),
+               row("Matinee", time="08:00 PM"),
+               row("Story Time", area="North Library, Garland"),
+               row("Story Time", area="South Library, Garland"),
+               row("Sunday Market", date="2026-12-13"),
+               row("Next Monday", date="2026-12-14")]
+    html = F._weekend_listing(events, SAT)
+    sat, _, sun = html.partition('id="sunday"')
+    print("the weekend listing")
+    check("every show is listed, past the old cap of 60",
+          sum(n.startswith("Concert") for n in names(sat)), 70)
+    check("Sunday has its own section", names(sun), ["Sunday Market"])
+    check("days are headed in words", ("SATURDAY, DEC 12" in html, "SUNDAY, DEC 13" in html),
+          (True, True))
+    check("no ISO dates in the rows", "2026-12-1" in re.sub(r'href="[^"]*"', "", html), False)
+    check("a day outside the weekend is left out", "Next Monday" in html, False)
+    check("showtimes of one show are one line", (names(sat).count("Matinee"),
+          "2:00 PM, 8:00 PM" in sat), (1, True))
+    check("same title at two places stays two lines", names(sat).count("Story Time"), 2)
+    shows, _, city = sat.partition("LIBRARIES, PARKS")
+    check("city programs follow the shows", (names(city), "Zumba" in names(shows)),
+          (["Zumba"], False))
+    check("a 2 AM set does not open the day", names(shows)[-1], "After Hours")
+    check("an empty weekend renders nothing", F._weekend_listing([], SAT), "")
+    print(f"\n{len(FAILURES)} failure(s)")
+    return 1 if FAILURES else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
