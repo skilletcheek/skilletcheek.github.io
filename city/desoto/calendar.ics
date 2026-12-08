@@ -9,17 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pajama-storytime|desoto|06-30-pm-2026-12-07@letsdoitdallas.com
-DTSTAMP:20261208T003000Z
-DTSTART:20261208T003000Z
-DTEND:20261208T033000Z
-SUMMARY:Pajama Storytime
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=pajama-storytime%7Cdesoto
- %7C06-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:baby-me-storytime-0-18-months-|desoto|10-30-am-2026-12-08@letsdoitdalla
  s.com
 DTSTAMP:20261208T163000Z

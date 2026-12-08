@@ -231,4 +231,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-04&e=dallas-stars-vs-detroit-r
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/american-airlines-center/
 END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-trailblazers|american-airlines-center-2500-victory-ave-dal
+ las-75219|7-00-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Mavericks vs. Trailblazers
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=mavericks-vs-trailblazers
+ %7Camerican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
+ /
+END:VEVENT
 END:VCALENDAR

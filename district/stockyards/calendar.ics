@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:legacy-of-the-longhorn-12-7|cowtown-coliseum-121-east-exchange-avenue-f
- ort-worth-76164|12-30-pm-2026-12-07@letsdoitdallas.com
-DTSTAMP:20261207T183000Z
-DTSTART:20261207T183000Z
-DTEND:20261207T213000Z
-SUMMARY:Legacy of the Longhorn 12/7
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=legacy-of-the-longhorn-12
- -7%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C12-30-pm
-DESCRIPTION:Event Details “ Where the World Meets the West\, Cowtown Coli
- seum welcomes its newest show\, Legacy of the Longhorn\, beginning at 12:3
- 0 PM\, Monday – Thursday. In partnership with the Fort Worth Herd\, this
-  exciting new production celebrates the grit\, tradition\, and spirit of t
- he Ame — More: https://letsdoitdallas.com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
 UID:legacy-of-the-longhorn|cowtown-coliseum-fort-worth|12-30-pm-2026-12-08@
  letsdoitdallas.com
 DTSTAMP:20261208T183000Z
@@ -581,5 +565,21 @@ URL:https://letsdoitdallas.com/?date=2027-01-03&e=stockyards-championship-r
  odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:pbr-stockyards-showcase-1-7|cowtown-coliseum-121-east-exchange-avenue-f
+ ort-worth-76164|7-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:PBR Stockyards Showcase 1/7
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=pbr-stockyards-showcase-1
+ -7%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C7-30-pm
+DESCRIPTION:Event Details Year- round event every THURSDAY night! PBR STOCK
+ YARDS SHOWCASE! PBR (Professional bull riding) has rapidly transformed one
+  of the fastest-growing sports in America into a worldwide phenomenon. Cap
+ italizing on the popularity of bull riding around the world\, and the — 
+ More: https://letsdoitdallas.com/district/stockyards/
 END:VEVENT
 END:VCALENDAR

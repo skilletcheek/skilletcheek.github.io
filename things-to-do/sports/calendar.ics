@@ -10,68 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-07@letsdoitdallas.com
-DTSTAMP:20261207T140000Z
-DTSTART:20261207T140000Z
-DTEND:20261207T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:swing-for-the-arts-golf-tournament|farmers-branch|9-00-am-3-00-pm-2026-
- 12-07@letsdoitdallas.com
-DTSTAMP:20261207T150000Z
-DTSTART:20261207T150000Z
-DTEND:20261207T180000Z
-SUMMARY:Swing for the Arts Golf Tournament
-LOCATION:Farmers Branch
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=swing-for-the-arts-golf-t
- ournament%7Cfarmers-branch%7C9-00-am-3-00-pm
-DESCRIPTION:Tee off for a great cause! We invite you to spend an incredible
-  day on the links supporting Junior Players\, the arts\, and the youth of 
- North Texas. Whether you are an avid golfer or just out for fun\, come enj
- oy 18 holes of championship golf\, friendly contests\, and community spiri
-  — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:legacy-of-the-longhorn-12-7|cowtown-coliseum-121-east-exchange-avenue-f
- ort-worth-76164|12-30-pm-2026-12-07@letsdoitdallas.com
-DTSTAMP:20261207T183000Z
-DTSTART:20261207T183000Z
-DTEND:20261207T213000Z
-SUMMARY:Legacy of the Longhorn 12/7
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=legacy-of-the-longhorn-12
- -7%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C12-30-pm
-DESCRIPTION:Event Details “ Where the World Meets the West\, Cowtown Coli
- seum welcomes its newest show\, Legacy of the Longhorn\, beginning at 12:3
- 0 PM\, Monday – Thursday. In partnership with the Fort Worth Herd\, this
-  exciting new production celebrates the grit\, tradition\, and spirit of t
- he Ame — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-vs-seattle|texas-live-1650-east-randol-mill-road-arlington-76011
- |7-15-pm-2026-12-07@letsdoitdallas.com
-DTSTAMP:20261208T011500Z
-DTSTART:20261208T011500Z
-DTEND:20261208T041500Z
-SUMMARY:Dallas VS Seattle
-LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-07&e=dallas-vs-seattle%7Ctexas
- -live-1650-east-randol-mill-road-arlington-76011%7C7-15-pm
-DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
- now for the ultimate game day experience. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-wings-select-a-seat|american-airlines-center-2500-victory-ave-da
  llas-75219|6-00-pm-2026-12-08@letsdoitdallas.com
 DTSTAMP:20261209T000000Z
@@ -1204,5 +1142,48 @@ URL:https://letsdoitdallas.com/?date=2027-01-05&e=smu-mustangs-mens-basketb
  C6-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:north-texas-mean-green-men-s-basketball-vs-florida-atlantic-owls-mens-b
+ asketball|unt-superpit-denton|see-details-2027-01-06@letsdoitdallas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:North Texas Mean Green Men's Basketball vs. Florida Atlantic Owls M
+ ens Basketball
+LOCATION:UNT Superpit · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-06&e=north-texas-mean-green-me
+ n-s-basketball-vs-florida-atlantic-owls-mens-basketball%7Cunt-superpit-den
+ ton%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-trailblazers|american-airlines-center-2500-victory-ave-dal
+ las-75219|7-00-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Mavericks vs. Trailblazers
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=mavericks-vs-trailblazers
+ %7Camerican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:pbr-stockyards-showcase-1-7|cowtown-coliseum-121-east-exchange-avenue-f
+ ort-worth-76164|7-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:PBR Stockyards Showcase 1/7
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=pbr-stockyards-showcase-1
+ -7%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C7-30-pm
+DESCRIPTION:Event Details Year- round event every THURSDAY night! PBR STOCK
+ YARDS SHOWCASE! PBR (Professional bull riding) has rapidly transformed one
+  of the fastest-growing sports in America into a worldwide phenomenon. Cap
+ italizing on the popularity of bull riding around the world\, and the — 
+ More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR
