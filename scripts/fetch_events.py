@@ -3548,11 +3548,13 @@ upcoming shows.</p>
 # exists to avoid.
 #
 # Lifecycle: a page exists while its show has an upcoming date. When the last
-# date passes it is left exactly as it was for EVENT_GRACE_DAYS, listed under
-# "Recently ended" in /event/ so it is never an orphan, then deleted. The
-# morning after a concert is when people search for the setlist and the
-# photos; a 404 then is a wasted visit.
-EVENT_GRACE_DAYS = 7
+# date passes it is marked as past (_mark_ended()), listed under "Recently
+# ended" in /event/ so it is never an orphan, kept for EVENT_GRACE_DAYS, then
+# deleted. It was 7 days until the 2026-12-08 Search Console audit: of the
+# ranked event pages, most impressions sat on shows already over, still reading
+# as upcoming or already 404.
+EVENT_GRACE_DAYS = 30
+ENDED_MARK = "<!--ended-->"
 EVENT_REGISTRY = ROOT / "event" / "pages.json"
 
 # slug -> upcoming rows, sorted. Filled by _collect_event_pages() BEFORE any
@@ -3699,6 +3701,43 @@ def _event_html(slug, rows) -> str:
 </body></html>"""
 
 
+def _mark_ended(page: str, last: str) -> str:
+    """Rewrite a published event page whose last listed date has passed.
+
+    Edits the HTML already on disk, because the rows it was rendered from have
+    left the feed. Runs once per page (ENDED_MARK), so an ended page does not
+    churn when the site nav changes. If the show books again, write_events()
+    renders it from scratch.
+
+    It says the DATE passed, never that the show is over: a source can list a
+    run one day at a time, so "no upcoming dates listed" is all we know. For
+    the same reason the outbound details link stays.
+    """
+    if ENDED_MARK in page:
+        return page
+    h1 = re.search(r"<h1>(.*?)</h1>", page, re.S)
+    if not h1:
+        return page
+    day = _day_label(last)
+    desc = (f"{h1.group(1)}: the last date we listed was {day}. "
+            "See what's on next in Dallas–Fort Worth.")
+    page = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*(")',
+                  lambda m: m.group(1) + desc + m.group(2), page)
+    venue = re.search(r'<p class="foot">More at (<a href="/venue/[^"]+/">.*?</a>)', page)
+    links = ([f"More at {venue.group(1)}"] if venue else []) + [
+        '<a href="/this-weekend/">This weekend</a>', '<a href="/tonight/">Tonight</a>']
+    notice = (f"{ENDED_MARK}\n<p><strong>This date has passed.</strong> The last one we "
+              f"listed was {day}, and no upcoming dates are on the calendar.<br/>"
+              f"{' · '.join(links)}</p>")
+    page = re.sub(r'(</h1>\n<p class="k">.*?</p>)',
+                  lambda m: m.group(1) + "\n" + notice, page, count=1, flags=re.S)
+    page = page.replace("( TICKETS &amp; DETAILS ↗ )", "( EVENT DETAILS ↗ )")
+    page = re.sub(r' · <a href="[^"]*" rel="noopener">tickets ↗</a>', "", page)
+    return re.sub(r'<a class="cta" href="/\?date=[^"]*">\( SEE WHAT ELSE IS ON THAT DAY ↗ \)</a>',
+                  '<a class="cta" href="/this-weekend/">( SEE WHAT’S ON THIS WEEKEND ↗ )</a>',
+                  page)
+
+
 def _load_event_registry() -> dict:
     try:
         return json.loads(EVENT_REGISTRY.read_text()).get("events", {})
@@ -3709,7 +3748,7 @@ def _load_event_registry() -> dict:
 def write_events() -> list:
     """Write every /event/<slug>/ page plus the /event/ directory; prune pages
     past EVENT_GRACE_DAYS. Returns the URLs for the sitemap: upcoming events
-    and the directory, not the ended ones in their grace week."""
+    and the directory, not the ended ones in their grace period."""
     today = datetime.now(timezone.utc)
     cutoff = (today - timedelta(days=EVENT_GRACE_DAYS)).strftime("%Y-%m-%d")
     registry = _load_event_registry()
@@ -3718,10 +3757,17 @@ def write_events() -> list:
         urls.append(_write_page(f"event/{slug}", _event_html(slug, rows)))
         registry[slug] = {"name": rows[0]["name"], "last": rows[-1]["date"]}
 
-    # Ended shows: left as they were until the grace week is up.
+    # Ended shows: marked as past, kept until the grace period is up. A page
+    # that left the feed while its last date is still ahead (cancelled, renamed,
+    # a source outage) is kept but NOT marked -- nothing has passed.
     ended = {s: r for s, r in registry.items()
              if s not in _EVENT_PAGES and r.get("last", "") >= cutoff
              and (ROOT / "event" / s / "index.html").exists()}
+    today_iso = today.strftime("%Y-%m-%d")
+    for slug, r in ended.items():
+        if r["last"] < today_iso:
+            page = (ROOT / "event" / slug / "index.html").read_text()
+            _write_page(f"event/{slug}", _mark_ended(page, r["last"]))
     keep = set(_EVENT_PAGES) | set(ended)
     d = ROOT / "event"
     stale = [p for p in d.iterdir() if p.is_dir() and p.name not in keep] if d.exists() else []

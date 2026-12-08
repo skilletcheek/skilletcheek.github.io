@@ -35,6 +35,7 @@ strategy, or anything else you wouldn't publish at letsdoitdallas.com/<file>.
     scripts/test_curated.py        hand-run: same; covers load_curated()
     scripts/test_dedupe.py         hand-run: same, for dedupe()
     scripts/test_venues.py         hand-run: same, for write_venues() dormant rules
+    scripts/test_events.py         hand-run: same, for ended event pages
     scripts/test_social_post.py    hand-run: same-day pick rules (needs Pillow)
     scripts/notify_submitter.py  hand-run: "your event is live" mail
     scripts/venue_outreach.py    hand-run: "we built you a page" mail
@@ -682,11 +683,21 @@ as real HTML — ~650 pages, ~5 MB, byte-stable across identical builds.
   link beside it. The pages themselves are written after the venues, so they
   can link venue pages. Reorder that and the links silently vanish, the same
   trap as `write_venues()`.
-- **Lifecycle:** a page exists while its show has an upcoming date. When it
-  ends it is left untouched for `EVENT_GRACE_DAYS` (7), listed under
+- **Lifecycle:** a page exists while its show has an upcoming date. When the
+  last listed date passes, `_mark_ended()` edits the published HTML once
+  ("This date has passed", links to the venue, this weekend and tonight, no
+  ticket links) and it is kept `EVENT_GRACE_DAYS` (30), listed under
   "Recently ended" on `/event/` (so never an orphan) and kept out of the
   sitemap, then deleted. `event/pages.json` records the last date. Deleting
-  more pages than are kept is refused, as for venues.
+  more pages than are kept is refused, as for venues. It was 7 days and
+  unmarked until the 2026-12-08 Search Console audit.
+  - **The notice says the date passed, never that the show is over**, and
+    keeps the details link: a source can list a run one day at a time.
+  - A page that left the feed with its last date **still ahead** (cancelled,
+    renamed, source outage) is not marked.
+  - `_mark_ended()` matches `_event_html()`'s markup (tickets button, per-date
+    links, "that day" button). **Change that template and check it**:
+    `scripts/test_events.py` covers it.
 - **`/event/` is the guaranteed parent.** An event at an unmatched venue in a
   city with no page appears on no hub; the directory links every one.
 - **The homepage's `?e=` deep links point their canonical at the event page**

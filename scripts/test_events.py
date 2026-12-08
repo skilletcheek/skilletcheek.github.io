@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Tests for the ended-event rules in write_events() (fetch_events.py).
+
+    python3 scripts/test_events.py
+
+Stdlib only, no network. Everything is written into a temp directory standing
+in for the repo root, so the real event/ pages are never touched.
+"""
+
+import pathlib
+import sys
+import tempfile
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import fetch_events as F                                        # noqa: E402
+
+FAILURES = []
+TODAY = datetime.now(timezone.utc)
+
+
+def day(offset):
+    return (TODAY + timedelta(days=offset)).strftime("%Y-%m-%d")
+
+
+def check(label, got, want):
+    if got == want:
+        print(f"  PASS  {label}")
+    else:
+        print(f"  FAIL  {label}\n          got:  {got!r}\n          want: {want!r}")
+        FAILURES.append(label)
+
+
+def row(name, offset):
+    return {"name": name, "date": day(offset), "time": "7:00 PM",
+            "area": "Test Hall, Dallas", "url": "https://example.com/tix",
+            "category": "music", "source": "test", "cost": None}
+
+
+def run(rows):
+    """Publish `rows` as today's event pages; return {slug: html}."""
+    F._EVENT_PAGES.clear()
+    for r in rows:
+        F._EVENT_PAGES.setdefault(F._event_slug(r), []).append(r)
+    F._PAGE_CHANGED.clear()
+    F.write_events()
+    return {p.parent.name: p.read_text() for p in (F.ROOT / "event").glob("*/index.html")}
+
+
+def publish(name, offsets):
+    """Render a page as it looked while upcoming and register it."""
+    rows = [row(name, o) for o in offsets]
+    slug = F._event_slug(rows[0])
+    F._write_page(f"event/{slug}", F._event_html(slug, rows))
+    return slug, {"name": name, "last": rows[-1]["date"]}
+
+
+def main():
+    saved = (F.ROOT, F.EVENT_REGISTRY)
+    F.ROOT = pathlib.Path(tempfile.mkdtemp())
+    F.EVENT_REGISTRY = F.ROOT / "event" / "pages.json"
+    try:
+        past = publish("Past & Gone", [-9, -8])
+        old = publish("Long Ago", [-(F.EVENT_GRACE_DAYS + 1)])
+        dropped = publish("Cancelled Show", [6])
+        before = (F.ROOT / "event" / dropped[0] / "index.html").read_text()
+        F.EVENT_REGISTRY.write_text(F.json.dumps({"events": dict([past, old, dropped])}))
+        live = [row(f"Upcoming {n}", 3) for n in range(3)]
+        pages = run(live)
+
+        print("a show whose last date has passed")
+        h = pages.get(past[0], "")
+        head, _, body = h.partition("</head>")
+        check("is still published, past the old 7 days", bool(h), True)
+        check("says the date has passed", "This date has passed." in body, True)
+        check("description says so too", "the last date we listed was" in head, True)
+        check("no longer offers tickets", ("TICKETS" in body, "tickets ↗" in body), (False, False))
+        check("keeps the details link", "( EVENT DETAILS ↗ )" in body, True)
+        check("points at this weekend, not the past day",
+              ("/?date=" in body, 'href="/this-weekend/">( SEE' in body), (False, True))
+        check("keeps the escaped name", "<h1>Past &amp; Gone</h1>" in body, True)
+        check("is linked from /event/",
+              f'/event/{past[0]}/' in (F.ROOT / "event" / "index.html").read_text(), True)
+
+        print("\nthe rest of the lifecycle")
+        check("past the grace period it is deleted", old[0] in pages, False)
+        check("dropped from the feed with a date still ahead: left alone",
+              pages.get(dropped[0]), before)
+        again = run(live)
+        check("a second run changes nothing", again.get(past[0]), h)
+        back = run(live + [row("Past & Gone", 4)])
+        check("a show that books again gets a normal page",
+              ("This date has passed" in back[past[0]], "TICKETS" in back[past[0]]),
+              (False, True))
+    finally:
+        F.ROOT, F.EVENT_REGISTRY = saved
+    print(f"\n{len(FAILURES)} failure(s)")
+    return 1 if FAILURES else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
