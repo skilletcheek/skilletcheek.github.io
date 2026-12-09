@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dock-open-mic|dock-bookshop-6637-meadowbrook-dr-fort-worth-75116|7-00-a
- m-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T130000Z
-DTSTART:20261208T130000Z
-DTEND:20261208T160000Z
-SUMMARY:Dock Open Mic
-LOCATION:dock bookshop · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=dock-open-mic%7Cdock-book
- shop-6637-meadowbrook-dr-fort-worth-75116%7C7-00-am
-DESCRIPTION:The Dock open mic presents Speak And Be Published. Everyone who
-  reads gets their poem published in an anthology June 16\, 2026 at 7:30 PM
-  CDT The Dock Bookshop $7 — More: https://letsdoitdallas.com/things-to-d
- o/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-09@letsdoitdal
  las.com
 DTSTAMP:20261210T003000Z
@@ -878,6 +863,32 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:gabriel-iglesias|hyena-s-comedy-nightclub-dallas-dallas|6-00-pm-2026-12
+ -18@letsdoitdallas.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:Gabriel Iglesias
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=gabriel-iglesias%7Chyena-
+ s-comedy-nightclub-dallas-dallas%7C6-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-o|hyena-s-comedy-nightclub-dallas-dallas|7-00-pm-2026-12-18@letsd
+ oitdallas.com
+DTSTAMP:20261219T010000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:Steve-O
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=steve-o%7Chyena-s-comedy-
+ nightclub-dallas-dallas%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-18@letsdoitd
  allas.com
 DTSTAMP:20261219T010000Z
@@ -1641,6 +1652,19 @@ DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
  he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
  ugh and have a good time. So grab your grandma or your side piece and head
   — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:matt-bergman|punch-line-irving-irving|7-30-pm-2027-01-06@letsdoitdallas
+ .com
+DTSTAMP:20270107T013000Z
+DTSTART:20270107T013000Z
+DTEND:20270107T043000Z
+SUMMARY:Matt Bergman
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-06&e=matt-bergman%7Cpunch-line
+ -irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m

@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
- -fort-worth-76104|8-00-pm-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261209T020000Z
-DTSTART:20261209T020000Z
-DTEND:20261209T050000Z
-SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
-LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=-2-dollar-tuesdays-live-a
- t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
- m
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
- -ftw/
-END:VEVENT
-BEGIN:VEVENT
 UID:king-s-x|tulips-ftw-fort-worth|8-00-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261210T020000Z
 DTSTART:20261210T020000Z
@@ -165,6 +151,19 @@ SUMMARY:Old 97’s
 LOCATION:Tulips FTW · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=old-97-s%7Ctulips-ftw-112
  -saint-louis-avenue-fort-worth-76104%7C9-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:electric-tongues|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-0
+ 0-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Electric Tongues
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=electric-tongues%7Ctulips
+ -ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
 DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
  -ftw/
 END:VEVENT

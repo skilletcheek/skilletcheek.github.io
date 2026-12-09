@@ -10,81 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T140000Z
-DTSTART:20261208T140000Z
-DTEND:20261208T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:legacy-of-the-longhorn-12-8|cowtown-coliseum-121-east-exchange-avenue-f
- ort-worth-76164|12-30-pm-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T183000Z
-DTSTART:20261208T183000Z
-DTEND:20261208T213000Z
-SUMMARY:Legacy of the Longhorn 12/8
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=legacy-of-the-longhorn-12
- -8%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C12-30-pm
-DESCRIPTION:Event Details “ Where the World Meets the West\, Cowtown Coli
- seum welcomes its newest show\, Legacy of the Longhorn\, beginning at 12:3
- 0 PM\, Monday – Thursday. In partnership with the Fort Worth Herd\, this
-  exciting new production celebrates the grit\, tradition\, and spirit of t
- he Ame — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-wings-select-a-seat|american-airlines-center-2500-victory-ave-da
- llas-75219|6-00-pm-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261209T000000Z
-DTSTART:20261209T000000Z
-DTEND:20261209T030000Z
-SUMMARY:Dallas Wings – Select a Seat
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=dallas-wings-select-a-sea
- t%7Camerican-airlines-center-2500-victory-ave-dallas-75219%7C6-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:smu-mustangs-mens-basketball-vs-texas-san-antonio-roadrunners-mens-bask
- etball|moody-coliseum-dallas|7-00-pm-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261209T010000Z
-DTSTART:20261209T010000Z
-DTEND:20261209T040000Z
-SUMMARY:SMU Mustangs Mens Basketball vs. Texas San Antonio Roadrunners Mens
-  Basketball
-LOCATION:Moody Coliseum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=smu-mustangs-mens-basketb
- all-vs-texas-san-antonio-roadrunners-mens-basketball%7Cmoody-coliseum-dall
- as%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:tcu-horned-frogs-mens-basketball-vs-alabama-state-hornets-mens-basketba
- ll|ed-and-rae-schollmaier-arena-fort-worth|7-00-pm-2026-12-08@letsdoitdall
- as.com
-DTSTAMP:20261209T010000Z
-DTSTART:20261209T010000Z
-DTEND:20261209T040000Z
-SUMMARY:TCU Horned Frogs Mens Basketball vs. Alabama State Hornets Mens Bas
- ketball
-LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=tcu-horned-frogs-mens-bas
- ketball-vs-alabama-state-hornets-mens-basketball%7Ced-and-rae-schollmaier-
- arena-fort-worth%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-stars-vs-toronto-maple-leafs|american-airlines-center-dallas|6-3
  0-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261210T003000Z
@@ -525,6 +450,19 @@ DESCRIPTION:WPRA National Breakaway Finals is coming to Will Rogers Coliseu
   — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:uil-state-championships-5a-dii-4a-dii-6adii|at-t-stadium-arlington|11-0
+ 0-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T170000Z
+DTSTART:20261218T170000Z
+DTEND:20261218T200000Z
+SUMMARY:UIL State Championships 5A DII\, 4A DII\, 6ADII
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=uil-state-championships-5
+ a-dii-4a-dii-6adii%7Cat-t-stadium-arlington%7C11-00-am
+DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
+ om/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-college-classic-friday|fifth-third-arena-frisco|1-00-pm-2
  026-12-18@letsdoitdallas.com
 DTSTAMP:20261218T190000Z
@@ -536,6 +474,45 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
  ssic-friday%7Cfifth-third-arena-frisco%7C1-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-college-classic-friday|fifth-third-arena-frisco-frisco|5-
+ 00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T230000Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:Texas Legends College Classic - Friday
+LOCATION:Fifth Third Arena - Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
+ ssic-friday%7Cfifth-third-arena-frisco-frisco%7C5-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:alcorn-state-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit-
+ denton|6-30-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T003000Z
+DTSTART:20261219T003000Z
+DTEND:20261219T033000Z
+SUMMARY:Alcorn State Womens BB at North Texas Womens BB
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=alcorn-state-womens-bb-at
+ -north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:coppin-state-womens-bb-at-smu-womens-bb|moody-coliseum-dallas|6-30-pm-2
+ 026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T003000Z
+DTSTART:20261219T003000Z
+DTEND:20261219T033000Z
+SUMMARY:Coppin State Womens BB at SMU Womens BB
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=coppin-state-womens-bb-at
+ -smu-womens-bb%7Cmoody-coliseum-dallas%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-rapid-city-rush|credit-union-of-texas-event-center-a
@@ -1217,5 +1194,17 @@ DESCRIPTION:Event Details Year- round event every THURSDAY night! PBR STOCK
   of the fastest-growing sports in America into a worldwide phenomenon. Cap
  italizing on the popularity of bull riding around the world\, and the — 
  More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-suns|american-airlines-center-2500-victory-ave-dallas-7521
+ 9|8-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T023000Z
+DTSTART:20270109T023000Z
+DTEND:20270109T053000Z
+SUMMARY:Mavericks vs. Suns
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=mavericks-vs-suns%7Cameri
+ can-airlines-center-2500-victory-ave-dallas-75219%7C8-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

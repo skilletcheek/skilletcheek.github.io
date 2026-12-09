@@ -11,35 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T170000Z
-DTSTART:20261208T170000Z
-DTEND:20261208T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|3-00-pm-2026-12-08@
- letsdoitdallas.com
-DTSTAMP:20261208T210000Z
-DTSTART:20261208T210000Z
-DTEND:20261209T000000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C3-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
  6011|11-00-am-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261209T170000Z
 DTSTART:20261209T170000Z
@@ -813,6 +784,19 @@ DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026
  rience the magic of the holiday season at the Texas Christkindl Market\, r
  eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
  ire — More: https://letsdoitdallas.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:uil-state-championships-5a-dii-4a-dii-6adii|at-t-stadium-arlington|11-0
+ 0-am-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T170000Z
+DTSTART:20261218T170000Z
+DTEND:20261218T200000Z
+SUMMARY:UIL State Championships 5A DII\, 4A DII\, 6ADII
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=uil-state-championships-5
+ a-dii-4a-dii-6adii%7Cat-t-stadium-arlington%7C11-00-am
+DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
+ om/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|7-30-pm-

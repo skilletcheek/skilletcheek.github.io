@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:merry-main-street|6101-frisco-square-blvd-frisco|05-00-pm-2026-12-08@le
- tsdoitdallas.com
-DTSTAMP:20261208T230000Z
-DTSTART:20261208T230000Z
-DTEND:20261209T020000Z
-SUMMARY:Merry Main Street
-LOCATION:6101 Frisco Square Blvd
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=merry-main-street%7C6101-
- frisco-square-blvd-frisco%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:walnut-wednesday-winter-wonderland|6455-page-street-frisco|10-00-am-202
  6-12-09@letsdoitdallas.com
 DTSTAMP:20261209T160000Z
@@ -256,6 +244,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
  ssic-friday%7Cfifth-third-arena-frisco%7C1-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-college-classic-friday|fifth-third-arena-frisco-frisco|5-
+ 00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T230000Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:Texas Legends College Classic - Friday
+LOCATION:Fifth Third Arena - Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
+ ssic-friday%7Cfifth-third-arena-frisco-frisco%7C5-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri

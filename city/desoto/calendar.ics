@@ -9,30 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:steam-tuesdays-afterschool-enrichment-program|211-e-pleasant-run-road-d
- esoto|04-30-pm-2026-12-08@letsdoitdallas.com
-DTSTAMP:20261208T223000Z
-DTSTART:20261208T223000Z
-DTEND:20261209T013000Z
-SUMMARY:STEAM Tuesdays - Afterschool Enrichment Program
-LOCATION:211 E. Pleasant Run Road · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=steam-tuesdays-afterschoo
- l-enrichment-program%7C211-e-pleasant-run-road-desoto%7C04-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:teen-tuesdays-north-pole-popcorn-bar-competition|desoto|05-30-pm-2026-1
- 2-08@letsdoitdallas.com
-DTSTAMP:20261208T233000Z
-DTSTART:20261208T233000Z
-DTEND:20261209T023000Z
-SUMMARY:Teen Tuesdays - North Pole Popcorn Bar Competition
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-08&e=teen-tuesdays-north-pole-
- popcorn-bar-competition%7Cdesoto%7C05-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:turbo-toddlers-storytime-18-months-3-years-|desoto|10-30-am-2026-12-09@
  letsdoitdallas.com
 DTSTAMP:20261209T163000Z
@@ -212,6 +188,18 @@ SUMMARY:STEAM Tuesdays - Afterschool Enrichment Program
 LOCATION:211 E. Pleasant Run Road · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-15&e=steam-tuesdays-afterschoo
  l-enrichment-program%7C211-e-pleasant-run-road-desoto%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:teen-tuesdays-sleigh-the-mic-holiday-karaoke-party|desoto|05-30-pm-2026
+ -12-15@letsdoitdallas.com
+DTSTAMP:20261215T233000Z
+DTSTART:20261215T233000Z
+DTEND:20261216T023000Z
+SUMMARY:Teen Tuesdays - Sleigh the Mic Holiday Karaoke Party
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=teen-tuesdays-sleigh-the-
+ mic-holiday-karaoke-party%7Cdesoto%7C05-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 BEGIN:VEVENT
