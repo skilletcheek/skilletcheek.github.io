@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-09@let
+ sdoitdallas.com
+DTSTAMP:20261209T230000Z
+DTSTART:20261209T230000Z
+DTEND:20261210T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2026-12-09&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:live-from-laurel-canyon|legacy-hall-plano|8-00-pm-2026-12-09@letsdoitda
  llas.com
 DTSTAMP:20261210T020000Z
@@ -21,6 +37,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-09&e=live-from-laurel-canyon%7
  Clegacy-hall-plano%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:holly-jolly-sip-shop-at-the-shops-at-legacy-east|the-shops-at-legacy-ea
+ st-plano|5-00-pm-9-00-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T230000Z
+DTSTART:20261210T230000Z
+DTEND:20261211T020000Z
+SUMMARY:Holly Jolly Sip + Shop at The Shops at Legacy East
+LOCATION:The Shops at Legacy East · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=holly-jolly-sip-shop-at-t
+ he-shops-at-legacy-east%7Cthe-shops-at-legacy-east-plano%7C5-00-pm-9-00-pm
+DESCRIPTION:Celebrate the season at the Holly Jolly Sip + Shop! This lively
+  holiday-themed experience will bring guests together for an evening fille
+ d with festive drinks\, entertainment\, shopping\, photo opportunities\, e
+ ngaging activities\, and plenty of holiday cheer. At check-in\, guests wil
+ l — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas

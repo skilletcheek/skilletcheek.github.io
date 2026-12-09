@@ -9,43 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:turbo-toddlers-storytime-18-months-3-years-|desoto|10-30-am-2026-12-09@
- letsdoitdallas.com
-DTSTAMP:20261209T163000Z
-DTSTART:20261209T163000Z
-DTEND:20261209T193000Z
-SUMMARY:Turbo Toddlers Storytime (18 Months - 3 Years)
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=turbo-toddlers-storytime-
- 18-months-3-years-%7Cdesoto%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:computer-classes-for-adults-using-library-digital-services|211-e-pleasa
- nt-run-rd-desoto|12-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T180000Z
-DTSTART:20261209T180000Z
-DTEND:20261209T210000Z
-SUMMARY:Computer Classes for Adults - Using Library Digital Services
-LOCATION:211 E. Pleasant Run Rd. · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=computer-classes-for-adul
- ts-using-library-digital-services%7C211-e-pleasant-run-rd-desoto%7C12-00-p
- m
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:culture-club-wednesdays-afterschool-enrichment-program|211-e-pleasant-r
- un-road-desoto|04-30-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T223000Z
-DTSTART:20261209T223000Z
-DTEND:20261210T013000Z
-SUMMARY:Culture Club Wednesdays - Afterschool Enrichment Program
-LOCATION:211 E. Pleasant Run Road · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=culture-club-wednesdays-a
- fterschool-enrichment-program%7C211-e-pleasant-run-road-desoto%7C04-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:polk-street-at-ten-mile-creek-bridge-beautification-project-virtual-pub
  lic-meeting|desoto|07-00-pm-2026-12-09@letsdoitdallas.com
 DTSTAMP:20261210T010000Z
@@ -346,6 +309,30 @@ SUMMARY:Baby & Me Storytime (0-18 Months)
 LOCATION:DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-22&e=baby-me-storytime-0-18-mo
  nths-%7Cdesoto%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:turbo-toddlers-storytime-18-months-3-years-|desoto|10-30-am-2026-12-23@
+ letsdoitdallas.com
+DTSTAMP:20261223T163000Z
+DTSTART:20261223T163000Z
+DTEND:20261223T193000Z
+SUMMARY:Turbo Toddlers Storytime (18 Months - 3 Years)
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=turbo-toddlers-storytime-
+ 18-months-3-years-%7Cdesoto%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:computer-classes-for-adults-computer-refresher|211-e-pleasant-run-rd-de
+ soto|12-00-pm-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T180000Z
+DTSTART:20261223T180000Z
+DTEND:20261223T210000Z
+SUMMARY:Computer Classes for Adults - Computer Refresher
+LOCATION:211 E. Pleasant Run Rd. · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=computer-classes-for-adul
+ ts-computer-refresher%7C211-e-pleasant-run-rd-desoto%7C12-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 END:VCALENDAR

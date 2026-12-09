@@ -9,38 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-social-hour-harpessence-holiday-concert-ages-18-|central-library-ga
- rland|02-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T200000Z
-DTSTART:20261209T200000Z
-DTEND:20261209T230000Z
-SUMMARY:The Social Hour: Harpessence Holiday Concert (Ages 18+)
-LOCATION:Central Library · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=the-social-hour-harpessen
- ce-holiday-concert-ages-18-%7Ccentral-library-garland%7C02-00-pm
-DESCRIPTION:2:00 p.m.\; Let your heart be lifted by the glow of Christmas m
- usic performed by four magnificent concert grand harps. From beloved carol
- s to joyful seasonal favorites\, this enchanting program brings the warmth
- \, sparkle and spirit of the holidays to life. December 9\, 2026 02:00 PM 
- — More: https://letsdoitdallas.com/city/garland/
-END:VEVENT
-BEGIN:VEVENT
-UID:teenz-place-after-school-hour-ages-13-17-|north-garland-library-garland
- |04-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T220000Z
-DTSTART:20261209T220000Z
-DTEND:20261210T010000Z
-SUMMARY:Teenz Place After-School Hour (Ages 13-17)
-LOCATION:North Garland Library
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=teenz-place-after-school-
- hour-ages-13-17-%7Cnorth-garland-library-garland%7C04-00-pm
-DESCRIPTION:4:00 p.m.\; Teens ages 13 to 17 can hang out for games\, Wi-Fi 
- and snacks. This program runs Tuesday through Thursday from 4 to 5 p.m. Br
- ing friends and relax after school. December 9\, 2026 04:00 PM - 05:00 PM 
- 3845 N. Garland Ave.Garland\, TX 75040 https://www.garlandtx.gov/Calendar 
- — More: https://letsdoitdallas.com/city/garland/
-END:VEVENT
-BEGIN:VEVENT
 UID:career-toolkit-ages-18-|north-garland-library-garland|01-00-pm-2026-12-
  10@letsdoitdallas.com
 DTSTAMP:20261210T190000Z
@@ -73,6 +41,18 @@ DESCRIPTION:4:00 p.m.\; Teens ages 13 to 17 can hang out for games\, Wi-Fi
  — More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
+UID:sensory-friendly-celebration|625-austin-st-garland|05-00-pm-2026-12-10@
+ letsdoitdallas.com
+DTSTAMP:20261210T230000Z
+DTSTART:20261210T230000Z
+DTEND:20261211T020000Z
+SUMMARY:Sensory-Friendly Celebration
+LOCATION:625 Austin St. · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=sensory-friendly-celebrat
+ ion%7C625-austin-st-garland%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
 UID:sensory-friendly-celebration|central-library-garland|05-00-pm-2026-12-1
  0@letsdoitdallas.com
 DTSTAMP:20261210T230000Z
@@ -89,15 +69,16 @@ DESCRIPTION:5:00 p.m.\; A peaceful\, come-and-go holiday evening for friend
  .g — More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
-UID:sensory-friendly-celebration|625-austin-st-garland|05-00-pm-2026-12-10@
- letsdoitdallas.com
-DTSTAMP:20261210T230000Z
-DTSTART:20261210T230000Z
-DTEND:20261211T020000Z
-SUMMARY:Sensory-Friendly Celebration
-LOCATION:625 Austin St. · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=sensory-friendly-celebrat
- ion%7C625-austin-st-garland%7C05-00-pm
+UID:the-nutcracker-rehearsal-presented-by-the-dallas-ballet-company|300-n-f
+ ifth-street-garland|05-30-pm-2026-12-10@letsdoitdallas.com
+DTSTAMP:20261210T233000Z
+DTSTART:20261210T233000Z
+DTEND:20261211T023000Z
+SUMMARY:The Nutcracker Rehearsal presented by the Dallas Ballet Company
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=the-nutcracker-rehearsal-
+ presented-by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C05-3
+ 0-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
@@ -115,6 +96,18 @@ DESCRIPTION:6:30 p.m.\; The English Conversation Club is a friendly\, suppo
  o English or have been learning for a while. Each session features guided 
  discussions\, opportunities to ask questions and fun language activities. 
  — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:die-hard|521-w-state-street-garland|07-30-pm-2026-12-10@letsdoitdallas.
+ com
+DTSTAMP:20261211T013000Z
+DTSTART:20261211T013000Z
+DTEND:20261211T043000Z
+SUMMARY:Die Hard
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-10&e=die-hard%7C521-w-state-st
+ reet-garland%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
 UID:family-holiday-crafts-manualidades-festivas-en-familia-de-la-biblioteca
@@ -166,16 +159,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=charles-dickens-a-christm
 DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-best-christmas-pageant-ever-presented-by-garland-civic-theatre|300-
- n-fifth-street-garland|07-30-pm-2026-12-11@letsdoitdallas.com
+UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
+ t-garland|07-30-pm-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261212T013000Z
 DTSTART:20261212T013000Z
 DTEND:20261212T043000Z
-SUMMARY:The Best Christmas Pageant Ever presented by Garland Civic Theatre
+SUMMARY:The Nutcracker presented by the Dallas Ballet Company
 LOCATION:300 N Fifth Street · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-best-christmas-pagean
- t-ever-presented-by-garland-civic-theatre%7C300-n-fifth-street-garland%7C0
- 7-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-nutcracker-presented-
+ by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C07-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT

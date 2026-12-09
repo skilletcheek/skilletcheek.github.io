@@ -81,6 +81,19 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/silo/
 END:VEVENT
 BEGIN:VEVENT
+UID:flosstradamus-b2b-4b-ages-18-|silo-dallas|9-00-pm-2026-12-18@letsdoitda
+ llas.com
+DTSTAMP:20261219T030000Z
+DTSTART:20261219T030000Z
+DTEND:20261219T060000Z
+SUMMARY:Flosstradamus b2b 4B - Ages 18+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=flosstradamus-b2b-4b-ages
+ -18-%7Csilo-dallas%7C9-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/venue/silo/
+END:VEVENT
+BEGIN:VEVENT
 UID:valentino-khan-18-and-over-|silo-dallas|9-00-pm-2026-12-19@letsdoitdall
  as.com
 DTSTAMP:20261220T030000Z
@@ -90,6 +103,19 @@ SUMMARY:Valentino Khan (18 and Over)
 LOCATION:SILO · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-19&e=valentino-khan-18-and-ove
  r-%7Csilo-dallas%7C9-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/silo/
+END:VEVENT
+BEGIN:VEVENT
+UID:supertask-x-mr-bill-ages-18-|silo-dallas|6-00-pm-2026-12-20@letsdoitdal
+ las.com
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T000000Z
+DTEND:20261221T030000Z
+SUMMARY:Supertask x Mr. Bill - Ages 18+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=supertask-x-mr-bill-ages-
+ 18-%7Csilo-dallas%7C6-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/silo/
 END:VEVENT
@@ -180,5 +206,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-01&e=max-dean-b2b-luke-dean-18
  -and-over-%7Csilo-dallas%7C9-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/silo/
+END:VEVENT
+BEGIN:VEVENT
+UID:meduza-ages-18-|silo-dallas|9-00-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T030000Z
+DTSTART:20270103T030000Z
+DTEND:20270103T060000Z
+SUMMARY:Meduza - Ages 18+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=meduza-ages-18-%7Csilo-da
+ llas%7C9-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/silo/
 END:VEVENT
 END:VCALENDAR

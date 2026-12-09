@@ -9,6 +9,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:candleroom-fridays-with-vivi-atchison|candleroom-dallas|10-00-pm-2026-1
+ 2-11@letsdoitdallas.com
+DTSTAMP:20261212T040000Z
+DTSTART:20261212T040000Z
+DTEND:20261212T070000Z
+SUMMARY:Candleroom Fridays with Vivi Atchison
+LOCATION:Candleroom · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=candleroom-fridays-with-v
+ ivi-atchison%7Ccandleroom-dallas%7C10-00-pm
+DESCRIPTION:Candleroom Fridays with Vivi Atchison at Candleroom\, a nightli
+ fe lounge and event venue on Henderson Avenue in Dallas. — More: https:/
+ /letsdoitdallas.com/venue/candleroom/
+END:VEVENT
+BEGIN:VEVENT
 UID:golden-saturday-jejune-lima-gil-t-pleasure|candleroom-dallas|10-00-pm-2
  026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T040000Z
