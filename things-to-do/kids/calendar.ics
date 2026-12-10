@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:santa-paws-at-galleria-dallas|galleria-dallas-dallas|6-00-pm-9-00-pm-20
- 26-12-09@letsdoitdallas.com
-DTSTAMP:20261210T000000Z
-DTSTART:20261210T000000Z
-DTEND:20261210T030000Z
-SUMMARY:Santa Paws at Galleria Dallas
-LOCATION:Galleria Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=santa-paws-at-galleria-da
- llas%7Cgalleria-dallas-dallas%7C6-00-pm-9-00-pm
-DESCRIPTION:Runs Nov 18 – Dec 23. Ever wanted to have your precious fur b
- aby take a photo with Santa? This year you can at Galleria Dallas! Bring y
- our cat or dog that is under 100 pounds to our special event on Wednesdays
- \, Nov. 18-Dec. 23 from 6 p.m. to close. Each day during the holiday sea 
- — More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
 UID:baby-bounce|highland-park-library-highland-park|10-00-am-2026-12-10@let
  sdoitdallas.com
 DTSTAMP:20261210T160000Z
@@ -205,6 +189,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=baby-story-time-0-18mo-%7
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
+UID:storytime-with-mrs-claus-in-addison-circle|addison-circle-park-addison|
+ 10-30-am-11-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T163000Z
+DTSTART:20261211T163000Z
+DTEND:20261211T193000Z
+SUMMARY:Storytime with Mrs. Claus in Addison Circle
+LOCATION:Addison Circle Park
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=storytime-with-mrs-claus-
+ in-addison-circle%7Caddison-circle-park-addison%7C10-30-am-11-00-am
+DESCRIPTION:Runs Dec 8 – Dec 15. Addison is turning up the holiday magic 
+ this December with the debut of A Merry Month of Everything\, a celebratio
+ n that will transform Addison Circle Park and the surrounding district int
+ o a holiday destination filled with lights\, entertainment and festive ex 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
 UID:toddler-story-time|lancaster-veterans-memorial-library-1600-veterans-me
  morial-parkway-lancaster|10-30-am-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261211T163000Z
@@ -377,6 +377,22 @@ DESCRIPTION:Come enjoy books\, songs\, finger-plays and rhymes. Story Time
  — More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
+UID:family-holidays-with-the-dso|morton-h-meyerson-symphony-center-dallas|1
+ 1-00-am-1-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Family Holidays with the DSO
+LOCATION:Morton H. Meyerson Symphony Center · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=family-holidays-with-the-
+ dso%7Cmorton-h-meyerson-symphony-center-dallas%7C11-00-am-1-00-pm
+DESCRIPTION:It’s that time of year where treetops glisten and children li
+ sten… to hear the holidays with the Dallas Symphony Orchestra! Family Ho
+ lidays with the DSO is a kid-friendly\, one-hour long concert of holiday c
+ lassics where all ages can share the music with us. Saint Nick makes a pit
+  — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
 UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
  am-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T170000Z
@@ -387,6 +403,22 @@ LOCATION:6861 W Eldorado Parkway · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-12&e=saturday-chess-meetup-all
  -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:10th-annual-naughty-or-nice-santa-bar-crawl-in-dallas|lower-greenville-
+ dallas|12-00-pm-5-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:10th Annual Naughty or Nice Santa Bar Crawl in Dallas
+LOCATION:Lower Greenville · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=10th-annual-naughty-or-ni
+ ce-santa-bar-crawl-in-dallas%7Clower-greenville-dallas%7C12-00-pm-5-00-pm
+DESCRIPTION:Join 2000+ Dallasites in one of Dallas’s biggest holiday bar 
+ crawls with 20+ participating spots along Greenville Ave. DON'T MISS THE B
+ EST CHRISTMAS PARTY IN DALLAS! MARK YOUR CALENDARS FOR 2026 AND SNAG A $15
+  EARLYBIRD TICKET NOW!! Get ready for Dallas’s 10th Annual Naughty or N 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
@@ -400,6 +432,23 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=family-magic-comedy-for-a
  ll-ages%7Carlington-improv-arlington%7C12-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
+ las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
+LOCATION:Ritz-Carlton Dallas · Irving
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-tea-with-santa-at
+ -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
+ 2-00-pm-3-00-pm
+DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
+ oliday Tea with Santa at The Ritz-Carlton Dallas\, Las Colinas. Enjoy a fe
+ stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
+ perience for all ages. Throughout the experience\, children will enjoy vis
+ its — More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:pipe-cleaner-snowflakes-family-|104-s-wisteria-st-mansfield|12-00-pm-20
@@ -1524,5 +1573,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=family-friendly-cotton-bo
 DESCRIPTION:Next door to the Stadium\, bring the entire family and kick off
   your Cotton Bowl Classic weekend! — More: https://letsdoitdallas.com/th
  ings-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-d-the-kids-table-omnigone|three-links-deep-ellum-dallas|7-00-pm-202
+ 7-01-07@letsdoitdallas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Big D & The Kids Table\, Omnigone
+LOCATION:Three Links Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=big-d-the-kids-table-omni
+ gone%7Cthree-links-deep-ellum-dallas%7C7-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/kids/
 END:VEVENT
 END:VCALENDAR

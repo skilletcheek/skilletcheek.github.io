@@ -3,25 +3,11 @@ VERSION:2.0
 PRODID:-//Lets Do It Dallas//DFW Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Majestic Theatre Dallas — Lets Do It Dallas
-X-WR-CALDESC:Upcoming shows at Majestic Theatre Dallas.
+X-WR-CALNAME:Majestic Theatre - Dallas — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Majestic Theatre - Dallas.
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:world-ballet-company-the-nutcracker-with-a-live-orchestra|majestic-thea
- tre-dallas-dallas|7-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T010000Z
-DTSTART:20261210T010000Z
-DTEND:20261210T040000Z
-SUMMARY:World Ballet Company: The Nutcracker with a Live Orchestra
-LOCATION:Majestic Theatre Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=world-ballet-company-the-
- nutcracker-with-a-live-orchestra%7Cmajestic-theatre-dallas-dallas%7C7-00-p
- m
-DESCRIPTION:Dance event via Ticketmaster. — More: https://letsdoitdallas.
- com/venue/majestic-theatre-dallas/
-END:VEVENT
 BEGIN:VEVENT
 UID:william-beckmann-las-posadas-tour|majestic-theatre-dallas-dallas|7-30-p
  m-2026-12-16@letsdoitdallas.com
@@ -47,5 +33,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=112%7Cmajestic-theatre-da
  llas-dallas%7C8-00-pm
 DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/venue/majestic-theatre-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:its-a-wonderful-life-film-dallas|majestic-theatre-dallas-dallas|7-30-pm
+ -2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Its A Wonderful Life - Film - Dallas
+LOCATION:Majestic Theatre - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=its-a-wonderful-life-film
+ -dallas%7Cmajestic-theatre-dallas-dallas%7C7-30-pm
+DESCRIPTION:film event via SeatGeek. — More: https://letsdoitdallas.com/v
+ enue/majestic-theatre-dallas/
 END:VEVENT
 END:VCALENDAR

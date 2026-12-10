@@ -10,49 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-09@letsdoitdal
- las.com
-DTSTAMP:20261210T003000Z
-DTSTART:20261210T003000Z
-DTEND:20261210T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:j-valentino|punch-line-irving-irving|7-30-pm-2026-12-09@letsdoitdallas.
- com
-DTSTAMP:20261210T013000Z
-DTSTART:20261210T013000Z
-DTEND:20261210T043000Z
-SUMMARY:J Valentino
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=j-valentino%7Cpunch-line-
- irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
- ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T033000Z
-DTSTART:20261210T033000Z
-DTEND:20261210T063000Z
-SUMMARY:Wizop Wednesday’s Open Mic Night
-LOCATION:Big Laugh Comedy Club – Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=wizop-wednesday-s-open-mi
- c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
- h-76102%7C9-30-pm
-DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
-  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
- t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
-  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
- qu — More: https://letsdoitdallas.com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas
  .com
 DTSTAMP:20261211T010000Z
@@ -915,6 +872,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:ivan-decker|dallas-comedy-club-mainstage-theater-dallas|7-30-pm-2026-12
+ -18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Ivan Decker
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=ivan-decker%7Cdallas-come
+ dy-club-mainstage-theater-dallas%7C7-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:lucky-poets-open-mic|100-james-collins-boulevard-duncanville|07-30-pm-2
  026-12-18@letsdoitdallas.com
 DTSTAMP:20261219T013000Z
@@ -1682,5 +1652,18 @@ DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
  t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
   absolutely addictive\, your new Wednesday night ritual. Expect lightning-
  qu — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:joselito-dapuppet|punch-line-irving-irving|7-30-pm-2027-01-07@letsdoitd
+ allas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:Joselito DaPuppet
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=joselito-dapuppet%7Cpunch
+ -line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
 END:VEVENT
 END:VCALENDAR

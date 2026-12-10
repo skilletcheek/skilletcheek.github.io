@@ -10,6 +10,23 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:festive-holiday-village-at-marriott-dallas-uptown|marriott-uptown-dalla
+ s-dallas|11-00-am-4-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Festive Holiday Village at Marriott Dallas Uptown
+LOCATION:Marriott Uptown Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=festive-holiday-village-a
+ t-marriott-dallas-uptown%7Cmarriott-uptown-dallas-dallas%7C11-00-am-4-00-p
+ m
+DESCRIPTION:Celebrate the season at Marriott Dallas Uptown’s Holiday Vill
+ age! For three days only\, guests are invited to enjoy a festive outdoor h
+ oliday market featuring local artisan vendors\, live holiday music\, seaso
+ nal food and drinks\, visits with Santa and family-friendly activities. Lo
+ c — More: https://letsdoitdallas.com/district/uptown/
+END:VEVENT
+BEGIN:VEVENT
 UID:secure-paper-shredding|285-uptown-blvd-cedar-hill|09-00-am-2026-12-19@l
  etsdoitdallas.com
 DTSTAMP:20261219T150000Z

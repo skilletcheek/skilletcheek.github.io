@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:j-valentino|punch-line-irving-irving|7-30-pm-2026-12-09@letsdoitdallas.
- com
-DTSTAMP:20261210T013000Z
-DTSTART:20261210T013000Z
-DTEND:20261210T043000Z
-SUMMARY:J Valentino
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=j-valentino%7Cpunch-line-
- irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:ola-dada|punch-line-irving-irving|7-30-pm-2026-12-10@letsdoitdallas.com
 DTSTAMP:20261211T013000Z
 DTSTART:20261211T013000Z
@@ -368,6 +355,19 @@ SUMMARY:Matt Bergman
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-06&e=matt-bergman%7Cpunch-line
  -irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:joselito-dapuppet|punch-line-irving-irving|7-30-pm-2027-01-07@letsdoitd
+ allas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:Joselito DaPuppet
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=joselito-dapuppet%7Cpunch
+ -line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

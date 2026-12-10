@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-09@let
- sdoitdallas.com
-DTSTAMP:20261209T230000Z
-DTSTART:20261209T230000Z
-DTEND:20261210T020000Z
-SUMMARY:Vitruvian Lights
-LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=vitruvian-lights%7Cvitruv
- ian-park-addison%7C5-00-pm-11-00-pm
-DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
- o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
- hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
- 70 trees\, creating a festive experience for visitors to enjoy. Guests are
-  — More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
 UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas
  .com
 DTSTAMP:20261211T010000Z
@@ -36,6 +20,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-10&e=jesus-castillo%7Caddison-
  improv-addison%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:storytime-with-mrs-claus-in-addison-circle|addison-circle-park-addison|
+ 10-30-am-11-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T163000Z
+DTSTART:20261211T163000Z
+DTEND:20261211T193000Z
+SUMMARY:Storytime with Mrs. Claus in Addison Circle
+LOCATION:Addison Circle Park
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=storytime-with-mrs-claus-
+ in-addison-circle%7Caddison-circle-park-addison%7C10-30-am-11-00-am
+DESCRIPTION:Runs Dec 8 – Dec 15. Addison is turning up the holiday magic 
+ this December with the debut of A Merry Month of Everything\, a celebratio
+ n that will transform Addison Circle Park and the surrounding district int
+ o a holiday destination filled with lights\, entertainment and festive ex 
+ — More: https://letsdoitdallas.com/city/addison/
 END:VEVENT
 BEGIN:VEVENT
 UID:chris-o-connor|addison-improv-addison|7-30-pm-2026-12-11@letsdoitdallas

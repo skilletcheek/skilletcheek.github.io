@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:rexv2|club-dada-dallas|7-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T010000Z
-DTSTART:20261210T010000Z
-DTEND:20261210T040000Z
-SUMMARY:REXV2
-LOCATION:Club Dada · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=rexv2%7Cclub-dada-dallas%
- 7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:flight-by-nothing-clement-hall|three-links-deep-ellum-dallas|7-00-pm-20
  26-12-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -238,5 +226,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=promiscuous-nye-2000s-clu
  b-bangers-party%7Ctrees-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
  ep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-d-the-kids-table-omnigone|three-links-deep-ellum-dallas|7-00-pm-202
+ 7-01-07@letsdoitdallas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Big D & The Kids Table\, Omnigone
+LOCATION:Three Links Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=big-d-the-kids-table-omni
+ gone%7Cthree-links-deep-ellum-dallas%7C7-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/deep-ellum/
 END:VEVENT
 END:VCALENDAR

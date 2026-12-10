@@ -11,49 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T140000Z
-DTSTART:20261209T140000Z
-DTEND:20261209T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-stars-vs-toronto-maple-leafs|american-airlines-center-dallas|6-3
- 0-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T003000Z
-DTSTART:20261210T003000Z
-DTEND:20261210T033000Z
-SUMMARY:Dallas Stars vs. Toronto Maple Leafs
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=dallas-stars-vs-toronto-m
- aple-leafs%7Camerican-airlines-center-dallas%7C6-30-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:world-ballet-company-the-nutcracker-with-a-live-orchestra|majestic-thea
- tre-dallas-dallas|7-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T010000Z
-DTSTART:20261210T010000Z
-DTEND:20261210T040000Z
-SUMMARY:World Ballet Company: The Nutcracker with a Live Orchestra
-LOCATION:Majestic Theatre Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=world-ballet-company-the-
- nutcracker-with-a-live-orchestra%7Cmajestic-theatre-dallas-dallas%7C7-00-p
- m
-DESCRIPTION:Dance event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-10@letsdoitdallas.com
 DTSTAMP:20261210T140000Z
 DTSTART:20261210T140000Z
@@ -573,19 +530,6 @@ DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:ian-moore-annual-holiday-show-|poor-david-s-pub-dallas|doors-see-listin
- g-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Ian Moore Annual Holiday Show!
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=ian-moore-annual-holiday-
- show-%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-18@letsdoitdallas.com
 DTSTAMP:20261218T140000Z
@@ -639,6 +583,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-wilder-blue-w-chapare
  lle%7Clonghorn-ballroom-backyard-amphitheater-dallas%7C7-45-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:ian-moore|poor-david-s-pub-dallas|8-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Ian Moore
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=ian-moore%7Cpoor-david-s-
+ pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-matthew-ray-birthday-bash-|poor-david-s-pub-dallas|doors-see-li
@@ -1520,16 +1476,17 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-trailblazers|american-airlines-center-2500-victory-ave-dal
- las-75219|7-00-pm-2027-01-07@letsdoitdallas.com
+UID:dallas-mavericks-vs-portland-trail-blazers|american-airlines-center-dal
+ las|7-00-pm-2027-01-07@letsdoitdallas.com
 DTSTAMP:20270108T010000Z
 DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
-SUMMARY:Mavericks vs. Trailblazers
+SUMMARY:Dallas Mavericks vs. Portland Trail Blazers
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-07&e=mavericks-vs-trailblazers
- %7Camerican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=dallas-mavericks-vs-portl
+ and-trail-blazers%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:gunnar-latham-at-poor-david-s|poor-david-s-pub-dallas|doors-see-listing
@@ -1571,5 +1528,21 @@ LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=mavericks-vs-suns%7Cameri
  can-airlines-center-2500-victory-ave-dallas-75219%7C8-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T140000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

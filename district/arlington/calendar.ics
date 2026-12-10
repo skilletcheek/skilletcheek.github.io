@@ -10,49 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T170000Z
-DTSTART:20261209T170000Z
-DTEND:20261209T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:concert-by-candlelight-holiday-magic|texas-live-1650-east-randol-mill-r
- oad-arlington-76011|6-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T000000Z
-DTSTART:20261210T000000Z
-DTEND:20261210T030000Z
-SUMMARY:Concert by Candlelight – Holiday Magic
-LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=concert-by-candlelight-ho
- liday-magic%7Ctexas-live-1650-east-randol-mill-road-arlington-76011%7C6-00
- -pm
-DESCRIPTION:Holiday music… reimagined. Enjoy concert by candlelight at Tr
- oy’s! — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-09@letsdoitdal
- las.com
-DTSTAMP:20261210T003000Z
-DTSTART:20261210T003000Z
-DTEND:20261210T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:at-t-stadium-owner-s-experience-tour|at-t-stadium-arlington|10-00-am-20
  26-12-10@letsdoitdallas.com
 DTSTAMP:20261210T160000Z
@@ -810,6 +767,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=alfred-robles-vatos-with-
  gatos-tour%7Carlington-improv-arlington%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-martin-murphey|arlington-music-hall-arlington|7-30-pm-2026-12-1
+ 8@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Michael Martin Murphey
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=michael-martin-murphey%7C
+ arlington-music-hall-arlington%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|9-45-pm-

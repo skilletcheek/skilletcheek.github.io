@@ -10,53 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
-LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=ice-featuring-harry-potte
- r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
- t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
- rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
-  breathtaking frozen displays\, two-story ice slides\, and interactive hol
-  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:open-practice-and-play-night|grapevine|04-30-pm-2026-12-09@letsdoitdall
- as.com
-DTSTAMP:20261209T223000Z
-DTSTART:20261209T223000Z
-DTEND:20261210T013000Z
-SUMMARY:Open Practice and Play Night
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=open-practice-and-play-ni
- ght%7Cgrapevine%7C04-30-pm
-DESCRIPTION:Drop by the Esports Academy and get some extra practice time or
-  ranked play. Ages 12 and up. December 9\, 2026 04:30 PM - 07:30 PM Grapev
- ine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=17755/6392
- 32829710000000 — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-signal-a-science-fiction-book-club|grapevine|06-30-pm-2026-12-09@le
- tsdoitdallas.com
-DTSTAMP:20261210T003000Z
-DTSTART:20261210T003000Z
-DTEND:20261210T033000Z
-SUMMARY:The Signal: A Science Fiction Book Club
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=the-signal-a-science-fict
- ion-book-club%7Cgrapevine%7C06-30-pm
-DESCRIPTION:📖 Book for Discussion: TBD 🗓️ Meets 2nd Wednesday of th
- e Month • 6:30 PM Open to new members\; come & go\, join us anytime! Ema
- il jnpettit@grapevinetexas.gov for more info December 9\, 2026 06:30 PM - 
- 07:30 PM Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx
- ?EID=1712 — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
 UID:music-movement-storytime|grapevine|10-30-am-2026-12-10@letsdoitdallas.c
  om
 DTSTAMP:20261210T163000Z
@@ -1452,5 +1405,37 @@ DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \,
  ractive theater with a rotating lineup of North Texas talent\, the experie
  nce unfolds around guests as they explore\, featuring music\, dance\, come
  d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T140000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T013000Z
+DTSTART:20270110T013000Z
+DTEND:20270110T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 END:VCALENDAR

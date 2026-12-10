@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:amorphis-and-insomnium|granada-theater-dallas-dallas|7-30-pm-2026-12-09
- @letsdoitdallas.com
-DTSTAMP:20261210T013000Z
-DTSTART:20261210T013000Z
-DTEND:20261210T043000Z
-SUMMARY:Amorphis and Insomnium
-LOCATION:Granada Theater - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=amorphis-and-insomnium%7C
- granada-theater-dallas-dallas%7C7-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/granada-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-merry-little-christmas-carol-dallas|granada-theater-dallas-dallas|8-0
  0-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T020000Z
@@ -143,6 +130,19 @@ SUMMARY:DAVID BOWIE TRIBUTE - Thin White Dukes
 LOCATION:Granada Theater · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=david-bowie-tribute-thin-
  white-dukes%7Cgranada-theater-lower-greenville-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
+ enue/granada-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:whip-it-fest|granada-theater-lower-greenville-dallas|doors-see-listing-
+ 2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WHIP IT FEST
+LOCATION:Granada Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=whip-it-fest%7Cgranada-th
+ eater-lower-greenville-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
  enue/granada-theater/
 END:VEVENT

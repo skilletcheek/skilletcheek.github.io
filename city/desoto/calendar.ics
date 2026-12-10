@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:polk-street-at-ten-mile-creek-bridge-beautification-project-virtual-pub
- lic-meeting|desoto|07-00-pm-2026-12-09@letsdoitdallas.com
-DTSTAMP:20261210T010000Z
-DTSTART:20261210T010000Z
-DTEND:20261210T040000Z
-SUMMARY:Polk Street at Ten-Mile Creek Bridge Beautification Project - Virtu
- al Public Meeting
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-09&e=polk-street-at-ten-mile-c
- reek-bridge-beautification-project-virtual-public-meeting%7Cdesoto%7C07-00
- -pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:make-it-ugly-ugly-sweater-decorating-party|211-e-pleasant-run-rd-desoto
  |04-00-pm-2026-12-10@letsdoitdallas.com
 DTSTAMP:20261210T220000Z
@@ -334,5 +320,31 @@ LOCATION:211 E. Pleasant Run Rd. · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-23&e=computer-classes-for-adul
  ts-computer-refresher%7C211-e-pleasant-run-rd-desoto%7C12-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-and-computer-lab-closed|211-e-pleasant-run-rd-ste-c-desoto|see-
+ details-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Library and Computer Lab Closed
+LOCATION:211 E. Pleasant Run Rd. Ste. C · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=library-and-computer-lab-
+ closed%7C211-e-pleasant-run-rd-ste-c-desoto%7Csee-details
+DESCRIPTION:Runs Dec 24 – Dec 25. — More: https://letsdoitdallas.com/ci
+ ty/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-and-computer-lab-closed|211-e-pleasant-run-rd-ste-c-desoto|see-
+ details-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Library and Computer Lab Closed
+LOCATION:211 E. Pleasant Run Rd. Ste. C · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=library-and-computer-lab-
+ closed%7C211-e-pleasant-run-rd-ste-c-desoto%7Csee-details
+DESCRIPTION:Runs Dec 24 – Dec 25. — More: https://letsdoitdallas.com/ci
+ ty/desoto/
 END:VEVENT
 END:VCALENDAR
