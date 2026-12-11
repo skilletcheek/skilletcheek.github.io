@@ -10,48 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:utsa-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-worth|6-3
- 0-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T003000Z
-DTSTART:20261211T003000Z
-DTEND:20261211T033000Z
-SUMMARY:UTSA Womens BB at TCU Womens BB
-LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=utsa-womens-bb-at-tcu-wom
- ens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C6-30-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-mavericks-vs-portland-trail-blazers|american-airlines-center-dal
- las|7-00-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T010000Z
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-SUMMARY:Dallas Mavericks vs. Portland Trail Blazers
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=dallas-mavericks-vs-portl
- and-trail-blazers%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo-tickets|fort-worth|1-30-pm-2026-12-11@let
- sdoitdallas.com
-DTSTAMP:20261211T193000Z
-DTSTART:20261211T193000Z
-DTEND:20261211T223000Z
-SUMMARY:Stockyards Championship Rodeo Tickets
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=stockyards-championship-r
- odeo-tickets%7Cfort-worth%7C1-30-pm
-DESCRIPTION:Runs Dec 4 – Dec 27. Experience an authentic Texas rodeo at t
- he Stockyards Championship Rodeo\, held year-round at the historic Cowtown
-  Coliseum in Fort Worth. Watch exciting rodeo events\, including bull ridi
- ng\, bronc riding\, barrel racing\, team roping\, and more\, all inside th
- e ic — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-legends-vs-birmingham-squadron|fifth-third-arena-frisco|7-00-pm-2
  026-12-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -558,6 +516,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=tcu-horned-frogs-mens-bas
  rena-fort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:uil-state-championships-5a-di-4a-di-6adi|at-t-stadium-arlington|11-00-a
+ m-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T170000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:UIL State Championships 5A DI\, 4A DI\, 6ADI
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=uil-state-championships-5
+ a-di-4a-di-6adi%7Cat-t-stadium-arlington%7C11-00-am
+DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
+ om/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-college-classic-saturday|fifth-third-arena-frisco|5-00-pm
@@ -1184,15 +1155,103 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-suns|american-airlines-center-2500-victory-ave-dallas-7521
- 9|8-30-pm-2027-01-08@letsdoitdallas.com
+UID:allen-americans-vs-idaho-steelheads|credit-union-of-texas-event-center-
+ allen|7-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T010000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Allen Americans vs Idaho Steelheads
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=allen-americans-vs-idaho-
+ steelheads%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-pulse-volleyball-vs-atlanta-vibe|fifth-third-arena-frisco|7-00-p
+ m-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T010000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Dallas PULSE Volleyball vs. Atlanta Vibe
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dallas-pulse-volleyball-v
+ s-atlanta-vibe%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-mavericks-vs-phoenix-suns|american-airlines-center-dallas|8-30-p
+ m-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T023000Z
 DTSTART:20270109T023000Z
 DTEND:20270109T053000Z
-SUMMARY:Mavericks vs. Suns
+SUMMARY:Dallas Mavericks vs. Phoenix Suns
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-08&e=mavericks-vs-suns%7Cameri
- can-airlines-center-2500-victory-ave-dallas-75219%7C8-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dallas-mavericks-vs-phoen
+ ix-suns%7Camerican-airlines-center-dallas%7C8-30-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-texas-tech-red-raiders-mens-basketb
+ all|ed-and-rae-schollmaier-arena-fort-worth|1-00-pm-2027-01-09@letsdoitdal
+ las.com
+DTSTAMP:20270109T190000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Texas Tech Red Raiders Mens Ba
+ sketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=tcu-horned-frogs-mens-bas
+ ketball-vs-texas-tech-red-raiders-mens-basketball%7Ced-and-rae-schollmaier
+ -arena-fort-worth%7C1-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:smu-mustangs-mens-basketball-vs-louisville-cardinals-mens-basketball|mo
+ ody-coliseum-dallas|1-15-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T191500Z
+DTSTART:20270109T191500Z
+DTEND:20270109T221500Z
+SUMMARY:SMU Mustangs Mens Basketball vs. Louisville Cardinals Mens Basketba
+ ll
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=smu-mustangs-mens-basketb
+ all-vs-louisville-cardinals-mens-basketball%7Cmoody-coliseum-dallas%7C1-15
+ -pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo-1-10-matinee|cowtown-coliseum-121-east-ex
+ change-avenue-fort-worth-76164|1-30-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T193000Z
+DTSTART:20270110T193000Z
+DTEND:20270110T223000Z
+SUMMARY:Stockyards Championship Rodeo 1/10 Matinee
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=stockyards-championship-r
+ odeo-1-10-matinee%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-7
+ 6164%7C1-30-pm
+DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
+ historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
+ rodeo features timed events such as tie-down roping\, breakaway roping\, t
+ eam roping and barrel racing. We also offer the excitement of rough stock 
+ — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

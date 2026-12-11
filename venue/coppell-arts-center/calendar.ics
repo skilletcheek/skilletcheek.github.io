@@ -47,4 +47,30 @@ URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-sunkicks%7Ccoppell-ar
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/coppell-arts-center/
 END:VEVENT
+BEGIN:VEVENT
+UID:miracle-on-34th-street-coppell|coppell-arts-center-coppell|8-00-pm-2026
+ -12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Miracle on 34th Street - Coppell
+LOCATION:Coppell Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=miracle-on-34th-street-co
+ ppell%7Ccoppell-arts-center-coppell%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/coppell-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-coppell|coppell-arts-center-coppell|1-00-pm-2026-12-19@l
+ etsdoitdallas.com
+DTSTAMP:20261219T190000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:The Nutcracker - Coppell
+LOCATION:Coppell Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-nutcracker-coppell%7C
+ coppell-arts-center-coppell%7C1-00-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/coppell-arts-center/
+END:VEVENT
 END:VCALENDAR

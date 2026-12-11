@@ -22,18 +22,17 @@ DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/granada-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:straight-tequila-night-an-evening-with|granada-theater-lower-greenville
- -dallas|doors-see-listing-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Straight Tequila Night - AN EVENING WITH
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=straight-tequila-night-an
- -evening-with%7Cgranada-theater-lower-greenville-dallas%7Cdoors-see-listin
- g
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
- enue/granada-theater/
+UID:straight-tequila-night|granada-theater-dallas-dallas|8-00-pm-2026-12-18
+ @letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Straight Tequila Night
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=straight-tequila-night%7C
+ granada-theater-dallas-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/granada-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-wooten-brothers|granada-theater-tx-dallas|8-00-pm-2026-12-19@letsdo
@@ -143,6 +142,19 @@ SUMMARY:WHIP IT FEST
 LOCATION:Granada Theater · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=whip-it-fest%7Cgranada-th
  eater-lower-greenville-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
+ enue/granada-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:janeane-garofalo|granada-theater-lower-greenville-dallas|doors-see-list
+ ing-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Janeane Garofalo
+LOCATION:Granada Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=janeane-garofalo%7Cgranad
+ a-theater-lower-greenville-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
  enue/granada-theater/
 END:VEVENT

@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ola-dada|punch-line-irving-irving|7-30-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:Ola Dada
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=ola-dada%7Cpunch-line-irv
- ing-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:laurie-kilmartin|punch-line-irving-irving|7-00-pm-2026-12-11@letsdoitda
  llas.com
 DTSTAMP:20261212T010000Z
@@ -46,23 +34,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=comedy-allstars%7Cpunch-l
  ine-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T180000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
-LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-tea-with-santa-at
- -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
- 2-00-pm-3-00-pm
-DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
- oliday Tea with Santa at The Ritz-Carlton Dallas\, Las Colinas. Enjoy a fe
- stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
- perience for all ages. Throughout the experience\, children will enjoy vis
- its — More: https://letsdoitdallas.com/district/irving/
 END:VEVENT
 BEGIN:VEVENT
 UID:teachers-gone-bad-trivia-edition|punch-line-irving-irving|3-30-pm-2026-
@@ -399,6 +370,32 @@ SUMMARY:Joselito DaPuppet
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-07&e=joselito-dapuppet%7Cpunch
  -line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-rannazzisi|punch-line-irving-irving|7-00-pm-2027-01-08@letsdoitda
+ llas.com
+DTSTAMP:20270109T010000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Steve Rannazzisi
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=steve-rannazzisi%7Cpunch-
+ line-irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2027-01-08@letsdoitdal
+ las.com
+DTSTAMP:20270109T033000Z
+DTSTART:20270109T033000Z
+DTEND:20270109T063000Z
+SUMMARY:Comedy Allstars
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=comedy-allstars%7Cpunch-l
+ ine-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

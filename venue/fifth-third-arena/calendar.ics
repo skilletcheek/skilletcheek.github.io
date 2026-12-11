@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-dallas-stars-hall-of-fame-induction-gala|fifth-third-arena-frisco|
- 7-00-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T010000Z
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-SUMMARY:2026 Dallas Stars Hall Of Fame Induction Gala
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=2026-dallas-stars-hall-of
- -fame-induction-gala%7Cfifth-third-arena-frisco%7C7-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/fifth-third-arena/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-legends-vs-birmingham-squadron|fifth-third-arena-frisco|7-00-pm-2
  026-12-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -151,6 +138,19 @@ LOCATION:Fifth Third Arena · Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=texas-legends-vs-valley-s
  uns%7Cfifth-third-arena-frisco%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/venue/fifth-third-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-pulse-volleyball-vs-atlanta-vibe|fifth-third-arena-frisco|7-00-p
+ m-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T010000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Dallas PULSE Volleyball vs. Atlanta Vibe
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dallas-pulse-volleyball-v
+ s-atlanta-vibe%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/fifth-third-arena/
 END:VEVENT
 END:VCALENDAR

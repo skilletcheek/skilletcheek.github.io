@@ -9,6 +9,19 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:kingdom-of-giants|puzzles-deep-ellum-dallas|7-00-am-2026-12-11@letsdoit
+ dallas.com
+DTSTAMP:20261211T130000Z
+DTSTART:20261211T130000Z
+DTEND:20261211T160000Z
+SUMMARY:Kingdom of Giants
+LOCATION:Puzzles Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=kingdom-of-giants%7Cpuzzl
+ es-deep-ellum-dallas%7C7-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/puzzles-deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:night-rider|puzzles-deep-ellum-dallas|7-00-pm-2026-12-11@letsdoitdallas
  .com
 DTSTAMP:20261212T010000Z

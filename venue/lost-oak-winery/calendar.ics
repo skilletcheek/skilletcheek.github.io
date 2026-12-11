@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-merry-little-sangria|lost-oak-winery-8101-county-road-802-burleson|2-
- 00-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261210T200000Z
-DTSTART:20261210T200000Z
-DTEND:20261210T230000Z
-SUMMARY:A Merry Little Sangria
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=a-merry-little-sangria%7C
- lost-oak-winery-8101-county-road-802-burleson%7C2-00-pm
-DESCRIPTION:Unwind with holiday sangria and fire pits every Thursday in Dec
- ember! Make Thursdays your holiday reset. Every Thursday in December\, unw
- ind at Lost Oak Winery with a glass of our Holiday Sangria paired with dar
- k chocolate wafers \; a simple\, cozy treat to sip and savor. Grab a sea 
- — More: https://letsdoitdallas.com/venue/lost-oak-winery/
-END:VEVENT
-BEGIN:VEVENT
 UID:candlelight-christmas-tour|lost-oak-winery-8101-county-road-802-burleso
  n|5-00-pm-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261211T230000Z
@@ -267,6 +251,22 @@ DESCRIPTION:Closing Early on Christmas Eve To allow our wonderful team time
  an — More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 BEGIN:VEVENT
+UID:camp-gladiator-community-workout|lost-oak-winery-8101-county-road-802-b
+ urleson|8-00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T140000Z
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
+SUMMARY:Camp Gladiator – community workout
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=camp-gladiator-community-
+ workout%7Clost-oak-winery-8101-county-road-802-burleson%7C8-00-am
+DESCRIPTION:Join Camp Gladiator trainers Michael and Emily Hernandez for a 
+ free community workout at Lost Oak Winery. All fitness levels are welcome.
+  Everyone who RSVPs will also be entered into a drawing for a free wine ta
+ sting! Event Details: Date : Saturday\, December 26\, 2026 Time : 8:00 —
+  More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
  1-30-pm-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T193000Z
@@ -409,5 +409,21 @@ DESCRIPTION:Sundays | 3:00 PM & 4:30 PM Elevate your weekend with an exclus
  over the perfect harmony between iconic seasonal flavors and our award-win
  ning wines in a beautiful winery setting. Perfect for wine enthusiasts —
   More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:loteria-game-night|lost-oak-winery-8101-county-road-802-burleson|2-00-p
+ m-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T200000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T230000Z
+SUMMARY:Loteria Game Night
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=loteria-game-night%7Clost
+ -oak-winery-8101-county-road-802-burleson%7C2-00-pm
+DESCRIPTION:Meet the Fun: The Lotería Lady We are thrilled to welcome back
+  the incredible The Lotería Lady to the Lost Oak stage. If you’ve never
+  experienced a live Lotería night\, you are in for a serious treat! The L
+ otería Lady is known for delivering a high-energy\, laugh-out-loud\, and 
+ seri — More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 END:VCALENDAR

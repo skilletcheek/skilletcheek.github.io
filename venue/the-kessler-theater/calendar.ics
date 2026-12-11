@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jack-ingram|the-kessler-theater-dallas|8-00-pm-2026-12-10@letsdoitdalla
- s.com
-DTSTAMP:20261211T020000Z
-DTSTART:20261211T020000Z
-DTEND:20261211T050000Z
-SUMMARY:Jack Ingram
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=jack-ingram%7Cthe-kessler
- -theater-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/the-kessler-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-secret-sisters|the-kessler-theater-dallas|8-00-pm-2026-12-11@letsdo
  itdallas.com
 DTSTAMP:20261212T020000Z
@@ -115,18 +102,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:hayes-carll-grateful-for-christmas-tour-night-1|the-kessler-theater-oak
- -cliff-dallas|doors-see-listing-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Hayes Carll - Grateful for Christmas Tour - Night 1
+UID:hayes-carll|the-kessler-theater-dallas|8-00-pm-2026-12-18@letsdoitdalla
+ s.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Hayes Carll
 LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=hayes-carll-grateful-for-
- christmas-tour-night-1%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-
- listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/venue/the-kessler-theater/
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=hayes-carll%7Cthe-kessler
+ -theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:hayes-carll-w-calder-allen|the-kessler-dallas|8-00-pm-2026-12-19@letsdo

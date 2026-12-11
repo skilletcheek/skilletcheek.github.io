@@ -10,51 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holly-jolly-sip-shop-at-the-shops-at-legacy-east|the-shops-at-legacy-ea
- st-plano|5-00-pm-9-00-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261210T230000Z
-DTSTART:20261210T230000Z
-DTEND:20261211T020000Z
-SUMMARY:Holly Jolly Sip + Shop at The Shops at Legacy East
-LOCATION:The Shops at Legacy East · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=holly-jolly-sip-shop-at-t
- he-shops-at-legacy-east%7Cthe-shops-at-legacy-east-plano%7C5-00-pm-9-00-pm
-DESCRIPTION:Celebrate the season at the Holly Jolly Sip + Shop! This lively
-  holiday-themed experience will bring guests together for an evening fille
- d with festive drinks\, entertainment\, shopping\, photo opportunities\, e
- ngaging activities\, and plenty of holiday cheer. At check-in\, guests wil
- l — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas
- .com
-DTSTAMP:20261211T010000Z
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-SUMMARY:Jesus Castillo
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=jesus-castillo%7Caddison-
- improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:storytime-with-mrs-claus-in-addison-circle|addison-circle-park-addison|
- 10-30-am-11-00-am-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261211T163000Z
-DTSTART:20261211T163000Z
-DTEND:20261211T193000Z
-SUMMARY:Storytime with Mrs. Claus in Addison Circle
-LOCATION:Addison Circle Park
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=storytime-with-mrs-claus-
- in-addison-circle%7Caddison-circle-park-addison%7C10-30-am-11-00-am
-DESCRIPTION:Runs Dec 8 – Dec 15. Addison is turning up the holiday magic 
- this December with the debut of A Merry Month of Everything\, a celebratio
- n that will transform Addison Circle Park and the surrounding district int
- o a holiday destination filled with lights\, entertainment and festive ex 
- — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
 UID:cityline-merry-market|cityline-plaza-richardson|6-00-pm-10-00-pm-2026-1
  2-11@letsdoitdallas.com
 DTSTAMP:20261212T000000Z
@@ -133,22 +88,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=chris-o-connor%7Caddison-
  improv-addison%7C9-45-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:cityline-merry-market|cityline-plaza-richardson|12-00-pm-8-00-pm-2026-1
- 2-12@letsdoitdallas.com
-DTSTAMP:20261212T180000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:CityLine Merry Market
-LOCATION:CityLine Plaza · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=cityline-merry-market%7Cc
- ityline-plaza-richardson%7C12-00-pm-8-00-pm
-DESCRIPTION:Celebrate the season at CityLine’s Merry Little CityLine\, a 
- monthlong holiday celebration featuring festive lights\, a boozy Hot Cocoa
-  Crawl\, live entertainment\, workshops\, and more. The festivities includ
- e the Merry Market on December 11–12\, bringing together 70+ local maker
- s and — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-repertoire-ballet-the-nutcracker|hill-performance-hall-at-eisema
@@ -451,6 +390,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
+UID:miracle-on-34th-street-coppell|coppell-arts-center-coppell|8-00-pm-2026
+ -12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Miracle on 34th Street - Coppell
+LOCATION:Coppell Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=miracle-on-34th-street-co
+ ppell%7Ccoppell-arts-center-coppell%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|9-00-pm-2026-12-18@letsdoitdall
  as.com
 DTSTAMP:20261219T030000Z
@@ -475,6 +427,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=stone-cold-and-the-jackal
  %7Caddison-improv-addison%7C1-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-coppell|coppell-arts-center-coppell|1-00-pm-2026-12-19@l
+ etsdoitdallas.com
+DTSTAMP:20261219T190000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:The Nutcracker - Coppell
+LOCATION:Coppell Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-nutcracker-coppell%7C
+ coppell-arts-center-coppell%7C1-00-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|5-00-pm-2026-12-19@letsdoitdall
@@ -703,6 +668,30 @@ SUMMARY:Ismo: Live!
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-03&e=ismo-live-%7Caddison-impr
  ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-hughley|addison-improv-addison|7-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:DL Hughley
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dl-hughley%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-hughley|addison-improv-addison|9-45-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T034500Z
+DTSTART:20270109T034500Z
+DTEND:20270109T064500Z
+SUMMARY:DL Hughley
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dl-hughley%7Caddison-impr
+ ov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/plano/
 END:VEVENT

@@ -10,6 +10,19 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:kingdom-of-giants|puzzles-deep-ellum-dallas|7-00-am-2026-12-11@letsdoit
+ dallas.com
+DTSTAMP:20261211T130000Z
+DTSTART:20261211T130000Z
+DTEND:20261211T160000Z
+SUMMARY:Kingdom of Giants
+LOCATION:Puzzles Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=kingdom-of-giants%7Cpuzzl
+ es-deep-ellum-dallas%7C7-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:flight-by-nothing-clement-hall|three-links-deep-ellum-dallas|7-00-pm-20
  26-12-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -149,19 +162,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
-UID:lemon-twigs-love-of-my-life|trees-dallas|doors-see-listing-2026-12-18@l
- etsdoitdallas.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:LEMON TWIGS * LOVE OF MY LIFE
-LOCATION:Trees · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=lemon-twigs-love-of-my-li
- fe%7Ctrees-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
- ep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:offended-by-everything-van-full-of-nuns-said-the-people-aim-to-please|t
  hree-links-deep-ellum-dallas|7-00-pm-2026-12-18@letsdoitdallas.com
 DTSTAMP:20261219T010000Z
@@ -177,17 +177,17 @@ DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
-UID:luis-coronel-kevin-ortiz-nuestra-historia-tour-in-dallas|rbc-deep-ellum
- -dallas|8-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261220T020000Z
-DTSTART:20261220T020000Z
-DTEND:20261220T050000Z
-SUMMARY:Luis Coronel & Kevin Ortiz: NUESTRA HISTORIA TOUR in Dallas
-LOCATION:RBC Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=luis-coronel-kevin-ortiz-
- nuestra-historia-tour-in-dallas%7Crbc-deep-ellum-dallas%7C8-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/deep-ellum/
+UID:the-lemon-twigs|trees-dallas-dallas|8-00-pm-2026-12-18@letsdoitdallas.c
+ om
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:The Lemon Twigs
+LOCATION:Trees - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-lemon-twigs%7Ctrees-d
+ allas-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:mad-mexicans-la-santa-chinga|three-links-deep-ellum-dallas|8-00-pm-2026

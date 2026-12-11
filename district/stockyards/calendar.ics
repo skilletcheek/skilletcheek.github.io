@@ -10,45 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:legacy-of-the-longhorn|cowtown-coliseum-fort-worth|12-30-pm-2026-12-10@
- letsdoitdallas.com
-DTSTAMP:20261210T183000Z
-DTSTART:20261210T183000Z
-DTEND:20261210T213000Z
-SUMMARY:Legacy of the Longhorn
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=legacy-of-the-longhorn%7C
- cowtown-coliseum-fort-worth%7C12-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:pbr-stockyards-showcase|cowtown-coliseum-fort-worth|7-30-pm-2026-12-10@
- letsdoitdallas.com
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:PBR Stockyards Showcase
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=pbr-stockyards-showcase%7
- Ccowtown-coliseum-fort-worth%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:koe-wetzel-w-parker-mccollum|billy-bob-s-fort-worth|9-00-pm-2026-12-10@
- letsdoitdallas.com
-DTSTAMP:20261211T030000Z
-DTSTART:20261211T030000Z
-DTEND:20261211T060000Z
-SUMMARY:Koe Wetzel w/ Parker McCollum
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=koe-wetzel-w-parker-mccol
- lum%7Cbilly-bob-s-fort-worth%7C9-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2026-
  12-11@letsdoitdallas.com
 DTSTAMP:20261212T013000Z
@@ -391,37 +352,30 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
-UID:toadies|billy-bob-s-texas-2520-rodeo-plaza-fort-worth-76164|9-00-pm-202
- 6-12-30@letsdoitdallas.com
+UID:the-toadies|billy-bob-s-fort-worth|9-00-pm-2026-12-30@letsdoitdallas.co
+ m
 DTSTAMP:20261231T030000Z
 DTSTART:20261231T030000Z
 DTEND:20261231T060000Z
-SUMMARY:Toadies
-LOCATION:Billy Bob’s Texas · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=toadies%7Cbilly-bob-s-tex
- as-2520-rodeo-plaza-fort-worth-76164%7C9-00-pm
-DESCRIPTION:We look forward to welcoming the Toadies to Billy Bob’s Texas
-  on Wednesday \, December 30\, 2026. We offer a one-of-a-kind experience i
- n the heart of the Fort Worth Stockyards! While you’re here check out th
- e Honky Tonk Kitchen\, Billy Bob’s gift store \, and live bull riding ! 
- Show — More: https://letsdoitdallas.com/district/stockyards/
+SUMMARY:The Toadies
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=the-toadies%7Cbilly-bob-s
+ -fort-worth%7C9-00-pm
+DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
+ allas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
-UID:lone-star-murder-mystery-dinner-show|billy-bob-s-texas-2520-rodeo-plaza
- -fort-worth-76164|7-30-pm-2026-12-31@letsdoitdallas.com
+UID:lone-star-murder-mystery-dinner-show|billy-bob-s-fort-worth|7-30-pm-202
+ 6-12-31@letsdoitdallas.com
 DTSTAMP:20270101T013000Z
 DTSTART:20270101T013000Z
 DTEND:20270101T043000Z
-SUMMARY:Lone Star Murder Mystery Dinner & Show
-LOCATION:Billy Bob’s Texas · Fort Worth
+SUMMARY:Lone Star Murder Mystery & Dinner show
+LOCATION:Billy Bob's · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=lone-star-murder-mystery-
- dinner-show%7Cbilly-bob-s-texas-2520-rodeo-plaza-fort-worth-76164%7C7-30-p
- m
-DESCRIPTION:“No Home for the Holidays” Show Synopsis It’s Christmas t
- ime and the not-so-favorite happy homemaker Martha Seward is busy bustling
-  around town making everyone else look bad. ‘Tis the season! So what if 
- she’s ruined Cleo’s business\, broken Bert’s heart\, and ignored eve
- ry fire cod — More: https://letsdoitdallas.com/district/stockyards/
+ dinner-show%7Cbilly-bob-s-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
 UID:pbr-buckin-new-years-eve|cowtown-coliseum-fort-worth|8-00-pm-2026-12-31
@@ -463,15 +417,15 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
-UID:chris-cagle-18-and-over-|billy-bob-s-fort-worth|10-01-pm-2027-01-01@let
+UID:chris-cagle-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-01@let
  sdoitdallas.com
-DTSTAMP:20270102T040100Z
-DTSTART:20270102T040100Z
-DTEND:20270102T070100Z
+DTSTAMP:20270102T040000Z
+DTSTART:20270102T040000Z
+DTEND:20270102T070000Z
 SUMMARY:Chris Cagle (18 and Over)
 LOCATION:Billy Bob's · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=chris-cagle-18-and-over-%
- 7Cbilly-bob-s-fort-worth%7C10-01-pm
+ 7Cbilly-bob-s-fort-worth%7C10-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/stockyards/
 END:VEVENT
@@ -539,5 +493,48 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=pbr-stockyards-showcase%7
  Ccowtown-coliseum-fort-worth%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:mark-chesnutt-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-08@l
+ etsdoitdallas.com
+DTSTAMP:20270109T040000Z
+DTSTART:20270109T040000Z
+DTEND:20270109T070000Z
+SUMMARY:Mark Chesnutt (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=mark-chesnutt-18-and-over
+ -%7Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo-1-10-matinee|cowtown-coliseum-121-east-ex
+ change-avenue-fort-worth-76164|1-30-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T193000Z
+DTSTART:20270110T193000Z
+DTEND:20270110T223000Z
+SUMMARY:Stockyards Championship Rodeo 1/10 Matinee
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=stockyards-championship-r
+ odeo-1-10-matinee%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-7
+ 6164%7C1-30-pm
+DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
+ historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
+ rodeo features timed events such as tie-down roping\, breakaway roping\, t
+ eam roping and barrel racing. We also offer the excitement of rough stock 
+ — More: https://letsdoitdallas.com/district/stockyards/
 END:VEVENT
 END:VCALENDAR

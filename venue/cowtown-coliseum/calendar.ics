@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:legacy-of-the-longhorn|cowtown-coliseum-fort-worth|12-30-pm-2026-12-10@
- letsdoitdallas.com
-DTSTAMP:20261210T183000Z
-DTSTART:20261210T183000Z
-DTEND:20261210T213000Z
-SUMMARY:Legacy of the Longhorn
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=legacy-of-the-longhorn%7C
- cowtown-coliseum-fort-worth%7C12-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/cowtown-coliseum/
-END:VEVENT
-BEGIN:VEVENT
-UID:pbr-stockyards-showcase|cowtown-coliseum-fort-worth|7-30-pm-2026-12-10@
- letsdoitdallas.com
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:PBR Stockyards Showcase
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=pbr-stockyards-showcase%7
- Ccowtown-coliseum-fort-worth%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/cowtown-coliseum/
-END:VEVENT
-BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2026-
  12-11@letsdoitdallas.com
 DTSTAMP:20261212T013000Z
@@ -348,5 +322,35 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=pbr-stockyards-showcase%7
  Ccowtown-coliseum-fort-worth%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/cowtown-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/venue/cowtown-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo-1-10-matinee|cowtown-coliseum-121-east-ex
+ change-avenue-fort-worth-76164|1-30-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T193000Z
+DTSTART:20270110T193000Z
+DTEND:20270110T223000Z
+SUMMARY:Stockyards Championship Rodeo 1/10 Matinee
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=stockyards-championship-r
+ odeo-1-10-matinee%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-7
+ 6164%7C1-30-pm
+DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
+ historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
+ rodeo features timed events such as tie-down roping\, breakaway roping\, t
+ eam roping and barrel racing. We also offer the excitement of rough stock 
+ — More: https://letsdoitdallas.com/venue/cowtown-coliseum/
 END:VEVENT
 END:VCALENDAR

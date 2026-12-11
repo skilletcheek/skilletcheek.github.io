@@ -12,39 +12,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
- -main-st-building-b-keller-76248|11-00-am-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261210T170000Z
-DTSTART:20261210T170000Z
-DTEND:20261210T200000Z
-SUMMARY:County Line Records & WMG Vinyl Take-Back Event
-LOCATION:County Line Records · Keller
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=county-line-records-wmg-v
- inyl-take-back-event%7Ccounty-line-records-600-n-main-st-building-b-keller
- -76248%7C11-00-am
-DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
- . While you’re there drop off your damaged or unplayable vinyl records t
- o help support vinyl recycling efforts! Collection bins will be out throug
- h the end of September. — More: https://letsdoitdallas.com/free-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:thursday-night-live-music-at-tico-carlos-ramos|-tico-2315-n-main-street
- -fort-worth-76164|6-00-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T000000Z
-DTEND:20261211T030000Z
-SUMMARY:Thursday Night Live Music at Ático-Carlos Ramos
-LOCATION:Ático · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=thursday-night-live-music
- -at-tico-carlos-ramos%7C-tico-2315-n-main-street-fort-worth-76164%7C6-00-p
- m
-DESCRIPTION:Join us at Ático for Thursday Night Live Music\, where talente
- d artist perform on the rooftop each week. This week\, Carlos Ramos takes 
- the stage from 6–9PM\, a performance you don’t want to miss. Enjoy liv
- e music\, Spanish-inspired tapas\, handcrafted cocktails\, and views of th
- e Fort — More: https://letsdoitdallas.com/free-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
  -main-st-building-b-keller-76248|11-00-am-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261211T170000Z
 DTSTART:20261211T170000Z
@@ -74,40 +41,6 @@ DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
  . While you’re there drop off your damaged or unplayable vinyl records t
  o help support vinyl recycling efforts! Collection bins will be out throug
  h the end of September. — More: https://letsdoitdallas.com/free-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:festive-holiday-village-at-marriott-dallas-uptown|marriott-uptown-dalla
- s-dallas|11-00-am-4-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T170000Z
-DTSTART:20261212T170000Z
-DTEND:20261212T200000Z
-SUMMARY:Festive Holiday Village at Marriott Dallas Uptown
-LOCATION:Marriott Uptown Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=festive-holiday-village-a
- t-marriott-dallas-uptown%7Cmarriott-uptown-dallas-dallas%7C11-00-am-4-00-p
- m
-DESCRIPTION:Celebrate the season at Marriott Dallas Uptown’s Holiday Vill
- age! For three days only\, guests are invited to enjoy a festive outdoor h
- oliday market featuring local artisan vendors\, live holiday music\, seaso
- nal food and drinks\, visits with Santa and family-friendly activities. Lo
- c — More: https://letsdoitdallas.com/free-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T180000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
-LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-tea-with-santa-at
- -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
- 2-00-pm-3-00-pm
-DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
- oliday Tea with Santa at The Ritz-Carlton Dallas\, Las Colinas. Enjoy a fe
- stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
- perience for all ages. Throughout the experience\, children will enjoy vis
- its — More: https://letsdoitdallas.com/free-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-on-the-circle|the-mixmatch-3462-bluebonnet-cir-100-fort-worth
@@ -762,5 +695,21 @@ DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
  od from eight chef-inspired global kitchens as well as specialty crafted c
  ocktails and performances by some of the best local artists and bands — 
  More: https://letsdoitdallas.com/free-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:county-line-records-wmg-vinyl-take-back-event|county-line-records-600-n
+ -main-st-building-b-keller-76248|11-00-am-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T170000Z
+DTSTART:20270110T170000Z
+DTEND:20270110T200000Z
+SUMMARY:County Line Records & WMG Vinyl Take-Back Event
+LOCATION:County Line Records · Keller
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=county-line-records-wmg-v
+ inyl-take-back-event%7Ccounty-line-records-600-n-main-st-building-b-keller
+ -76248%7C11-00-am
+DESCRIPTION:Drop into County Line Records for an afternoon of crate digging
+ . While you’re there drop off your damaged or unplayable vinyl records t
+ o help support vinyl recycling efforts! Collection bins will be out throug
+ h the end of September. — More: https://letsdoitdallas.com/free-events/
 END:VEVENT
 END:VCALENDAR

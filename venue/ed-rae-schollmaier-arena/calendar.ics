@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:utsa-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-worth|6-3
- 0-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T003000Z
-DTSTART:20261211T003000Z
-DTEND:20261211T033000Z
-SUMMARY:UTSA Womens BB at TCU Womens BB
-LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=utsa-womens-bb-at-tcu-wom
- ens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C6-30-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/venue/ed-rae-schollmaier-arena/
-END:VEVENT
-BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-clemson-tigers-mens-basketball|ed-a
  nd-rae-schollmaier-arena-fort-worth|3-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T213000Z
@@ -109,6 +96,22 @@ LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-05&e=tcu-horned-frogs-mens-bas
  ketball-vs-arizona-state-sun-devils-mens-basketball%7Ced-and-rae-schollmai
  er-arena-fort-worth%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-texas-tech-red-raiders-mens-basketb
+ all|ed-and-rae-schollmaier-arena-fort-worth|1-00-pm-2027-01-09@letsdoitdal
+ las.com
+DTSTAMP:20270109T190000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:TCU Horned Frogs Mens Basketball vs. Texas Tech Red Raiders Mens Ba
+ sketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=tcu-horned-frogs-mens-bas
+ ketball-vs-texas-tech-red-raiders-mens-basketball%7Ced-and-rae-schollmaier
+ -arena-fort-worth%7C1-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT

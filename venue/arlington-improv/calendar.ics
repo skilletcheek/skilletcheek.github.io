@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:arnez-j|arlington-improv-arlington|7-30-pm-2026-12-10@letsdoitdallas.co
- m
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:Arnez J
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=arnez-j%7Carlington-impro
- v-arlington%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:arnez-j|arlington-improv-arlington|7-30-pm-2026-12-11@letsdoitdallas.co
  m
 DTSTAMP:20261212T013000Z
@@ -230,28 +217,28 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|7-00-pm-2026-12-27@letsdoitdallas.
+UID:guy-torry|arlington-improv-arlington|6-00-pm-2026-12-27@letsdoitdallas.
  com
-DTSTAMP:20261228T010000Z
-DTSTART:20261228T010000Z
-DTEND:20261228T040000Z
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T030000Z
 SUMMARY:Guy Torry
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
- rov-arlington%7C7-00-pm
+ rov-arlington%7C6-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|9-30-pm-2026-12-27@letsdoitdallas.
+UID:guy-torry|arlington-improv-arlington|8-30-pm-2026-12-27@letsdoitdallas.
  com
-DTSTAMP:20261228T033000Z
-DTSTART:20261228T033000Z
-DTEND:20261228T063000Z
+DTSTAMP:20261228T023000Z
+DTSTART:20261228T023000Z
+DTEND:20261228T053000Z
 SUMMARY:Guy Torry
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
- rov-arlington%7C9-30-pm
+ rov-arlington%7C8-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
@@ -278,6 +265,32 @@ SUMMARY:Ron Taylor
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Carlington-im
  prov-arlington%7C10-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:funny-marco|arlington-improv-arlington|7-30-pm-2027-01-08@letsdoitdalla
+ s.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Funny Marco
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
+ mprov-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:funny-marco|arlington-improv-arlington|9-45-pm-2027-01-08@letsdoitdalla
+ s.com
+DTSTAMP:20270109T034500Z
+DTSTART:20270109T034500Z
+DTEND:20270109T064500Z
+SUMMARY:Funny Marco
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
+ mprov-arlington%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT

@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:abs-with-a-twist-at-coba|coba-2800-canton-st-dallas|6-30-pm-8-00-pm-202
- 6-12-10@letsdoitdallas.com
-DTSTAMP:20261211T003000Z
-DTSTART:20261211T003000Z
-DTEND:20261211T033000Z
-SUMMARY:Abs with a Twist at COBA
-LOCATION:COBA · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=abs-with-a-twist-at-coba%
- 7Ccoba-2800-canton-st-dallas%7C6-30-pm-8-00-pm
-DESCRIPTION:Strength and Pilates sculpt at COBA with Afro house from KURO: 
- 20 minutes of each\, flow starts at 6:45 PM. Bring light dumbbells and wat
- er\; mats provided. $30. — More: https://letsdoitdallas.com/venue/coba/
-END:VEVENT
-BEGIN:VEVENT
 UID:ritual-btlg-dj-tj-at-coba|coba-2800-canton-st-dallas|2-00-am-5-00-am-20
  26-12-12@letsdoitdallas.com
 DTSTAMP:20261212T080000Z
@@ -147,5 +133,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=ritual-emerwld-whyteout-a
 DESCRIPTION:Friday-night after-hours at COBA: doors 2 AM\, running to 5 AM.
   Tiered tickets from $15 plus fees. — More: https://letsdoitdallas.com/v
  enue/coba/
+END:VEVENT
+BEGIN:VEVENT
+UID:voltage-at-coba|coba-2800-canton-st-dallas|2-00-am-5-00-am-2027-01-10@l
+ etsdoitdallas.com
+DTSTAMP:20270110T080000Z
+DTSTART:20270110T080000Z
+DTEND:20270110T110000Z
+SUMMARY:VOLTAGE at COBA
+LOCATION:COBA · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=voltage-at-coba%7Ccoba-28
+ 00-canton-st-dallas%7C2-00-am-5-00-am
+DESCRIPTION:Saturday-night after-hours at COBA: doors 2 AM\, running to 5 A
+ M. Tiered tickets from $15 plus fees. — More: https://letsdoitdallas.com
+ /venue/coba/
 END:VEVENT
 END:VCALENDAR

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas
- .com
-DTSTAMP:20261211T010000Z
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-SUMMARY:Jesus Castillo
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=jesus-castillo%7Caddison-
- improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:chris-o-connor|addison-improv-addison|7-30-pm-2026-12-11@letsdoitdallas
  .com
 DTSTAMP:20261212T013000Z
@@ -378,6 +365,30 @@ SUMMARY:Ismo: Live!
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-03&e=ismo-live-%7Caddison-impr
  ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-hughley|addison-improv-addison|7-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:DL Hughley
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dl-hughley%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-hughley|addison-improv-addison|9-45-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T034500Z
+DTSTART:20270109T034500Z
+DTEND:20270109T064500Z
+SUMMARY:DL Hughley
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dl-hughley%7Caddison-impr
+ ov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
 END:VEVENT

@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:goldie-ages-18-|silo-dallas|9-00-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T030000Z
-DTSTART:20261211T030000Z
-DTEND:20261211T060000Z
-SUMMARY:Goldie - Ages 18+
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=goldie-ages-18-%7Csilo-da
- llas%7C9-00-pm
-DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
- doitdallas.com/venue/silo/
-END:VEVENT
-BEGIN:VEVENT
 UID:wooli-ages-18-|silo-dallas|9-00-pm-2026-12-11@letsdoitdallas.com
 DTSTAMP:20261212T030000Z
 DTSTART:20261212T030000Z
@@ -67,6 +55,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=mitis-ages-18-%7Csilo-dal
  las%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/silo/
+END:VEVENT
+BEGIN:VEVENT
+UID:dillon-francis-18-|silo-dallas-dallas|9-00-pm-2026-12-18@letsdoitdallas
+ .com
+DTSTAMP:20261219T030000Z
+DTSTART:20261219T030000Z
+DTEND:20261219T060000Z
+SUMMARY:Dillon Francis (18+)
+LOCATION:SILO - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=dillon-francis-18-%7Csilo
+ -dallas-dallas%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/silo/
 END:VEVENT
 BEGIN:VEVENT
 UID:dillstradamus-18-|silo-dallas|9-00-pm-2026-12-18@letsdoitdallas.com

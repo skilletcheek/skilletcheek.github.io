@@ -10,57 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jesus-castillo|addison-improv-addison|7-00-pm-2026-12-10@letsdoitdallas
- .com
-DTSTAMP:20261211T010000Z
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-SUMMARY:Jesus Castillo
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=jesus-castillo%7Caddison-
- improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:arnez-j|arlington-improv-arlington|7-30-pm-2026-12-10@letsdoitdallas.co
- m
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:Arnez J
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=arnez-j%7Carlington-impro
- v-arlington%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:matthew-broussard|dallas-comedy-club-mainstage-theater-dallas|7-30-pm-2
- 026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:Matthew Broussard
-LOCATION:Dallas Comedy Club - Mainstage Theater
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=matthew-broussard%7Cdalla
- s-comedy-club-mainstage-theater-dallas%7C7-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:ola-dada|punch-line-irving-irving|7-30-pm-2026-12-10@letsdoitdallas.com
-DTSTAMP:20261211T013000Z
-DTSTART:20261211T013000Z
-DTEND:20261211T043000Z
-SUMMARY:Ola Dada
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-10&e=ola-dada%7Cpunch-line-irv
- ing-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:aida-rodriguez|mic-drop-comedy-plano-plano|7-00-pm-2026-12-11@letsdoitd
  allas.com
 DTSTAMP:20261212T010000Z
@@ -897,6 +846,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=lucky-poets-open-mic%7C10
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:cristina-mariani|hyena-s-comedy-night-club-fort-worth-fort-worth|8-00-p
+ m-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Cristina Mariani
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=cristina-mariani%7Chyena-
+ s-comedy-night-club-fort-worth-fort-worth%7C8-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|9-00-pm-2026-12-18@letsdoitdall
  as.com
 DTSTAMP:20261219T030000Z
@@ -910,6 +872,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:gabriel-iglesias|hyena-s-comedy-nightclub-dallas-dallas|9-00-pm-2026-12
+ -18@letsdoitdallas.com
+DTSTAMP:20261219T030000Z
+DTSTART:20261219T030000Z
+DTEND:20261219T060000Z
+SUMMARY:Gabriel Iglesias
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=gabriel-iglesias%7Chyena-
+ s-comedy-nightclub-dallas-dallas%7C9-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2026-12-18@letsdoitdal
  las.com
 DTSTAMP:20261219T033000Z
@@ -921,6 +896,32 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=comedy-allstars%7Cpunch-l
  ine-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:ivan-decker|dallas-comedy-club-mainstage-theater-dallas|9-30-pm-2026-12
+ -18@letsdoitdallas.com
+DTSTAMP:20261219T033000Z
+DTSTART:20261219T033000Z
+DTEND:20261219T063000Z
+SUMMARY:Ivan Decker
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=ivan-decker%7Cdallas-come
+ dy-club-mainstage-theater-dallas%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-o|hyena-s-comedy-nightclub-dallas-dallas|9-30-pm-2026-12-18@letsd
+ oitdallas.com
+DTSTAMP:20261219T033000Z
+DTSTART:20261219T033000Z
+DTEND:20261219T063000Z
+SUMMARY:Steve-O
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=steve-o%7Chyena-s-comedy-
+ nightclub-dallas-dallas%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|9-45-pm-
@@ -951,6 +952,32 @@ DESCRIPTION:If you’re easily offended… this probably isn’t the show f
  me to Big Laughs: Down & Dirty\, where the only thing clean is the drink g
  lasses. This Saturday night at 10pm\, we bring you the wildest\, filthiest
  \, mo — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:cristina-mariani|hyena-s-comedy-night-club-fort-worth-fort-worth|10-00-
+ pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T040000Z
+DTSTART:20261219T040000Z
+DTEND:20261219T070000Z
+SUMMARY:Cristina Mariani
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=cristina-mariani%7Chyena-
+ s-comedy-night-club-fort-worth-fort-worth%7C10-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:roast-battle-league|hyena-s-comedy-nightclub-dallas-dallas|10-00-pm-202
+ 6-12-18@letsdoitdallas.com
+DTSTAMP:20261219T040000Z
+DTSTART:20261219T040000Z
+DTEND:20261219T070000Z
+SUMMARY:Roast Battle League
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=roast-battle-league%7Chye
+ na-s-comedy-nightclub-dallas-dallas%7C10-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:stone-cold-and-the-jackal|addison-improv-addison|1-00-pm-2026-12-19@let
@@ -1279,15 +1306,15 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|7-00-pm-2026-12-27@letsdoitdallas.
+UID:guy-torry|arlington-improv-arlington|6-00-pm-2026-12-27@letsdoitdallas.
  com
-DTSTAMP:20261228T010000Z
-DTSTART:20261228T010000Z
-DTEND:20261228T040000Z
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T030000Z
 SUMMARY:Guy Torry
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
- rov-arlington%7C7-00-pm
+ rov-arlington%7C6-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
@@ -1305,15 +1332,15 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|9-30-pm-2026-12-27@letsdoitdallas.
+UID:guy-torry|arlington-improv-arlington|8-30-pm-2026-12-27@letsdoitdallas.
  com
-DTSTAMP:20261228T033000Z
-DTSTART:20261228T033000Z
-DTEND:20261228T063000Z
+DTSTAMP:20261228T023000Z
+DTSTART:20261228T023000Z
+DTEND:20261228T053000Z
 SUMMARY:Guy Torry
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
- rov-arlington%7C9-30-pm
+ rov-arlington%7C8-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
@@ -1663,6 +1690,82 @@ SUMMARY:Joselito DaPuppet
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-07&e=joselito-dapuppet%7Cpunch
  -line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-rannazzisi|punch-line-irving-irving|7-00-pm-2027-01-08@letsdoitda
+ llas.com
+DTSTAMP:20270109T010000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Steve Rannazzisi
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=steve-rannazzisi%7Cpunch-
+ line-irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-hughley|addison-improv-addison|7-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:DL Hughley
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dl-hughley%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:funny-marco|arlington-improv-arlington|7-30-pm-2027-01-08@letsdoitdalla
+ s.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Funny Marco
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
+ mprov-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2027-01-08@letsdoitdal
+ las.com
+DTSTAMP:20270109T033000Z
+DTSTART:20270109T033000Z
+DTEND:20270109T063000Z
+SUMMARY:Comedy Allstars
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=comedy-allstars%7Cpunch-l
+ ine-irving-irving%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-hughley|addison-improv-addison|9-45-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T034500Z
+DTSTART:20270109T034500Z
+DTEND:20270109T064500Z
+SUMMARY:DL Hughley
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=dl-hughley%7Caddison-impr
+ ov-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:funny-marco|arlington-improv-arlington|9-45-pm-2027-01-08@letsdoitdalla
+ s.com
+DTSTAMP:20270109T034500Z
+DTSTART:20270109T034500Z
+DTEND:20270109T064500Z
+SUMMARY:Funny Marco
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
+ mprov-arlington%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
