@@ -2964,6 +2964,11 @@ ul{list-style:none;padding:0}li{padding:12px 0;border-bottom:1px solid #191C22}
 li span{display:block;font-family:ui-monospace,monospace;font-size:11px;color:#8A909E}
 .cta{display:inline-block;margin:18px 0;border:1px solid #0E3A2F;padding:12px 18px}
 .foot{margin-top:28px;font-size:13px}
+.share-top{margin:0 0 18px}
+.share-top button,.share-top a{display:inline-block;margin:0 10px 8px 0;padding:8px 12px;
+  border:1px solid #191C22;background:none;color:#C7CBD4;cursor:pointer;
+  font:11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+.share-top button:hover,.share-top a:hover{border-color:#0E3A2F;color:#00FF87}
 """ + _SITENAV_CSS + _TOUCH_CSS
 
 
@@ -3908,6 +3913,7 @@ def _event_html(slug, rows) -> str:
 <h1>{esc_name}</h1>
 <p class="k">{" · ".join(where_bits)}</p>
 {tickets}
+<p class="share-top">{_share_links(f"/event/{slug}/")}</p>
 {about_html}
 <p class="k">/ {"DATES" if len(rows) > 1 else "WHEN"}</p>
 <ul>{dates}</ul>

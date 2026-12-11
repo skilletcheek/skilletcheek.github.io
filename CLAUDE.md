@@ -199,7 +199,9 @@ Facebook link is plain HTML and `nofollow`. `js/share.js` is the one script for
 both, and nothing else on the site is JS-only for sharing. The nightly commit
 does not list `index.html`, so a change to `SOCIAL` reaches the homepage strip
 only if you run `write_home_social()` locally (it is safe to run alone) and
-commit the result. The event drawer's
+commit the result. Event pages also carry the same two
+links right under the tickets button (`.share-top`, from `_share_links()`;
+`_mark_ended()` leaves them alone). The event drawer's
 SHARE button is separate (`shareEvent()` in `js/app.js`).
 
 Changing `_site_nav()` rewrites every generated page: expect the first nightly
