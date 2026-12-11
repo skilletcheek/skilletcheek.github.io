@@ -224,8 +224,23 @@ def test_week():
     check("links the event directory", "letsdoitdallas.com/event/" in text["facebook"], True)
 
 
+def test_free():
+    print("the Friday free-this-weekend post")
+    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    picks = SP.select_multi(events, "2026-12-11", set(), frozenset(), "free")
+    check("every pick is cost 0", all(p["event"].get("cost") == 0 for p in picks), True)
+    check("at least FREE_MIN or nothing", len(picks) == 0 or len(picks) >= SP.FREE_MIN, True)
+    thin = [e for e in events if e.get("cost") == 0][:2]
+    check("a thin weekend posts nothing", SP.select_multi(thin, "2026-12-11", set(), frozenset(), "free"), [])
+    if picks:
+        text = SP.compose(picks, "2026-12-11", "free")
+        check("headline says free", "FREE THIS WEEKEND IN DFW" in text["facebook"], True)
+        check("links the free hub", "letsdoitdallas.com/free-events/" in text["facebook"], True)
+        check("free hashtag", "#freethingstodoindallas" in text["instagram"], True)
+
+
 def main():
-    for t in (test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_free, test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:

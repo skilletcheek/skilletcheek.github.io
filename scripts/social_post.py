@@ -115,12 +115,17 @@ WEEKEND_PICKS = 5        # a carousel has the room a one-image card does not
 # and Sunday's best, as a carousel. See _weekend_dates() and WEEKEND_PICKS.
 SLOTS = {"morning": "DFW Today", "midday": "DFW This Afternoon",
          "afternoon": "Tonight in DFW", "weekend": "This Weekend in DFW",
-         "week": "The Week Ahead in DFW"}
+         "week": "The Week Ahead in DFW", "free": "Free This Weekend in DFW"}
 # Slots that list several days, always as a carousel, one slide a pick. The
 # Sunday one, "week", is Monday to Friday, one pick a day: the weekend has its
 # own post on Thursday. It looks ahead rather than back because the feed holds
 # no attendance or outcomes, so a recap of what happened would be invented.
-MULTI_SLOTS = ("weekend", "week")
+# "free" is the weekend's cost-0 events, posted Fridays. Free things to do is
+# the one topic people reliably search for and send to each other, and
+# /free-events/ is the site's most-shown page. A weekend with fewer than
+# FREE_MIN of them posts nothing: a "free this weekend" list of one is thin.
+MULTI_SLOTS = ("weekend", "week", "free")
+FREE_MIN = 3
 SLOT_ORDER = tuple(SLOTS)
 
 # What Instagram gets. "split" alternates by week, as a two-week test started
@@ -458,6 +463,10 @@ def select_week(events: list[dict], today: str, recent: set[str],
 
 def select_multi(events: list[dict], today: str, recent: set[str],
                  exclude_names: frozenset[str], slot: str) -> list[dict]:
+    if slot == "free":
+        free = [e for e in events if e.get("cost") == 0]
+        picks = select_weekend(free, today, recent, exclude_names)
+        return picks if len(picks) >= FREE_MIN else []
     return (select_week if slot == "week" else select_weekend)(
         events, today, recent, exclude_names)
 
@@ -618,9 +627,11 @@ def _day(ev: dict) -> str:
 
 def _line(pick: dict, index: int, with_day: bool = False) -> str:
     ev = pick["event"]
-    when = f"{_day(ev)} {ev['time']}" if with_day else ev["time"]
+    # "Doors — see listing" and "See details" are placeholders, not times.
+    t = "" if (ev["time"] or "").strip().lower() in F._VAGUE_TIMES else ev["time"]
+    when = f"{_day(ev)} {t}".strip() if with_day else t
     return (f"{index:02d} / {ev['name']}\n"
-            f"     {when} · {F._display_area(ev['area'])}")
+            f"     {' · '.join(x for x in (when, F._display_area(ev['area'])) if x)}")
 
 
 # CTA phrasing differs by slot for the same reason the headline does: an 8 AM
@@ -630,8 +641,8 @@ def _line(pick: dict, index: int, with_day: bool = False) -> str:
 _CTA = {"morning": "See everything on today",
         "midday": "See what's on this afternoon",
         "afternoon": "All of tonight", "weekend": "Everything this weekend",
-        "week": "Every upcoming event"}
-_HUB = {"weekend": "this-weekend", "week": "event"}   # the rest link /tonight/
+        "week": "Every upcoming event", "free": "Every free event"}
+_HUB = {"weekend": "this-weekend", "week": "event", "free": "free-events"}   # the rest link /tonight/
 
 
 def _short(name: str, limit: int = 45) -> str:
@@ -651,8 +662,11 @@ def _hook(picks: list[dict], slot: str) -> str:
              and " at " not in name and venue.lower() not in name.lower() else "")
     if slot in MULTI_SLOTS:
         day = datetime.strptime(top["event"]["date"], "%Y-%m-%d").strftime("%A")
-        span = "this weekend" if slot == "weekend" else "this week"
-        return (f"{name}{where} {day}, plus {len(picks) - 1} more {span}."
+        span = {"weekend": "this weekend", "week": "this week",
+                "free": "free things this weekend"}[slot]
+        return (f"{name}{where} {day}, free, plus {len(picks) - 1} more {span}."
+                if slot == "free" and len(picks) > 1 else
+                f"{name}{where} {day}, plus {len(picks) - 1} more {span}."
                 if len(picks) > 1 else f"{name}{where} {day}.")
     more = f", plus {len(picks) - 1} more." if len(picks) > 1 else "."
     return f"{name}{where} {_WHEN[slot]}{more}"
@@ -696,7 +710,8 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
         fb += f"\nMore at {top['venue'] or top['district']} → {deep}"
 
     base = (["thingstodoindallas", "dallasevents", "dfwweekend"] if slot == "weekend"
-            else _BASE_TAGS)
+            else ["freethingstodoindallas", "thingstodoindallas", "dfwweekend"]
+            if slot == "free" else _BASE_TAGS)
     tags = base + [_CAT_TAG[_kind(p["event"])] for p in picks
                          if _kind(p["event"]) in _CAT_TAG]
     seen, ordered = set(), []
@@ -1099,6 +1114,12 @@ def cmd_build(args) -> int:
 
     events = json.loads((ROOT / "live-events.json").read_text())
     exclude = already_posted_today(log, today, slot)
+    if slot == "free":
+        # Thursday's weekend post has usually named the best free event
+        # already; the same five picks a day apart read as filler.
+        yday = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+        exclude = exclude | frozenset(F._norm_name(n) for n in
+                                      log.get(yday, {}).get("weekend", {}).get("picks", []))
     recent = recent_venues(log, today, slot)
     picks = (select_multi(events, today, recent, exclude, slot) if multi
              else select_picks(events, today, recent, exclude_names=exclude))
@@ -1107,7 +1128,8 @@ def cmd_build(args) -> int:
         # a thin day the earlier slot can plausibly claim everything worth
         # posting (exhausted) -- a run that posted an empty or repeat card
         # would be worse than a run that posted nothing.
-        reason = "no distinct events left today" if exclude else "no events"
+        reason = ("too few free events this weekend" if slot == "free" else
+                  "no distinct events left today" if exclude else "no events")
         print(f"{reason} for {today} [{slot}]; nothing to post")
         Path(args.plan).write_text(json.dumps({"skip": reason}) + "\n")
         return 0

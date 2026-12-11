@@ -1225,6 +1225,14 @@ matters. Only an outside trigger (something that calls `workflow_dispatch`
 on time) would make the hour reliable. `morning` and `midday` still work from
 a manual dispatch. To pause posting, comment out the `cron:` lines.
 
+**Fridays add a free-this-weekend carousel** (since 2026-12-11): slot `free`,
+the weekend's `cost == 0` events, spread over Saturday and Sunday as the
+Thursday post is, linking `/free-events/`. Four crons ending `* * 5`. It posts
+nothing when fewer than `FREE_MIN` (3) are listed, and it excludes whatever
+Thursday's `weekend` post already named, so the two never run the same picks.
+`cost` is null on most rows, so this is only the events that *say* they are
+free; that undercounts, which is the safe direction.
+
 **Sundays add a third kind, the week-ahead carousel** (since 2026-12-11): slot
 `week`, "The Week Ahead in DFW", from four crons ending `* * 0`. It picks one
 event per weekday, Monday to Friday of the coming week (`_week_dates()`,
