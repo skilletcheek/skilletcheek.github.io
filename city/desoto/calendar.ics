@@ -299,6 +299,17 @@ DESCRIPTION:Runs Dec 24 – Dec 25. — More: https://letsdoitdallas.com/ci
  ty/desoto/
 END:VEVENT
 BEGIN:VEVENT
+UID:christmas-day|desoto|see-details-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=christmas-day%7Cdesoto%7C
+ see-details
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
 UID:library-and-computer-lab-closed|211-e-pleasant-run-rd-ste-c-desoto|see-
  details-2026-12-25@letsdoitdallas.com
 DTSTAMP:20261225T000000Z

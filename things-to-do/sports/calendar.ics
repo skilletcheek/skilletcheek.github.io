@@ -10,6 +10,38 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
+ -2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T140000Z
+DTSTART:20261211T140000Z
+DTEND:20261211T170000Z
+SUMMARY:Vanta Athletics
+LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=vanta-athletics%7C12th-fl
+ oor-parking-plaza-of-the-americas-dallas%7C8-00-am
+DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
+ tion brings soccer\, basketball\, and community together 12 stories above 
+ the city. With pickup games\, tournaments\, training sessions\, events\, a
+ nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
+ hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo-tickets|fort-worth|1-30-pm-2026-12-11@let
+ sdoitdallas.com
+DTSTAMP:20261211T193000Z
+DTSTART:20261211T193000Z
+DTEND:20261211T223000Z
+SUMMARY:Stockyards Championship Rodeo Tickets
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=stockyards-championship-r
+ odeo-tickets%7Cfort-worth%7C1-30-pm
+DESCRIPTION:Runs Dec 4 – Dec 27. Experience an authentic Texas rodeo at t
+ he Stockyards Championship Rodeo\, held year-round at the historic Cowtown
+  Coliseum in Fort Worth. Watch exciting rodeo events\, including bull ridi
+ ng\, bronc riding\, barrel racing\, team roping\, and more\, all inside th
+ e ic — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-vs-birmingham-squadron|fifth-third-arena-frisco|7-00-pm-2
  026-12-11@letsdoitdallas.com
 DTSTAMP:20261212T010000Z
@@ -529,6 +561,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=uil-state-championships-5
  a-di-4a-di-6adi%7Cat-t-stadium-arlington%7C11-00-am
 DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
  om/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-military-appreciation-bowl|ford-center-frisco|2-00-pm-2026-12-19@l
+ etsdoitdallas.com
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:2026 Military Appreciation Bowl
+LOCATION:Ford Center · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=2026-military-appreciatio
+ n-bowl%7Cford-center-frisco%7C2-00-pm
+DESCRIPTION:high school football event via SeatGeek. — More: https://lets
+ doitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-college-classic-saturday|fifth-third-arena-frisco|5-00-pm

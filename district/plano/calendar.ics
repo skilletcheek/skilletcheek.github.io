@@ -10,6 +10,38 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:storytime-with-mrs-claus-in-addison-circle|addison-circle-park-addison|
+ 10-30-am-11-00-am-2026-12-11@letsdoitdallas.com
+DTSTAMP:20261211T163000Z
+DTSTART:20261211T163000Z
+DTEND:20261211T193000Z
+SUMMARY:Storytime with Mrs. Claus in Addison Circle
+LOCATION:Addison Circle Park
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=storytime-with-mrs-claus-
+ in-addison-circle%7Caddison-circle-park-addison%7C10-30-am-11-00-am
+DESCRIPTION:Runs Dec 8 – Dec 15. Addison is turning up the holiday magic 
+ this December with the debut of A Merry Month of Everything\, a celebratio
+ n that will transform Addison Circle Park and the surrounding district int
+ o a holiday destination filled with lights\, entertainment and festive ex 
+ — More: https://letsdoitdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-11@let
+ sdoitdallas.com
+DTSTAMP:20261211T230000Z
+DTSTART:20261211T230000Z
+DTEND:20261212T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2026-12-11&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
 UID:cityline-merry-market|cityline-plaza-richardson|6-00-pm-10-00-pm-2026-1
  2-11@letsdoitdallas.com
 DTSTAMP:20261212T000000Z
@@ -88,6 +120,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-11&e=chris-o-connor%7Caddison-
  improv-addison%7C9-45-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:cityline-merry-market|cityline-plaza-richardson|12-00-pm-8-00-pm-2026-1
+ 2-12@letsdoitdallas.com
+DTSTAMP:20261212T180000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:CityLine Merry Market
+LOCATION:CityLine Plaza · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=cityline-merry-market%7Cc
+ ityline-plaza-richardson%7C12-00-pm-8-00-pm
+DESCRIPTION:Celebrate the season at CityLine’s Merry Little CityLine\, a 
+ monthlong holiday celebration featuring festive lights\, a boozy Hot Cocoa
+  Crawl\, live entertainment\, workshops\, and more. The festivities includ
+ e the Merry Market on December 11–12\, bringing together 70+ local maker
+ s and — More: https://letsdoitdallas.com/district/plano/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-repertoire-ballet-the-nutcracker|hill-performance-hall-at-eisema
