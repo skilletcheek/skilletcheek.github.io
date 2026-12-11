@@ -263,8 +263,23 @@ def test_mentions():
     check("the shipped file parses", isinstance(SP.load_handles(), dict), True)
 
 
+def test_tracking_and_save():
+    print("tracking links and the save ask")
+    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    picks = SP.select_picks(events, "2026-12-11", set())
+    fb = SP.compose(picks, "2026-12-11", "afternoon")["facebook"]
+    urls = [w for w in fb.split() if w.startswith("https://letsdoitdallas.com/")]
+    check("every Facebook link is tagged", all("utm_source=facebook" in u and "utm_campaign=afternoon" in u for u in urls) and len(urls) >= 1, True)
+    ig = SP.compose(picks, "2026-12-11", "afternoon")["instagram"]
+    check("Instagram caption has no query strings", "utm_" in ig, False)
+    check("daily post asks to save", "Save this for later." in ig, True)
+    wk = SP.select_multi(events, "2026-12-11", set(), frozenset(), "weekend")
+    check("weekend post names what to save it for", "Save this for Saturday." in SP.compose(wk, "2026-12-11", "weekend")["instagram"], True)
+    check("Facebook asks for a share", "Share this with whoever you'd go with." in fb, True)
+
+
 def main():
-    for t in (test_mentions, test_free, test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_tracking_and_save, test_mentions, test_free, test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:

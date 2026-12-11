@@ -701,6 +701,25 @@ def _hook(picks: list[dict], slot: str) -> str:
     return f"{name}{where} {_WHEN[slot]}{more}"
 
 
+def _utm(url: str, slot: str, source: str = "facebook") -> str:
+    """The URL tagged so analytics can say which post sent a visitor.
+
+    Only Facebook's links are clickable, so only they carry it; Instagram's
+    captions name a bare domain and send people through the bio link, which
+    is tagged by hand (see CLAUDE.md). The pages ignore the query string and
+    their canonicals do not carry it, so this cannot make a duplicate page.
+    utm_campaign is the slot ("weekend", "free"...), utm_content the day.
+    """
+    return f"{url}?utm_source={source}&utm_medium=social&utm_campaign={slot}"
+
+
+# The save/share ask. Platforms weight saves and shares far above likes, and a
+# list people plan around is exactly what gets saved, so the multi-day posts
+# say what to save it for.
+_SAVE = {"weekend": "Save this for Saturday.", "week": "Save this for the week.",
+         "free": "Save this for the weekend."}
+
+
 def _mention_lines(body: str, listed: list[dict]) -> str:
     """The Instagram body, with a venue's @handle after its line when we have
     one. A mention notifies the venue, which is the only way a small account
@@ -752,9 +771,11 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
         deep = f"{SITE}/district/{top['district']}/"
 
     hook = _hook(picks, slot)
-    fb = f"{hook}\n\n{head}\n\n{body}\n\n{_CTA[slot]} → {SITE}/{hub}/"
+    fb = (f"{hook}\n\n{head}\n\n{body}\n\n"
+          f"{_CTA[slot]} → {_utm(f'{SITE}/{hub}/', slot)}")
     if deep:
-        fb += f"\nMore at {top['venue'] or top['district']} → {deep}"
+        fb += f"\nMore at {top['venue'] or top['district']} → {_utm(deep, slot)}"
+    fb += "\n\nShare this with whoever you'd go with."
 
     base = (["thingstodoindallas", "dallasevents", "dfwweekend"] if slot == "weekend"
             else ["freethingstodoindallas", "thingstodoindallas", "dfwweekend"]
@@ -769,7 +790,7 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
     ordered = ordered[:MAX_TAGS]
     ig_body = _mention_lines(body, listed)
     ig = (f"{hook}\n\n{head}\n\n{ig_body}\n\n"
-          f"Send this to whoever you'd go with.\nFull list at letsdoitdallas.com/{hub} — "
+          f"{_SAVE.get(slot, 'Save this for later.')} Send it to whoever you'd go with.\nFull list at letsdoitdallas.com/{hub} — "
           f"link in bio.\n\n" + " ".join(ordered))
 
     # 2,200 is Instagram's caption ceiling; three picks land near 500, but a

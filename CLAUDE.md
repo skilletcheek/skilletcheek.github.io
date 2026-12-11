@@ -1225,6 +1225,17 @@ matters. Only an outside trigger (something that calls `workflow_dispatch`
 on time) would make the hour reliable. `morning` and `midday` still work from
 a manual dispatch. To pause posting, comment out the `cron:` lines.
 
+**Tracking links and the save ask** (since 2026-12-11): Facebook captions'
+links carry `?utm_source=facebook&utm_medium=social&utm_campaign=<slot>`
+(`_utm()`), so Cloudflare Web Analytics can say which post sent a visitor.
+Instagram captions are not clickable and name a bare domain, so **the
+Instagram bio link must be tagged by hand**:
+`https://letsdoitdallas.com/?utm_source=instagram&utm_medium=social&utm_campaign=bio`.
+The pages ignore the query and their canonicals do not carry it. Whether the
+dashboard splits by query string is something to confirm in the first week.
+The Instagram caption's last ask is "Save this for <when>" (`_SAVE`) before the
+send-to-a-friend line, because saves and shares outweigh likes.
+
 **Venue @-mentions** (since 2026-12-11): `social-handles.json` maps a
 `/venue/<slug>/` folder to that venue's Instagram handle, and
 `_mention_lines()` appends it to the venue's line in the **Instagram** caption
