@@ -1022,8 +1022,8 @@ gets 48 links.
 
 ## Daily social post
 
-`.github/workflows/social-post.yml` posts three pick-lists a day -- "morning",
-"midday" and "afternoon" -- to the Facebook Page and the linked Instagram
+`.github/workflows/social-post.yml` posts one pick-list a day, "Tonight in
+DFW" (slot `afternoon`), to the Facebook Page and the linked Instagram
 Business account, from `live-events.json`. `scripts/social_post.py` is the
 whole thing; `scripts/social_card.py` only draws the images.
 
@@ -1088,8 +1088,7 @@ ffmpeg 8. When a reel fails `verify_reel()` with no change to this repo,
 read the `installed: ffmpeg version …` line in the "Install ffmpeg" step
 first. A `workflow_dispatch` with `dry_run: true` on a branch is the way to
 test an encode change against the runner's ffmpeg: it builds and verifies
-the reel, posts nothing and commits nothing — but `build` skips itself
-between 00:00 UTC and Dallas's midnight, so dispatch outside that band.
+the reel, posts nothing and commits nothing, at any hour (`--any-time`).
 
 The frames are **the carousel's own renderers** at a different size —
 `render_cover_slide()` / `render_pick_slide()` take `size`, `scale`,
@@ -1178,62 +1177,29 @@ present but rejected. Deleting a secret later still fails loudly, because
 deleting one of two leaves the other behind. `_creds(allow_unconfigured=)` is
 the switch; `check` never takes the quiet path.
 
-**The schedule is live** — resumed 2026-08-31 after a few days of hand-posting
-warmed up both brand-new accounts, the risk the pause existed for. To pause it
-again (e.g. a new account needs warming up), comment out all six `cron:` lines
-in `social-post.yml`'s `schedule:` block — `workflow_dispatch` still works for
-a dry run either way.
+**One post a day, daytime only**, since 2026-12-11 (it was three). A review
+that day found 4 Instagram followers, Reels at 0-12 views, and all three of
+the day's posts published between 12:20 and 1:54 AM Dallas time. Three
+near-identical Reels compete with each other, and a "Tonight" post at 1 AM is
+seen by nobody.
 
-**Three posts a day, never the same events**, since 2026-09-02: `morning`
-targets ~8:00 AM Dallas, `midday` ~12:00 PM, `afternoon` ~3:00 PM — all
-pinned to CDT; once Dallas falls back to CST in November every trigger reads
-an hour earlier on the clock until DST resumes, the same tolerance already
-accepted for `fetch-events.yml`'s own cron comments. `github.event.schedule`
-in the workflow tells the job which cron fired — **this is load-bearing, not
-cosmetic**: a run landing near a given hour is not proof of which slot it
-is, which is exactly what caused a misread on 2026-09-01 (a 4h07m-late
-morning run was briefly mistaken for an on-time midday one by timestamp
-alone). A manual dispatch has no schedule string, so it falls back to a
-`slot` input.
+**The cron times are attempts, not posting times.** GitHub has run this
+repo's scheduled jobs 2 to 16 hours late, so the workflow has five, all for
+`afternoon`, and `_outside_window()` decides: `build` skips unless it is
+`POST_FROM_HOUR`-`POST_UNTIL_HOUR` (7 AM-6 PM) in Dallas and the Dallas date
+matches the UTC date, and skips again once the day is posted. A day where no
+run lands in the window is **missed on purpose**; dispatch by hand if it
+matters. Only an outside trigger (something that calls `workflow_dispatch`
+on time) would make the hour reliable. `morning` and `midday` still work from
+a manual dispatch. To pause posting, comment out the `cron:` lines.
 
-**The cron trigger times are NOT the target times.** Each slot's PRIMARY
-cron is scheduled ~4h before its real target (morning 09:00 UTC for an
-8:00 AM target, midday 13:00 UTC for noon, afternoon 16:00 UTC for 3:00 PM),
-betting on GitHub's own typical delay to carry the actual run to near the
-target instead of hours past it. This is a deliberate compensation, added
-2026-09-02 after measuring `fetch-events.yml`'s full run history (a workflow
-this one never touches) and finding every recorded run over 8 samples
-delayed 2.56–5.07h behind its nominal cron time (mean 3.93h, median 4.68h) —
-a property of GitHub's scheduler on this repo during roughly 4 AM–1 PM
-Eastern (its own peak shared-runner demand window), not a bug in either
-workflow. It is a best-effort correction against a noisy distribution, not a
-guarantee: a below-average delay lands a post noticeably early of target, an
-above-average one lands it noticeably late.
-
-**Each slot still has a catch-up cron too**, 5h after its own primary (so
-morning: 09:00 + 14:00 UTC; midday: 13:00 + 18:00 UTC; afternoon: 16:00 +
-21:00 UTC) — the same self-heal shape `fetch-events.yml` uses, first added
-2026-09-01 after the first two days of real operation proved a single cron
-per slot necessary but insufficient: 2026-08-31's only schedule-triggered
-run fired 4h42m late, and on 2026-09-01 the morning cron fired 4h07m late
-while midday never fired at all as of 1h42m past due (both posted manually
-instead that day). **The catch-up cron is itself a scheduled run and
-inherits the same delay** — it is a second independent chance, not a faster
-or more reliable one, so it shrinks the odds a whole slot is missed outright
-without making any post land "on time" in a strict sense. A day that
-genuinely needs a post out by a deadline needs a manual dispatch (Actions →
-Daily social post → Run workflow), not a shorter cron gap — no gap here
-escapes GitHub's own queue. The catch-up works because build is idempotent
-per (date, slot): if the primary already posted, the catch-up's `already
-posted` check no-ops it; if the primary was dropped or still queued, the
-catch-up does the real work.
-
-One accepted overlap between the two workflows: morning's primary (09:00
-UTC) exactly matches `fetch-events.yml`'s own primary cron. Both push
-through `push-with-retry.sh`, so the collision costs a retry, not a broken
-run. Within `social-post.yml` itself, all six cron strings are distinct —
-they have to be, since `github.event.schedule`'s case match in "Determine
-slot" can only map one slot name per unique string.
+**Caption and card rules** (same date): the first caption line is a hook
+naming the top pick (`_hook()`); at most `MAX_TAGS` (5) hashtags, Instagram's
+limit; stand-up is labelled Comedy via the `/things-to-do/comedy/` matcher
+(`_kind()`), because ticketing feeds file it under arts or festival; text that
+is too wide shrinks (`_fit()`) and never runs off the frame; and the Reel
+cover is centered inside the square the profile grid crops to, with the top
+pick's name on it. `scripts/test_social_post.py` covers the first three.
 
 A day's second slot must never repeat the first's picks, so
 `social/posted.json` is nested `date -> slot -> {facebook, instagram, picks,
@@ -1277,14 +1243,16 @@ What breaks it:
   a secret come back masked as `***` in Actions logs — a Page id printing as
   a raw number is itself proof it differs from `META_PAGE_ID`, which is how
   the wrong-id case was finally caught.
-- **A run landing after the UTC date rolls over.** `_today()` uses the UTC
+- **A run landing at night, or after the UTC date rolls over.** `_today()` uses the UTC
   date so it agrees with `write_hubs()`; from 00:00 UTC (7 PM CDT / 6 PM CST)
   until Dallas's midnight the UTC date is a day ahead. The crons are pinned
   outside that band, but GitHub's delay is not: the 21:00 UTC afternoon
   catch-up ran at 00:57 UTC on 2026-11-04 and posted Nov 4's picks on the
-  evening of Nov 3. `_not_today_in_dallas()` makes `build` skip whenever
+  evening of Nov 3. `_outside_window()` makes `build` skip whenever
   Dallas's date differs from the UTC date — there is no correct day to post
-  then. A manual dispatch in that band skips too; that is intended.
+  then — or when it is outside 7 AM-6 PM. A manual dispatch skips too; that
+  is intended. `--any-time` (set by the workflow for dry runs only) bypasses
+  both.
 - **Forgetting `social` in the workflow's `git add` allowlist** — the same
   trap documented under Deploy, and worse here: an uncommitted card means the
   Instagram fetch 404s. The reel is a `.mp4` under the same directory, so the

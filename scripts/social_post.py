@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Posts three pick-lists a day -- "morning", "midday" and "afternoon" -- to
-the Facebook Page and the linked Instagram Business account. Driven by
+"""Posts one pick-list a day, "Tonight in DFW", to the Facebook Page and the
+linked Instagram Business account. The "morning" and "midday" slots still
+work from a manual dispatch. Driven by
 .github/workflows/social-post.yml.
 
 Deliberately a SEPARATE script and a separate workflow from fetch_events.py:
@@ -100,7 +101,8 @@ POSTED_FILE = ROOT / "social" / "posted.json"
 KEEP_DAYS = 60
 PICKS = 3
 
-# Three posts a day, each with its own card headline. Same-day
+# One scheduled post a day ("afternoon"); the others are manual-only. Each has
+# its own card headline. Same-day
 # de-duplication (already_posted_today(), recent_venues()) excludes every
 # OTHER slot already logged today, not just the ones earlier in this tuple:
 # GitHub runs them out of order often enough (a late catch-up landing after
@@ -315,6 +317,18 @@ _TICKETED_HINT = ("ticketmaster", "seatgeek", "ticketweb", "prekindle",
 CATEGORY_LABEL = dict(F._SUBMIT_CATEGORIES)
 
 
+# Ticketing feeds file stand-up under "arts" or "festival", so a comedian went
+# out tagged FESTIVALS. The site already has a matcher for this, the one behind
+# /things-to-do/comedy/. With no such topic it matches nothing.
+_IS_COMEDY = F._topic_matcher(
+    next((t for t in F._TOPICS if t["slug"] == "comedy"), {}))
+
+
+def _kind(ev: dict) -> str:
+    """The category as a post should name it."""
+    return "comedy" if _IS_COMEDY(ev) else ev["category"]
+
+
 def _today() -> str:
     """The same "today" write_hubs() uses -- UTC, not America/Chicago.
 
@@ -326,22 +340,30 @@ def _today() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
-def _not_today_in_dallas(today: str, now: datetime | None = None) -> str | None:
+# Posts only go out between these Dallas hours. GitHub runs scheduled jobs
+# anywhere from 2 to 16 hours late, so on Dec 11 all three of the day's posts
+# went out between 12:20 and 1:54 AM, "Tonight in DFW" among them.
+POST_FROM_HOUR, POST_UNTIL_HOUR = 7, 18
+
+
+def _outside_window(today: str, now: datetime | None = None) -> str | None:
     """Why a post built for `today` (a UTC date) would be wrong to publish
     now, or None.
 
-    The cron is pinned outside 00:00-05:00 UTC, but GitHub's delay is not:
-    the afternoon catch-up (21:00 UTC) ran at 00:57 UTC on 2026-11-04, when
-    it was 6:57 PM on Nov 3 in Dallas, and posted a card dated Nov 4 with
-    Nov 4's events as that evening's picks. From 7 PM CDT (6 PM CST) the UTC
-    date is a day ahead; a run then has no correct day to post -- Dallas's
-    date would disagree with /tonight/, and UTC's is tomorrow -- so it skips.
+    Two things must hold: Dallas's date matches `today` (from 7 PM CDT, 6 PM
+    CST, the UTC date is a day ahead, and a run on 2026-11-04 posted the next
+    day's events as that evening's picks), and it is daytime in Dallas, late
+    enough that people are awake and early enough to still make plans.
     """
     now = now or datetime.now(timezone.utc)
-    dallas = now.astimezone(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d")
+    local = now.astimezone(ZoneInfo("America/Chicago"))
+    dallas = local.strftime("%Y-%m-%d")
     if dallas != today:
         return (f"it is {dallas} in Dallas but {today} in UTC; a post now would "
                 f"advertise the wrong day's events")
+    if not POST_FROM_HOUR <= local.hour < POST_UNTIL_HOUR:
+        return (f"it is {local.strftime('%H:%M')} in Dallas, outside the "
+                f"{POST_FROM_HOUR}:00-{POST_UNTIL_HOUR}:00 posting window")
     return None
 
 
@@ -439,7 +461,7 @@ def select_picks(events: list[dict], today: str, recent_venues: set[str],
     def take(entry):
         score, ev, venue, slug, district = entry
         taken.add(id(ev))
-        used_cats.add(ev["category"])
+        used_cats.add(_kind(ev))
         used_venues.add((venue or "").lower())
         picks.append({"event": ev, "score": score, "venue": venue,
                       "venue_slug": slug, "district": district})
@@ -461,7 +483,7 @@ def select_picks(events: list[dict], today: str, recent_venues: set[str],
             _score, ev, venue, _slug, _district = entry
             if id(ev) in taken:
                 continue
-            if distinct_cat and ev["category"] in used_cats:
+            if distinct_cat and _kind(ev) in used_cats:
                 continue
             if distinct_venue and (venue or "").lower() in used_venues:
                 continue
@@ -473,9 +495,14 @@ def select_picks(events: list[dict], today: str, recent_venues: set[str],
 _CAT_TAG = {"music": "dallasmusic", "food": "dallasfood", "arts": "dallasarts",
             "outdoors": "dallasoutdoors", "sports": "dallassports",
             "family": "dallasfamily", "market": "dallasmarkets",
-            "nightlife": "dallasnightlife", "festival": "dallasfestivals"}
-_BASE_TAGS = ["dallas", "dfw", "fortworth", "dallastx",
-              "thingstodoindallas", "dallasevents"]
+            "nightlife": "dallasnightlife", "festival": "dallasfestivals",
+            "comedy": "dallascomedy"}
+# Instagram's limit is five hashtags a post (December 2025): these three plus
+# the kinds of the first picks.
+_BASE_TAGS = ["thingstodoindallas", "dallasevents", "dfw"]
+MAX_TAGS = 5
+_WHEN = {"morning": "today", "midday": "this afternoon",
+         "afternoon": "tonight"}
 
 
 def _line(pick: dict, index: int) -> str:
@@ -491,6 +518,25 @@ def _line(pick: dict, index: int) -> str:
 _CTA = {"morning": "See everything on today",
         "midday": "See what's on this afternoon",
         "afternoon": "All of tonight"}
+
+
+def _short(name: str, limit: int = 45) -> str:
+    """An event name without its tour or subtitle, for a one-line hook."""
+    head = re.split(r"\s+[-–—|]\s+|:\s+|\s+w/\s+|\s+\(", name)[0].strip() or name
+    if len(head) > limit:
+        head = head[:limit].rsplit(" ", 1)[0].rstrip(" ,&") + "…"
+    return head
+
+
+def _hook(picks: list[dict], slot: str) -> str:
+    """The first caption line, which is all a feed shows before "more". It
+    used to be the headline and date, which the image already says."""
+    top = picks[0]
+    name, venue = _short(top["event"]["name"]), top["venue"]
+    where = (f" at {venue}" if venue and F._is_real_venue(venue)
+             and " at " not in name and venue.lower() not in name.lower() else "")
+    more = f", plus {len(picks) - 1} more." if len(picks) > 1 else "."
+    return f"{name}{where} {_WHEN[slot]}{more}"
 
 
 def compose(picks: list[dict], today: str, slot: str) -> dict:
@@ -513,18 +559,21 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
     elif top["district"] and _page_exists(f"district/{top['district']}"):
         deep = f"{SITE}/district/{top['district']}/"
 
-    fb = f"{head}\n\n{body}\n\n{_CTA[slot]} → {SITE}/tonight/"
+    hook = _hook(picks, slot)
+    fb = f"{hook}\n\n{head}\n\n{body}\n\n{_CTA[slot]} → {SITE}/tonight/"
     if deep:
         fb += f"\nMore at {top['venue'] or top['district']} → {deep}"
 
-    tags = _BASE_TAGS + [_CAT_TAG[p["event"]["category"]] for p in picks
-                         if p["event"]["category"] in _CAT_TAG]
+    tags = _BASE_TAGS + [_CAT_TAG[_kind(p["event"])] for p in picks
+                         if _kind(p["event"]) in _CAT_TAG]
     seen, ordered = set(), []
     for tag in tags:
         if tag not in seen:
             seen.add(tag)
             ordered.append("#" + tag)
-    ig = (f"{head}\n\n{body}\n\nFull list at letsdoitdallas.com/tonight — "
+    ordered = ordered[:MAX_TAGS]
+    ig = (f"{hook}\n\n{head}\n\n{body}\n\n"
+          f"Send this to whoever you'd go with.\nFull list at letsdoitdallas.com/tonight — "
           f"link in bio.\n\n" + " ".join(ordered))
 
     # 2,200 is Instagram's caption ceiling; three picks land near 500, but a
@@ -815,11 +864,16 @@ def cmd_check(_args) -> int:
 def _slide_rows(picks: list[dict]) -> list[dict]:
     """The per-pick text a slide needs, in the order the picks were chosen.
     One derivation, used by both Instagram formats and the Facebook card."""
-    return [{"name": p["event"]["name"],
-             "meta": f"{p['event']['time']} · {F._display_area(p['event']['area'])}",
-             "tag": CATEGORY_LABEL.get(p["event"]["category"], p["event"]["category"]),
-             "cat": p["event"]["category"]}
-            for p in picks]
+    rows = []
+    for p in picks:
+        kind = _kind(p["event"])
+        rows.append({
+            "name": p["event"]["name"],
+            "meta": f"{p['event']['time']} · {F._display_area(p['event']['area'])}",
+            "tag": "Comedy" if kind == "comedy" else CATEGORY_LABEL.get(kind, kind),
+            # Comedy has no site color of its own; it borrows the arts one.
+            "cat": "arts" if kind == "comedy" else kind})
+    return rows
 
 
 def _render_instagram(text: dict, picks: list[dict], today: str, slot: str,
@@ -840,7 +894,8 @@ def _render_instagram(text: dict, picks: list[dict], today: str, slot: str,
     if IG_FORMAT == "carousel":
         out = [CARD_DIR / f"{today}-{slot}-ig0.jpg"]
         social_card.render_cover_slide(text["headline"], text["datestamp"],
-                                       n, out[0], font_cache)
+                                       n, out[0], font_cache,
+                                       top_pick=rows[0]["name"])
         social_card.verify_card(out[0])
         for i, r in enumerate(rows, 1):
             slide = CARD_DIR / f"{today}-{slot}-ig{i}.jpg"
@@ -863,7 +918,8 @@ def _render_instagram(text: dict, picks: list[dict], today: str, slot: str,
         tmp = Path(tmp)
         frames = [tmp / "f0.jpg"]
         social_card.render_cover_slide(text["headline"], text["datestamp"],
-                                       n, frames[0], font_cache, **shared)
+                                       n, frames[0], font_cache,
+                                       top_pick=rows[0]["name"], **shared)
         for i, r in enumerate(rows, 1):
             frame = tmp / f"f{i}.jpg"
             social_card.render_pick_slide(
@@ -896,11 +952,11 @@ def cmd_build(args) -> int:
         Path(args.plan).write_text(json.dumps({"skip": "already posted"}) + "\n")
         return 0
 
-    stale = _not_today_in_dallas(today)
+    stale = None if args.any_time else _outside_window(today)
     if stale:
-        print(f"skipping {slot} for {today}: {stale}. The next slot's run (or "
+        print(f"skipping {slot} for {today}: {stale}. A later run (or "
               f"tomorrow's) will post; a manual dispatch now would hit this too.")
-        Path(args.plan).write_text(json.dumps({"skip": "too late for today"}) + "\n")
+        Path(args.plan).write_text(json.dumps({"skip": "outside posting window"}) + "\n")
         return 0
 
     events = json.loads((ROOT / "live-events.json").read_text())
@@ -1052,6 +1108,8 @@ def main() -> int:
             # and nothing would ever catch it.
             p.add_argument("--slot", required=True, choices=SLOT_ORDER)
             p.add_argument("--font-cache", default=".font-cache")
+            # For dry runs only: look at tonight's post at any hour.
+            p.add_argument("--any-time", action="store_true")
         else:
             p.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()

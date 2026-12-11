@@ -11,8 +11,11 @@ after the same three picks went out twice a day on Nov 2, 3 and 4:
 
   _entries_before() / already_posted_today()  -- a slot excludes every OTHER
       slot already posted today, whatever order GitHub actually ran them in
-  _not_today_in_dallas()  -- a run that lands after the UTC date has rolled
-      over (7 PM CDT / 6 PM CST) skips instead of posting tomorrow's events
+  _outside_window()  -- a run that lands outside 7 AM-6 PM Dallas, or
+      after the UTC date has rolled over, skips
+
+and the caption rules added 2026-12-11: five hashtags at most, comedy labelled
+as comedy, and a hook as the first line.
 """
 
 import argparse
@@ -75,39 +78,66 @@ def test_out_of_order_slots():
 def test_dallas_date_guard():
     print("a run that lands after the UTC date rolls over skips")
     check("Nov 4 00:57 UTC (6:57 PM Nov 3 CST) building 'Nov 4' -> skip",
-          SP._not_today_in_dallas("2026-11-04", utc(2026, 11, 4, 0, 57)) is not None, True)
+          SP._outside_window("2026-11-04", utc(2026, 11, 4, 0, 57)) is not None, True)
     check("Nov 4 16:43 UTC (10:43 AM CST) -> post",
-          SP._not_today_in_dallas("2026-11-04", utc(2026, 11, 4, 16, 43)), None)
+          SP._outside_window("2026-11-04", utc(2026, 11, 4, 16, 43)), None)
     check("Nov 4 05:59 UTC (11:59 PM Nov 3 CST) -> skip",
-          SP._not_today_in_dallas("2026-11-04", utc(2026, 11, 4, 5, 59)) is not None, True)
-    check("Nov 4 06:00 UTC (midnight CST) -> post",
-          SP._not_today_in_dallas("2026-11-04", utc(2026, 11, 4, 6, 0)), None)
-    check("CDT: Oct 15 23:30 UTC (6:30 PM CDT) -> post",
-          SP._not_today_in_dallas("2026-10-15", utc(2026, 10, 15, 23, 30)), None)
+          SP._outside_window("2026-11-04", utc(2026, 11, 4, 5, 59)) is not None, True)
+    check("Nov 4 06:00 UTC (midnight CST) -> skip",
+          SP._outside_window("2026-11-04", utc(2026, 11, 4, 6, 0)) is not None, True)
+    check("CDT: Oct 15 22:30 UTC (5:30 PM CDT) -> post",
+          SP._outside_window("2026-10-15", utc(2026, 10, 15, 22, 30)), None)
+    check("CDT: Oct 15 23:30 UTC (6:30 PM CDT) -> skip",
+          SP._outside_window("2026-10-15", utc(2026, 10, 15, 23, 30)) is not None, True)
+    check("Dec 11 07:54 UTC (1:54 AM CST) -> skip",
+          SP._outside_window("2026-12-11", utc(2026, 12, 11, 7, 54)) is not None, True)
+    check("Dec 11 12:59 UTC (6:59 AM CST) -> skip",
+          SP._outside_window("2026-12-11", utc(2026, 12, 11, 12, 59)) is not None, True)
+    check("Dec 11 13:00 UTC (7:00 AM CST) -> post",
+          SP._outside_window("2026-12-11", utc(2026, 12, 11, 13, 0)), None)
     check("CDT: Oct 16 00:30 UTC (7:30 PM Oct 15 CDT) -> skip",
-          SP._not_today_in_dallas("2026-10-16", utc(2026, 10, 16, 0, 30)) is not None, True)
+          SP._outside_window("2026-10-16", utc(2026, 10, 16, 0, 30)) is not None, True)
 
 
 def test_build_skips_when_late():
     print("cmd_build writes a skip plan and renders nothing when it is too late")
     tmp = pathlib.Path(tempfile.mkdtemp())
-    real = (SP._creds, SP._not_today_in_dallas, SP.POSTED_FILE, SP.CARD_DIR)
+    real = (SP._creds, SP._outside_window, SP.POSTED_FILE, SP.CARD_DIR)
     SP._creds = lambda allow_unconfigured=False: ("token", "page")
-    SP._not_today_in_dallas = lambda today, now=None: "it is tomorrow in UTC"
+    SP._outside_window = lambda today, now=None: "it is tomorrow in UTC"
     SP.POSTED_FILE, SP.CARD_DIR = tmp / "posted.json", tmp / "cards"
     try:
         plan = tmp / "plan.json"
         rc = SP.cmd_build(argparse.Namespace(slot="afternoon", plan=str(plan),
+                                             any_time=False,
                                              font_cache=str(tmp / "fonts")))
         check("exit 0 (a skip, not a failure)", rc, 0)
-        check("plan says skip", json.loads(plan.read_text()), {"skip": "too late for today"})
+        check("plan says skip", json.loads(plan.read_text()), {"skip": "outside posting window"})
         check("no card rendered", (tmp / "cards").exists(), False)
     finally:
-        SP._creds, SP._not_today_in_dallas, SP.POSTED_FILE, SP.CARD_DIR = real
+        SP._creds, SP._outside_window, SP.POSTED_FILE, SP.CARD_DIR = real
+
+
+def test_caption():
+    print("caption: hook first, five hashtags, comedy named as comedy")
+    def pick(name, area, cat, venue):
+        return {"event": {"name": name, "area": area, "category": cat,
+                          "time": "7:30 PM", "date": "2026-12-11"},
+                "venue": venue, "venue_slug": "", "district": None}
+    picks = [pick("Dallas String Quartet - Dallas", "Winspear Opera House, Dallas",
+                  "arts", "Winspear Opera House"),
+             pick("Chris O'Connor", "Addison Improv, Addison", "festival", "Addison Improv"),
+             pick("Night Rider", "Puzzles Deep Ellum, Dallas", "music", "Puzzles Deep Ellum")]
+    text = SP.compose(picks, "2026-12-11", "afternoon")
+    check("first line is the hook", text["instagram"].split("\n")[0],
+          "Dallas String Quartet at Winspear Opera House tonight, plus 2 more.")
+    check("five hashtags", text["instagram"].count("#"), 5)
+    check("comedian at an improv is comedy", SP._slide_rows(picks)[1]["tag"], "Comedy")
+    check("a quartet is not", SP._kind(picks[0]["event"]), "arts")
 
 
 def main():
-    for t in (test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:

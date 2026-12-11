@@ -181,6 +181,60 @@ def _wrap(text: str, font, max_w: float, max_lines: int) -> list[str]:
     return lines[:max_lines]
 
 
+def _fit(text: str, load, size: int, max_w: float, max_lines: int):
+    """(font, lines, size): the largest size from `size` down at which every
+    line fits `max_w` and nothing is ellipsized.
+
+    _wrap() breaks on spaces only, so one long word ran off the frame --
+    "DFW THIS AFTERNOON" put its N past the right edge of the card. Shrink
+    first; ellipsize only at 60% of the asked-for size.
+    """
+    floor = int(size * 0.6)
+    for s in range(size, floor - 1, -2):
+        font = load(s)
+        lines = _wrap(text, font, max_w, max_lines)
+        if (all(font.getlength(l) <= max_w for l in lines)
+                and not lines[-1].endswith("…")):
+            return font, lines, s
+    lines = [_clip(l, font, max_w) for l in lines]
+    return font, lines, s
+
+
+def _clip(text: str, font, max_w: float, tracking: float = 0.0) -> str:
+    """`text`, ellipsized if it is wider than `max_w`."""
+    if _tracked_width(text, font, tracking) <= max_w:
+        return text
+    while text and _tracked_width(text + "…", font, tracking) > max_w:
+        text = text[:-1].rstrip()
+    return text + "…"
+
+
+def _fit_meta(meta: str, load, size: int, max_w: float, tracking: float):
+    """(font, text) for the card's one-line "time · venue · city" row, which
+    has no room to wrap: shrink a little, then drop the city, then clip."""
+    for s in range(size, int(size * 0.8) - 1, -1):
+        font = load(s)
+        if _tracked_width(meta, font, tracking) <= max_w:
+            return font, meta
+    parts = meta.split(" · ")
+    if len(parts) > 2:
+        meta = " · ".join(parts[:-1])
+    return font, _clip(meta, font, max_w, tracking)
+
+
+def _wrap_meta(meta: str, font, max_w: float, tracking: float) -> list[str]:
+    """The same row on a one-pick slide, which does have room: break between
+    its " · " parts."""
+    lines: list[str] = []
+    for part in meta.split(" · "):
+        trial = f"{lines[-1]} · {part}" if lines else part
+        if lines and _tracked_width(trial, font, tracking) <= max_w:
+            lines[-1] = trial
+        else:
+            lines.append(part)
+    return [_clip(l, font, max_w, tracking) for l in lines]
+
+
 def _tower(img: Image.Image):
     """A small Reunion Tower emblem, the landmark js/tower.js draws on the
     homepage.
@@ -234,8 +288,7 @@ def render_card(headline: str, datestamp: str, picks: list[dict],
     # reads as unbalanced next to a two-line headline's card, which matters
     # now that two different slot headlines both have to look right.
     y = PAD + 92
-    hfont = disp(96)
-    lines = _wrap(headline.upper(), hfont, W - PAD * 2, 2)
+    hfont, lines, _size = _fit(headline.upper(), disp, 96, W - PAD * 2, 2)
     for line in lines:
         d.text((PAD, y), line, font=hfont, fill=WHITE)
         y += 104
@@ -248,14 +301,18 @@ def render_card(headline: str, datestamp: str, picks: list[dict],
     d.line([(PAD, y), (W - PAD, y)], fill=LINE, width=2)
     y += 46
 
-    nfont, mfont, ifont, tfont = disp7(50), mono(24), mono(30), mono(20)
+    ifont, tfont = mono(30), mono(20)
     for i, pick in enumerate(picks[:3], 1):
         _tracked(d, (PAD, y + 6), f"{i:02d}", ifont, EM, 2.0)
         text_x = PAD + 78
-        for line in _wrap(pick["name"], nfont, W - text_x - PAD, 2):
+        nfont, name_lines, _size = _fit(pick["name"], disp7, 50,
+                                        W - text_x - PAD, 2)
+        for line in name_lines:
             d.text((text_x, y), line, font=nfont, fill=WHITE)
             y += 58
-        _tracked(d, (text_x, y + 8), pick["meta"].upper(), mfont, DIM, 2.2)
+        mfont, meta = _fit_meta(pick["meta"].upper(), mono, 24,
+                                W - text_x - PAD, 2.2)
+        _tracked(d, (text_x, y + 8), meta, mfont, DIM, 2.2)
         y += 46
         if pick.get("tag"):
             label = f"[ {pick['tag'].upper()} ]"
@@ -621,14 +678,14 @@ def render_cover_slide(headline: str, datestamp: str, pick_count: int,
                        out_path: Path, cache_dir: Path,
                        size: tuple[int, int] = (W, H),
                        safe_bottom: int = 0, swipe: bool = True,
-                       scale: float = 1.0) -> Path:
-    """Slide 1 of the carousel: title card + a swipe cue.
+                       scale: float = 1.0, top_pick: str = "") -> Path:
+    """Slide 1: headline, date, and the name of the first pick.
 
-    The cue exists because Instagram's carousel dots are small and easy to
-    miss -- a viewer who doesn't know there's more to see never swipes, and
-    the reach advantage of posting a carousel at all depends on them doing
-    so. Naming the pick count ("3 PICKS") gives a concrete reason to swipe
-    rather than a vague "see more."
+    The first frame of a Reel is also its thumbnail, and the profile grid
+    crops that to the middle of the 9:16 frame. A headline pinned to the top
+    was cut off there, and every thumbnail was the same black square. So the
+    whole block is centered inside the square the grid keeps, and `top_pick`
+    makes one day's cover differ from the next.
     """
     w, h = size
     img = Image.new("RGBA", size, (*BG, 255))
@@ -640,23 +697,43 @@ def render_cover_slide(headline: str, datestamp: str, pick_count: int,
     _masthead(d, cache_dir)
 
     px = lambda v: int(round(v * scale))
-    y = PAD + 92
-    hfont = disp(px(96))
-    lines = _wrap(headline.upper(), hfont, w - PAD * 2, 2)
-    for line in lines:
-        d.text((PAD, y), line, font=hfont, fill=WHITE)
-        y += px(104)
-    y += px(104) * (2 - len(lines))
-    y += 6
-    _tracked(d, (PAD, y), datestamp.upper(), mono(px(25)), SILVER, 4.0)
+    max_w = w - PAD * 2
+    hfont, lines, hsize = _fit(headline.upper(), disp, px(96), max_w, 2)
+    line_h = int(hsize * 1.08)
+    nfont, names, nsize = ((None, [], 0) if not top_pick
+                           else _fit(top_pick, disp, px(62), max_w, 3))
+    name_h = int(nsize * 1.16)
 
     # A Reel is watched, not swiped -- the same words that tell a carousel
     # viewer what to do would be an instruction a Reel viewer cannot follow.
-    cue = f"{pick_count} PICKS — SWIPE →" if swipe else f"{pick_count} PICKS"
-    cfont = mono(px(30))
-    cy = (y + 60 + (h - safe_bottom - PAD - 148)) // 2
-    _tracked(d, ((w - _tracked_width(cue, cfont, 3.0)) / 2, cy), cue, cfont,
-             GOLD, 3.0)
+    more = pick_count - 1 if top_pick else pick_count
+    cue = f"+ {more} MORE" if top_pick else f"{more} PICKS"
+    if more < 1:
+        cue = ""
+    if swipe:
+        cue = f"{cue} — SWIPE →".lstrip(" —")
+
+    block_h = (line_h * len(lines) + px(70)
+               + (px(60) + name_h * len(names) if names else 0) + px(80))
+    # (h - w) // 2 is the top of the centered square crop.
+    zone_top = max(PAD + 92, (h - w) // 2)
+    zone_bottom = min(h - safe_bottom - PAD - 100, h - (h - w) // 2)
+    y = zone_top + max(0, (zone_bottom - zone_top - block_h)) // 2
+
+    for line in lines:
+        d.text((PAD, y), line, font=hfont, fill=WHITE)
+        y += line_h
+    y += px(14)
+    _tracked(d, (PAD, y), datestamp.upper(), mono(px(25)), SILVER, 4.0)
+    y += px(56)
+    if names:
+        d.line([(PAD, y), (w - PAD, y)], fill=LINE, width=2)
+        y += px(60)
+        for line in names:
+            d.text((PAD, y), line, font=nfont, fill=EM)
+            y += name_h
+    y += px(30)
+    _tracked(d, (PAD, y), cue, mono(px(30)), GOLD, 3.0)
 
     _footer(d, cache_dir, None, w, h, safe_bottom)
 
@@ -702,17 +779,18 @@ def render_pick_slide(index: int, total: int, name: str, meta: str,
     px = lambda v: int(round(v * scale))
     color = CATEGORY_COLOR.get(cat_slug, EM)
     tfont = mono(px(26))
-    nfont = disp(px(74))
     mfont = mono(px(28))
     # 4 is right for the 1350-tall carousel slide. A 1920-tall reel frame has
     # the room for more, and it needs it: at the reel's larger `scale` the
     # same name wraps to more lines, so keeping 4 here would ELLIPSIZE names
     # ("Half Foot Hog, Asshats, Kiss With...") that the carousel prints whole
     # -- the bigger format losing information to the smaller one.
-    name_lines = _wrap(name, nfont, w - PAD * 2, max_name_lines)
+    nfont, name_lines, nsize = _fit(name, disp, px(74), w - PAD * 2,
+                                    max_name_lines)
+    meta_lines = _wrap_meta(meta.upper(), mfont, w - PAD * 2, 2.2)
 
-    TAG_H, LINE_H, GAP, META_H = px(56), px(82), px(20), px(40)
-    block_h = (TAG_H if tag else 0) + LINE_H * len(name_lines) + GAP + META_H
+    TAG_H, LINE_H, GAP, META_H = px(56), int(nsize * 1.11), px(20), px(40)
+    block_h = (TAG_H if tag else 0) + LINE_H * len(name_lines) + GAP + META_H * len(meta_lines)
     zone_top, zone_bottom = PAD + 170, h - safe_bottom - PAD - 148
     y = zone_top + max(0, (zone_bottom - zone_top - block_h)) // 2
 
@@ -723,7 +801,9 @@ def render_pick_slide(index: int, total: int, name: str, meta: str,
         d.text((PAD, y), line, font=nfont, fill=WHITE)
         y += LINE_H
     y += GAP
-    _tracked(d, (PAD, y), meta.upper(), mfont, DIM, 2.2)
+    for line in meta_lines:
+        _tracked(d, (PAD, y), line, mfont, DIM, 2.2)
+        y += META_H
 
     cta = "FULL LIST →" if is_last else ("KEEP SWIPING →" if swipe else "")
     _footer(d, cache_dir, cta or None, w, h, safe_bottom)
