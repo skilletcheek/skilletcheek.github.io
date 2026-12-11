@@ -1225,6 +1225,15 @@ matters. Only an outside trigger (something that calls `workflow_dispatch`
 on time) would make the hour reliable. `morning` and `midday` still work from
 a manual dispatch. To pause posting, comment out the `cron:` lines.
 
+**Sundays add a third kind, the week-ahead carousel** (since 2026-12-11): slot
+`week`, "The Week Ahead in DFW", from four crons ending `* * 0`. It picks one
+event per weekday, Monday to Friday of the coming week (`_week_dates()`,
+`select_week()`), always an Instagram carousel, and links `/event/` because no
+hub covers that range. It looks *ahead*, not back: the feed has no attendance
+or outcomes, so a recap of what happened would be invented. A day with nothing
+simply has no pick. Same 7 AM-6 PM window and `posted.json` rules as the other
+slots.
+
 **Thursdays add a second post, the weekend carousel** (since 2026-12-12): slot
 `weekend`, "This Weekend in DFW", from four extra crons ending `* * 4` (the
 workflow's "Determine slot" step reads the cron string). It picks

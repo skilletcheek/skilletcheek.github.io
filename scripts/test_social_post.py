@@ -207,8 +207,25 @@ def test_caption():
     check("a quartet is not", SP._kind(picks[0]["event"]), "arts")
 
 
+def test_week():
+    print("the Sunday week-ahead post")
+    wk = SP._week_dates
+    mon_to_fri = ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    check("Sunday -> the next day's Monday to Friday", wk("2026-12-13"), mon_to_fri)
+    check("Thursday -> the Monday after", wk("2026-12-10"), mon_to_fri)
+    check("a Monday -> the following week, never today", wk("2026-12-14")[0], "2026-12-21")
+    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    picks = SP.select_week(events, "2026-12-11", set(), frozenset())
+    days = [p["event"]["date"] for p in picks]
+    check("no pick outside the week", all(d in SP._week_dates("2026-12-11") for d in days), True)
+    check("at most one pick a day", len(days), len(set(days)))
+    text = SP.compose(picks, "2026-12-11", "week")
+    check("headline names the week", "THE WEEK AHEAD IN DFW" in text["facebook"], True)
+    check("links the event directory", "letsdoitdallas.com/event/" in text["facebook"], True)
+
+
 def main():
-    for t in (test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:

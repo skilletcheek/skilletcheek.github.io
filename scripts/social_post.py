@@ -114,7 +114,13 @@ WEEKEND_PICKS = 5        # a carousel has the room a one-image card does not
 # "weekend" is not one of the day's posts but a weekly extra, Thursdays: Saturday
 # and Sunday's best, as a carousel. See _weekend_dates() and WEEKEND_PICKS.
 SLOTS = {"morning": "DFW Today", "midday": "DFW This Afternoon",
-         "afternoon": "Tonight in DFW", "weekend": "This Weekend in DFW"}
+         "afternoon": "Tonight in DFW", "weekend": "This Weekend in DFW",
+         "week": "The Week Ahead in DFW"}
+# Slots that list several days, always as a carousel, one slide a pick. The
+# Sunday one, "week", is Monday to Friday, one pick a day: the weekend has its
+# own post on Thursday. It looks ahead rather than back because the feed holds
+# no attendance or outcomes, so a recap of what happened would be invented.
+MULTI_SLOTS = ("weekend", "week")
 SLOT_ORDER = tuple(SLOTS)
 
 # What Instagram gets. "split" alternates by week, as a two-week test started
@@ -416,10 +422,44 @@ def _weekend_dates(today: str) -> list[str]:
     return [d.strftime("%Y-%m-%d") for d in dates]
 
 
+def _week_dates(today: str) -> list[str]:
+    """The Monday to Friday a "week ahead" post is about: the next Monday
+    strictly after `today` (so a Sunday is the day before it), then four more."""
+    day = datetime.strptime(today, "%Y-%m-%d")
+    mon = day + timedelta(days=(7 - day.weekday()) % 7 or 7)
+    return [(mon + timedelta(days=i)).strftime("%Y-%m-%d") for i in range(5)]
+
+
+def _multi_dates(slot: str, today: str) -> list[str]:
+    return _week_dates(today) if slot == "week" else _weekend_dates(today)
+
+
 def chronological(picks: list[dict]) -> list[dict]:
     """Picks in the order a weekend reads: by day, then start time."""
     return sorted(picks, key=lambda p: (p["event"]["date"],
                                         _hour(p["event"]) if _hour(p["event"]) is not None else 99))
+
+
+def select_week(events: list[dict], today: str, recent: set[str],
+                exclude_names: frozenset[str] = frozenset()) -> list[dict]:
+    """One pick for each weekday of the coming week, best-scored first.
+
+    Venues an earlier day used are penalised for the later ones, and a day
+    with nothing simply has no pick, so a thin week gives a shorter list
+    instead of a repeat.
+    """
+    chosen: list[dict] = []
+    for date in _week_dates(today):
+        used = {v.lower() for p in chosen for v in [p["venue"]] if v}
+        chosen += select_picks(events, today, recent | used,
+                               exclude_names=exclude_names, dates=[date], limit=1)
+    return sorted(chosen, key=lambda p: -p["score"])
+
+
+def select_multi(events: list[dict], today: str, recent: set[str],
+                 exclude_names: frozenset[str], slot: str) -> list[dict]:
+    return (select_week if slot == "week" else select_weekend)(
+        events, today, recent, exclude_names)
 
 
 def select_weekend(events: list[dict], today: str, recent: set[str],
@@ -589,8 +629,9 @@ def _line(pick: dict, index: int, with_day: bool = False) -> str:
 # "today's events" regardless of time of day, there's no separate /today/.
 _CTA = {"morning": "See everything on today",
         "midday": "See what's on this afternoon",
-        "afternoon": "All of tonight", "weekend": "Everything this weekend"}
-_HUB = {"weekend": "this-weekend"}          # every other slot links /tonight/
+        "afternoon": "All of tonight", "weekend": "Everything this weekend",
+        "week": "Every upcoming event"}
+_HUB = {"weekend": "this-weekend", "week": "event"}   # the rest link /tonight/
 
 
 def _short(name: str, limit: int = 45) -> str:
@@ -608,9 +649,10 @@ def _hook(picks: list[dict], slot: str) -> str:
     name, venue = _short(top["event"]["name"]), top["venue"]
     where = (f" at {venue}" if venue and F._is_real_venue(venue)
              and " at " not in name and venue.lower() not in name.lower() else "")
-    if slot == "weekend":
+    if slot in MULTI_SLOTS:
         day = datetime.strptime(top["event"]["date"], "%Y-%m-%d").strftime("%A")
-        return (f"{name}{where} {day}, plus {len(picks) - 1} more this weekend."
+        span = "this weekend" if slot == "weekend" else "this week"
+        return (f"{name}{where} {day}, plus {len(picks) - 1} more {span}."
                 if len(picks) > 1 else f"{name}{where} {day}.")
     more = f", plus {len(picks) - 1} more." if len(picks) > 1 else "."
     return f"{name}{where} {_WHEN[slot]}{more}"
@@ -626,10 +668,10 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
     """
     stamp = datetime.strptime(today, "%Y-%m-%d")
     label = SLOTS[slot]
-    weekend = slot == "weekend"
-    if weekend:
-        d0, d1 = (datetime.strptime(d, "%Y-%m-%d") for d in
-                  (_weekend_dates(today)[0], _weekend_dates(today)[-1]))
+    multi = slot in MULTI_SLOTS
+    if multi:
+        dates = _multi_dates(slot, today)
+        d0, d1 = (datetime.strptime(d, "%Y-%m-%d") for d in (dates[0], dates[-1]))
         span = (d0.strftime("%a %b %d") if d0 == d1 else
                 f"{d0.strftime('%a %b %d')} – {d1.strftime('%a %b %d')}").upper()
         datestamp = span
@@ -637,8 +679,8 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
         span = stamp.strftime("%a %b %d").upper()
         datestamp = stamp.strftime("%a · %b %d · %Y")
     head = f"{label.upper()} — {span}"
-    listed = chronological(picks) if weekend else picks
-    body = "\n".join(_line(p, i, weekend) for i, p in enumerate(listed, 1))
+    listed = chronological(picks) if multi else picks
+    body = "\n".join(_line(p, i, multi) for i, p in enumerate(listed, 1))
     hub = _HUB.get(slot, "tonight")
 
     top = picks[0]
@@ -653,7 +695,8 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
     if deep:
         fb += f"\nMore at {top['venue'] or top['district']} → {deep}"
 
-    base = ["thingstodoindallas", "dallasevents", "dfwweekend"] if weekend else _BASE_TAGS
+    base = (["thingstodoindallas", "dallasevents", "dfwweekend"] if slot == "weekend"
+            else _BASE_TAGS)
     tags = base + [_CAT_TAG[_kind(p["event"])] for p in picks
                          if _kind(p["event"]) in _CAT_TAG]
     seen, ordered = set(), []
@@ -1038,7 +1081,7 @@ def cmd_build(args) -> int:
         return 0
 
     today, slot = _today(), args.slot
-    weekend = slot == "weekend"
+    multi = slot in MULTI_SLOTS
     log = load_posted()
     done = log.get(today, {}).get(slot, {})
     if done.get("facebook") and done.get("instagram"):
@@ -1057,7 +1100,7 @@ def cmd_build(args) -> int:
     events = json.loads((ROOT / "live-events.json").read_text())
     exclude = already_posted_today(log, today, slot)
     recent = recent_venues(log, today, slot)
-    picks = (select_weekend(events, today, recent, exclude) if weekend
+    picks = (select_multi(events, today, recent, exclude, slot) if multi
              else select_picks(events, today, recent, exclude_names=exclude))
     if not picks:
         # Not an error either way. DFW has quiet Mondays (no events), and on
@@ -1077,17 +1120,18 @@ def cmd_build(args) -> int:
     # reward on FB for a format change the way there is on Instagram.
     card = CARD_DIR / f"{today}-{slot}.jpg"
     social_card.render_card(text["headline"], text["datestamp"],
-                            _slide_rows(picks, weekend)[:PICKS], card, font_cache)
+                            _slide_rows(picks, multi)[:PICKS], card, font_cache)
     social_card.verify_card(card)
 
     # Instagram gets whichever of the two native formats ig_format_for() names,
     # built from the same cover-plus-one-slide-per-pick sequence either way.
-    # The weekend post is always a carousel: it is the one people save, and a
-    # five-pick list has no business being squeezed into 11 seconds of video.
-    ig_format = "carousel" if weekend else ig_format_for(today)
+    # The multi-day posts are always carousels: they are the ones people save,
+    # and a five-pick list has no business being squeezed into 11 seconds of
+    # video.
+    ig_format = "carousel" if multi else ig_format_for(today)
     ig_assets = _render_instagram(
-        text, chronological(picks) if weekend else picks, today, slot,
-        font_cache, ig_format, with_day=weekend,
+        text, chronological(picks) if multi else picks, today, slot,
+        font_cache, ig_format, with_day=multi,
         cover_pick=picks[0]["event"]["name"])
 
     removed = prune_cards(today)
