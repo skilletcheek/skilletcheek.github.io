@@ -351,6 +351,10 @@ const ACTIVITIES = [
   // Recreation & attractions (added 2026-07-20)
   { name: "Dallas Arboretum & Botanical Garden", cat: "outdoors", area: "East Dallas", venue: "Dallas Arboretum and Botanical Garden",
     recur: { daily: true }, time: "9:00 AM – 5:00 PM", cost: 20,
+    // Closed by day on Christmas and New Year's Day, open 5-10 PM for Holiday
+    // at Night (per the Arboretum's PR contact, 2026-12-10; the holiday page
+    // lists both dates as 5-10 PM "Holiday Cheer Nights").
+    hoursOn: { "12-25": "5:00 PM – 10:00 PM", "01-01": "5:00 PM – 10:00 PM" },
     desc: "66 acres of display gardens on the shore of White Rock Lake, with seasonal shows (Dallas Blooms in spring, Autumn at the Arboretum's pumpkin village in fall).",
     url: "https://www.dallasarboretum.org" },
   { name: "Perot Museum of Nature and Science", cat: "family", area: "Victory Park, Dallas", venue: "Perot Museum of Nature and Science",

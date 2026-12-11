@@ -22,9 +22,23 @@ function _nthWeekday(date) { return Math.floor((date.getDate() - 1) / 7) + 1; }
 // run is Oct 29 - Nov 1), so this can't be expressed as a fixed day-of-month.
 const _DAYS_TO_MONDAY = { 4: 4, 5: 3, 6: 2, 0: 1 };
 
+/* hoursOn: { "MM-DD": "5:00 PM – 10:00 PM" | null } on a recurring entry
+   overrides its time on those dates; null means closed that day. Added
+   2026-12-11 for the Arboretum, which the venue says is closed by day on
+   Dec 25 and Jan 1 and open 5-10 PM for Holiday at Night. */
+function _hoursOn(activity, date) {
+  const h = activity.hoursOn;
+  return h && Object.prototype.hasOwnProperty.call(h, _mmdd(date)) ? h[_mmdd(date)] : undefined;
+}
+function _withHours(activity, date) {
+  const t = _hoursOn(activity, date);
+  return t === undefined ? activity : { ...activity, time: t };
+}
+
 function happensOn(activity, date) {
   const r = activity.recur;
   if (!r) return false;
+  if (_hoursOn(activity, date) === null) return false;
   const dow = date.getDay();
   if (r.daily) return true;
   if (r.weekly) return r.weekly.includes(dow);
@@ -319,7 +333,7 @@ function sponsoredForDate(date) {
   return SPONSORED
     .filter((s) => !s.sponsorUntil || s.sponsorUntil >= iso)
     .filter((s) => happensOn(s, date))
-    .map((s) => ({ ...s, source: "sponsored", sponsor: s.sponsor || "Sponsored" }));
+    .map((s) => ({ ..._withHours(s, date), source: "sponsored", sponsor: s.sponsor || "Sponsored" }));
 }
 
 /* A single render asks for the day's list up to four times (grid, radar, ON NOW
@@ -331,7 +345,7 @@ let _dayCache = { key: null, list: null };
 function baseListForDate(date) {
   const key = isoDate(date) + "|" + state.liveStamp;
   if (_dayCache.key === key) return _dayCache.list;
-  const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ...a, source: "curated" }));
+  const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ..._withHours(a, date), source: "curated" }));
   const seen = new Set(curated.map((c) => c.name.toLowerCase()));
   const liveClean = state.live.filter((l) => !seen.has((l.name || "").toLowerCase()));
   _dayCache = { key, list: [...curated, ...liveClean] };
