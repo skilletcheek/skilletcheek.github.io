@@ -118,6 +118,44 @@ def test_build_skips_when_late():
         SP._creds, SP._outside_window, SP.POSTED_FILE, SP.CARD_DIR = real
 
 
+def test_format_split():
+    print("instagram format alternates in weekly blocks from SPLIT_START")
+    real = SP.IG_FORMAT
+    SP.IG_FORMAT = "split"
+    try:
+        f = SP.ig_format_for
+        check("before the test starts -> reel", f("2026-12-11"), "reel")
+        check("first day -> carousel", f("2026-12-12"), "carousel")
+        check("day 7 of block one -> carousel", f("2026-12-18"), "carousel")
+        check("first day of block two -> reel", f("2026-12-19"), "reel")
+        check("last day of block two -> reel", f("2026-12-25"), "reel")
+        check("block three -> carousel", f("2026-12-26"), "carousel")
+        SP.IG_FORMAT = "reel"
+        check("a fixed setting wins", f("2026-12-12"), "reel")
+    finally:
+        SP.IG_FORMAT = real
+
+
+def test_carousel_renders():
+    print("the carousel path still renders and verifies")
+    import social_card
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    import collections
+    today = collections.Counter(e["date"] for e in events).most_common(1)[0][0]
+    picks = SP.select_picks(events, today, set())
+    text = SP.compose(picks, today, "afternoon")
+    real = SP.CARD_DIR
+    SP.CARD_DIR = tmp
+    try:
+        out = SP._render_instagram(text, picks, today, "afternoon", tmp / "fonts", "carousel")
+        check("a cover plus one slide per pick", len(out), len(picks) + 1)
+        for path in out:
+            social_card.verify_card(path)
+    finally:
+        SP.CARD_DIR = real
+
+
 def test_caption():
     print("caption: hook first, five hashtags, comedy named as comedy")
     def pick(name, area, cat, venue):
@@ -137,7 +175,7 @@ def test_caption():
 
 
 def main():
-    for t in (test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:

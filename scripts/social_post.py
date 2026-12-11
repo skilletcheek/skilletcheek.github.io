@@ -114,19 +114,30 @@ SLOTS = {"morning": "DFW Today", "midday": "DFW This Afternoon",
          "afternoon": "Tonight in DFW"}
 SLOT_ORDER = tuple(SLOTS)
 
-# What Instagram gets. "reel" since 2026-09-10; "carousel" is the previous
-# behaviour, kept whole and one word away.
-#
-# A carousel outperforms a single image, which is why the 2026-09-05 switch
-# happened -- but both are FEED posts, shown mostly to people who already
-# follow the account. A Reel is the only native format Instagram pushes to
-# people who don't, which is the entire problem for an account this new.
-# Facebook is untouched either way: it keeps render_card()'s single dense
-# image, whose caption already carries all three picks as text.
+# What Instagram gets. "split" alternates by week, as a two-week test started
+# 2026-12-12: a still-text Reel had 0-12 views on a 4-follower account, and a
+# carousel is the format people save. Compare saves and shares per post in
+# Instagram Insights, then set this to "reel" or "carousel" to settle it.
+# Each logged post records its format in social/posted.json.
 #
 # Never both in one slot. The reel and the carousel would be the same three
 # picks posted twice within a minute of each other.
-IG_FORMAT = "reel"
+IG_FORMAT = "split"
+SPLIT_START = "2026-12-12"      # first day of the first block (a carousel)
+SPLIT_DAYS = 7                  # block length; carousel, reel, carousel, ...
+
+
+def ig_format_for(today: str) -> str:
+    """The Instagram format for a date: IG_FORMAT, or under "split" a
+    carousel in the first SPLIT_DAYS from SPLIT_START, a reel in the next, and
+    so on. A date before the start gets the reel, the previous behaviour."""
+    if IG_FORMAT != "split":
+        return IG_FORMAT
+    days = (datetime.strptime(today, "%Y-%m-%d")
+            - datetime.strptime(SPLIT_START, "%Y-%m-%d")).days
+    if days < 0:
+        return "reel"
+    return "carousel" if (days // SPLIT_DAYS) % 2 == 0 else "reel"
 
 
 # ------------------------------------------------------------ graph client
@@ -877,7 +888,7 @@ def _slide_rows(picks: list[dict]) -> list[dict]:
 
 
 def _render_instagram(text: dict, picks: list[dict], today: str, slot: str,
-                      font_cache: Path) -> list[Path]:
+                      font_cache: Path, fmt: str) -> list[Path]:
     """Render Instagram's media and return what must be live on Pages.
 
     Both formats are the same sequence of slides -- a cover, then one per
@@ -891,7 +902,7 @@ def _render_instagram(text: dict, picks: list[dict], today: str, slot: str,
     rows = _slide_rows(picks)
     n = len(rows)
 
-    if IG_FORMAT == "carousel":
+    if fmt == "carousel":
         out = [CARD_DIR / f"{today}-{slot}-ig0.jpg"]
         social_card.render_cover_slide(text["headline"], text["datestamp"],
                                        n, out[0], font_cache,
@@ -907,8 +918,8 @@ def _render_instagram(text: dict, picks: list[dict], today: str, slot: str,
             out.append(slide)
         return out
 
-    if IG_FORMAT != "reel":
-        raise ValueError(f"IG_FORMAT is {IG_FORMAT!r}; expected 'reel' or 'carousel'")
+    if fmt != "reel":
+        raise ValueError(f"Instagram format is {fmt!r}; expected 'reel' or 'carousel'")
 
     size = (social_card.REEL_W, social_card.REEL_H)
     shared = dict(size=size, safe_bottom=social_card.REEL_SAFE_BOTTOM,
@@ -984,16 +995,17 @@ def cmd_build(args) -> int:
                             _slide_rows(picks), card, font_cache)
     social_card.verify_card(card)
 
-    # Instagram gets whichever of the two native formats IG_FORMAT names,
+    # Instagram gets whichever of the two native formats ig_format_for() names,
     # built from the same cover-plus-one-slide-per-pick sequence either way.
-    ig_assets = _render_instagram(text, picks, today, slot, font_cache)
+    ig_format = ig_format_for(today)
+    ig_assets = _render_instagram(text, picks, today, slot, font_cache, ig_format)
 
     removed = prune_cards(today)
 
     plan = {"date": today, "slot": slot, "card": str(card.relative_to(ROOT)),
             "card_url": f"{SITE}/social/cards/{today}-{slot}.jpg",
             "card_bytes": card.stat().st_size,
-            "ig_format": IG_FORMAT,
+            "ig_format": ig_format,
             "ig_assets": [{"url": f"{SITE}/social/cards/{a.name}",
                           "bytes": a.stat().st_size} for a in ig_assets],
             "facebook": text["facebook"], "instagram": text["instagram"],
@@ -1004,7 +1016,7 @@ def cmd_build(args) -> int:
     print(f"picked {len(picks)} for {today} [{slot}] (scores {plan['scores']}):")
     for name in plan["picks"]:
         print(f"  - {name}")
-    print(f"rendered {IG_FORMAT} for Instagram: "
+    print(f"rendered {ig_format} for Instagram: "
           + ", ".join(a.name for a in ig_assets))
     if removed:
         print(f"pruned {removed} card(s) older than {KEEP_DAYS} days")

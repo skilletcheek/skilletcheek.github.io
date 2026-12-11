@@ -1051,7 +1051,15 @@ Facebook has no such constraint: `/{page-id}/photos` takes a multipart upload
 (`render_card()`, all three picks) — its caption already carries the full text
 and there's no algorithmic reward on FB for a format change.
 
-**Instagram gets a Reel, since 2026-09-10** (`IG_FORMAT` in `social_post.py`;
+**Instagram alternates carousel and Reel by week, since 2026-12-12**
+(`IG_FORMAT = "split"`, `ig_format_for()`, `SPLIT_START`, `SPLIT_DAYS`): a
+two-week test, because the still-text Reels had 0-12 views on a 4-follower
+account. Dec 12-18 is a carousel, Dec 19-25 a Reel. Each post's format is in
+`social/posted.json`; compare **saves and shares** per post in Instagram
+Insights, then set `IG_FORMAT` to `"reel"` or `"carousel"` to settle it. The
+two paragraphs below describe each format.
+
+**Instagram's Reel, since 2026-09-10** (`IG_FORMAT` in `social_post.py`;
 set it to `"carousel"` to restore exactly what ran between 2026-09-05 and
 then). It is the same cover-plus-one-slide-per-pick sequence the carousel
 used, drawn at 9:16 and muxed into a ~11s MP4 by `render_reel()`, posted with
