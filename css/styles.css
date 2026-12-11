@@ -815,6 +815,16 @@ body.ads .ad-leader { display: block; }
   border-radius: 0; padding: 12px 14px; font-family: var(--mono); font-size: 12px; letter-spacing: .04em;
 }
 .nl-form input:focus { border-color: var(--em-dim); }
+/* follow + share strip, generated into index.html by write_home_social() */
+.social-cta {
+  display: flex; justify-content: space-between; align-items: center; gap: 22px; flex-wrap: wrap;
+  padding: 34px var(--pad); border-bottom: 1px solid var(--line);
+  background: radial-gradient(600px 200px at 92% 50%, rgba(14, 58, 47, .35), transparent 70%), var(--bg);
+}
+.sc-copy h2 { font-size: clamp(1.2rem, 2.6vw, 1.7rem); letter-spacing: .02em; }
+.sc-copy p { margin: 6px 0 0; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; color: var(--silver); }
+.sc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
 .btn {
   cursor: pointer; background: transparent; color: var(--silver); border: 1px solid var(--line);
   border-radius: 0; padding: 11px 16px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em;
