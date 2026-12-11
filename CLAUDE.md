@@ -298,6 +298,24 @@ venue-token equality-or-subset AND start times within 90 minutes.
 
 - Every clause is load-bearing. Dropping the title-token check merged two
   different comedians playing the same room at the same nominal time.
+- **Seasonal words are not a shared title word, since 2026-12-01.**
+  `_SEASONAL` (holiday, christmas, xmas, festive, winter, new, year(s), eve,
+  nye, merry, santa) is removed from the title tokens by `_title_tokens()`,
+  title side only — `_venue_tokens()` is untouched. A single-venue source
+  always passes the venue clause, so "holiday" alone merged two different
+  Lost Oak events 30 and 60 minutes apart. Two cases are deliberate:
+  a title made **only** of seasonal words ("Christmas Eve") keeps them, or
+  identical all-seasonal titles could never merge in `js/sources.js`, which
+  has no identical-title pass; and titles sharing **only** a seasonal word
+  still merge when the venue tokens are **equal** (not a subset) and both
+  start times are known and **the same minute**. That is the narrow case
+  where two sources word one show differently. Near misses are listed twice,
+  which is visible; a wrong merge loses an event, which the orphan audit
+  cannot see. Over 2,518 rows on 2026-12-01 (curated + live feed + every
+  keyless source) the change kept exactly the two Lost Oak rows and nothing
+  else, the exact-minute branch fired 0 times, and Python and the
+  `sources.js` loop (run in Chromium) kept the same 1,497 rows. Mirrored as
+  `_SEASONAL` / `_titleTokens()` / `_sameEvent()` in `js/sources.js`.
 - The 90-minute window deliberately keeps a 2 PM matinee separate from the
   8 PM show. Don't collapse it back to a name+date key — that silently ate
   14% of events when `sources.js` did exactly that.
@@ -674,11 +692,12 @@ Its JSON-LD has no time-of-day and no ticket link; both are
   **One venue for every row means dedupe's venue clause always passes**, so
   any shared title word within 90 minutes merges two different events: the
   daily all-day "Lost Oak Holiday Village" swallowed all eight "Holiday
-  Elevated Tasting" rows until it was skipped, and two more pairs still merge
+  Elevated Tasting" rows until it was skipped, and two more pairs merged
   (a "Holiday Celebration" into a tasting half an hour earlier; "Christmas
-  Music Bingo" into a "Candlelight Christmas Tour"). Same weakness as
-  CivicPlus with a bare city; check the dropped pairs before adding a
-  single-venue source.
+  Music Bingo" into a "Candlelight Christmas Tour") until seasonal words
+  stopped counting as a shared title word — see "Dedupe". Any other shared
+  word still merges them. Same weakness as CivicPlus with a bare city; check
+  the dropped pairs before adding a single-venue source.
 - Adding an ICS feed: try `<site>/events/?ical=1`, then
   `/wp-json/tribe/events/v1/events`. **Confirm the content-type is
   `text/calendar`** — several DFW sites answer 200 with an HTML page.
