@@ -617,6 +617,35 @@ _CAT_TAG = {"music": "dallasmusic", "food": "dallasfood", "arts": "dallasarts",
 # the kinds of the first picks.
 _BASE_TAGS = ["thingstodoindallas", "dallasevents", "dfw"]
 MAX_TAGS = 5
+MAX_MENTIONS = 5        # @-mentions per Instagram caption; the limit is 20, but
+                        # a caption that is mostly tags reads as spam
+
+
+def load_handles() -> dict[str, str]:
+    """venue slug -> Instagram handle, from social-handles.json (DATA).
+
+    A malformed entry is dropped with a warning rather than posted: a mention
+    that is not a real handle tags nobody, and one that is the wrong handle
+    tags a stranger. The file is public, so nothing private belongs in it.
+    """
+    f = ROOT / "social-handles.json"
+    if not f.exists():
+        return {}
+    try:
+        raw = json.loads(f.read_text()).get("venues", {})
+    except (ValueError, AttributeError) as exc:
+        print(f"WARNING: social-handles.json unreadable ({exc}); no mentions",
+              file=sys.stderr)
+        return {}
+    out = {}
+    for slug, handle in raw.items():
+        h = str(handle).strip().lstrip("@")
+        if re.fullmatch(r"[A-Za-z0-9._]{1,30}", h):
+            out[slug] = h
+        else:
+            print(f"WARNING: social-handles.json: {slug!r} -> {handle!r} is not "
+                  f"an Instagram handle; skipped", file=sys.stderr)
+    return out
 _WHEN = {"morning": "today", "midday": "this afternoon",
          "afternoon": "tonight"}
 
@@ -672,6 +701,24 @@ def _hook(picks: list[dict], slot: str) -> str:
     return f"{name}{where} {_WHEN[slot]}{more}"
 
 
+def _mention_lines(body: str, listed: list[dict]) -> str:
+    """The Instagram body, with a venue's @handle after its line when we have
+    one. A mention notifies the venue, which is the only way a small account
+    reaches another audience. Instagram only: Facebook's API cannot tag a Page
+    from caption text, and a literal "@handle" there is just noise."""
+    handles = load_handles()
+    lines, used, seen = body.split("\n"), 0, set()
+    for i, pick in enumerate(listed):
+        h = handles.get(pick.get("venue_slug") or "")
+        # Each pick is two lines: the name, then "when · where".
+        at = i * 2 + 1
+        if h and at < len(lines) and used < MAX_MENTIONS and h.lower() not in seen:
+            lines[at] += f" @{h}"
+            used += 1
+            seen.add(h.lower())
+    return "\n".join(lines)
+
+
 def compose(picks: list[dict], today: str, slot: str) -> dict:
     """Facebook and Instagram captions for one of SLOTS.
 
@@ -720,7 +767,8 @@ def compose(picks: list[dict], today: str, slot: str) -> dict:
             seen.add(tag)
             ordered.append("#" + tag)
     ordered = ordered[:MAX_TAGS]
-    ig = (f"{hook}\n\n{head}\n\n{body}\n\n"
+    ig_body = _mention_lines(body, listed)
+    ig = (f"{hook}\n\n{head}\n\n{ig_body}\n\n"
           f"Send this to whoever you'd go with.\nFull list at letsdoitdallas.com/{hub} — "
           f"link in bio.\n\n" + " ".join(ordered))
 
@@ -1262,10 +1310,31 @@ def cmd_publish(args) -> int:
     return 1 if failures else 0
 
 
+def cmd_handles(_args) -> int:
+    """List the venues the feed books most that have no handle yet, so the
+    file can be filled in from the top. Prints; changes nothing."""
+    have = load_handles()
+    events = json.loads((ROOT / "live-events.json").read_text())
+    count: dict[str, list] = {}
+    for ev in events:
+        venue, _street, _city = F._split_area(ev["area"])
+        if venue and F._is_real_venue(venue):
+            slug = F._venue_slug(venue)
+            if _page_exists(f"venue/{slug}"):
+                count.setdefault(slug, [venue, 0])[1] += 1
+    todo = sorted(((c, slug) for slug, c in count.items() if slug not in have),
+                  key=lambda t: -t[0][1])
+    print(f"{len(have)} handle(s) on file; {len(todo)} venue page(s) without one:\n")
+    for (venue, n), slug in todo:
+        print(f"  {n:3d} events  {slug:45s} {venue}")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check", help="verify token, Page and Instagram linkage")
+    sub.add_parser("handles", help="list busy venues with no Instagram handle on file")
     for name in ("build", "publish"):
         p = sub.add_parser(name)
         p.add_argument("--plan", default="social-plan.json")
@@ -1281,7 +1350,8 @@ def main() -> int:
         else:
             p.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
-    return {"check": cmd_check, "build": cmd_build, "publish": cmd_publish}[args.cmd](args)
+    return {"check": cmd_check, "build": cmd_build, "publish": cmd_publish,
+            "handles": cmd_handles}[args.cmd](args)
 
 
 if __name__ == "__main__":

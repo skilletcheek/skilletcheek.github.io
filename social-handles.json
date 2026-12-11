@@ -1,0 +1,4 @@
+{
+  "_readme": "DATA: venue page slug -> that venue's Instagram handle, for @-mentions in Instagram captions (scripts/social_post.py). PUBLIC: this file is served at letsdoitdallas.com/social-handles.json, so public business handles only. Add a handle only after opening instagram.com/<handle> and confirming it is the venue's own official account; a wrong one tags a stranger. Slugs are the /venue/<slug>/ folder names; `python3 scripts/social_post.py handles` lists the busiest venues that still lack one. At most MAX_MENTIONS (5) are used per post, and only for venues that post actually features.",
+  "venues": {}
+}

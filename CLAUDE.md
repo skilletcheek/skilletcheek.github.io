@@ -1225,6 +1225,17 @@ matters. Only an outside trigger (something that calls `workflow_dispatch`
 on time) would make the hour reliable. `morning` and `midday` still work from
 a manual dispatch. To pause posting, comment out the `cron:` lines.
 
+**Venue @-mentions** (since 2026-12-11): `social-handles.json` maps a
+`/venue/<slug>/` folder to that venue's Instagram handle, and
+`_mention_lines()` appends it to the venue's line in the **Instagram** caption
+only (at most `MAX_MENTIONS`, 5). It starts empty and does nothing until
+filled. It is **public data** (served at `/social-handles.json`) and a wrong
+handle tags a stranger, so add one only after opening the profile and
+confirming it is the venue's own account. `python3 scripts/social_post.py
+handles` lists the busiest venue pages still missing one. Malformed handles are
+skipped with a warning. It does not use Instagram's photo `user_tags`, which
+need pixel coordinates on each slide.
+
 **Fridays add a free-this-weekend carousel** (since 2026-12-11): slot `free`,
 the weekend's `cost == 0` events, spread over Saturday and Sunday as the
 Thursday post is, linking `/free-events/`. Four crons ending `* * 5`. It posts

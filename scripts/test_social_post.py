@@ -239,8 +239,32 @@ def test_free():
         check("free hashtag", "#freethingstodoindallas" in text["instagram"], True)
 
 
+def test_mentions():
+    print("venue @-mentions")
+    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    picks = SP.select_picks(events, "2026-12-11", set())
+    slug = picks[0]["venue_slug"]
+    real = SP.load_handles
+    try:
+        SP.load_handles = lambda: {}
+        none = SP.compose(picks, "2026-12-11", "afternoon")
+        check("no handles, no mentions", "@" in none["instagram"], False)
+        SP.load_handles = lambda: {slug: "testvenue"}
+        text = SP.compose(picks, "2026-12-11", "afternoon")
+        check("handle follows its venue's line", f"@testvenue" in text["instagram"], True)
+        check("Facebook never gets one", "@testvenue" in text["facebook"], False)
+        check("caption is otherwise unchanged",
+              text["instagram"].replace(" @testvenue", ""), none["instagram"])
+        SP.load_handles = lambda: {slug: "testvenue", **{f"x{i}": f"h{i}" for i in range(9)}}
+        many = SP.compose(picks, "2026-12-11", "afternoon")["instagram"]
+        check("never more than MAX_MENTIONS", many.count("@") <= SP.MAX_MENTIONS, True)
+    finally:
+        SP.load_handles = real
+    check("the shipped file parses", isinstance(SP.load_handles(), dict), True)
+
+
 def main():
-    for t in (test_free, test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_mentions, test_free, test_week, test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:
