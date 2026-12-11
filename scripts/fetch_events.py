@@ -2258,6 +2258,9 @@ _LISTING_HOSTS = (
     "livenation.com", "bandsintown.com", "songkick.com", "meetup.com",
     "facebook.com", "instagram.com", "allevents.in", "do214.com",
     "dallasites101.com", "whatsupfortworth.com", "speakeasygo.com",
+    # Speakeasy's short domain and Punchup's per-club box offices, both seen
+    # first in submitted links (2026-12-11). Mirrored in js/app.js.
+    "spkeasy.com", "punchup.live",
 )
 
 

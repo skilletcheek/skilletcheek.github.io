@@ -108,6 +108,11 @@ const SPONSORED = [
                                           cross the month boundary -- see
                                           happensOn() in app.js)
 
+   date limits, on any recur type (all optional, "YYYY-MM-DD", inclusive):
+     startsOn / endsOn                 -> first and last day it can show
+     closed:[[from, to], ...]          -> dated closures (holiday breaks)
+   hoursOn:{ "MM-DD": time | null }    -> yearly per-date hours; null = closed
+
    venue: the room or place that hosts it, named as the schema.org Event's
    organizer and location (updateSeo() in app.js). `area` is a neighbourhood
    and can't do that job. The organizer's url is the entry's `url`, so set
@@ -357,6 +362,29 @@ const ACTIVITIES = [
     hoursOn: { "12-25": "5:00 PM – 10:00 PM", "01-01": "5:00 PM – 10:00 PM" },
     desc: "66 acres of display gardens on the shore of White Rock Lake, with seasonal shows (Dallas Blooms in spring, Autumn at the Arboretum's pumpkin village in fall).",
     url: "https://www.dallasarboretum.org" },
+  // Deep Ellum Community Center, 2528 Elm St Suite A. Submitted by the Deep
+  // Ellum Foundation 2026-12-10; hours, closure and the Jan 6 restart checked
+  // on deepellum.community 2026-12-11. The closure is that year's -- a dated
+  // range, so it can't silently repeat; recheck next December.
+  { name: "When You Go Down in Deep Ellum — Free History Exhibit", cat: "arts", area: "Deep Ellum, Dallas",
+    venue: "Deep Ellum Community Center",
+    recur: { weekly: [0, 3, 4, 5, 6] }, time: "12:00 PM – 7:00 PM", cost: 0,
+    closed: [["2026-12-23", "2027-01-05"]],
+    desc: "The Deep Ellum Community Center's free permanent exhibit: 150+ years of neighborhood history, from 1873 on, made with Dr. Alan Govenar. Open Wednesday–Sunday, noon–7 PM.",
+    url: "https://deepellum.community/" },
+  // No end date published for this one -- drop it when the gallery changes.
+  { name: "Dallas Amplified: Top 25 — Upstairs Gallery", cat: "arts", area: "Deep Ellum, Dallas",
+    venue: "Deep Ellum Community Center",
+    recur: { weekly: [0, 3, 4, 5, 6] }, time: "12:00 PM – 7:00 PM", cost: 0,
+    closed: [["2026-12-23", "2027-01-05"]],
+    desc: "A free photography exhibit inspired by D Magazine's list of the 25 most influential Dallas recording artists of the last 25 years — Erykah Badu, Old 97's, St. Vincent, Leon Bridges and more — shot by Mike Brooks, Jason Janik, Erin Nicole Parisi and Andrew Sherman. Upstairs at the Deep Ellum Community Center, Wednesday–Sunday, noon–7 PM.",
+    url: "https://deepellum.community/" },
+  { name: "Free Guitar Lessons with Swan Strings", cat: "music", area: "Deep Ellum, Dallas",
+    venue: "Deep Ellum Community Center",
+    recur: { weekly: [3, 5] }, time: "6:00 PM – 7:00 PM", cost: 0,
+    startsOn: "2027-01-06",
+    desc: "Free guitar lessons from Swan Strings at the Deep Ellum Community Center, Wednesdays and Fridays. Bring a guitar if you have one; loaners are first come, first served.",
+    url: "https://deepellum.community/free-guitar-lessons-with-swan-strings/" },
   { name: "Perot Museum of Nature and Science", cat: "family", area: "Victory Park, Dallas", venue: "Perot Museum of Nature and Science",
     recur: { daily: true }, time: "10:00 AM – 5:00 PM", cost: 25,
     desc: "Five floors of hands-on science — dinosaurs, a shake-table earthquake, and a birding-to-space sweep — in the striking cube downtown.",

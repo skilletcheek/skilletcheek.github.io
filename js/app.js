@@ -39,6 +39,13 @@ function happensOn(activity, date) {
   const r = activity.recur;
   if (!r) return false;
   if (_hoursOn(activity, date) === null) return false;
+  // Dated limits: startsOn/endsOn and closed:[[from, to]], "YYYY-MM-DD",
+  // inclusive. Unlike hoursOn's "MM-DD" these don't repeat every year, which
+  // is what a one-off holiday closure or a class that starts in January needs.
+  const iso = isoDate(date);
+  if (activity.startsOn && iso < activity.startsOn) return false;
+  if (activity.endsOn && iso > activity.endsOn) return false;
+  if ((activity.closed || []).some(([a, b]) => iso >= a && iso <= b)) return false;
   const dow = date.getDay();
   if (r.daily) return true;
   if (r.weekly) return r.weekly.includes(dow);
@@ -833,6 +840,9 @@ const LISTING_HOSTS = [
   "livenation.com", "bandsintown.com", "songkick.com", "meetup.com",
   "facebook.com", "instagram.com", "allevents.in", "do214.com",
   "dallasites101.com", "whatsupfortworth.com", "speakeasygo.com",
+  // Speakeasy's short domain and Punchup's per-club box offices, both seen
+  // first in submitted links (2026-12-11). Mirrored in fetch_events.py.
+  "spkeasy.com", "punchup.live",
 ];
 /* Mirrors _is_real_venue() + _PLACE_WORDS in fetch_events.py, for the one job
    this layer needs it for: deciding whether splitArea()'s venue can stand in as
