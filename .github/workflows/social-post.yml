@@ -21,12 +21,19 @@ on:
     - cron: "0 13 * * *"
     - cron: "0 16 * * *"
     - cron: "0 19 * * *"
+    # Thursdays only: the weekend carousel, same attempts-not-times logic.
+    # Distinct minutes keep these strings unique, which is how the "Determine
+    # slot" step tells them from the daily ones.
+    - cron: "30 10 * * 4"
+    - cron: "30 13 * * 4"
+    - cron: "30 16 * * 4"
+    - cron: "30 19 * * 4"
   workflow_dispatch:
     inputs:
       slot:
-        description: "Which post to run (a schedule always runs afternoon, 'Tonight in DFW')"
+        description: "Which post to run (a schedule runs 'afternoon', or 'weekend' on the Thursday crons)"
         type: choice
-        options: [morning, midday, afternoon]
+        options: [morning, midday, afternoon, weekend]
         default: afternoon
       dry_run:
         description: "Build the card and captions, print them, post nothing"
@@ -67,7 +74,11 @@ jobs:
 
       - name: Determine slot
         id: slot
-        run: echo "slot=${{ inputs.slot || 'afternoon' }}" >> "$GITHUB_OUTPUT"
+        run: |
+          case "${{ github.event.schedule }}" in
+            *" * * 4") echo "slot=weekend" >> "$GITHUB_OUTPUT" ;;
+            *)         echo "slot=${{ inputs.slot || 'afternoon' }}" >> "$GITHUB_OUTPUT" ;;
+          esac
 
       # ffmpeg assembles the reel. It is NOT preinstalled on ubuntu-latest --
       # assumed it was on 2026-09-10 and a dry run on a throwaway branch

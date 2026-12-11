@@ -156,6 +156,39 @@ def test_carousel_renders():
         SP.CARD_DIR = real
 
 
+def test_weekend():
+    print("the Thursday weekend post")
+    wd = SP._weekend_dates
+    check("Thursday -> next Saturday and Sunday", wd("2026-12-17"), ["2026-12-19", "2026-12-20"])
+    check("Friday -> the same weekend", wd("2026-12-18"), ["2026-12-19", "2026-12-20"])
+    check("Saturday -> Saturday and Sunday", wd("2026-12-19"), ["2026-12-19", "2026-12-20"])
+    check("Sunday -> that day alone", wd("2026-12-20"), ["2026-12-20"])
+    check("Monday -> the coming weekend", wd("2026-12-14"), ["2026-12-19", "2026-12-20"])
+
+    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    if not any(e["date"] == "2026-12-19" for e in events):
+        print("  (feed has no Dec 19; skipping the real-feed checks)")
+        return
+    dates = wd("2026-12-17")
+    picks = SP.select_weekend(events, "2026-12-17", set())
+    check("five picks", len(picks), SP.WEEKEND_PICKS)
+    check("both days are in it", {p["event"]["date"] for p in picks}, set(dates))
+    check("best-scored first", [p["score"] for p in picks],
+          sorted((p["score"] for p in picks), reverse=True))
+    check("all on Saturday or Sunday", {p["event"]["date"] for p in picks} <= set(dates), True)
+    check("no venue twice", len({p["venue"] for p in picks}), len(picks))
+    text = SP.compose(picks, "2026-12-17", "weekend")
+    first = text["instagram"].split("\n")[0]
+    check("hook names a day and the rest", ("Saturday" in first or "Sunday" in first)
+          and first.endswith("plus 4 more this weekend."), True)
+    check("links the weekend hub", "letsdoitdallas.com/this-weekend/" in text["facebook"], True)
+    check("headline", text["headline"], "This Weekend in DFW")
+    check("datestamp spans both days", text["datestamp"], "SAT DEC 19 – SUN DEC 20")
+    check("five hashtags at most", text["instagram"].count("#") <= 5, True)
+    order = [p["event"]["date"] for p in SP.chronological(picks)]
+    check("slides run Saturday then Sunday", order, sorted(order))
+
+
 def test_caption():
     print("caption: hook first, five hashtags, comedy named as comedy")
     def pick(name, area, cat, venue):
@@ -175,7 +208,7 @@ def test_caption():
 
 
 def main():
-    for t in (test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
+    for t in (test_weekend, test_format_split, test_carousel_renders, test_caption, test_out_of_order_slots, test_dallas_date_guard, test_build_skips_when_late):
         t()
         print()
     if FAILURES:

@@ -1201,6 +1201,18 @@ matters. Only an outside trigger (something that calls `workflow_dispatch`
 on time) would make the hour reliable. `morning` and `midday` still work from
 a manual dispatch. To pause posting, comment out the `cron:` lines.
 
+**Thursdays add a second post, the weekend carousel** (since 2026-12-12): slot
+`weekend`, "This Weekend in DFW", from four extra crons ending `* * 4` (the
+workflow's "Determine slot" step reads the cron string). It picks
+`WEEKEND_PICKS` (5) with `select_weekend()` -- three from Saturday, two from
+Sunday, because scoring the whole weekend put all five on Saturday -- and is
+always an Instagram carousel (a cover, then one slide per pick, Saturday first,
+each marked SAT or SUN); Facebook gets the one-image card of the top three and
+a caption listing all five. It links `/this-weekend/`, runs inside the same
+7 AM-6 PM window, and is logged in `posted.json` under its own slot, so it
+never blocks or repeats the daily post. `_weekend_dates()` mirrors
+`_this_weekend()`: a Sunday is that day alone.
+
 **Caption and card rules** (same date): the first caption line is a hook
 naming the top pick (`_hook()`); at most `MAX_TAGS` (5) hashtags, Instagram's
 limit; stand-up is labelled Comedy via the `/things-to-do/comedy/` matcher
