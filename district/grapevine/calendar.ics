@@ -10,6 +10,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
+ -details-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
+LOCATION:Gaylord Texan · Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=ice-featuring-harry-potte
+ r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
+DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
+ t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
+ rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
+  breathtaking frozen displays\, two-story ice slides\, and interactive hol
+  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
  e-76051|8-00-am-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T140000Z
@@ -1184,6 +1200,38 @@ DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \,
  ractive theater with a rotating lineup of North Texas talent\, the experie
  nce unfolds around guests as they explore\, featuring music\, dance\, come
  d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:stem-saturday|grapevine-public-library-1201-municipal-way-grapevine|11-
+ 00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T170000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T200000Z
+SUMMARY:STEM Saturday
+LOCATION:Grapevine Public Library
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=stem-saturday%7Cgrapevine
+ -public-library-1201-municipal-way-grapevine%7C11-00-am
+DESCRIPTION:STEM Saturdays are on the fourth Saturday of each month and are
+  targeted to elementary school ages. Topics vary\; no registration is need
+ ed. Ages 5+ please. December 26\, 2026 11:00 AM - 12:00 PM Grapevine Publi
+ c Library 1201 Municipal WayGrapevine\, TX 76051 https://www.grapevinete 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:recording-studio-attended|grapevine|12-00-pm-2026-12-26@letsdoitdallas.
+ com
+DTSTAMP:20261226T180000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T210000Z
+SUMMARY:Recording Studio Attended
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=recording-studio-attended
+ %7Cgrapevine%7C12-00-pm
+DESCRIPTION:Interested in podcasting or recording music? Come learn how to 
+ use the library’s Recording Studio! To reserve and use the Recording Stu
+ dio\, you must first complete a mandatory orientation. Orientations are of
+ fered on Saturdays from 12 to 4 pm. No registration or appointment neede 
+ — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
