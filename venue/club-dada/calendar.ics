@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:junhee|club-dada-dallas|7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Junhee
-LOCATION:Club Dada · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=junhee%7Cclub-dada-dallas
- %7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/club-dada/
-END:VEVENT
-BEGIN:VEVENT
 UID:wishy|club-dada-dallas|8-00-pm-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261217T020000Z
 DTSTART:20261217T020000Z
@@ -31,6 +19,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=wishy%7Cclub-dada-dallas%
  7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/club-dada/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalloid-team-effort-recked|club-dada-dallas|5-30-pm-2026-12-19@letsdo
+ itdallas.com
+DTSTAMP:20261219T233000Z
+DTSTART:20261219T233000Z
+DTEND:20261220T023000Z
+SUMMARY:metalloid\, team effort\, Recked
+LOCATION:Club Dada · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=metalloid-team-effort-rec
+ ked%7Cclub-dada-dallas%7C5-30-pm
+DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
+ allas.com/venue/club-dada/
 END:VEVENT
 BEGIN:VEVENT
 UID:pepe-tovar|club-dada-dallas|9-00-pm-2026-12-20@letsdoitdallas.com

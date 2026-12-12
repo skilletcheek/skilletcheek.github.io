@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dj-meredith-marks-you-can-dance-tour|the-echo-lounge-music-hall-dallas|
- 7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:DJ Meredith Marks - YOU. CAN. DANCE. Tour
-LOCATION:The Echo Lounge & Music Hall · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=dj-meredith-marks-you-can
- -dance-tour%7Cthe-echo-lounge-music-hall-dallas%7C7-00-pm
-DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
- doitdallas.com/venue/the-echo-lounge-music-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:teddy-bear-party-2026|the-echo-lounge-music-hall-dallas|8-00-pm-2026-12
  -12@letsdoitdallas.com
 DTSTAMP:20261213T020000Z
@@ -59,5 +46,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=club-90s-presents-glee-ni
  ght-18-event%7Cthe-echo-lounge-music-hall-dallas%7C8-00-pm
 DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
  m/venue/the-echo-lounge-music-hall/
+END:VEVENT
+BEGIN:VEVENT
+UID:carousel-club-burlesque-21-event|the-echo-lounge-music-hall-dallas|7-00
+ -pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Carousel Club Burlesque - 21+ Event
+LOCATION:The Echo Lounge & Music Hall · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=carousel-club-burlesque-2
+ 1-event%7Cthe-echo-lounge-music-hall-dallas%7C7-00-pm
+DESCRIPTION:Variety event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/the-echo-lounge-music-hall/
 END:VEVENT
 END:VCALENDAR

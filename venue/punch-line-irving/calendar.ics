@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:laurie-kilmartin|punch-line-irving-irving|7-00-pm-2026-12-11@letsdoitda
- llas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Laurie Kilmartin
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=laurie-kilmartin%7Cpunch-
- line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2026-12-11@letsdoitdal
- las.com
-DTSTAMP:20261212T033000Z
-DTSTART:20261212T033000Z
-DTEND:20261212T063000Z
-SUMMARY:Comedy Allstars
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=comedy-allstars%7Cpunch-l
- ine-irving-irving%7C9-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:teachers-gone-bad-trivia-edition|punch-line-irving-irving|3-30-pm-2026-
  12-12@letsdoitdallas.com
 DTSTAMP:20261212T213000Z
@@ -382,6 +356,32 @@ SUMMARY:Comedy Allstars
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=comedy-allstars%7Cpunch-l
  ine-irving-irving%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-rannazzisi|punch-line-irving-irving|7-00-pm-2027-01-09@letsdoitda
+ llas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Steve Rannazzisi
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=steve-rannazzisi%7Cpunch-
+ line-irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-rannazzisi|punch-line-irving-irving|9-15-pm-2027-01-09@letsdoitda
+ llas.com
+DTSTAMP:20270110T031500Z
+DTSTART:20270110T031500Z
+DTEND:20270110T061500Z
+SUMMARY:Steve Rannazzisi
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=steve-rannazzisi%7Cpunch-
+ line-irving-irving%7C9-15-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

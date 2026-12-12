@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-string-quartet-dallas|margot-and-bill-winspear-opera-house-dalla
- s|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Dallas String Quartet - Dallas
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=dallas-string-quartet-dal
- las%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-30-pm
-DESCRIPTION:classical event via SeatGeek. — More: https://letsdoitdallas.
- com/venue/margot-and-bill-winspear-opera-house/
-END:VEVENT
-BEGIN:VEVENT
 UID:lil-kim-hard-core-symphony|margot-and-bill-winspear-opera-house-dallas|
  7-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T013000Z
@@ -72,6 +59,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-15&e=temptations%7Cmargot-and-
  bill-winspear-opera-house-dallas%7C7-30-pm
 DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:alonzo-king-lines-ballet-dallas|margot-and-bill-winspear-opera-house-da
+ llas|7-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Alonzo King LINES Ballet - Dallas
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=alonzo-king-lines-ballet-
+ dallas%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/margot-and-bill-winspear-opera-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-drag-queen-christmas|margot-and-bill-winspear-opera-house-dallas|7-30
@@ -134,6 +134,32 @@ DTEND:20270109T230000Z
 SUMMARY:Shen Yun
 LOCATION:Margot and Bill Winspear Opera House · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=shen-yun%7Cmargot-and-bil
+ l-winspear-opera-house-dallas%7C2-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:shen-yun|margot-and-bill-winspear-opera-house-dallas|7-00-pm-2027-01-09
+ @letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Shen Yun
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=shen-yun%7Cmargot-and-bil
+ l-winspear-opera-house-dallas%7C7-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:shen-yun|margot-and-bill-winspear-opera-house-dallas|2-00-pm-2027-01-10
+ @letsdoitdallas.com
+DTSTAMP:20270110T200000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T230000Z
+SUMMARY:Shen Yun
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=shen-yun%7Cmargot-and-bil
  l-winspear-opera-house-dallas%7C2-00-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/venue/margot-and-bill-winspear-opera-house/

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:stoney-larue|billy-bob-s-fort-worth|10-00-pm-2026-12-11@letsdoitdallas.
- com
-DTSTAMP:20261212T040000Z
-DTSTART:20261212T040000Z
-DTEND:20261212T070000Z
-SUMMARY:Stoney LaRue
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=stoney-larue%7Cbilly-bob-
- s-fort-worth%7C10-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
 UID:mike-ryan-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2026-12-12@letsd
  oitdallas.com
 DTSTAMP:20261213T040000Z
@@ -188,6 +175,18 @@ SUMMARY:Mark Chesnutt (18 and Over)
 LOCATION:Billy Bob's · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=mark-chesnutt-18-and-over
  -%7Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:lee-brice|billy-bob-s-fort-worth|10-00-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T040000Z
+DTSTART:20270110T040000Z
+DTEND:20270110T070000Z
+SUMMARY:Lee Brice
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=lee-brice%7Cbilly-bob-s-f
+ ort-worth%7C10-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/venue/billy-bob-s/
 END:VEVENT

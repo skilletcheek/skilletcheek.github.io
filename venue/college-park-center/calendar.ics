@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:College Park Center — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at College Park Center.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:stetson-womens-bb-at-ut-arlington-womens-bb|college-park-center-arlingt
+ on|2-00-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T230000Z
+SUMMARY:Stetson Womens BB at UT Arlington Womens BB
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=stetson-womens-bb-at-ut-a
+ rlington-womens-bb%7Ccollege-park-center-arlington%7C2-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/college-park-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:letourneau-yellowjackets-at-ut-arlington-mavericks-mens-basketball|coll
+ ege-park-center-arlington|11-00-am-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T170000Z
+DTSTART:20261215T170000Z
+DTEND:20261215T200000Z
+SUMMARY:LeTourneau YellowJackets at UT Arlington Mavericks Mens Basketball
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=letourneau-yellowjackets-
+ at-ut-arlington-mavericks-mens-basketball%7Ccollege-park-center-arlington%
+ 7C11-00-am
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/venue/college-park-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:florida-gulf-coast-womens-bb-at-ut-arlington-womens-bb|college-park-cen
+ ter-arlington|2-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:Florida Gulf Coast Womens BB at UT Arlington Womens BB
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=florida-gulf-coast-womens
+ -bb-at-ut-arlington-womens-bb%7Ccollege-park-center-arlington%7C2-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/college-park-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:north-florida-at-ut-arlington|college-park-center-arlington|5-00-pm-202
+ 6-12-19@letsdoitdallas.com
+DTSTAMP:20261219T230000Z
+DTSTART:20261219T230000Z
+DTEND:20261220T020000Z
+SUMMARY:North Florida at UT Arlington
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=north-florida-at-ut-arlin
+ gton%7Ccollege-park-center-arlington%7C5-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/venue/college-park-center/
+END:VEVENT
+END:VCALENDAR

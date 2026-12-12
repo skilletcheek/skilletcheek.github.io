@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:arnez-j|arlington-improv-arlington|7-30-pm-2026-12-11@letsdoitdallas.co
- m
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Arnez J
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=arnez-j%7Carlington-impro
- v-arlington%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:arnez-j|arlington-improv-arlington|9-45-pm-2026-12-11@letsdoitdallas.co
- m
-DTSTAMP:20261212T034500Z
-DTSTART:20261212T034500Z
-DTEND:20261212T064500Z
-SUMMARY:Arnez J
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=arnez-j%7Carlington-impro
- v-arlington%7C9-45-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
  26-12-12@letsdoitdallas.com
 DTSTAMP:20261212T180000Z
@@ -291,6 +265,32 @@ SUMMARY:Funny Marco
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
  mprov-arlington%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:funny-marco|arlington-improv-arlington|7-00-pm-2027-01-09@letsdoitdalla
+ s.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Funny Marco
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=funny-marco%7Carlington-i
+ mprov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:funny-marco|arlington-improv-arlington|9-30-pm-2027-01-09@letsdoitdalla
+ s.com
+DTSTAMP:20270110T033000Z
+DTSTART:20270110T033000Z
+DTEND:20270110T063000Z
+SUMMARY:Funny Marco
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=funny-marco%7Carlington-i
+ mprov-arlington%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT

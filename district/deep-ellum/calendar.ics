@@ -10,70 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kingdom-of-giants|puzzles-deep-ellum-dallas|7-00-am-2026-12-11@letsdoit
- dallas.com
-DTSTAMP:20261211T130000Z
-DTSTART:20261211T130000Z
-DTEND:20261211T160000Z
-SUMMARY:Kingdom of Giants
-LOCATION:Puzzles Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=kingdom-of-giants%7Cpuzzl
- es-deep-ellum-dallas%7C7-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:flight-by-nothing-clement-hall|three-links-deep-ellum-dallas|7-00-pm-20
- 26-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Flight By Nothing\, Clement Hall
-LOCATION:Three Links Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=flight-by-nothing-clement
- -hall%7Cthree-links-deep-ellum-dallas%7C7-00-pm
-DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
- allas.com/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:junhee|club-dada-dallas|7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Junhee
-LOCATION:Club Dada · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=junhee%7Cclub-dada-dallas
- %7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:night-rider|puzzles-deep-ellum-dallas|7-00-pm-2026-12-11@letsdoitdallas
- .com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Night Rider
-LOCATION:Puzzles Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=night-rider%7Cpuzzles-dee
- p-ellum-dallas%7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-emo-night-tour-dallas|trees-dallas-dallas|8-00-pm-2026-12-11@letsdo
- itdallas.com
-DTSTAMP:20261212T020000Z
-DTSTART:20261212T020000Z
-DTEND:20261212T050000Z
-SUMMARY:The Emo Night Tour - Dallas
-LOCATION:Trees - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-emo-night-tour-dallas
- %7Ctrees-dallas-dallas%7C8-00-pm
-DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
- las.com/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:gothcumbia|trees-dallas|doors-see-listing-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -84,6 +20,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-12&e=gothcumbia%7Ctrees-dallas
  %7Cdoors-see-listing
 DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
  ep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:dusty-w-yung-coop|three-links-deep-ellum-dallas|8-00-pm-2026-12-12@lets
@@ -112,6 +64,22 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-oneus-world-tour-full-moon|the-bomb-factory-dallas|7-30-pm-2026-12
  -13@letsdoitdallas.com
 DTSTAMP:20261214T013000Z
@@ -137,6 +105,54 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-14@letsdoitdallas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:miniature-tigers|the-studio-at-the-bomb-factory-dallas|8-00-pm-2026-12-
  16@letsdoitdallas.com
 DTSTAMP:20261217T020000Z
@@ -160,6 +176,38 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=wishy%7Cclub-dada-dallas%
  7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
 UID:offended-by-everything-van-full-of-nuns-said-the-people-aim-to-please|t
@@ -190,6 +238,48 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalloid-team-effort-recked|club-dada-dallas|5-30-pm-2026-12-19@letsdo
+ itdallas.com
+DTSTAMP:20261219T233000Z
+DTSTART:20261219T233000Z
+DTEND:20261220T023000Z
+SUMMARY:metalloid\, team effort\, Recked
+LOCATION:Club Dada · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=metalloid-team-effort-rec
+ ked%7Cclub-dada-dallas%7C5-30-pm
+DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
+ allas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:luis-coronel|rbc-deep-ellum-dallas|8-00-pm-2026-12-19@letsdoitdallas.co
+ m
+DTSTAMP:20261220T020000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:Luis Coronel
+LOCATION:RBC Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=luis-coronel%7Crbc-deep-e
+ llum-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:mad-mexicans-la-santa-chinga|three-links-deep-ellum-dallas|8-00-pm-2026
  -12-19@letsdoitdallas.com
 DTSTAMP:20261220T020000Z
@@ -203,6 +293,22 @@ DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:pepe-tovar|club-dada-dallas|9-00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261221T030000Z
 DTSTART:20261221T030000Z
@@ -212,6 +318,83 @@ LOCATION:Club Dada · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-20&e=pepe-tovar%7Cclub-dada-da
  llas%7C9-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
+ details-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
+LOCATION:Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=winter-wtf-land-deep-ellu
+ m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
+DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
+ heir storefronts for a free\, self-guided holiday lights stroll. Start any
+ where\, follow the walking map for stops and hours\, and vote for the disp
+ lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
+ c — More: https://letsdoitdallas.com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-scandals-captain-calavera-casual-relapse-no-fun|three-links-deep-el
+ lum-dallas|8-00-pm-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261227T020000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T050000Z
+SUMMARY:The Scandals\, Captain Calavera\, Casual Relapse\, No Fun
+LOCATION:Three Links Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=the-scandals-captain-cala
+ vera-casual-relapse-no-fun%7Cthree-links-deep-ellum-dallas%7C8-00-pm
+DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT

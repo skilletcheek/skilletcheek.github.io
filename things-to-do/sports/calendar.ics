@@ -10,77 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-11@letsdoitdallas.com
-DTSTAMP:20261211T140000Z
-DTSTART:20261211T140000Z
-DTEND:20261211T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo-tickets|fort-worth|1-30-pm-2026-12-11@let
- sdoitdallas.com
-DTSTAMP:20261211T193000Z
-DTSTART:20261211T193000Z
-DTEND:20261211T223000Z
-SUMMARY:Stockyards Championship Rodeo Tickets
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=stockyards-championship-r
- odeo-tickets%7Cfort-worth%7C1-30-pm
-DESCRIPTION:Runs Dec 4 – Dec 27. Experience an authentic Texas rodeo at t
- he Stockyards Championship Rodeo\, held year-round at the historic Cowtown
-  Coliseum in Fort Worth. Watch exciting rodeo events\, including bull ridi
- ng\, bronc riding\, barrel racing\, team roping\, and more\, all inside th
- e ic — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-legends-vs-birmingham-squadron|fifth-third-arena-frisco|7-00-pm-2
- 026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Texas Legends vs. Birmingham Squadron
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=texas-legends-vs-birmingh
- am-squadron%7Cfifth-third-arena-frisco%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-bulls-at-lone-star-brahmas|nytex-sports-centre-north-richland-h
- ills|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Houston Bulls at Lone Star Brahmas
-LOCATION:NYTEX Sports Centre · North Richland Hills
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=houston-bulls-at-lone-sta
- r-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
-DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
- oitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2026-
- 12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-football-nations-cup|ford-center-frisco|8-30-am-2026-12-12@letsdoit
  dallas.com
 DTSTAMP:20261212T143000Z
@@ -576,6 +505,45 @@ DESCRIPTION:high school football event via SeatGeek. — More: https://lets
  doitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:florida-gulf-coast-womens-bb-at-ut-arlington-womens-bb|college-park-cen
+ ter-arlington|2-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:Florida Gulf Coast Womens BB at UT Arlington Womens BB
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=florida-gulf-coast-womens
+ -bb-at-ut-arlington-womens-bb%7Ccollege-park-center-arlington%7C2-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-division-ii-football-championship|mckinney-isd-stadium-mckinney|3-
+ 00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T210000Z
+DTSTART:20261219T210000Z
+DTEND:20261220T000000Z
+SUMMARY:NCAA Division II Football Championship
+LOCATION:McKinney ISD Stadium
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=ncaa-division-ii-football
+ -championship%7Cmckinney-isd-stadium-mckinney%7C3-00-pm
+DESCRIPTION:ncaa football event via SeatGeek. — More: https://letsdoitdal
+ las.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:north-florida-at-ut-arlington|college-park-center-arlington|5-00-pm-202
+ 6-12-19@letsdoitdallas.com
+DTSTAMP:20261219T230000Z
+DTSTART:20261219T230000Z
+DTEND:20261220T020000Z
+SUMMARY:North Florida at UT Arlington
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=north-florida-at-ut-arlin
+ gton%7Ccollege-park-center-arlington%7C5-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-college-classic-saturday|fifth-third-arena-frisco|5-00-pm
  -2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T230000Z
@@ -626,6 +594,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=wpra-national-breakaway-f
  inals%7Cwill-rogers-coliseum-fort-worth%7C7-00-pm
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:corpus-christi-icerays-at-lone-star-brahmas|nytex-sports-centre-north-r
+ ichland-hills|7-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Corpus Christi IceRays at Lone Star Brahmas
+LOCATION:NYTEX Sports Centre · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=corpus-christi-icerays-at
+ -lone-star-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
+DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
+ oitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-bethune-cookman-wildcats-men
@@ -1283,20 +1264,69 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo-1-10-matinee|cowtown-coliseum-121-east-ex
- change-avenue-fort-worth-76164|1-30-pm-2027-01-10@letsdoitdallas.com
+UID:allen-americans-vs-idaho-steelheads-top-gun-night|credit-union-of-texas
+ -event-center-allen|7-00-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Allen Americans vs Idaho Steelheads - Top Gun Night
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=allen-americans-vs-idaho-
+ steelheads-top-gun-night%7Ccredit-union-of-texas-event-center-allen%7C7-00
+ -pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-vs-santa-cruz-warriors|fifth-third-arena-frisco|7-00-pm-2
+ 027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Texas Legends vs. Santa Cruz Warriors
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=texas-legends-vs-santa-cr
+ uz-warriors%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-09@letsdoitdallas.com
+DTSTAMP:20270110T013000Z
+DTSTART:20270110T013000Z
+DTEND:20270110T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-10@letsdoitdallas.com
 DTSTAMP:20270110T193000Z
 DTSTART:20270110T193000Z
 DTEND:20270110T223000Z
-SUMMARY:Stockyards Championship Rodeo 1/10 Matinee
+SUMMARY:Stockyards Championship Rodeo
 LOCATION:Cowtown Coliseum · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-10&e=stockyards-championship-r
- odeo-1-10-matinee%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-7
- 6164%7C1-30-pm
-DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
- historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
- rodeo features timed events such as tie-down roping\, breakaway roping\, t
- eam roping and barrel racing. We also offer the excitement of rough stock 
- — More: https://letsdoitdallas.com/things-to-do/sports/
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-idaho-steelheads|credit-union-of-texas-event-center-
+ allen|2-00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T200000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T230000Z
+SUMMARY:Allen Americans vs Idaho Steelheads
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=allen-americans-vs-idaho-
+ steelheads%7Ccredit-union-of-texas-event-center-allen%7C2-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

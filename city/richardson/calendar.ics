@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cityline-merry-market|cityline-plaza-richardson|6-00-pm-10-00-pm-2026-1
- 2-11@letsdoitdallas.com
-DTSTAMP:20261212T000000Z
-DTSTART:20261212T000000Z
-DTEND:20261212T030000Z
-SUMMARY:CityLine Merry Market
-LOCATION:CityLine Plaza · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=cityline-merry-market%7Cc
- ityline-plaza-richardson%7C6-00-pm-10-00-pm
-DESCRIPTION:Celebrate the season at CityLine’s Merry Little CityLine\, a 
- monthlong holiday celebration featuring festive lights\, a boozy Hot Cocoa
-  Crawl\, live entertainment\, workshops\, and more. Don't miss the two-day
-  Merry Market on December 11–12\, featuring 70+ local vendors\, handmade
-  goods — More: https://letsdoitdallas.com/city/richardson/
-END:VEVENT
-BEGIN:VEVENT
 UID:cityline-merry-market|cityline-plaza-richardson|12-00-pm-8-00-pm-2026-1
  2-12@letsdoitdallas.com
 DTSTAMP:20261212T180000Z
@@ -94,5 +78,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-14&e=canadian-brass-richardson
  %7Ceisemann-center-richardson%7C7-30-pm
 DESCRIPTION:orchestral event via SeatGeek. — More: https://letsdoitdallas
  .com/city/richardson/
+END:VEVENT
+BEGIN:VEVENT
+UID:tuzer-ballet-the-nutcracker-richardson|hill-performance-hall-at-eiseman
+ n-center-richardson|2-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:Tuzer Ballet - The Nutcracker - Richardson
+LOCATION:Hill Performance Hall at Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=tuzer-ballet-the-nutcrack
+ er-richardson%7Chill-performance-hall-at-eisemann-center-richardson%7C2-00
+ -pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/richardson/
 END:VEVENT
 END:VCALENDAR

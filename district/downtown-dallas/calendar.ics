@@ -10,48 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:helene-cronin-scott-sean-white|poor-david-s-pub-dallas|doors-see-listin
- g-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Helene Cronin & Scott Sean White
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=helene-cronin-scott-sean-
- white%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261211T140000Z
-DTSTART:20261211T140000Z
-DTEND:20261211T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-bald-and-the-beautiful-podcast-dallas|music-hall-at-fair-park-dalla
- s|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:The Bald and the Beautiful Podcast - Dallas
-LOCATION:Music Hall at Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-bald-and-the-beautifu
- l-podcast-dallas%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
-DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
- las.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:charles-milton-gaby-and-friends|poor-david-s-pub-dallas|doors-see-listi
  ng-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T000000Z
@@ -1490,6 +1448,19 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
  and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
  — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:red-not-chili-peppers|house-of-blues-dallas-dallas|7-00-pm-2027-01-09@l
+ etsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Red NOT Chili Peppers
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=red-not-chili-peppers%7Ch
+ ouse-of-blues-dallas-dallas%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0

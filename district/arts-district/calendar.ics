@@ -10,45 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-christmas-carol|wyly-theatre-dallas|7-30-pm-2026-12-11@letsdoitdallas
- .com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wyly Theatre · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=a-christmas-carol%7Cwyly-
- theatre-dallas%7C7-30-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-string-quartet-dallas|margot-and-bill-winspear-opera-house-dalla
- s|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Dallas String Quartet - Dallas
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=dallas-string-quartet-dal
- las%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-30-pm
-DESCRIPTION:classical event via SeatGeek. — More: https://letsdoitdallas.
- com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:holidays-with-the-dallas-symphony-orchestra|morton-meyerson-symphony-ce
- nter-dallas|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Holidays with the Dallas Symphony Orchestra
-LOCATION:Morton Meyerson Symphony Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=holidays-with-the-dallas-
- symphony-orchestra%7Cmorton-meyerson-symphony-center-dallas%7C7-30-pm
-DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
- las.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-symphony-orchestra|morton-meyerson-symphony-center-dallas|11-00-
  am-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T170000Z
@@ -310,6 +271,19 @@ DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/arts-district/
 END:VEVENT
 BEGIN:VEVENT
+UID:alonzo-king-lines-ballet-dallas|margot-and-bill-winspear-opera-house-da
+ llas|7-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Alonzo King LINES Ballet - Dallas
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=alonzo-king-lines-ballet-
+ dallas%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-symphony-orchestra|morton-meyerson-symphony-center-dallas|7-30-p
  m-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261220T013000Z
@@ -556,6 +530,48 @@ DTEND:20270109T230000Z
 SUMMARY:Shen Yun
 LOCATION:Margot and Bill Winspear Opera House · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=shen-yun%7Cmargot-and-bil
+ l-winspear-opera-house-dallas%7C2-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:shen-yun|margot-and-bill-winspear-opera-house-dallas|7-00-pm-2027-01-09
+ @letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Shen Yun
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=shen-yun%7Cmargot-and-bil
+ l-winspear-opera-house-dallas%7C7-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-symphony-orchestra-presents-oops-i-sang-it-again-pop-queens-of-t
+ he-90s-00s|morton-meyerson-symphony-center-dallas|7-30-pm-2027-01-09@letsd
+ oitdallas.com
+DTSTAMP:20270110T013000Z
+DTSTART:20270110T013000Z
+DTEND:20270110T043000Z
+SUMMARY:Dallas Symphony Orchestra Presents Oops???I Sang It Again! Pop Quee
+ ns of the ???90s & ???00s
+LOCATION:Morton Meyerson Symphony Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=dallas-symphony-orchestra
+ -presents-oops-i-sang-it-again-pop-queens-of-the-90s-00s%7Cmorton-meyerson
+ -symphony-center-dallas%7C7-30-pm
+DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
+ las.com/district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:shen-yun|margot-and-bill-winspear-opera-house-dallas|2-00-pm-2027-01-10
+ @letsdoitdallas.com
+DTSTAMP:20270110T200000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T230000Z
+SUMMARY:Shen Yun
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=shen-yun%7Cmargot-and-bil
  l-winspear-opera-house-dallas%7C2-00-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/arts-district/

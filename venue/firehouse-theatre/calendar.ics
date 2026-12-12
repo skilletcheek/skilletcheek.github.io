@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:disney-s-frozen-the-musical-farmers-branch|firehouse-theatre-farmers-br
- anch|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Disney's Frozen - The Musical - Farmers Branch
-LOCATION:Firehouse Theatre · Farmers Branch
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=disney-s-frozen-the-music
- al-farmers-branch%7Cfirehouse-theatre-farmers-branch%7C7-30-pm
-DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
- om/venue/firehouse-theatre/
-END:VEVENT
-BEGIN:VEVENT
-UID:disney-s-frozen-the-musical-farmers-branch|firehouse-theatre-farmers-br
  anch|2-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T203000Z
 DTSTART:20261212T203000Z
@@ -82,6 +69,32 @@ DTEND:20261219T043000Z
 SUMMARY:Disney's Frozen - The Musical - Farmers Branch
 LOCATION:Firehouse Theatre · Farmers Branch
 URL:https://letsdoitdallas.com/?date=2026-12-18&e=disney-s-frozen-the-music
+ al-farmers-branch%7Cfirehouse-theatre-farmers-branch%7C7-30-pm
+DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
+ om/venue/firehouse-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-s-frozen-the-musical-farmers-branch|firehouse-theatre-farmers-br
+ anch|2-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T203000Z
+DTSTART:20261219T203000Z
+DTEND:20261219T233000Z
+SUMMARY:Disney's Frozen - The Musical - Farmers Branch
+LOCATION:Firehouse Theatre · Farmers Branch
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=disney-s-frozen-the-music
+ al-farmers-branch%7Cfirehouse-theatre-farmers-branch%7C2-30-pm
+DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
+ om/venue/firehouse-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-s-frozen-the-musical-farmers-branch|firehouse-theatre-farmers-br
+ anch|7-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Disney's Frozen - The Musical - Farmers Branch
+LOCATION:Firehouse Theatre · Farmers Branch
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=disney-s-frozen-the-music
  al-farmers-branch%7Cfirehouse-theatre-farmers-branch%7C7-30-pm
 DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
  om/venue/firehouse-theatre/

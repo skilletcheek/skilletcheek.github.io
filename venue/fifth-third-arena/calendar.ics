@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:texas-legends-vs-birmingham-squadron|fifth-third-arena-frisco|7-00-pm-2
- 026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Texas Legends vs. Birmingham Squadron
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=texas-legends-vs-birmingh
- am-squadron%7Cfifth-third-arena-frisco%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/venue/fifth-third-arena/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-duel-minnesota-v-smu|fifth-third-arena-frisco|12-30-pm-2026-12-1
  2@letsdoitdallas.com
 DTSTAMP:20261212T183000Z
@@ -151,6 +138,19 @@ LOCATION:Fifth Third Arena · Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=dallas-pulse-volleyball-v
  s-atlanta-vibe%7Cfifth-third-arena-frisco%7C7-00-pm
 DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/venue/fifth-third-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-vs-santa-cruz-warriors|fifth-third-arena-frisco|7-00-pm-2
+ 027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Texas Legends vs. Santa Cruz Warriors
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=texas-legends-vs-santa-cr
+ uz-warriors%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/fifth-third-arena/
 END:VEVENT
 END:VCALENDAR

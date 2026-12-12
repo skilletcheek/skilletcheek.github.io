@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dustin-ybarra|hyena-s-comedy-nightclub-dallas-dallas|10-00-pm-2026-12-1
- 1@letsdoitdallas.com
-DTSTAMP:20261212T040000Z
-DTSTART:20261212T040000Z
-DTEND:20261212T070000Z
-SUMMARY:Dustin Ybarra
-LOCATION:Hyena's Comedy Nightclub - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=dustin-ybarra%7Chyena-s-c
- omedy-nightclub-dallas-dallas%7C10-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-nightclub-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:dustin-ybarra|hyena-s-comedy-nightclub-dallas-dallas|7-00-pm-2026-12-12
  @letsdoitdallas.com
 DTSTAMP:20261213T010000Z
@@ -161,6 +148,45 @@ SUMMARY:Roast Battle League
 LOCATION:Hyena's Comedy Nightclub - Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-18&e=roast-battle-league%7Chye
  na-s-comedy-nightclub-dallas-dallas%7C10-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:gabriel-iglesias|hyena-s-comedy-nightclub-dallas-dallas|5-00-pm-2026-12
+ -19@letsdoitdallas.com
+DTSTAMP:20261219T230000Z
+DTSTART:20261219T230000Z
+DTEND:20261220T020000Z
+SUMMARY:Gabriel Iglesias
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=gabriel-iglesias%7Chyena-
+ s-comedy-nightclub-dallas-dallas%7C5-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:steve-o|hyena-s-comedy-nightclub-dallas-dallas|7-00-pm-2026-12-19@letsd
+ oitdallas.com
+DTSTAMP:20261220T010000Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:Steve-O
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=steve-o%7Chyena-s-comedy-
+ nightclub-dallas-dallas%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:gabriel-iglesias|hyena-s-comedy-nightclub-dallas-dallas|8-00-pm-2026-12
+ -19@letsdoitdallas.com
+DTSTAMP:20261220T020000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:Gabriel Iglesias
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=gabriel-iglesias%7Chyena-
+ s-comedy-nightclub-dallas-dallas%7C8-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/hyena-s-comedy-nightclub-dallas/
 END:VEVENT

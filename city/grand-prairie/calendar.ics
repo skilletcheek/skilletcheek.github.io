@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cirque-italia-grand-prairie|traders-village-grand-prairie-grand-prairie
- |7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Cirque Italia - Grand Prairie
-LOCATION:Traders Village - Grand Prairie
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=cirque-italia-grand-prair
- ie%7Ctraders-village-grand-prairie-grand-prairie%7C7-30-pm
-DESCRIPTION:circus event via SeatGeek. — More: https://letsdoitdallas.com
- /city/grand-prairie/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-basement-yard|texas-trust-cu-theatre-grand-prairie|8-00-pm-2026-12-
- 11@letsdoitdallas.com
-DTSTAMP:20261212T020000Z
-DTSTART:20261212T020000Z
-DTEND:20261212T050000Z
-SUMMARY:The Basement Yard
-LOCATION:Texas Trust CU Theatre · Grand Prairie
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-basement-yard%7Ctexas
- -trust-cu-theatre-grand-prairie%7C8-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/city/grand-prairie/
-END:VEVENT
-BEGIN:VEVENT
-UID:cirque-italia-grand-prairie|traders-village-grand-prairie-grand-prairie
  |1-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T193000Z
 DTSTART:20261212T193000Z
@@ -165,16 +139,16 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/city/grand-prairie/
 END:VEVENT
 BEGIN:VEVENT
-UID:tim-allen|texas-trust-cu-theatre-1001-texas-trust-way-grand-prairie-750
- 50|8-00-pm-2027-01-09@letsdoitdallas.com
+UID:tim-allen|texas-trust-cu-theatre-grand-prairie|8-00-pm-2027-01-09@letsd
+ oitdallas.com
 DTSTAMP:20270110T020000Z
 DTSTART:20270110T020000Z
 DTEND:20270110T050000Z
 SUMMARY:Tim Allen
 LOCATION:Texas Trust CU Theatre · Grand Prairie
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=tim-allen%7Ctexas-trust-c
- u-theatre-1001-texas-trust-way-grand-prairie-75050%7C8-00-pm
-DESCRIPTION:Headliners: Tim Allen — More: https://letsdoitdallas.com/city
- /grand-prairie/
+ u-theatre-grand-prairie%7C8-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/grand-prairie/
 END:VEVENT
 END:VCALENDAR

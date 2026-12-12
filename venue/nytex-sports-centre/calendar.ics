@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:houston-bulls-at-lone-star-brahmas|nytex-sports-centre-north-richland-h
- ills|7-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:Houston Bulls at Lone Star Brahmas
-LOCATION:NYTEX Sports Centre · North Richland Hills
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=houston-bulls-at-lone-sta
- r-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
-DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
- oitdallas.com/venue/nytex-sports-centre/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-bulls-at-lone-star-brahmas|nytex-sports-centre-north-richland-h
  ills|7-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261213T013000Z
 DTSTART:20261213T013000Z
@@ -43,6 +30,19 @@ DTEND:20261219T043000Z
 SUMMARY:Corpus Christi IceRays at Lone Star Brahmas
 LOCATION:NYTEX Sports Centre · North Richland Hills
 URL:https://letsdoitdallas.com/?date=2026-12-18&e=corpus-christi-icerays-at
+ -lone-star-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
+DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
+ oitdallas.com/venue/nytex-sports-centre/
+END:VEVENT
+BEGIN:VEVENT
+UID:corpus-christi-icerays-at-lone-star-brahmas|nytex-sports-centre-north-r
+ ichland-hills|7-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Corpus Christi IceRays at Lone Star Brahmas
+LOCATION:NYTEX Sports Centre · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=corpus-christi-icerays-at
  -lone-star-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
 DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
  oitdallas.com/venue/nytex-sports-centre/

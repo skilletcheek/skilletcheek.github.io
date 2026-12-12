@@ -10,43 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dj-meredith-marks-you-can-dance-tour|the-echo-lounge-music-hall-dallas|
- 7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:DJ Meredith Marks - YOU. CAN. DANCE. Tour
-LOCATION:The Echo Lounge & Music Hall · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=dj-meredith-marks-you-can
- -dance-tour%7Cthe-echo-lounge-music-hall-dallas%7C7-00-pm
-DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
- doitdallas.com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:oakwood|am-fm-dallas-dallas|7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Oakwood
-LOCATION:AM/FM Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=oakwood%7Cam-fm-dallas-da
- llas%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:wooli-ages-18-|silo-dallas|9-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T030000Z
-DTSTART:20261212T030000Z
-DTEND:20261212T060000Z
-SUMMARY:Wooli - Ages 18+
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=wooli-ages-18-%7Csilo-dal
- las%7C9-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:venna|am-fm-diner-lounge-dallas-dallas|7-00-pm-2026-12-12@letsdoitdalla
  s.com
 DTSTAMP:20261213T010000Z
@@ -321,5 +284,42 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=club-90s-presents-glee-ni
  ght-18-event%7Cthe-echo-lounge-music-hall-dallas%7C8-00-pm
 DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
  m/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:carousel-club-burlesque-21-event|the-echo-lounge-music-hall-dallas|7-00
+ -pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Carousel Club Burlesque - 21+ Event
+LOCATION:The Echo Lounge & Music Hall · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=carousel-club-burlesque-2
+ 1-event%7Cthe-echo-lounge-music-hall-dallas%7C7-00-pm
+DESCRIPTION:Variety event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:nora-en-pure-ages-18-|silo-dallas|9-00-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T030000Z
+DTSTART:20270110T030000Z
+DTEND:20270110T060000Z
+SUMMARY:Nora En Pure - Ages 18+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=nora-en-pure-ages-18-%7Cs
+ ilo-dallas%7C9-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:john-digweed-ages-21-|silo-dallas|4-00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T220000Z
+DTSTART:20270110T220000Z
+DTEND:20270111T010000Z
+SUMMARY:John Digweed - Ages 21+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=john-digweed-ages-21-%7Cs
+ ilo-dallas%7C4-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/design-district/
 END:VEVENT
 END:VCALENDAR

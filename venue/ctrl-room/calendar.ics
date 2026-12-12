@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:all-girls-all-house-vol-5-at-ctrl-room-12-11-26|ctrl-room-dallas|10-00-
- pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T040000Z
-DTSTART:20261212T040000Z
-DTEND:20261212T070000Z
-SUMMARY:All Girls All House Vol. 5 at CTRL Room 12.11.26
-LOCATION:CTRL Room · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=all-girls-all-house-vol-5
- -at-ctrl-room-12-11-26%7Cctrl-room-dallas%7C10-00-pm
-DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/venue/ctrl-room/
-END:VEVENT
-BEGIN:VEVENT
 UID:danny-avila-at-ctrl-room-12-12-26|ctrl-room-dallas|10-00-pm-2026-12-12@
  letsdoitdallas.com
 DTSTAMP:20261213T040000Z
@@ -90,5 +78,20 @@ LOCATION:CTRL Room · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=ctrl-room-nye-12-31-26%7C
  ctrl-room-dallas%7C9-00-pm
 DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-does-disco-at-tree-haus-goshfather|ctrl-room-2511-swiss-ave-dall
+ as|10-00-pm-2-00-am-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T040000Z
+DTSTART:20270103T040000Z
+DTEND:20270103T070000Z
+SUMMARY:Dallas Does Disco at Tree Haus: Goshfather
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=dallas-does-disco-at-tree
+ -haus-goshfather%7Cctrl-room-2511-swiss-ave-dallas%7C10-00-pm-2-00-am
+DESCRIPTION:Disco night at Tree Haus at CTRL Room with Goshfather\, MGR Mik
+ e\, Jake Gatewood and YNDENT\, presented with Discoluminati. 21+. The firs
+ t 100 tickets are free\, the next 150 are $15 and day-of tickets are $20 (
+ plus fees). — More: https://letsdoitdallas.com/venue/ctrl-room/
 END:VEVENT
 END:VCALENDAR

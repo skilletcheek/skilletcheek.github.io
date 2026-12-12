@@ -9,17 +9,65 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-best-christmas-pageant-ever-garland|granville-arts-center-garland|7
- -30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:The Best Christmas Pageant Ever - Garland
-LOCATION:Granville Arts Center · Garland
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-best-christmas-pagean
- t-ever-garland%7Cgranville-arts-center-garland%7C7-30-pm
-DESCRIPTION:family event via SeatGeek. — More: https://letsdoitdallas.com
- /city/garland/
+UID:open-house|north-garland-library-garland|10-00-am-2026-12-12@letsdoitda
+ llas.com
+DTSTAMP:20261212T160000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Open House
+LOCATION:North Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=open-house%7Cnorth-garlan
+ d-library-garland%7C10-00-am
+DESCRIPTION:10:00 a.m.\; North Garland Library has a brand new look\, and w
+ e can’t wait to show you around! We’ve added new furniture and updated
+  interiors\, plus upgraded safety & security measures funded by the 2019 B
+ ond Program. Join us for our Open House and see where your curiosity takes
+  y — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:crafts-and-cocoa|west-garland-library-garland|10-30-am-2026-12-12@letsd
+ oitdallas.com
+DTSTAMP:20261212T163000Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Crafts and Cocoa
+LOCATION:West Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=crafts-and-cocoa%7Cwest-g
+ arland-library-garland%7C10-30-am
+DESCRIPTION:10:30 a.m.\; Start the holiday season with a morning of hot coc
+ oa and holiday crafts! Families with children of all ages can make a varie
+ ty of seasonal crafts to decorate their homes or gift to a loved one and m
+ ake a keepsake ornament to remember their time spent together at the l —
+  More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-and-paint-ages-18-|north-garland-library-garland|11-00-am-2026-12-1
+ 2@letsdoitdallas.com
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Tea and Paint (Ages 18+)
+LOCATION:North Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=tea-and-paint-ages-18-%7C
+ north-garland-library-garland%7C11-00-am
+DESCRIPTION:11:00 a.m.\; Get ready for a fun\, laid-back\, in-person sessio
+ n where you can unleash your creativity while sipping a nice cup of tea or
+  favorite drink. No experience necessary\, just bring your creativity and 
+ join us for some artistic fun! December 12\, 2026 11:00 AM - 01:00 PM 3845
+  — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-best-christmas-pageant-ever-presented-by-garland-civic-theatre|300-
+ n-fifth-street-garland|02-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261212T203000Z
+DTSTART:20261212T203000Z
+DTEND:20261212T233000Z
+SUMMARY:The Best Christmas Pageant Ever presented by Garland Civic Theatre
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-best-christmas-pagean
+ t-ever-presented-by-garland-civic-theatre%7C300-n-fifth-street-garland%7C0
+ 2-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-best-christmas-pageant-ever-garland|granville-arts-center-garland|2
@@ -35,6 +83,58 @@ DESCRIPTION:family event via SeatGeek. — More: https://letsdoitdallas.com
  /city/garland/
 END:VEVENT
 BEGIN:VEVENT
+UID:charles-dickens-a-christmas-carol-presented-by-company-of-rowlett-perfo
+ rmers|521-w-state-street-garland|07-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:Charles Dickens’ A Christmas Carol presented by Company of Rowlet
+ t Performers
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=charles-dickens-a-christm
+ as-carol-presented-by-company-of-rowlett-performers%7C521-w-state-street-g
+ arland%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
+ t-garland|07-30-pm-2026-12-12@letsdoitdallas.com
+DTSTAMP:20261213T013000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T043000Z
+SUMMARY:The Nutcracker presented by the Dallas Ballet Company
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-presented-
+ by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:charles-dickens-a-christmas-carol-presented-by-company-of-rowlett-perfo
+ rmers|521-w-state-street-garland|02-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T200000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:Charles Dickens’ A Christmas Carol presented by Company of Rowlet
+ t Performers
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=charles-dickens-a-christm
+ as-carol-presented-by-company-of-rowlett-performers%7C521-w-state-street-g
+ arland%7C02-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-presented-by-the-dallas-ballet-company|300-n-fifth-stree
+ t-garland|02-00-pm-2026-12-13@letsdoitdallas.com
+DTSTAMP:20261213T200000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:The Nutcracker presented by the Dallas Ballet Company
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-13&e=the-nutcracker-presented-
+ by-the-dallas-ballet-company%7C300-n-fifth-street-garland%7C02-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-best-christmas-pageant-ever-garland|granville-arts-center-garland|2
  -30-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261213T203000Z
@@ -48,6 +148,166 @@ DESCRIPTION:family event via SeatGeek. — More: https://letsdoitdallas.com
  /city/garland/
 END:VEVENT
 BEGIN:VEVENT
+UID:library-board-monthly-meeting|city-hall-garland|06-00-pm-2026-12-14@let
+ sdoitdallas.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Library Board Monthly Meeting
+LOCATION:City Hall · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-14&e=library-board-monthly-mee
+ ting%7Ccity-hall-garland%7C06-00-pm
+DESCRIPTION:6 p.m.\; The purpose of the Library Board is to advise the City
+  Council on problems relating to the Public Library and to recommend plans
+  and programs to promote the library system for the City. December 14\, 20
+ 26 06:00 PM - 07:00 PM 200 N. Fifth StreetGarland\, TX 75040 https://www 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:teenz-place-after-school-hour-ages-13-17-|north-garland-library-garland
+ |04-00-pm-2026-12-15@letsdoitdallas.com
+DTSTAMP:20261215T220000Z
+DTSTART:20261215T220000Z
+DTEND:20261216T010000Z
+SUMMARY:Teenz Place After-School Hour (Ages 13-17)
+LOCATION:North Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=teenz-place-after-school-
+ hour-ages-13-17-%7Cnorth-garland-library-garland%7C04-00-pm
+DESCRIPTION:4:00 p.m.\; Teens ages 13 to 17 can hang out for games\, Wi-Fi 
+ and snacks. This program runs Tuesday through Thursday from 4 to 5 p.m. Br
+ ing friends and relax after school. December 15\, 2026 04:00 PM - 05:00 PM
+  3845 N. Garland Ave.Garland\, TX 75040 https://www.garlandtx.gov/Calenda 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:graphic-novel-book-club-ages-18-|central-library-garland|06-30-pm-2026-
+ 12-15@letsdoitdallas.com
+DTSTAMP:20261216T003000Z
+DTSTART:20261216T003000Z
+DTEND:20261216T033000Z
+SUMMARY:Graphic Novel Book Club (Ages 18+)
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-15&e=graphic-novel-book-club-a
+ ges-18-%7Ccentral-library-garland%7C06-30-pm
+DESCRIPTION:6:30 p.m.\; Join other graphic novel lovers in a monthly book d
+ iscussion. Each month features a different title to read and explore toget
+ her. December 15\, 2026 06:30 PM - 07:30 PM 625 Austin St.Garland\, TX 750
+ 40 https://www.garlandtx.gov/Calendar.aspx?EID=13485/639311305130000000 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:medicaid-and-chip-application-renewal-assistance-with-parkland-hospital
+ |central-library-garland|10-00-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T160000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:Medicaid and CHIP Application & Renewal Assistance with Parkland Ho
+ spital
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=medicaid-and-chip-applica
+ tion-renewal-assistance-with-parkland-hospital%7Ccentral-library-garland%7
+ C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:teenz-place-after-school-hour-ages-13-17-|north-garland-library-garland
+ |04-00-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T220000Z
+DTSTART:20261216T220000Z
+DTEND:20261217T010000Z
+SUMMARY:Teenz Place After-School Hour (Ages 13-17)
+LOCATION:North Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=teenz-place-after-school-
+ hour-ages-13-17-%7Cnorth-garland-library-garland%7C04-00-pm
+DESCRIPTION:4:00 p.m.\; Teens ages 13 to 17 can hang out for games\, Wi-Fi 
+ and snacks. This program runs Tuesday through Thursday from 4 to 5 p.m. Br
+ ing friends and relax after school. December 16\, 2026 04:00 PM - 05:00 PM
+  3845 N. Garland Ave.Garland\, TX 75040 https://www.garlandtx.gov/Calenda 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:thrills-chills-book-club-ages-18-|central-library-garland|06-30-pm-2026
+ -12-16@letsdoitdallas.com
+DTSTAMP:20261217T003000Z
+DTSTART:20261217T003000Z
+DTEND:20261217T033000Z
+SUMMARY:Thrills & Chills Book Club (Ages 18+)
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=thrills-chills-book-club-
+ ages-18-%7Ccentral-library-garland%7C06-30-pm
+DESCRIPTION:6:30 p.m.\; Readers who enjoy crime fiction and thrillers are i
+ nvited to join monthly discussions. Each session features a different book
+  plus refreshments. December 16\, 2026 06:30 PM - 07:30 PM 625 Austin St.G
+ arland\, TX 75040 https://www.garlandtx.gov/Calendar.aspx?EID=13488/6393 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:teenz-place-after-school-hour-ages-13-17-|north-garland-library-garland
+ |04-00-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T220000Z
+DTSTART:20261217T220000Z
+DTEND:20261218T010000Z
+SUMMARY:Teenz Place After-School Hour (Ages 13-17)
+LOCATION:North Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=teenz-place-after-school-
+ hour-ages-13-17-%7Cnorth-garland-library-garland%7C04-00-pm
+DESCRIPTION:4:00 p.m.\; Teens ages 13 to 17 can hang out for games\, Wi-Fi 
+ and snacks. This program runs Tuesday through Thursday from 4 to 5 p.m. Br
+ ing friends and relax after school. December 17\, 2026 04:00 PM - 05:00 PM
+  3845 N. Garland Ave.Garland\, TX 75040 https://www.garlandtx.gov/Calenda 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:fiction-book-club-ages-18-|south-garland-library-garland|06-30-pm-2026-
+ 12-17@letsdoitdallas.com
+DTSTAMP:20261218T003000Z
+DTSTART:20261218T003000Z
+DTEND:20261218T033000Z
+SUMMARY:Fiction Book Club (Ages 18+)
+LOCATION:South Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=fiction-book-club-ages-18
+ -%7Csouth-garland-library-garland%7C06-30-pm
+DESCRIPTION:6:30 p.m.\; Are you an avid reader looking to connect with othe
+ rs? Join us at the South Garland Library for our monthly book club\, where
+  we explore a new book each month and enjoy light refreshments. All perspe
+ ctives are welcome. Come share your thoughts! December 17\, 2026 06:30 P 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr-seuss-how-the-grinch-stole-christmas-the-musical-by-breitling-perfor
+ ming-arts|521-w-state-street-garland|07-00-pm-2026-12-17@letsdoitdallas.co
+ m
+DTSTAMP:20261218T010000Z
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical by Breitling
+  Performing Arts
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=dr-seuss-how-the-grinch-s
+ tole-christmas-the-musical-by-breitling-performing-arts%7C521-w-state-stre
+ et-garland%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:blind-boys-of-alabama-asleep-at-the-wheel-go-tell-it-on-the-mountain-a-
+ lone-star-holiday|300-n-fifth-street-garland|08-00-pm-2026-12-17@letsdoitd
+ allas.com
+DTSTAMP:20261218T020000Z
+DTSTART:20261218T020000Z
+DTEND:20261218T050000Z
+SUMMARY:Blind Boys of Alabama & Asleep at the Wheel: Go Tell It On The Moun
+ tain - A Lone Star Holiday
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=blind-boys-of-alabama-asl
+ eep-at-the-wheel-go-tell-it-on-the-mountain-a-lone-star-holiday%7C300-n-fi
+ fth-street-garland%7C08-00-pm
+DESCRIPTION:A down south Christmas like no other! Holiday music\, Southern 
+ charm\, and festive fun all come together for Go Tell It On The Mountain -
+  A Lone Star Holiday featuring Grammy-award winning legends the Blind Boys
+  of Alabama and Asleep at the Wheel! December 17\, 2026 08:00 PM - 11:59 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
 UID:asleep-at-the-wheel|granville-arts-center-garland|8-00-pm-2026-12-17@le
  tsdoitdallas.com
 DTSTAMP:20261218T020000Z
@@ -59,5 +319,83 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=asleep-at-the-wheel%7Cgra
  nville-arts-center-garland%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr-seuss-how-the-grinch-stole-christmas-the-musical-by-breitling-perfor
+ ming-arts|521-w-state-street-garland|07-00-pm-2026-12-18@letsdoitdallas.co
+ m
+DTSTAMP:20261219T010000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical by Breitling
+  Performing Arts
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=dr-seuss-how-the-grinch-s
+ tole-christmas-the-musical-by-breitling-performing-arts%7C521-w-state-stre
+ et-garland%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-pops-lauren-randolph-mezzo-soprano-presented-by-garland-symphon
+ y-orchestra|300-n-fifth-street-garland|07-30-pm-2026-12-18@letsdoitdallas.
+ com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Holiday Pops - Lauren Randolph\, mezzo-soprano - presented by Garla
+ nd Symphony Orchestra
+LOCATION:300 N Fifth Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=holiday-pops-lauren-rando
+ lph-mezzo-soprano-presented-by-garland-symphony-orchestra%7C300-n-fifth-st
+ reet-garland%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:grinch-storytime-ages-0-5-|west-garland-library-garland|10-30-am-2026-1
+ 2-19@letsdoitdallas.com
+DTSTAMP:20261219T163000Z
+DTSTART:20261219T163000Z
+DTEND:20261219T193000Z
+SUMMARY:Grinch Storytime (Ages 0-5)
+LOCATION:West Garland Library
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=grinch-storytime-ages-0-5
+ -%7Cwest-garland-library-garland%7C10-30-am
+DESCRIPTION:10:30 a.m.\; Join us for a special storytime with The Grinch! H
+ oliday crafts for the family will follow. Hot cocoa and Christmas cookies 
+ offered while supplies last. December 19\, 2026 10:30 AM - 11:30 AM 3921 W
+ . Walnut St.Garland\, TX 75042 https://www.garlandtx.gov/Calendar.aspx?E 
+ — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:writers-club-ages-18-|central-library-garland|04-00-pm-2026-12-19@letsd
+ oitdallas.com
+DTSTAMP:20261219T220000Z
+DTSTART:20261219T220000Z
+DTEND:20261220T010000Z
+SUMMARY:Writers’ Club (Ages 18+)
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=writers-club-ages-18-%7Cc
+ entral-library-garland%7C04-00-pm
+DESCRIPTION:4:00 p.m.\; Are you a writer? Is there a book inside you still 
+ waiting to be written? Do you struggle with finding the time to write amid
+  your busy daily schedule? Join the Writers’ Club\, where you will find 
+ space and scheduled time to hone your skills\, work on stories and manuscr
+  — More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-tejas-brothers-christmas-presented-by-garland-cultural-arts|521-w-sta
+ te-street-garland|08-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T020000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:A Tejas Brothers Christmas presented by Garland Cultural Arts
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=a-tejas-brothers-christma
+ s-presented-by-garland-cultural-arts%7C521-w-state-street-garland%7C08-00-
+ pm
+DESCRIPTION:Celebrate Christmas with the Tejas Brothers at The Plaza Theatr
+ e! December 19\, 2026 08:00 PM - 11:59 PM 521 W State StreetGarland\, TX 7
+ 5040 https://www.garlandtx.gov/Calendar.aspx?EID=12908/639319851890000000 
+ — More: https://letsdoitdallas.com/city/garland/
 END:VEVENT
 END:VCALENDAR

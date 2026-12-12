@@ -71,6 +71,10 @@
 .sitenav .nav a{color:#C7CBD4}
 .sitenav .nav a:hover{color:#00FF87}
 .sitenav .nav span{color:#4A505C}
+.sitenav .nav button{background:none;border:0;padding:0;cursor:pointer;color:#C7CBD4;
+  font:inherit;font-size:13px;display:inline-block;margin:0 16px 8px 0}
+.sitenav .nav button:hover{color:#00FF87}
+@media(pointer:coarse),(max-width:720px){.sitenav .nav button{padding:12px 0;margin:0 16px 0 0}}
 
 @media(pointer:coarse),(max-width:720px){
 li{padding:2px 0}
@@ -87,7 +91,7 @@ li span a{display:inline-block;padding:6px 0}
 <header class="a-hero"><div class="wrap">
   <p class="a-kicker">/ SUBMIT AN EVENT</p>
   <h1>Put your event on the radar.</h1>
-  <p class="a-sub">Free, and it always will be. We pull 1303 events a night
+  <p class="a-sub">Free, and it always will be. We pull 1322 events a night
   from the ticketing feeds — but the good stuff those feeds never see is the
   residency, the pop-up, the trivia night, the market. That part only gets here
   if you tell us.</p>
@@ -199,8 +203,9 @@ li span a{display:inline-block;padding:6px 0}
 <a href="/advertise/">Advertise</a>
 <span>Submit an event</span>
 <a href="/">letsdoitdallas.com</a></p><p class="k">/ FEEDS</p><p class="nav"><a href="https://letsdoitdallas.com/feed.xml">RSS</a>
-<a href="https://letsdoitdallas.com/calendar.ics">Calendar (.ics)</a></p><p class="k">/ FOLLOW</p><p class="nav"><a href="https://www.instagram.com/letsdoitdallas" target="_blank" rel="me noopener">Instagram</a>
+<a href="https://letsdoitdallas.com/calendar.ics">Calendar (.ics)</a></p><p class="k">/ SHARE</p><p class="nav"><button type="button" data-share data-url="https://letsdoitdallas.com/submit/" data-label="Send to a friend">Send to a friend</button><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fletsdoitdallas.com%2Fsubmit%2F" target="_blank" rel="nofollow noopener">Share on Facebook</a></p><p class="k">/ FOLLOW</p><p class="nav"><a href="https://www.instagram.com/letsdoitdallas" target="_blank" rel="me noopener">Instagram</a>
 <a href="https://www.facebook.com/letsdoitdallas" target="_blank" rel="me noopener">Facebook</a></p></nav>
+<script src="/js/share.js" defer></script>
 </div></footer>
 
 </body></html>

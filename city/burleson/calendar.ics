@@ -9,50 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:candlelight-christmas-tour|lost-oak-winery-8101-county-road-802-burleso
- n|5-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261211T230000Z
-DTSTART:20261211T230000Z
-DTEND:20261212T020000Z
-SUMMARY:Candlelight Christmas Tour
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=candlelight-christmas-tou
- r%7Clost-oak-winery-8101-county-road-802-burleson%7C5-00-pm
-DESCRIPTION:Experience the magic of the season with a festive candlelight w
- alking tour of Lost Oak Winery! Your journey will begin with a complimenta
- ry glass of wine of your choice before setting off through our vineyards t
- o discover Christmas traditions from around the world. Follow the war — 
- More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:ugly-christmas-sweater-party|lost-oak-winery-8101-county-road-802-burle
- son|7-00-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Ugly Christmas Sweater Party
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=ugly-christmas-sweater-pa
- rty%7Clost-oak-winery-8101-county-road-802-burleson%7C7-00-pm
-DESCRIPTION:It’s time to get ugly… Christmas sweater ugly\, that is! Jo
- in us at Lost Oak Winery in Burleson on Friday\, December 11th\, from 7–
- 10 PM for a night of festive fun\, wine\, and holiday shenanigans! It’s 
- time to break out the tinsel\, tacky sweaters\, flashing lights\, and all 
- the holiday — More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:marcy-grace|hoots-burleson|8-30-pm-2026-12-11@letsdoitdallas.com
-DTSTAMP:20261212T023000Z
-DTSTART:20261212T023000Z
-DTEND:20261212T053000Z
-SUMMARY:Marcy Grace
-LOCATION:Hoots · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=marcy-grace%7Choots-burle
- son%7C8-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
  1-30-pm-2026-12-12@letsdoitdallas.com
 DTSTAMP:20261212T193000Z
@@ -166,6 +122,22 @@ DESCRIPTION:Experience the magic of the season with a festive candlelight w
  More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
+UID:christmas-music-bingo|lost-oak-winery-8101-county-road-802-burleson|6-0
+ 0-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:Christmas Music Bingo
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=christmas-music-bingo%7Cl
+ ost-oak-winery-8101-county-road-802-burleson%7C6-00-pm
+DESCRIPTION:Sleigh bells\, sing-alongs\, and a little Christmas competition
+ —let’s get merry with Music Bingo! 🎄🎶 Join us at Lost Oak Winery
+  on December 18th from 6–8 PM for Christmas Music Bingo hosted by Black 
+ Tie Events . Get into the holiday spirit Instead of calling out numbers\, 
+ we’ll be p — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
  1-30-pm-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T193000Z
@@ -213,6 +185,18 @@ DESCRIPTION:Experience the magic of the season with a festive candlelight w
  ry glass of wine of your choice before setting off through our vineyards t
  o discover Christmas traditions from around the world. Follow the war — 
  More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:scotty-alexander|hoots-burleson|8-30-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T023000Z
+DTSTART:20261220T023000Z
+DTEND:20261220T053000Z
+SUMMARY:Scotty Alexander
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=scotty-alexander%7Choots-
+ burleson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|

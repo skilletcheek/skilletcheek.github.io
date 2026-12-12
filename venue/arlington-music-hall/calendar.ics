@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-petersens|arlington-music-hall-arlington|7-30-pm-2026-12-11@letsdoi
- tdallas.com
-DTSTAMP:20261212T013000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T043000Z
-SUMMARY:The Petersens
-LOCATION:Arlington Music Hall
-URL:https://letsdoitdallas.com/?date=2026-12-11&e=the-petersens%7Carlington
- -music-hall-arlington%7C7-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/arlington-music-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-with-the-petersens|arlington-music-hall-arlington|7-30-pm-202
  6-12-12@letsdoitdallas.com
 DTSTAMP:20261213T013000Z
@@ -69,6 +56,19 @@ DTEND:20261219T043000Z
 SUMMARY:Michael Martin Murphey
 LOCATION:Arlington Music Hall
 URL:https://letsdoitdallas.com/?date=2026-12-18&e=michael-martin-murphey%7C
+ arlington-music-hall-arlington%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/arlington-music-hall/
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-martin-murphey|arlington-music-hall-arlington|7-30-pm-2026-12-1
+ 9@letsdoitdallas.com
+DTSTAMP:20261220T013000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:Michael Martin Murphey
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=michael-martin-murphey%7C
  arlington-music-hall-arlington%7C7-30-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/arlington-music-hall/
