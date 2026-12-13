@@ -34,4 +34,17 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-nutcracker-fort-worth
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  venue/i-m-terrell-performing-arts-center/
 END:VEVENT
+BEGIN:VEVENT
+UID:the-nutcracker-fort-worth|i-m-terrell-performing-arts-center-fort-worth
+ |2-00-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T200000Z
+DTSTART:20261220T200000Z
+DTEND:20261220T230000Z
+SUMMARY:The Nutcracker - Fort Worth
+LOCATION:I.M. Terrell Performing Arts Center · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=the-nutcracker-fort-worth
+ %7Ci-m-terrell-performing-arts-center-fort-worth%7C2-00-pm
+DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/i-m-terrell-performing-arts-center/
+END:VEVENT
 END:VCALENDAR

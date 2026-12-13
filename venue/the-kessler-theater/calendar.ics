@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:joshua-ray-walker|the-kessler-theater-dallas|8-00-pm-2026-12-12@letsdoi
- tdallas.com
-DTSTAMP:20261213T020000Z
-DTSTART:20261213T020000Z
-DTEND:20261213T050000Z
-SUMMARY:Joshua Ray Walker
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=joshua-ray-walker%7Cthe-k
- essler-theater-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/the-kessler-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:matt-hillyer|the-kessler-dallas|8-00-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261214T020000Z
 DTSTART:20261214T020000Z
@@ -115,18 +102,17 @@ DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:kat-edmonson-have-your-merry-christmas-with-me|the-kessler-theater-oak-
- cliff-dallas|doors-see-listing-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Kat Edmonson Have Your Merry Christmas With Me
+UID:kat-edmonson|the-kessler-theater-dallas|8-00-pm-2026-12-20@letsdoitdall
+ as.com
+DTSTAMP:20261221T020000Z
+DTSTART:20261221T020000Z
+DTEND:20261221T050000Z
+SUMMARY:Kat Edmonson
 LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=kat-edmonson-have-your-me
- rry-christmas-with-me%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-l
- isting
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/venue/the-kessler-theater/
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=kat-edmonson%7Cthe-kessle
+ r-theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:jim-suhler-monkey-beat-with-special-guest-jason-elmore-hoodoo-witch|the

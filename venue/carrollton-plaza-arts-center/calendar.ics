@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|7-
- 30-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T013000Z
-DTSTART:20261213T013000Z
-DTEND:20261213T043000Z
-SUMMARY:A Christmas Carol - Carrollton
-LOCATION:Carrollton Plaza Arts Center
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=a-christmas-carol-carroll
- ton%7Ccarrollton-plaza-arts-center-carrollton%7C7-30-pm
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/carrollton-plaza-arts-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|2-
  00-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261213T200000Z
@@ -59,6 +46,19 @@ LOCATION:Carrollton Plaza Arts Center
 URL:https://letsdoitdallas.com/?date=2026-12-19&e=tejas-brothers%7Ccarrollt
  on-plaza-arts-center-carrollton%7C8-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/carrollton-plaza-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:vhs-christmas-carol-carrollton|carrollton-plaza-arts-center-carrollton|
+ 3-30-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T213000Z
+DTSTART:20261220T213000Z
+DTEND:20261221T003000Z
+SUMMARY:VHS Christmas Carol - Carrollton
+LOCATION:Carrollton Plaza Arts Center
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=vhs-christmas-carol-carro
+ llton%7Ccarrollton-plaza-arts-center-carrollton%7C3-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/carrollton-plaza-arts-center/
 END:VEVENT
 END:VCALENDAR

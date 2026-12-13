@@ -10,75 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T180000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
-LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=holiday-tea-with-santa-at
- -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
- 2-00-pm-3-00-pm
-DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
- oliday Tea with Santa at The Ritz-Carlton Dallas\, Las Colinas. Enjoy a fe
- stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
- perience for all ages. Throughout the experience\, children will enjoy vis
- its — More: https://letsdoitdallas.com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:teachers-gone-bad-trivia-edition|punch-line-irving-irving|3-30-pm-2026-
- 12-12@letsdoitdallas.com
-DTSTAMP:20261212T213000Z
-DTSTART:20261212T213000Z
-DTEND:20261213T003000Z
-SUMMARY:Teachers Gone Bad: Trivia Edition
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=teachers-gone-bad-trivia-
- edition%7Cpunch-line-irving-irving%7C3-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:laurie-kilmartin|punch-line-irving-irving|7-00-pm-2026-12-12@letsdoitda
- llas.com
-DTSTAMP:20261213T010000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-SUMMARY:Laurie Kilmartin
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=laurie-kilmartin%7Cpunch-
- line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:frank-reyes|las-lomas-irving-banquet-halls-event-center-irving|9-00-pm-
- 2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T030000Z
-DTSTART:20261213T030000Z
-DTEND:20261213T060000Z
-SUMMARY:Frank Reyes
-LOCATION:Las Lomas Irving Banquet Halls Event Center
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=frank-reyes%7Clas-lomas-i
- rving-banquet-halls-event-center-irving%7C9-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:laurie-kilmartin|punch-line-irving-irving|9-15-pm-2026-12-12@letsdoitda
- llas.com
-DTSTAMP:20261213T031500Z
-DTSTART:20261213T031500Z
-DTEND:20261213T061500Z
-SUMMARY:Laurie Kilmartin
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=laurie-kilmartin%7Cpunch-
- line-irving-irving%7C9-15-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:jessica-michelle-singleton|punch-line-irving-irving|7-30-pm-2026-12-13@
  letsdoitdallas.com
 DTSTAMP:20261214T013000Z
@@ -413,6 +344,19 @@ SUMMARY:Steve Rannazzisi
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=steve-rannazzisi%7Cpunch-
  line-irving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:dexter-givens-jr-birthday-comedy-show|punch-line-irving-irving|7-00-pm-
+ 2027-01-10@letsdoitdallas.com
+DTSTAMP:20270111T010000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T040000Z
+SUMMARY:Dexter Givens Jr. Birthday Comedy Show
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=dexter-givens-jr-birthday
+ -comedy-show%7Cpunch-line-irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

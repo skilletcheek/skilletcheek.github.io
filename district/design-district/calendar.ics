@@ -10,44 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:venna|am-fm-diner-lounge-dallas-dallas|7-00-pm-2026-12-12@letsdoitdalla
- s.com
-DTSTAMP:20261213T010000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-SUMMARY:Venna
-LOCATION:AM/FM Diner & Lounge - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=venna%7Cam-fm-diner-loung
- e-dallas-dallas%7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:teddy-bear-party-2026|the-echo-lounge-music-hall-dallas|8-00-pm-2026-12
- -12@letsdoitdallas.com
-DTSTAMP:20261213T020000Z
-DTSTART:20261213T020000Z
-DTEND:20261213T050000Z
-SUMMARY:Teddy Bear Party 2026
-LOCATION:The Echo Lounge & Music Hall · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=teddy-bear-party-2026%7Ct
- he-echo-lounge-music-hall-dallas%7C8-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:omnom-ages-18-|silo-dallas|9-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T030000Z
-DTSTART:20261213T030000Z
-DTEND:20261213T060000Z
-SUMMARY:Omnom - Ages 18+
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=omnom-ages-18-%7Csilo-dal
- las%7C9-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:rave-jesus|am-fm-dallas-dallas|6-00-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261214T000000Z
 DTSTART:20261214T000000Z

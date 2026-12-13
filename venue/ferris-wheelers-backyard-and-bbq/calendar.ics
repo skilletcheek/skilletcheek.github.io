@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:grieves|ferris-wheelers-backyard-and-bbq-dallas|9-30-pm-2026-12-12@lets
- doitdallas.com
-DTSTAMP:20261213T033000Z
-DTSTART:20261213T033000Z
-DTEND:20261213T063000Z
-SUMMARY:Grieves
-LOCATION:Ferris Wheelers Backyard and BBQ · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=grieves%7Cferris-wheelers
- -backyard-and-bbq-dallas%7C9-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/ferris-wheelers-backyard-and-bbq/
-END:VEVENT
-BEGIN:VEVENT
 UID:rave-jesus|ferris-wheelers-backyard-and-bbq-dallas|7-00-pm-2026-12-13@l
  etsdoitdallas.com
 DTSTAMP:20261214T010000Z
@@ -31,6 +18,19 @@ SUMMARY:Rave Jesus
 LOCATION:Ferris Wheelers Backyard and BBQ · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-13&e=rave-jesus%7Cferris-wheel
  ers-backyard-and-bbq-dallas%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/ferris-wheelers-backyard-and-bbq/
+END:VEVENT
+BEGIN:VEVENT
+UID:graham-st-clair-band|ferris-wheelers-backyard-and-bbq-dallas|9-30-pm-20
+ 26-12-19@letsdoitdallas.com
+DTSTAMP:20261220T033000Z
+DTSTART:20261220T033000Z
+DTEND:20261220T063000Z
+SUMMARY:Graham St. Clair Band
+LOCATION:Ferris Wheelers Backyard and BBQ · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=graham-st-clair-band%7Cfe
+ rris-wheelers-backyard-and-bbq-dallas%7C9-30-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/ferris-wheelers-backyard-and-bbq/
 END:VEVENT

@@ -10,105 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:usa-football-nations-cup|ford-center-frisco|8-30-am-2026-12-12@letsdoit
- dallas.com
-DTSTAMP:20261212T143000Z
-DTSTART:20261212T143000Z
-DTEND:20261212T173000Z
-SUMMARY:USA Football Nations Cup
-LOCATION:Ford Center · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=usa-football-nations-cup%
- 7Cford-center-frisco%7C8-30-am
-DESCRIPTION:high school football event via SeatGeek. — More: https://lets
- doitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:second-saturday-holiday-at-heritage|6455-page-street-frisco|10-00-am-20
- 26-12-12@letsdoitdallas.com
-DTSTAMP:20261212T160000Z
-DTSTART:20261212T160000Z
-DTEND:20261212T190000Z
-SUMMARY:Second Saturday Holiday at Heritage
-LOCATION:6455 Page Street · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=second-saturday-holiday-a
- t-heritage%7C6455-page-street-frisco%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
- sco|11-00-am-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T170000Z
-DTSTART:20261212T170000Z
-DTEND:20261212T200000Z
-SUMMARY:Saturday Music Series at Frisco Fresh Market
-LOCATION:9215 John W. Elliott Dr · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=saturday-music-series-at-
- frisco-fresh-market%7C9215-john-w-elliott-dr-frisco%7C11-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:youth-programs-open-house|5828-nancy-jane-lane-frisco|12-00-pm-2026-12-
- 12@letsdoitdallas.com
-DTSTAMP:20261212T180000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:Youth Programs Open House
-LOCATION:5828 Nancy Jane Lane · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=youth-programs-open-house
- %7C5828-nancy-jane-lane-frisco%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-duel-minnesota-v-smu|fifth-third-arena-frisco|12-30-pm-2026-12-1
- 2@letsdoitdallas.com
-DTSTAMP:20261212T183000Z
-DTSTART:20261212T183000Z
-DTEND:20261212T213000Z
-SUMMARY:Dallas Duel: Minnesota v SMU
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=dallas-duel-minnesota-v-s
- mu%7Cfifth-third-arena-frisco%7C12-30-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:scuba-with-santa-2026|5828-nancy-jane-lane-frisco|12-30-pm-2026-12-12@l
- etsdoitdallas.com
-DTSTAMP:20261212T183000Z
-DTSTART:20261212T183000Z
-DTEND:20261212T213000Z
-SUMMARY:Scuba with Santa 2026
-LOCATION:5828 Nancy Jane Lane · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=scuba-with-santa-2026%7C5
- 828-nancy-jane-lane-frisco%7C12-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:rail-district-holiday-hop|8802-4th-st-frisco|04-00-pm-2026-12-12@letsdo
- itdallas.com
-DTSTAMP:20261212T220000Z
-DTSTART:20261212T220000Z
-DTEND:20261213T010000Z
-SUMMARY:Rail District Holiday Hop
-LOCATION:8802 4th St · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=rail-district-holiday-hop
- %7C8802-4th-st-frisco%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-legends-vs-birmingham-squadron|fifth-third-arena-frisco|7-00-pm-2
- 026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T010000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-SUMMARY:Texas Legends vs. Birmingham Squadron
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=texas-legends-vs-birmingh
- am-squadron%7Cfifth-third-arena-frisco%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:multicultural-committee-meeting|1616-pga-parkway-frisco|04-00-pm-2026-1
  2-14@letsdoitdallas.com
 DTSTAMP:20261214T220000Z
@@ -270,6 +171,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-21&e=texas-legends-college-cla
  ssic-monday%7Cfifth-third-arena-frisco%7C3-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-college-classic-monday|fifth-third-arena-frisco-frisco|5-
+ 00-pm-2026-12-21@letsdoitdallas.com
+DTSTAMP:20261221T230000Z
+DTSTART:20261221T230000Z
+DTEND:20261222T020000Z
+SUMMARY:Texas Legends College Classic - Monday
+LOCATION:Fifth Third Arena - Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=texas-legends-college-cla
+ ssic-monday%7Cfifth-third-arena-frisco-frisco%7C5-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:donate-to-american-heart-association-texas-legends-college-classic|fift

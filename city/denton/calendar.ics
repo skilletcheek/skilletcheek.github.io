@@ -10,60 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
- s-building-denton|2-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261212T200000Z
-DTSTART:20261212T200000Z
-DTEND:20261212T230000Z
-SUMMARY:The Nutcracker - Denton
-LOCATION:University of North Texas - RTVF and Performing Arts Building · D
- enton
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-denton%7Cu
- niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C2-00-p
- m
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
- s-building-denton|7-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T010000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-SUMMARY:The Nutcracker - Denton
-LOCATION:University of North Texas - RTVF and Performing Arts Building · D
- enton
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=the-nutcracker-denton%7Cu
- niversity-of-north-texas-rtvf-and-performing-arts-building-denton%7C7-00-p
- m
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:hannah-cohen|rubber-gloves-denton|8-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T020000Z
-DTSTART:20261213T020000Z
-DTEND:20261213T050000Z
-SUMMARY:Hannah Cohen
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=hannah-cohen%7Crubber-glo
- ves-denton%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:trauma-ray|rubber-gloves-denton|8-00-pm-2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T020000Z
-DTSTART:20261213T020000Z
-DTEND:20261213T050000Z
-SUMMARY:Trauma Ray
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=trauma-ray%7Crubber-glove
- s-denton%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker-denton|university-of-north-texas-rtvf-and-performing-art
  s-building-denton|12-00-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261213T180000Z
 DTSTART:20261213T180000Z
@@ -188,6 +134,19 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
+UID:bethune-cookman-at-north-texas|unt-coliseum-super-pit-denton|3-00-pm-20
+ 26-12-20@letsdoitdallas.com
+DTSTAMP:20261220T210000Z
+DTSTART:20261220T210000Z
+DTEND:20261221T000000Z
+SUMMARY:Bethune-Cookman at North Texas
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=bethune-cookman-at-north-
+ texas%7Cunt-coliseum-super-pit-denton%7C3-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-southwest-new-mexico-mustang
  s-men-basketball|unt-superpit-denton|see-details-2026-12-22@letsdoitdallas
  .com
@@ -202,6 +161,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-22&e=north-texas-mean-green-me
  pit-denton%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:university-of-the-southwest-mustangs-at-north-texas-mean-green-mens-bas
+ ketball|unt-coliseum-super-pit-denton|1-00-pm-2026-12-22@letsdoitdallas.co
+ m
+DTSTAMP:20261222T190000Z
+DTSTART:20261222T190000Z
+DTEND:20261222T220000Z
+SUMMARY:University of the Southwest Mustangs at North Texas Mean Green Mens
+  Basketball
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=university-of-the-southwe
+ st-mustangs-at-north-texas-mean-green-mens-basketball%7Cunt-coliseum-super
+ -pit-denton%7C1-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-florida-atlantic-owls-mens-b

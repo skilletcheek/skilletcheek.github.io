@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-stars-vs-st-louis-blues|american-airlines-center-dallas|7-00-pm-
- 2026-12-12@letsdoitdallas.com
-DTSTAMP:20261213T010000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-SUMMARY:Dallas Stars vs. St. Louis Blues
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-12&e=dallas-stars-vs-st-louis-
- blues%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/american-airlines-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:trans-siberian-orchestra-the-ghosts-of-christmas-eve|american-airlines-
  center-dallas|3-00-pm-2026-12-13@letsdoitdallas.com
 DTSTAMP:20261213T210000Z
@@ -217,5 +204,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=dallas-mavericks-vs-phoen
  ix-suns%7Camerican-airlines-center-dallas%7C8-30-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-senators|american-airlines-center-2500-victory-ave-dallas-7521
+ 9|7-00-pm-2027-01-12@letsdoitdallas.com
+DTSTAMP:20270113T010000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T040000Z
+SUMMARY:Stars vs. Senators
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-12&e=stars-vs-senators%7Cameri
+ can-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
+ /
 END:VEVENT
 END:VCALENDAR
