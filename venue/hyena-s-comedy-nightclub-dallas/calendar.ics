@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:luis-juarez|hyena-s-comedy-nightclub-dallas-dallas|7-00-pm-2026-12-13@l
- etsdoitdallas.com
-DTSTAMP:20261214T010000Z
-DTSTART:20261214T010000Z
-DTEND:20261214T040000Z
-SUMMARY:Luis Juarez
-LOCATION:Hyena's Comedy Nightclub - Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=luis-juarez%7Chyena-s-com
- edy-nightclub-dallas-dallas%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-nightclub-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:david-lucas|hyena-s-comedy-nightclub-dallas-dallas|8-00-pm-2026-12-15@l
  etsdoitdallas.com
 DTSTAMP:20261216T020000Z
@@ -187,6 +174,45 @@ SUMMARY:Ehsan Ahmad
 LOCATION:Hyena's Comedy Nightclub - Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-20&e=ehsan-ahmad%7Chyena-s-com
  edy-nightclub-dallas-dallas%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:twas-the-night-before-christmas-dallas|hyena-s-comedy-nightclub-dallas-
+ dallas|7-30-pm-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261223T013000Z
+DTSTART:20261223T013000Z
+DTEND:20261223T043000Z
+SUMMARY:Twas The Night Before Christmas - Dallas
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=twas-the-night-before-chr
+ istmas-dallas%7Chyena-s-comedy-nightclub-dallas-dallas%7C7-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresh-fest|hyena-s-comedy-nightclub-dallas-dallas|7-00-pm-2026-12-23@le
+ tsdoitdallas.com
+DTSTAMP:20261224T010000Z
+DTSTART:20261224T010000Z
+DTEND:20261224T040000Z
+SUMMARY:Fresh Fest
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=fresh-fest%7Chyena-s-come
+ dy-nightclub-dallas-dallas%7C7-00-pm
+DESCRIPTION:music festival event via SeatGeek. — More: https://letsdoitda
+ llas.com/venue/hyena-s-comedy-nightclub-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:improv-jam|hyena-s-comedy-nightclub-dallas-dallas|8-30-pm-2026-12-23@le
+ tsdoitdallas.com
+DTSTAMP:20261224T023000Z
+DTSTART:20261224T023000Z
+DTEND:20261224T053000Z
+SUMMARY:Improv Jam
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=improv-jam%7Chyena-s-come
+ dy-nightclub-dallas-dallas%7C8-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/hyena-s-comedy-nightclub-dallas/
 END:VEVENT

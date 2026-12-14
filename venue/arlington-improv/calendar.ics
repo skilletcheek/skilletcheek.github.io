@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:arnez-j|arlington-improv-arlington|7-00-pm-2026-12-13@letsdoitdallas.co
- m
-DTSTAMP:20261214T010000Z
-DTSTART:20261214T010000Z
-DTEND:20261214T040000Z
-SUMMARY:Arnez J
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=arnez-j%7Carlington-impro
- v-arlington%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-16@letsdoitdal
  las.com
 DTSTAMP:20261217T003000Z

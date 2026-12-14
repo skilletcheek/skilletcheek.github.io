@@ -10,61 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:suites-uslbm-coast-to-coast-challenge|ariat-arena-fort-worth|1-00-pm-20
- 26-12-13@letsdoitdallas.com
-DTSTAMP:20261213T190000Z
-DTSTART:20261213T190000Z
-DTEND:20261213T220000Z
-SUMMARY:Suites: USLBM Coast to Coast Challenge
-LOCATION:Ariat Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=suites-uslbm-coast-to-coa
- st-challenge%7Cariat-arena-fort-worth%7C1-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
- 12-13@letsdoitdallas.com
-DTSTAMP:20261213T193000Z
-DTSTART:20261213T193000Z
-DTEND:20261213T223000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:penn-state-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-wor
- th|2-00-pm-2026-12-13@letsdoitdallas.com
-DTSTAMP:20261213T200000Z
-DTSTART:20261213T200000Z
-DTEND:20261213T230000Z
-SUMMARY:Penn State Womens BB at TCU Womens BB
-LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=penn-state-womens-bb-at-t
- cu-womens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C2-00-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:national-jeopardy-bar-league-returns-october-4th-|multiple-locations-da
- llas|7-00-pm-10-00-pm-2026-12-13@letsdoitdallas.com
-DTSTAMP:20261214T010000Z
-DTSTART:20261214T010000Z
-DTEND:20261214T040000Z
-SUMMARY:National Jeopardy! Bar League Returns October 4th!
-LOCATION:Multiple locations · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-13&e=national-jeopardy-bar-lea
- gue-returns-october-4th-%7Cmultiple-locations-dallas%7C7-00-pm-10-00-pm
-DESCRIPTION:Runs Oct 4 – Dec 13. Get your team together! Jeopardy! Bar Le
- ague is back for a new 10-week season\, starting October 4th and bringing 
- the excitement of the iconic TV game show to participating venues across t
- he country. With 200+ prizes worth over $18\,000 in value\, there are more
-  — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-mavericks-vs-milwaukee-bucks|american-airlines-center-dallas|7-0
  0-pm-2026-12-14@letsdoitdallas.com
 DTSTAMP:20261215T010000Z
@@ -694,6 +639,19 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:incarnate-word-womens-bb-at-smu-womens-bb|moody-coliseum-dallas|12-00-p
+ m-2026-12-23@letsdoitdallas.com
+DTSTAMP:20261223T180000Z
+DTSTART:20261223T180000Z
+DTEND:20261223T210000Z
+SUMMARY:Incarnate Word Womens BB at SMU Womens BB
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=incarnate-word-womens-bb-
+ at-smu-womens-bb%7Cmoody-coliseum-dallas%7C12-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:armed-forces-bowl-utsa-vs-air-force|amon-g-carter-stadium-fort-worth|4-
  30-pm-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T223000Z
@@ -720,16 +678,18 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:rally-day-presented-by-seatgeek|at-t-stadium-1-at-t-way-arlington-76011
- |10-00-am-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T160000Z
-DTSTART:20261226T160000Z
-DTEND:20261226T190000Z
-SUMMARY:Rally Day presented by SeatGeek
+UID:at-t-stadium-vip-guided-rally-day-tour-dallas-cowboys-locker-room|at-t-
+ stadium-arlington|9-00-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T150000Z
+DTSTART:20261226T150000Z
+DTEND:20261226T180000Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Dallas Cowboys Locker Room
 LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=rally-day-presented-by-se
- atgeek%7Cat-t-stadium-1-at-t-way-arlington-76011%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
+ ally-day-tour-dallas-cowboys-locker-room%7Cat-t-stadium-arlington%7C9-00-a
+ m
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
