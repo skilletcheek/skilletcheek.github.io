@@ -434,12 +434,14 @@ body.ads .ad-leader { display: block; }
 }
 
 .grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  /* minmax(0, …), not 1fr: a bare fr track cannot shrink below its content's
+     minimum, which pushed the third column off the screen near 1024px. */
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1px; background: var(--line);
   border-bottom: 1px solid var(--line);
 }
-@media (max-width: 1020px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 660px)  { .grid { grid-template-columns: 1fr; } }
+@media (max-width: 1020px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 660px)  { .grid { grid-template-columns: minmax(0, 1fr); } }
 /* Each daypart group starts its own row (.time-break spans 1/-1), and most
    groups aren't a multiple of the column count — the leftover cell(s) had no
    card in them, so the grid's own gap color (--line, a highlight, not the

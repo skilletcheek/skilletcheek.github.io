@@ -879,6 +879,9 @@ function organizerUrl(eventUrl) {
   } catch (_) { return undefined; }
 }
 
+/* index.html's own title, read before anything rewrites it. */
+const HOME_TITLE = document.title;
+
 function updateSeo(list) {
   const where = state.district
     ? state.district.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
@@ -891,7 +894,9 @@ function updateSeo(list) {
      query. The static <title> in index.html owns the unfiltered homepage; the
      dynamic one still earns its keep on shared ?district=/?date= URLs. */
   const filtered = state.district || !isToday(state.date);
-  if (filtered) document.title = `Things to Do in ${where} ${when} | Lets Do It Dallas`;
+  document.title = filtered
+    ? `Things to Do in ${where} ${when} | Lets Do It Dallas`
+    : HOME_TITLE;
   const md = document.querySelector('meta[name="description"]');
   if (md) md.setAttribute("content",
     `Discover live events, music, pop-ups, and nightlife in ${where} for ${fmtDate(state.date)}. Real-time event radar on Lets Do It Dallas.`);
