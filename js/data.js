@@ -30,20 +30,14 @@ const CONFIG = {
   geo: { lat: 32.7767, lng: -96.7970, radiusMiles: 40 },
 
   /* Monetization endpoints (optional — forms degrade gracefully if blank) */
-  // Signups were being dropped on the floor: this was blank, so the form fell
-  // back to a mailto that does nothing at all on a desktop with no mail client
-  // — and it cleared the field afterwards, so it looked like it had worked.
-  // Pointed at the same Formspree form the event submissions already use (it's
-  // one free 50/mo inbox); every signup posts with its own _subject, so they
-  // filter cleanly. Swap in a dedicated list endpoint when The Pulse actually
-  // launches — nothing else has to change.
-  newsletterEndpoint: "https://formspree.io/f/mojgllbd",
-  // Powers BOTH the on-site modal and the /submit/ page. Blank = both fall back
-  // to a pre-filled mailto. To turn on the real form: create a form at
-  // formspree.io (free tier = 50 submissions/mo), paste its endpoint here
-  // (https://formspree.io/f/xxxxxxxx), then re-run scripts/fetch_events.py —
-  // /submit/ reads this at BUILD time, so it must be regenerated after a change.
-  submitEventEndpoint: "https://formspree.io/f/mojgllbd",
+  // Both forms post to a Google Apps Script web app that appends each entry to
+  // a private Google Sheet (setup and limits: "Submit form" in CLAUDE.md). The
+  // URL is public by design. A blank value falls back to a pre-filled mailto.
+  // The newsletter sends only an email, which is how the script tells them apart.
+  newsletterEndpoint: "https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec",
+  // Powers BOTH the on-site modal and the /submit/ page. /submit/ reads this at
+  // BUILD time, so regenerate it after a change.
+  submitEventEndpoint: "https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec",
   advertiseEndpoint: "",         // Formspree URL for /advertise/ — blank falls back to a
                                  // pre-filled mailto. Read at build time by
                                  // scripts/fetch_events.py, so regenerate after changing it.

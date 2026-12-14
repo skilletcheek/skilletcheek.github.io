@@ -129,8 +129,8 @@ threshold, best margins), add #3 and #4 once you have steady visitors, and let
 the newsletter compound the audience that makes all of them worth more.
 
 To wire up the forms for real:
-- `CONFIG.newsletterEndpoint` → a Formspree/Mailchimp/Beehiiv form URL.
-- `CONFIG.submitEventEndpoint` → a Formspree URL (free tier is plenty to start).
+- `CONFIG.newsletterEndpoint` → the Google Apps Script web app URL (see "Submit form" in CLAUDE.md).
+- `CONFIG.submitEventEndpoint` → the same web app URL.
 
 ---
 

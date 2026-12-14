@@ -1241,6 +1241,19 @@ function closeSubmit() {
   submitOpener = null;
 }
 
+/* Both forms post to the Apps Script web app behind the Google Sheet. The body
+   must stay URL-encoded with no custom headers: anything else makes the browser
+   send a preflight, which Apps Script cannot answer. It also returns 200 for a
+   rejected entry, so success is the JSON `ok`, not the status. */
+async function postForm(url, fields) {
+  const res = await fetch(url, {
+    method: "POST",
+    body: new URLSearchParams({ ...fields, ajax: "1" }),
+  });
+  if (!res.ok) throw new Error(res.status);
+  if (!(await res.json()).ok) throw new Error("rejected");
+}
+
 function wireForms() {
   const nl = el("newsletterForm");
   nl.onsubmit = async (e) => {
@@ -1258,16 +1271,7 @@ function wireForms() {
     if (btn && btn.disabled) return;            // double-submit guard
     if (btn) { btn.disabled = true; btn.textContent = "SENDING…"; }
     try {
-      // Same two rules as the submit form: Formspree needs an explicit
-      // Accept: application/json or it answers with an HTML redirect page, and
-      // a non-2xx has to throw — `await fetch` alone resolves happily on a 4xx,
-      // so every rejected signup was being toasted as a success.
-      const res = await fetch(CONFIG.newsletterEndpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ email, _subject: "Newsletter signup — " + email }),
-      });
-      if (!res.ok) throw new Error(res.status);
+      await postForm(CONFIG.newsletterEndpoint, { email });
       toast("You're on the list! 🎉"); el("nlEmail").value = "";
     } catch (_) {
       // Keep what they typed so a retry is one click, not a re-type.
@@ -1306,17 +1310,7 @@ function wireForms() {
 
     if (btn) { btn.disabled = true; btn.textContent = "SENDING…"; }
     try {
-      // Formspree needs an explicit Accept: application/json or it replies with
-      // an HTML redirect page instead of a JSON result.
-      const res = await fetch(CONFIG.submitEventEndpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          ...payload,
-          _subject: "Event submission — " + (payload.name || "untitled"),
-        }),
-      });
-      if (!res.ok) throw new Error(res.status);
+      await postForm(CONFIG.submitEventEndpoint, payload);
       toast("Thanks! We'll review your event.");
       closeSubmit(); e.target.reset();
     } catch (_) {

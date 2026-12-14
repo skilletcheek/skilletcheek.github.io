@@ -9,11 +9,11 @@ WHY THIS IS A LOCAL SCRIPT AND NOT A WORKFLOW
 ---------------------------------------------
 The obvious version of this is a GitHub Action that watches events.json and
 emails the submitter on publish. It cannot be built that way without either
-(a) committing the submitter's address to events.json, or (b) paying for
-Formspree's API to look it up. This repo is PUBLIC and events.json is served
-at letsdoitdallas.com/events.json, so (a) would publish a contact list of
-local venue owners. That is not a tradeoff worth making for a handful of
-emails a month.
+(a) committing the submitter's address to events.json, or (b) giving the
+workflow access to the private Sheet the submissions land in. This repo is
+PUBLIC and events.json is served at letsdoitdallas.com/events.json, so (a)
+would publish a contact list of local venue owners. Neither is worth it for a
+handful of emails a month.
 
 So the address is passed on the command line, used once, and never written
 anywhere. Nothing this script touches is private.

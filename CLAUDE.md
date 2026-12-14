@@ -919,6 +919,22 @@ green on the job, which is the visibility this deserves and no more.
 match, and `_check_modal_drift()` warns during the nightly build when they
 diverge. Add a field in both places.
 
+**Submissions and newsletter signups go to a private Google Sheet** (since
+2026-12-14; Formspree's free tier ran out mid-month). Both
+`CONFIG` endpoints are one Apps Script web app bound to that Sheet. The script
+lives **only in the Sheet** (Extensions > Apps Script), not in this repo. It
+tells the two forms apart by `name`: an entry without one is a newsletter
+signup. It drops the honeypot, counts each email's submissions per month,
+marks heavy submitters, and emails the Sheet's owner, never the submitter.
+
+- **A new form field must also be added to `FIELDS` in the script**, or it is
+  silently left out of the Sheet. Publishing a script edit takes Deploy >
+  Manage deployments > New version; a *new* deployment changes the URL.
+- **Post URL-encoded with no custom headers** (`postForm()` in `js/app.js`).
+  A JSON body triggers a preflight Apps Script cannot answer. It returns 200
+  even for a rejected entry, so check the JSON `ok` (`ajax=1` asks for JSON;
+  the plain `/submit/` post gets a thank-you page).
+
 ### Where a submission shows up
 
 An accepted submission is a row appended to **`events.json`** (hand-edited,
