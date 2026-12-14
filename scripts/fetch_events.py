@@ -4838,7 +4838,7 @@ def write_submit(events):
 <header class="a-hero"><div class="wrap">
   <p class="a-kicker">/ SUBMIT AN EVENT</p>
   <h1>Put your event on the radar.</h1>
-  <p class="a-sub">Free, and it always will be. We pull {len(events)} events a night
+  <p class="a-sub">Individual listings are free. We pull {len(events)} events a night
   from the ticketing feeds — but the good stuff those feeds never see is the
   residency, the pop-up, the trivia night, the market. That part only gets here
   if you tell us.</p>
