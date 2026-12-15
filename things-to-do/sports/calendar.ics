@@ -10,35 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-14@letsdoitdallas.com
-DTSTAMP:20261214T140000Z
-DTSTART:20261214T140000Z
-DTEND:20261214T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-mavericks-vs-milwaukee-bucks|american-airlines-center-dallas|7-0
- 0-pm-2026-12-14@letsdoitdallas.com
-DTSTAMP:20261215T010000Z
-DTSTART:20261215T010000Z
-DTEND:20261215T040000Z
-SUMMARY:Dallas Mavericks vs. Milwaukee Bucks
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=dallas-mavericks-vs-milwa
- ukee-bucks%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:letourneau-yellowjackets-at-ut-arlington-mavericks-mens-basketball|coll
  ege-park-center-arlington|11-00-am-2026-12-15@letsdoitdallas.com
 DTSTAMP:20261215T170000Z
@@ -708,6 +679,32 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|10-45-am-
+ 2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T164500Z
+DTSTART:20261226T164500Z
+DTEND:20261226T194500Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
+ ally-day-tour%7Cat-t-stadium-arlington%7C10-45-am
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-rally-day-tour-jerry-jones-experience|at-t-stad
+ ium-arlington|12-20-pm-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T182000Z
+DTSTART:20261226T182000Z
+DTEND:20261226T212000Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Jerry Jones Experience
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
+ ally-day-tour-jerry-jones-experience%7Cat-t-stadium-arlington%7C12-20-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
  12-26@letsdoitdallas.com
 DTSTAMP:20261226T193000Z
@@ -873,16 +870,30 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates-nye|credit-union-of-texas-eve
- nt-center-allen|6-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T000000Z
-DTEND:20270101T030000Z
+ nt-center-allen|3-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20261231T210000Z
+DTSTART:20261231T210000Z
+DTEND:20270101T000000Z
 SUMMARY:Allen Americans vs Savannah Ghost Pirates - NYE
 LOCATION:Credit Union of Texas Event Center · Allen
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
- ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C6-00-pm
+ ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C3-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
+ enter-formerly-allen-allen|6-20-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T002000Z
+DTSTART:20270101T002000Z
+DTEND:20270101T032000Z
+SUMMARY:Allen Americans vs. Savannah Ghost Pirates
+LOCATION:Credit Union of Texas Event Center (formerly Allen
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
+ ah-ghost-pirates%7Ccredit-union-of-texas-event-center-formerly-allen-allen
+ %7C6-20-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-stars-vs-new-york-rangers|american-airlines-center-dallas|8-00-p
@@ -1278,15 +1289,16 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-senators|american-airlines-center-2500-victory-ave-dallas-7521
- 9|7-00-pm-2027-01-12@letsdoitdallas.com
+UID:dallas-stars-vs-ottawa-senators|american-airlines-center-dallas|7-00-pm
+ -2027-01-12@letsdoitdallas.com
 DTSTAMP:20270113T010000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
-SUMMARY:Stars vs. Senators
+SUMMARY:Dallas Stars vs. Ottawa Senators
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-12&e=stars-vs-senators%7Cameri
- can-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+URL:https://letsdoitdallas.com/?date=2027-01-12&e=dallas-stars-vs-ottawa-se
+ nators%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

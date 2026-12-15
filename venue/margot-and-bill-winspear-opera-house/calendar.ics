@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:matteo-bocelli|margot-and-bill-winspear-opera-house-dallas|7-30-pm-2026
- -12-14@letsdoitdallas.com
-DTSTAMP:20261215T013000Z
-DTSTART:20261215T013000Z
-DTEND:20261215T043000Z
-SUMMARY:Matteo Bocelli
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=matteo-bocelli%7Cmargot-a
- nd-bill-winspear-opera-house-dallas%7C7-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/margot-and-bill-winspear-opera-house/
-END:VEVENT
-BEGIN:VEVENT
 UID:temptations|margot-and-bill-winspear-opera-house-dallas|7-30-pm-2026-12
  -15@letsdoitdallas.com
 DTSTAMP:20261216T013000Z
@@ -137,5 +124,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-10&e=shen-yun%7Cmargot-and-bil
  l-winspear-opera-house-dallas%7C2-00-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-notebook-touring-|margot-and-bill-winspear-opera-house-dallas|7-30-
+ pm-2027-01-12@letsdoitdallas.com
+DTSTAMP:20270113T013000Z
+DTSTART:20270113T013000Z
+DTEND:20270113T043000Z
+SUMMARY:The Notebook (Touring)
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-12&e=the-notebook-touring-%7Cm
+ argot-and-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/margot-and-bill-winspear-opera-house/
 END:VEVENT
 END:VCALENDAR

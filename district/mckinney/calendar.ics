@@ -10,70 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:baby-me-0-10-months-|6861-w-eldorado-pkwy-mckinney|10-30-am-2026-12-14@
- letsdoitdallas.com
-DTSTAMP:20261214T163000Z
-DTSTART:20261214T163000Z
-DTEND:20261214T193000Z
-SUMMARY:Baby & Me (0-10 Months)
-LOCATION:6861 W. Eldorado Pkwy. · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=baby-me-0-10-months-%7C68
- 61-w-eldorado-pkwy-mckinney%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|11-00-am-2026-12
- -14@letsdoitdallas.com
-DTSTAMP:20261214T170000Z
-DTSTART:20261214T170000Z
-DTEND:20261214T200000Z
-SUMMARY:Secret Lives of Stars (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=secret-lives-of-stars-all
- -ages-%7C101-e-hunt-st-mckinney%7C11-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2026-1
- 2-14@letsdoitdallas.com
-DTSTAMP:20261214T183000Z
-DTSTART:20261214T183000Z
-DTEND:20261214T213000Z
-SUMMARY:Tales of Time Traveler (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=tales-of-time-traveler-al
- l-ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:psychedelic-mixtape-teens-and-adults-|101-e-hunt-st-mckinney|04-00-pm-2
- 026-12-14@letsdoitdallas.com
-DTSTAMP:20261214T220000Z
-DTSTART:20261214T220000Z
-DTEND:20261215T010000Z
-SUMMARY:Psychedelic Mixtape (Teens and Adults)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=psychedelic-mixtape-teens
- -and-adults-%7C101-e-hunt-st-mckinney%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|6-00-pm-7-00-pm-2026-12-14@letsdoitdalla
- s.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261215T000000Z
-DTEND:20261215T030000Z
-SUMMARY:"A Very Merry Circus"
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-14&e=-a-very-merry-circus-%7Cm
- ckinney%7C6-00-pm-7-00-pm
-DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
- agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
- oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
- king aerial performances\, playful clowns\, comedy\, and festive surprises
- \, — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:wobblers-walkers-10-20-months-|6861-w-eldorado-parkway-mckinney|10-30-a
  m-2026-12-15@letsdoitdallas.com
 DTSTAMP:20261215T163000Z
@@ -1035,16 +971,30 @@ DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates-nye|credit-union-of-texas-eve
- nt-center-allen|6-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T000000Z
-DTEND:20270101T030000Z
+ nt-center-allen|3-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20261231T210000Z
+DTSTART:20261231T210000Z
+DTEND:20270101T000000Z
 SUMMARY:Allen Americans vs Savannah Ghost Pirates - NYE
 LOCATION:Credit Union of Texas Event Center · Allen
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
- ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C6-00-pm
+ ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C3-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
+ enter-formerly-allen-allen|6-20-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T002000Z
+DTSTART:20270101T002000Z
+DTEND:20270101T032000Z
+SUMMARY:Allen Americans vs. Savannah Ghost Pirates
+LOCATION:Credit Union of Texas Event Center (formerly Allen
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
+ ah-ghost-pirates%7Ccredit-union-of-texas-event-center-formerly-allen-allen
+ %7C6-20-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c

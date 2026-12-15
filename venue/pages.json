@@ -20,7 +20,7 @@
    "district": "downtown-dallas",
    "last": "2027-01-12",
    "name": "American Airlines Center",
-   "street": "2500 Victory Ave"
+   "street": null
   },
   "ariat-arena": {
    "city": "Fort Worth",
@@ -148,10 +148,17 @@
    "name": "Coppell Arts Center",
    "street": null
   },
+  "cosm-dallas": {
+   "city": "The Colony",
+   "district": null,
+   "last": "2026-12-31",
+   "name": "Cosm Dallas",
+   "street": null
+  },
   "county-line-records": {
    "city": "Keller",
    "district": null,
-   "last": "2027-01-13",
+   "last": "2027-01-14",
    "name": "County Line Records",
    "street": "600 N Main St Building B"
   },
@@ -172,7 +179,7 @@
   "ctrl-room": {
    "city": "Dallas",
    "district": null,
-   "last": "2027-01-02",
+   "last": "2027-01-09",
    "name": "CTRL Room",
    "street": "2511 Swiss Ave"
   },
@@ -249,7 +256,7 @@
   "fort-worth-museum-of-science-and-history": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-13",
+   "last": "2027-01-14",
    "name": "Fort Worth Museum of Science and History",
    "street": "1600 Gendy Street"
   },
@@ -270,7 +277,7 @@
   "granada-theater": {
    "city": "Dallas",
    "district": "lower-greenville",
-   "last": "2027-01-11",
+   "last": "2027-01-14",
    "name": "Granada Theater",
    "street": null
   },
@@ -389,7 +396,7 @@
   "margot-and-bill-winspear-opera-house": {
    "city": "Dallas",
    "district": "arts-district",
-   "last": "2027-01-10",
+   "last": "2027-01-12",
    "name": "Margot and Bill Winspear Opera House",
    "street": null
   },
@@ -494,7 +501,7 @@
   "puzzling-adventures-start-finish-location": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-13",
+   "last": "2027-01-14",
    "name": "Puzzling Adventures Start & Finish Location",
    "street": "400 Jones St"
   },
@@ -585,7 +592,7 @@
   "tea-around-town": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2027-01-13",
+   "last": "2027-01-14",
    "name": "Tea Around Town",
    "street": "646 Main Street"
   },
@@ -634,7 +641,7 @@
   "the-national-multicultural-western-heritage-museum": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-13",
+   "last": "2027-01-14",
    "name": "The National Multicultural Western Heritage Museum",
    "street": "2201 Dottie Lynn Pkwy"
   },
