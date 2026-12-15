@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:shared-reality-at-cosm|cosm-dallas-the-colony|10-00-am-2026-12-15@letsd
- oitdallas.com
-DTSTAMP:20261215T160000Z
-DTSTART:20261215T160000Z
-DTEND:20261215T190000Z
-SUMMARY:Shared Reality at Cosm
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=shared-reality-at-cosm%7C
- cosm-dallas-the-colony%7C10-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/cosm-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:shared-reality-at-cosm|cosm-dallas-the-colony|1-30-pm-2026-12-15@letsdo
- itdallas.com
-DTSTAMP:20261215T193000Z
-DTSTART:20261215T193000Z
-DTEND:20261215T223000Z
-SUMMARY:Shared Reality at Cosm
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=shared-reality-at-cosm%7C
- cosm-dallas-the-colony%7C1-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/cosm-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:willy-wonka-the-chocolate-factory-in-shared-reality|cosm-dallas-the-col
  ony|5-00-pm-2026-12-15@letsdoitdallas.com
 DTSTAMP:20261215T230000Z

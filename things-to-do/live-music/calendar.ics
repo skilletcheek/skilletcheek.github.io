@@ -267,19 +267,6 @@ DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:smoked-honey-down-hazy|tannahill-s-music-hall-lounge-fort-worth|8-00-pm
- -2026-12-16@letsdoitdallas.com
-DTSTAMP:20261217T020000Z
-DTSTART:20261217T020000Z
-DTEND:20261217T050000Z
-SUMMARY:Smoked Honey &  Down Hazy
-LOCATION:Tannahill's Music Hall & Lounge · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=smoked-honey-down-hazy%7C
- tannahill-s-music-hall-lounge-fort-worth%7C8-00-pm
-DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
- m/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:wishy|club-dada-dallas|8-00-pm-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261217T020000Z
 DTSTART:20261217T020000Z
@@ -2442,6 +2429,20 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=mark-chesnutt-18-and-over
  -%7Cbilly-bob-s-fort-worth%7C10-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:austin-meets-dallas-the-chili-dawgs-willy-the-wildcards|poor-david-s-pu
+ b-dallas|doors-see-listing-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Austin Meets Dallas: The Chili Dawgs + Willy & The Wildcards
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=austin-meets-dallas-the-c
+ hili-dawgs-willy-the-wildcards%7Cpoor-david-s-pub-dallas%7Cdoors-see-listi
+ ng
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:homage-nation-a-tribute-to-elton-john|the-kessler-theater-oak-cliff-dal

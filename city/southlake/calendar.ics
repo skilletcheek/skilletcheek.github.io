@@ -9,30 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:baby-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-12-1
- 5@letsdoitdallas.com
-DTSTAMP:20261215T160000Z
-DTSTART:20261215T160000Z
-DTEND:20261215T190000Z
-SUMMARY:Baby Story Time
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=baby-story-time%7C1400-ma
- in-street-suite-130-southlake%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
-UID:preschool-open-play|1400-main-street-suite-130-southlake|11-15-am-2026-
- 12-15@letsdoitdallas.com
-DTSTAMP:20261215T171500Z
-DTSTART:20261215T171500Z
-DTEND:20261215T201500Z
-SUMMARY:Preschool Open Play
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=preschool-open-play%7C140
- 0-main-street-suite-130-southlake%7C11-15-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
 UID:old-dragon-stadium-park-task-force-meeting|1400-main-street-southlake|0
  6-00-pm-2026-12-15@letsdoitdallas.com
 DTSTAMP:20261216T000000Z
