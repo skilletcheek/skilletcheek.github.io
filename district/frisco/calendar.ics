@@ -238,6 +238,17 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:bowling|frisco|01-00-pm-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261229T190000Z
+DTSTART:20261229T190000Z
+DTEND:20261229T220000Z
+SUMMARY:Bowling
+LOCATION:Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=bowling%7Cfrisco%7C01-00-
+ pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-vs-valley-suns|fifth-third-arena-frisco|7-00-pm-2027-01-0
  2@letsdoitdallas.com
 DTSTAMP:20270103T010000Z
