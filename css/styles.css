@@ -1110,3 +1110,6 @@ body.drawer-open { overflow: hidden; }
   text-align: center; color: var(--em); text-decoration: none; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; }
 .season a + a { border-left: 1px solid var(--line); }
 .season a:hover, .season a:focus-visible { background: var(--bg-2); }
+
+.far-note[hidden] { display: none; }
+.far-note span { line-height: 1.5; }

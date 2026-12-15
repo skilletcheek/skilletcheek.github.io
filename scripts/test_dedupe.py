@@ -236,6 +236,9 @@ def test_district_city():
         ("285 Uptown Blvd., Cedar Hill", None),
         ("Love & War in Texas, Plano", "plano"),
         ("Uptown Dallas", "uptown"),
+        ("Oak Cliff, Dallas", None),
+        ("East Dallas", None),
+        ("Bishop Arts, Oak Cliff", "bishop-arts"),
     ]
     for area, want in cases:
         got = F._slugify_matches(area)
@@ -287,9 +290,38 @@ def test_season_listing():
     print("  ok  the Christmas page is grouped by day")
 
 
+def test_not_events():
+    def f(name, desc=""):
+        return F.is_not_event({"name": name, "description": desc})
+    for name in ["PARKING PASS ONLY: New Year's Early Eve at PGA Frisco",
+                 "Suites: Pentatonix: Christmas in the City Tour",
+                 "Library and Computer Lab Closed",
+                 "LIBRARY HOLIDAY HOURS: Closed December 25, 2026"]:
+        assert f(name), name
+    assert f("Christmas Day", "All offices will be closed.")
+    for name, desc in [("Behind Closed Doors: A Mystery Dinner", ""), ("Suite Caroline Live", ""),
+                       ("Parkinson's Dance Class", ""), ("Library Open House", "Free parking."),
+                       ("Christmas Day Brunch", "Offices nearby are closed, we are not.")]:
+        assert not f(name, desc), name
+    print("  ok  parking, suites and closures are not events")
+
+
+def test_grown_up_programs():
+    def f(name):
+        return F.refile_category({"category": "family", "name": name, "area": "Library, Garland"})
+    for name in ["American Mahjong Hour (Adults)", "Medicare Information Session", "Senior Sip & Snack",
+                 "Cardmaking with Kari (18+)", "Computer Classes for Adults - File Organization"]:
+        assert f(name) == "community", name
+    for name in ["Teen Time (Holiday Keychains for Seniors)", "Brick Builders (5-12Y)",
+                 "Psychedelic Mixtape (Teens & Adults)", "Grandparents and Seniors Story Time",
+                 "Night Sky Tour (All Ages)"]:
+        assert f(name) == "family", name
+    print("  ok  adult and senior programs leave Family & Kids")
+
+
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_districts):
+              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_not_events, test_grown_up_programs, test_districts):
         t()
         print()
     if FAILURES:

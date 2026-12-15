@@ -160,9 +160,9 @@ DISTRICTS = [
     ("deep-ellum", "Deep Ellum", ["deep ellum"]),
     ("arts-district", "Arts District", ["arts district"]),
     ("uptown", "Uptown", ["uptown"]),
-    ("bishop-arts", "Bishop Arts", ["oak cliff", "bishop arts"]),
+    ("bishop-arts", "Bishop Arts", ["bishop arts"]),
     ("design-district", "Design District", ["design district"]),
-    ("lower-greenville", "Lower Greenville", ["lower greenville", "east dallas"]),
+    ("lower-greenville", "Lower Greenville", ["lower greenville"]),
     ("fort-worth", "Fort Worth", ["fort worth", "southside"]),
     ("stockyards", "The Stockyards", ["stockyards"]),
     ("arlington", "Arlington", ["arlington"]),
@@ -227,6 +227,12 @@ _MUSIC_VENUE = re.compile(r"\b(music hall|house of blues|granada theater|kessler
                           r"poor david'?s|tulips|billy bob'?s|club dada|trees)\b", re.I)
 
 
+# The city calendars file everything as "family", Medicare sessions included.
+_GROWN_UPS = re.compile(r"\b(?:adults?|seniors?|medicare)\b|(?<!\d)(?:18|21|50|55)\s*\+", re.I)
+_FOR_YOUNG = re.compile(r"\b(?:kids?|family|families|all ages|teens?|youth|child(?:ren)?|tots?|"
+                        r"toddlers?|bab(?:y|ies)|grandparents?)\b", re.I)
+
+
 def refile_category(row_) -> str:
     """The category a listing should show under. See the note above."""
     cat, name = row_.get("category"), str(row_.get("name") or "")
@@ -234,6 +240,8 @@ def refile_category(row_) -> str:
     if cat in ("festival", "arts", "music", "nightlife", "food"):
         if _COMEDY_TITLE.search(name) or _COMEDY_VENUE.search(venue):
             return "comedy"
+    if cat == "family" and _GROWN_UPS.search(name) and not _FOR_YOUNG.search(name):
+        return "community"
     if cat == "food" and re.search(r"\b(circus|cirque)\b", name, re.I):
         return "arts"
     if cat == "festival" and not _STILL_FESTIVAL.search(name):
@@ -280,6 +288,21 @@ def place_from_description(row_):
         return None
     name = found.pop()
     return name if _is_real_venue(name) else None
+
+
+# Listings that are not something to go to: a parking pass or an arena suite
+# sold beside the real show, and "we're closed" notices off city calendars.
+# Mirrored by isNotAnEvent() in js/sources.js, for eventbrite.json.
+_NOT_EVENT_TITLE = re.compile(
+    r"^(?:parking\b|suites?\s*:)|\bparking (?:pass|only)\b|\bholiday hours\b|^closed\b|"
+    r"\b(?:library|offices?|city hall|computer lab|facilit(?:y|ies))\b.*\bclos(?:ed|ure)\b", re.I)
+_NOT_EVENT_DESC = re.compile(
+    r"^\s*(?:all )?(?:city )?(?:offices|facilities) (?:will be|are) closed\b", re.I)
+
+
+def is_not_event(row_) -> bool:
+    return bool(_NOT_EVENT_TITLE.search(str(row_.get("name") or "").strip())
+                or _NOT_EVENT_DESC.search(str(row_.get("description") or row_.get("desc") or "")))
 
 
 def row(name, category, area, date, time, cost, desc, url, image=None, organizer=None):
@@ -4921,7 +4944,7 @@ def write_advertise():
 _SUBMIT_CATEGORIES = [
     ("music", "Live Music"), ("food", "Food & Drink"), ("arts", "Arts & Museums"),
     ("outdoors", "Outdoors & Parks"), ("sports", "Sports"), ("family", "Family & Kids"),
-    ("comedy", "Comedy"), ("market", "Markets"), ("nightlife", "Nightlife"), ("festival", "Festivals"),
+    ("comedy", "Comedy"), ("community", "Classes & Community"), ("market", "Markets"), ("nightlife", "Nightlife"), ("festival", "Festivals"),
 ]
 _SUBMIT_RECUR = [
     ("once", "One-off"), ("weekly", "Every week"), ("monthly", "Every month"),
@@ -6847,6 +6870,9 @@ def main():
         for a, b in _DEDUPE_VENUE_SPLITS:
             print(f"  {a['date']} {a['name'][:50]!r}: {a.get('area')!r} | {b.get('area')!r}")
     print(f"home teams: tagged {tag_home_teams(unique)} games")
+    before = len(unique)
+    unique = [r for r in unique if not is_not_event(r)]
+    print(f"listings: dropped {before - len(unique)} parking, suite and closure rows")
     refiled = 0
     for r in unique:
         cat = refile_category(r)

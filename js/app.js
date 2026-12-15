@@ -1011,6 +1011,7 @@ function render() {
   renderPicks(shown);
   renderDayTabs(organic, q);
   renderPastNote();
+  renderFarNote();
   renderSeason();
   RADAR.update(viewList().concat(sponsored));
   renderOnNow();
@@ -1110,6 +1111,32 @@ function renderSeason() {
     any = any || !a.hidden;
   });
   box.hidden = !any;
+}
+/* The feed reaches about 30 days out. Past that a day shows only the places
+   that are always open, which reads as "nothing is on" unless we say why. */
+let _horizonP = null;
+function feedHorizon() {
+  if (!_horizonP) {
+    _horizonP = _fetchRows(CONFIG.aggregatedJsonUrl).then((rows) => {
+      const last = rows.reduce((m, r) => (r.date > m ? r.date : m), "");
+      if (!last) _horizonP = null;          // feed didn't load; ask again later
+      return last;
+    });
+  }
+  return _horizonP;
+}
+function renderFarNote() {
+  const box = el("farNote");
+  if (!box) return;
+  feedHorizon().then((last) => {
+    const far = !!last && !state.favesOnly && isoDate(viewDates()[0]) > last;
+    box.hidden = !far;
+    if (!far) return;
+    const [y, m, d] = last.split("-").map(Number);
+    const through = new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    box.querySelector("span").textContent =
+      `Most events for this date aren’t posted yet (listings run through ${through}). Here’s what’s usually open.`;
+  });
 }
 function renderPastNote() {
   const box = el("pastNote");
@@ -1397,7 +1424,7 @@ function updateQuickButtons() {
     b.classList.toggle("active",
       (q === "today" && diff === 0 && !state.weekend) ||
       (q === "tomorrow" && diff === 1) ||
-      (q === "weekend" && (state.weekend || (isWeekend && diff !== 0))));
+      (q === "weekend" && (state.weekend || (isWeekend && diff > 0 && diff < 7))));
   });
 }
 
@@ -1572,7 +1599,9 @@ function syncUrl() {
   if (state.weekend && !state.openEvent) p.set("view", "weekend");
   else {
     const day = state.openEvent && state.openDay ? state.openDay : isoDate(state.date);
-    if (day !== isoDate(new Date())) p.set("date", day);
+    // An open event always names its day: a link copied tonight without one
+    // meant "today" to whoever opened it tomorrow, and the event was gone.
+    if (day !== isoDate(new Date()) || state.openEvent) p.set("date", day);
   }
   if (state.district) p.set("district", state.district);
   if (state.city) p.set("city", state.city);
@@ -1842,17 +1871,33 @@ function closeDrawer(fromHistory) {
 }
 
 /* ---- calendar (.ics) ------------------------------------------------------ */
-function downloadIcs(a) {
-  const start = new Date(dateOf(a));
+/* DTSTART/DTEND for ADD TO CALENDAR: the listed end where there is one, two
+   hours where there is only a start, and an all-day entry where there is no
+   time at all (it used to invent 10 AM). Times are Dallas times, whatever the
+   visitor's own clock says. */
+function icsWhen(a) {
+  const iso = isoDate(dateOf(a));
   const mins = parseTimeToMinutes(a.time);
-  if (mins < 24 * 60) start.setHours(Math.floor(mins / 60), mins % 60, 0, 0);
-  else start.setHours(10, 0, 0, 0);
-  const end = new Date(start.getTime() + 2 * 3600 * 1000);
-  const fmt = (d) => d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+  if (mins >= 24 * 60) {
+    const [y, m, d] = iso.split("-").map(Number);
+    const day = (n) => isoDate(new Date(y, m - 1, d + n)).replace(/-/g, "");
+    return { stamp: day(0), lines: [`DTSTART;VALUE=DATE:${day(0)}`, `DTEND;VALUE=DATE:${day(1)}`] };
+  }
+  const start = new Date(`${iso}T00:00:00${dallasOffset(iso)}`).getTime() + mins * 60000;
+  const last = String(a.time).split(/[–—-]/)[1];
+  let endMins = last ? parseTimeToMinutes(last) : 24 * 60;
+  if (endMins >= 24 * 60) endMins = mins + 120;
+  else if (endMins <= mins) endMins += 24 * 60;          // runs past midnight
+  const fmt = (t) => new Date(t).toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+  return { stamp: fmt(start), lines: [`DTSTART:${fmt(start)}`, `DTEND:${fmt(start + (endMins - mins) * 60000)}`] };
+}
+function downloadIcs(a) {
+  const when = icsWhen(a);
+  const now = new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
   const ics = [
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Lets Do It Dallas//EN",
-    "BEGIN:VEVENT", `UID:${uid(a)}-${fmt(start)}@letsdoitdallas`,
-    `DTSTAMP:${fmt(new Date())}`, `DTSTART:${fmt(start)}`, `DTEND:${fmt(end)}`,
+    "BEGIN:VEVENT", `UID:${uid(a)}-${when.stamp}@letsdoitdallas`,
+    `DTSTAMP:${now}`, ...when.lines,
     `SUMMARY:${a.name}`, `LOCATION:${a.area}`,
     `DESCRIPTION:${(a.desc || "").replace(/\n/g, " ")} — via Lets Do It Dallas`,
     a.url && a.url !== "#" ? `URL:${a.url}` : "", "END:VEVENT", "END:VCALENDAR",
@@ -1865,11 +1910,18 @@ function downloadIcs(a) {
 }
 
 /* ---- share ---------------------------------------------------------------- */
+/* What SHARE sends. The show's own page where it has one: it outlives the day
+   and previews with its name and art, where a ?e= link previews as the
+   homepage. Otherwise the deep link, with its date. */
+async function shareUrlFor(a) {
+  const slug = eventSlug(a);
+  if ((await _eventPageSet()).has(slug)) return `${_HOME_CANONICAL}event/${slug}/`;
+  const p = new URLSearchParams({ date: isoDate(dateOf(a)), e: uid(a) });
+  return `${location.origin}/?${p}`;
+}
 async function shareEvent(a) {
   const text = `${a.name} — ${fmtTime(a.time)}, ${a.area}. Found on Lets Do It Dallas.`;
-  // location.href already carries ?e= while the drawer is open (see syncUrl),
-  // so the recipient opens on this event rather than the whole day's list.
-  const url = location.href;
+  const url = await shareUrlFor(a);
   if (navigator.share) {
     try { await navigator.share({ title: a.name, text, url }); return; } catch (_) {}
   }

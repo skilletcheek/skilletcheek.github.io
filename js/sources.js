@@ -339,6 +339,14 @@ function _parseCsv(text) {
    round-trip to every date change. Loading the pre-built file instead is both
    duplicate-free and much faster. loadTicketmaster/loadSeatGeek/loadPredictHQ
    remain defined above if you ever want live API calls back. */
+/* Parking passes, arena suites and "we're closed" notices. Mirrors
+   is_not_event() in scripts/fetch_events.py, which keeps them out of
+   live-events.json; eventbrite.json never passes through there. */
+const _NOT_EVENT_TITLE = /^(?:parking\b|suites?\s*:)|\bparking (?:pass|only)\b|\bholiday hours\b|^closed\b|\b(?:library|offices?|city hall|computer lab|facilit(?:y|ies))\b.*\bclos(?:ed|ure)\b/i;
+const _NOT_EVENT_DESC = /^\s*(?:all )?(?:city )?(?:offices|facilities) (?:will be|are) closed\b/i;
+function isNotAnEvent(e) {
+  return _NOT_EVENT_TITLE.test(String(e.name || "").trim()) || _NOT_EVENT_DESC.test(String(e.desc || ""));
+}
 async function loadLiveEvents(date) {
   // The alias and venue->district tables must be in place before the dedupe
   // pass and the radar's first render, but neither is a source of rows — keep
@@ -353,7 +361,8 @@ async function loadLiveEvents(date) {
     _loadVenueAliases(),
     _loadVenueDistricts(),
   ]);
-  const all = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
+  const all = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []))
+    .filter((e) => !isNotAnEvent(e));
   const kept = [];
   for (const e of all) {
     const norm = _dedupeKey(e.name);

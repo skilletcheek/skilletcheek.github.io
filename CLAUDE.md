@@ -194,6 +194,13 @@ City districts match their own city only, and never a street ("Uptown Blvd").
 `place` from a listing's own words. The Christmas topic page is grouped by day
 (`highlights` in `feeds.json`). The nightly commit includes `index.html`.
 
+SHARE sends the show's `/event/` page when it has one, else a `?date=&e=`
+link; an open event always carries its date in the URL. `is_not_event()` /
+`isNotAnEvent()` drop parking passes, arena suites and closure notices.
+City-calendar rows titled for adults or seniors are re-filed from `family` to
+`community`. Oak Cliff and East Dallas are not Bishop Arts or Lower Greenville:
+those districts match their own names only.
+
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
 `history.state` through. **Search also lists matches on other dates**
