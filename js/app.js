@@ -572,6 +572,38 @@ function costAction(a) {
   return `<a class="${cls}" data-act="ticket" href="${href}" target="_blank" rel="noopener">${label}</a>`;
 }
 
+/* A listing's time as displayed: sources write both "04:00 PM" and "3:00 PM".
+   Display only -- uid() reads the raw string. MIRRORS _fmt_time() in
+   scripts/fetch_events.py. */
+function fmtTime(t) {
+  return String(t ?? "").replace(/\b0(\d:\d\d)/g, "$1").replace(/\s*–\s*/g, " – ");
+}
+
+/* The source's own words about the event, as displayed: without the city
+   calendars' date/address trailer, without "rock event via SeatGeek." filler,
+   and not stopping mid-sentence where the feed's 280-character cap fell.
+   MIRRORS _event_about() and _end_cleanly() in scripts/fetch_events.py, which
+   do the same for the event pages. */
+const _MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December";
+const _ABOUT_TRAILER = new RegExp(`\\s*\\b(?:${_MONTHS}) \\d{1,2}, \\d{4},? \\d{1,2}:\\d\\d [AP]M\\b.*$`);
+const _ABOUT_LEAD = new RegExp(`^(?:\\d{1,2}(?::\\d\\d)?\\s*[ap]\\.m\\.\\s*;\\s*|Event Details\\b:?\\s*|(?:\\w+day, )?(?:${_MONTHS}) \\d{1,2}, \\d{4}\\s*[•|]\\s*\\d{1,2}:\\d\\d\\s*[ap]m\\s+)`, "i");
+const _ABOUT_FILLER = /^.{0,40} event via \w+\.$/;
+function endCleanly(text) {
+  if (!text || /[.!?…]["”’)]?$/.test(text)) return text;
+  let end = 0;
+  for (const m of text.matchAll(/(?:[a-z]{4,}\.|[!?])["”’)]?(?=\s|$)/g)) end = m.index + m[0].length;
+  if (end >= 60) return text.slice(0, end);
+  return text.replace(/\s+\S*$/, "").replace(/[ ,;:\-–—]+$/, "") + "…";
+}
+function cardDesc(a) {
+  const raw = String(a.desc || "");
+  let text = raw.split(/\s+/).filter(Boolean).join(" ");
+  const trailer = _ABOUT_TRAILER.test(text);
+  text = text.replace(_ABOUT_TRAILER, "").replace(/https?:\/\/\S+/g, "").replace(_ABOUT_LEAD, "").trim();
+  if (raw.length >= 275 && !trailer) text = endCleanly(text);
+  return _ABOUT_FILLER.test(text) ? "" : text;
+}
+
 function cardHtml(a, i) {
   const c = CATEGORIES[a.cat] || { label: "Event" };
   const fav = state.faves.has(uid(a));
@@ -599,7 +631,7 @@ function cardHtml(a, i) {
           <!-- No date here: the grid only ever holds one day, and the toolbar
                above already names it. Repeating it printed the same string on
                all 91 cards and cost a line of height on each. -->
-          <div class="meta">/ ${esc(String(a.time).toUpperCase())}</div>
+          <div class="meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
           <!-- ◎ instead of a plain "/" — same glyph the district picker uses
                elsewhere on the page, and location is the field that actually
                eliminates most rows on a metroplex this size, so it gets a
@@ -608,7 +640,7 @@ function cardHtml(a, i) {
         </div>
         ${thumb}
       </div>
-      <p class="desc">${esc(a.desc || "")}</p>
+      <p class="desc">${esc(cardDesc(a))}</p>
       <div class="card-foot">
         ${costAction(a)}
         <div class="foot-actions">
@@ -631,6 +663,25 @@ function currentGridCols() {
   return 3;
 }
 
+/* The newsletter section is below the whole day's list, ~40 screens down on a
+   phone, so a one-line version sits after the tenth card. Gone once they've
+   signed up on this device. What they've typed survives a re-render. */
+const INLINE_SIGNUP_AFTER = 10;
+let inlineEmail = "";
+function hasSubscribed() {
+  try { return !!localStorage.getItem("rjdd:subscribed"); } catch (_) { return false; }
+}
+function inlineSignupHtml() {
+  return `<form class="nl-inline" data-signup>
+    <span>/ THE BEST OF DFW BY EMAIL, ONCE A WEEK. LAUNCHING SOON.</span>
+    <div class="nl-form">
+      <input type="email" aria-label="Your email address" autocomplete="email"
+             placeholder="YOU@EMAIL.COM" value="${esc(inlineEmail)}" required />
+      <button class="btn primary" type="submit">NOTIFY ME</button>
+    </div>
+  </form>`;
+}
+
 function adCardHtml() {
   if (!CONFIG.adsEnabled) return "";
   return `<article class="card ad-card"><div class="ad-label">ADVERTISEMENT</div>
@@ -644,6 +695,15 @@ let gridIndex = new Map();
 function wireGridDelegation() {
   const grid = el("grid");
   if (!grid) return;
+  grid.addEventListener("input", (e) => {
+    if (e.target.closest("[data-signup]")) inlineEmail = e.target.value;
+  });
+  grid.addEventListener("submit", (e) => {
+    const form = e.target.closest("[data-signup]");
+    if (!form) return;
+    e.preventDefault();
+    subscribe(form);
+  });
   grid.addEventListener("click", (e) => {
     const cardEl = e.target.closest(".card");
     if (!cardEl) return;
@@ -788,6 +848,10 @@ function render() {
       }
       html += cardHtml(a, i);
       if (!isPinned) groupCount++;
+      if (i === INLINE_SIGNUP_AFTER - 1 && list.length > INLINE_SIGNUP_AFTER && !hasSubscribed()) {
+        html += padGroup(groupCount) + inlineSignupHtml();
+        groupCount = 0;
+      }
       if (CONFIG.adsEnabled && i === 5) { html += adCardHtml(); groupCount++; }
     });
     html += padGroup(groupCount);
@@ -924,7 +988,7 @@ async function renderOtherDates(q) {
     return `<button type="button" class="od-row" data-i="${i}"${i >= OTHER_MAX ? " hidden" : ""}>
       <span class="od-date">${day(s.iso)}${more ? ` <em>+${more} ${more === 1 ? "DATE" : "DATES"}</em>` : ""}</span>
       <span class="od-name">${esc(s.a.name)}</span>
-      <span class="od-meta">/ ${esc(String(s.a.time).toUpperCase())} · ${esc((displayArea(s.a.area) || "DFW").toUpperCase())}</span>
+      <span class="od-meta">/ ${esc(fmtTime(s.a.time).toUpperCase())} · ${esc((displayArea(s.a.area) || "DFW").toUpperCase())}</span>
     </button>`;
   };
   box.innerHTML = `<h3 class="od-head">/ ON OTHER DATES — ${shows.length} ${shows.length === 1 ? "MATCH" : "MATCHES"}</h3>
@@ -976,7 +1040,7 @@ function renderOnNow() {
   el("onnowRail").innerHTML = live.map((a) => `
     <div class="onnow-card" data-id="${esc(uid(a))}">
       <div class="oc-name">${esc(a.name)}</div>
-      <div class="oc-meta">/ ${esc(String(a.time).toUpperCase())}</div>
+      <div class="oc-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
       <div class="oc-meta">/ ${esc((displayArea(a.area) || "DFW").toUpperCase())}</div>
     </div>`).join("");
   const byId = new Map(live.map((a) => [uid(a), a]));
@@ -1353,9 +1417,9 @@ function openDrawer(a) {
     ${a.image ? `<div class="dr-img"><img src="${esc(safeUrl(a.image))}" alt="" width="640" height="360" decoding="async" onerror="this.parentElement.remove()"></div>` : ""}
     <h2 id="drawerTitle">${esc(a.name)}</h2>
     <div class="dr-meta">/ ${fmtDate(dateOf(a)).toUpperCase()}</div>
-    <div class="dr-meta">/ ${esc(String(a.time).toUpperCase())}</div>
+    <div class="dr-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
     <div class="dr-meta">/ ${esc((a.area || "DFW").toUpperCase())}</div>
-    <p class="dr-desc">${esc(a.desc || "No description provided.")}</p>
+    ${cardDesc(a) ? `<p class="dr-desc">${esc(cardDesc(a))}</p>` : ""}
     <div class="dr-meta">${costBadge(a)} ${a.sponsor ? `<span class="badge">SPONSORED · ${esc(a.sponsor.toUpperCase())}</span>` : ""}</div>
     <div class="modal-actions">
       ${isHouseAd
@@ -1438,7 +1502,7 @@ function downloadIcs(a) {
 
 /* ---- share ---------------------------------------------------------------- */
 async function shareEvent(a) {
-  const text = `${a.name} — ${a.time}, ${a.area}. Found on Lets Do It Dallas.`;
+  const text = `${a.name} — ${fmtTime(a.time)}, ${a.area}. Found on Lets Do It Dallas.`;
   // location.href already carries ?e= while the drawer is open (see syncUrl),
   // so the recipient opens on this event rather than the whole day's list.
   const url = location.href;
@@ -1506,32 +1570,37 @@ async function postForm(url, fields) {
   if (!(await res.json()).ok) throw new Error("rejected");
 }
 
+/* Both signup forms: the section at the bottom and the line inside the list. */
+async function subscribe(form) {
+  const input = form.querySelector('input[type="email"]');
+  const email = input.value.trim();
+  if (!email) return;
+  if (!CONFIG.newsletterEndpoint) {
+    location.href = "mailto:" + CONFIG.contactEmail
+      + "?subject=" + encodeURIComponent("Newsletter signup — " + CONFIG.siteName)
+      + "&body=" + encodeURIComponent("Please add me to the weekly rundown: " + email);
+    toast("Opening your email app to finish signing up…");
+    input.value = ""; return;
+  }
+  const btn = form.querySelector('button[type="submit"]');
+  if (btn && btn.disabled) return;            // double-submit guard
+  if (btn) { btn.disabled = true; btn.textContent = "SENDING…"; }
+  try {
+    await postForm(CONFIG.newsletterEndpoint, { email });
+    toast("You're on the list! 🎉"); input.value = ""; inlineEmail = "";
+    try { localStorage.setItem("rjdd:subscribed", "1"); } catch (_) {}
+    document.querySelectorAll("[data-signup]").forEach((f) => f.remove());
+  } catch (_) {
+    // Keep what they typed so a retry is one click, not a re-type.
+    toast("Something went wrong — try again.");
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = "NOTIFY ME"; }
+  }
+}
+
 function wireForms() {
   const nl = el("newsletterForm");
-  nl.onsubmit = async (e) => {
-    e.preventDefault();
-    const email = el("nlEmail").value.trim();
-    if (!email) return;
-    if (!CONFIG.newsletterEndpoint) {
-      location.href = "mailto:" + CONFIG.contactEmail
-        + "?subject=" + encodeURIComponent("Newsletter signup — " + CONFIG.siteName)
-        + "&body=" + encodeURIComponent("Please add me to the weekly rundown: " + email);
-      toast("Opening your email app to finish signing up…");
-      el("nlEmail").value = ""; return;
-    }
-    const btn = nl.querySelector('button[type="submit"]');
-    if (btn && btn.disabled) return;            // double-submit guard
-    if (btn) { btn.disabled = true; btn.textContent = "SENDING…"; }
-    try {
-      await postForm(CONFIG.newsletterEndpoint, { email });
-      toast("You're on the list! 🎉"); el("nlEmail").value = "";
-    } catch (_) {
-      // Keep what they typed so a retry is one click, not a re-type.
-      toast("Something went wrong — try again.");
-    } finally {
-      if (btn) { btn.disabled = false; btn.textContent = "NOTIFY ME"; }
-    }
-  };
+  nl.onsubmit = (e) => { e.preventDefault(); subscribe(nl); };
 
   el("submitEventBtn").onclick = () => openSubmit();
   el("submitClose").onclick = () => closeSubmit();

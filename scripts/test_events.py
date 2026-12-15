@@ -86,8 +86,43 @@ def test_descriptions():
     print()
 
 
+def test_polish():
+    print("times, cut-off descriptions and repeated dates")
+    check("no leading zero", F._fmt_time("04:00 PM"), "4:00 PM")
+    check("10 o'clock keeps its digits", F._fmt_time("10:00 AM"), "10:00 AM")
+    check("one dash style", F._fmt_time("2:00 PM–04:00 PM"), "2:00 PM – 4:00 PM")
+    first = "An evening of carols with the full choir and a visiting brass ensemble."
+    check("cut at the last whole sentence",
+          F._end_cleanly(first + " Vote for your favorite, voting closes Dec"), first)
+    check("an abbreviation is not the end of a sentence",
+          F._end_cleanly(first + " Screenings run Dec. 11-17 and tickets are"), first)
+    check("no sentence worth keeping: end on a word, with an ellipsis",
+          F._end_cleanly("A self-guided audio tour down bustling sidewalks and"),
+          "A self-guided audio tour down bustling sidewalks…")
+    check("text that already ends is untouched", F._end_cleanly(first), first)
+    capped = (first + " " + "word " * 60)[:280]
+    check("only applied to descriptions long enough to have been capped",
+          (F._event_about([{"description": capped}]), F._event_about([{"description": "Doors at seven"}])),
+          (first, "Doors at seven"))
+
+    def dated(n, time="See details", url=lambda n: f"https://city.example/e{n}"):
+        return {"date": f"2026-12-{n:02d}", "time": time, "cost": None, "url": url(n)}
+    rows = [dated(n) for n in range(15, 25)]
+    runs = F._date_runs(rows)
+    check("ten consecutive untimed days are one line", [len(r) for r in runs], [10])
+    check("and it says the span",
+          "<strong>Daily, Dec 15 – Dec 24</strong>" in F._event_date_line(runs[0], rows[0]), True)
+    check("two days are not a run", [len(r) for r in F._date_runs(rows[:2])], [1, 1])
+    check("a gap breaks the run", [len(r) for r in F._date_runs(rows[:4] + rows[5:])], [4, 5])
+    check("a different time breaks the run",
+          [len(r) for r in F._date_runs(rows[:3] + [dated(18, "7:00 PM")])], [3, 1])
+    tix = [dated(n, "8:00 PM", lambda n: f"https://www.ticketmaster.com/e{n}") for n in range(15, 20)]
+    check("nights with their own ticket links stay separate", len(F._date_runs(tix)), 5)
+
+
 def main():
     test_descriptions()
+    test_polish()
     saved = (F.ROOT, F.EVENT_REGISTRY)
     F.ROOT = pathlib.Path(tempfile.mkdtemp())
     F.EVENT_REGISTRY = F.ROOT / "event" / "pages.json"

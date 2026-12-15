@@ -3050,6 +3050,14 @@ _TICKET_HOSTS = (
 )
 
 
+def _fmt_time(t) -> str:
+    """A listing's time as displayed: sources write both "04:00 PM" and
+    "3:00 PM", and space their dashes differently. Display only -- ids and
+    dedupe read the raw string. Mirrored by fmtTime() in js/app.js."""
+    t = re.sub(r"\b0(\d:\d\d)", r"\1", str(t or ""))
+    return re.sub(r"\s*–\s*", " – ", t)
+
+
 def _sells_tickets(e) -> bool:
     """Whether a row's outbound link may be labelled "tickets": a known price,
     or an unknown one on a ticketing site. Most unpriced rows are library and
@@ -3091,7 +3099,7 @@ def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     elif count > 1 and last and last != e["date"]:
         bits = [f'{count} dates', f'{_fmt_day(e["date"])} – {_fmt_day(last)}']
     else:
-        bits = [_day_label(e["date"]), _html.escape(e["time"])]
+        bits = [_day_label(e["date"]), _html.escape(_fmt_time(e["time"]))]
     if slug != omit_venue:
         where = _html.escape(_display_area(e["area"]))
         bits.append(f'<a href="/venue/{slug}/">{where}</a>' if slug in _VENUE_PAGES else where)
@@ -3897,12 +3905,34 @@ _ABOUT_LEAD = re.compile(
 _ABOUT_FILLER = re.compile(r".{0,40} event via \w+\.")
 
 
+# row() caps a description at 280 characters, wherever that falls.
+_DESC_CAPPED = 275
+# A full stop after four letters, or ! or ?. Not "Dec. 11", "St." or "a.m.".
+_SENTENCE_END = re.compile(r"""(?:[a-z]{4,}\.|[!?])["”’)]?(?=\s|$)""")
+
+
+def _end_cleanly(text) -> str:
+    """Text that was cut off mid-sentence, ended at its last whole sentence,
+    or at a word with an ellipsis when there isn't one worth keeping.
+    Mirrored by endCleanly() in js/app.js."""
+    if not text or re.search(r"""[.!?…]["”’)]?$""", text):
+        return text
+    ends = [m.end() for m in _SENTENCE_END.finditer(text)]
+    if ends and ends[-1] >= 60:
+        return text[:ends[-1]]
+    return text.rsplit(" ", 1)[0].rstrip(" ,;:-–—") + "…"
+
+
 def _event_about(rows) -> str:
-    """The source's own words about the show, or "" when it has none."""
+    """The source's own words about the show, or "" when it has none.
+    Mirrored by cardDesc() in js/app.js."""
     for r in rows:
-        text = " ".join((r.get("description") or "").split())
-        text = _ABOUT_TRAILER.sub("", text)
+        raw = r.get("description") or ""
+        text = " ".join(raw.split())
+        text, trailer = _ABOUT_TRAILER.subn("", text)
         text = _ABOUT_LEAD.sub("", re.sub(r"https?://\S+", "", text)).strip()
+        if len(raw) >= _DESC_CAPPED and not trailer:
+            text = _end_cleanly(text)
         if text and not _ABOUT_FILLER.fullmatch(text):
             return text
     return ""
@@ -3938,6 +3968,42 @@ def _event_meta_description(rows, where) -> str:
     if about and room >= 40:
         return f"{lead} {_clip(about, room)}"
     return _clip(f"{lead} {rows[0]['name']}: times, location and details.", 158)
+
+
+def _date_runs(rows) -> list:
+    """Rows for an event page's date list, with three or more consecutive days
+    at the same time grouped into one run: ten "See details" lines in a row
+    said nothing ten times. Days that each have their own ticket link stay
+    separate, because the link is the point of the line."""
+    runs = []
+    for r in rows:
+        prev = runs[-1][-1] if runs else None
+        if (prev and r.get("time") == prev.get("time")
+                and (datetime.strptime(r["date"], "%Y-%m-%d")
+                     - datetime.strptime(prev["date"], "%Y-%m-%d")).days == 1
+                and (r.get("url") == prev.get("url")
+                     or not (_sells_tickets(r) or _sells_tickets(prev)))):
+            runs[-1].append(r)
+        else:
+            runs.append([r])
+    out = []
+    for run in runs:
+        out += [run] if len(run) >= 3 else [[r] for r in run]
+    return out
+
+
+def _event_date_line(run, e) -> str:
+    r = run[0]
+    time = _fmt_time(r.get("time") or "See details")
+    if len(run) > 1:
+        day = f'Daily, {_day_label(r["date"], False)} – {_day_label(run[-1]["date"], False)}'
+    else:
+        day = _day_label(r["date"])
+    link = ""
+    if (str(r.get("url") or "").startswith(("http://", "https://"))
+            and r.get("url") != e.get("url")):
+        link = f' · <a href="{_html.escape(r["url"], quote=True)}" rel="noopener">{_link_word(r)} ↗</a>'
+    return f'<li><strong>{day}</strong> <span>/ {_html.escape(time)}{link}</span></li>'
 
 
 def _event_html(slug, rows) -> str:
@@ -3984,14 +4050,7 @@ def _event_html(slug, rows) -> str:
     if d_label:
         where_bits.append(f'<a href="/district/{district}/">{_html.escape(d_label)}</a>')
 
-    dates = "\n".join(
-        f'<li><strong>{_day_label(r["date"])}</strong> '
-        f'<span>/ {_html.escape(r.get("time") or "See details")}'
-        + (f' · <a href="{_html.escape(r["url"], quote=True)}" rel="noopener">{_link_word(r)} ↗</a>'
-           if str(r.get("url") or "").startswith(("http://", "https://"))
-           and r.get("url") != e.get("url") else "")
-        + '</span></li>'
-        for r in rows[:60])
+    dates = "\n".join(_event_date_line(run, e) for run in _date_runs(rows[:60]))
     about = _clip(_event_about(rows), 600)
     about_html = f"<p>{_html.escape(about)}</p>" if about else ""
     tickets = (f'<a class="cta" href="{_html.escape(e["url"], quote=True)}" rel="noopener">'
@@ -4873,6 +4932,12 @@ _SUBMIT_CSS = """
 .s-steps{margin:22px 0 0;padding:0;list-style:none;max-width:64ch;counter-reset:s}
 .s-steps li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px;counter-increment:s}
 .s-steps li::before{content:"0" counter(s) " / ";color:var(--em);font-family:var(--mono);font-size:11px}
+@media(max-width:720px){
+.a-hero{padding:28px 0 24px}
+.a-hero .a-sub{display:none}
+.a-sec{padding:28px 0}
+.s-form input,.s-form select,.s-form textarea{font-size:16px}
+}
 """ + _SITENAV_CSS + _TOUCH_CSS
 
 
@@ -4965,6 +5030,14 @@ def write_submit(events):
 </div></header>
 
 <section class="a-sec"><div class="wrap">
+  <p class="a-lead">/ THE FORM</p>
+  <h2>Tell us what's happening</h2>
+  <p class="a-sub">Takes about a minute. Skip anything marked optional —
+  send what you have and we'll chase the rest if we need it.</p>
+  {form}
+</div></section>
+
+<section class="a-sec"><div class="wrap">
   <p class="a-lead">/ WHY BOTHER</p>
   <h2>What you get out of it</h2>
   <div class="a-cols">
@@ -4975,14 +5048,6 @@ def write_submit(events):
     <div><h3>Recurring is fine</h3><p>Tell us it's every Thursday and we'll set it up
       once. You don't have to submit it 52 times.</p></div>
   </div>
-</div></section>
-
-<section class="a-sec"><div class="wrap">
-  <p class="a-lead">/ THE FORM</p>
-  <h2>Tell us what's happening</h2>
-  <p class="a-sub">Takes about a minute. Only the marked fields are required —
-  send what you have and we'll chase the rest if we need it.</p>
-  {form}
 </div></section>
 
 <section class="a-sec"><div class="wrap">

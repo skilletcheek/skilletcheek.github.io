@@ -1024,3 +1024,23 @@ body.drawer-open { overflow: hidden; }
 
 /* THIS WEEKEND: the Saturday / Sunday headings, a level above the dayparts */
 .time-break.day-break { position: static; color: var(--white); font-size: 13px; padding-top: 28px; border-top: 2px solid var(--em-dim); }
+
+/* one-line signup inside the event list */
+.nl-inline {
+  grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between;
+  gap: 12px 22px; flex-wrap: wrap; padding: 18px var(--pad);
+  background: radial-gradient(600px 200px at 8% 50%, rgba(14, 58, 47, .35), transparent 70%), var(--bg);
+}
+.nl-inline span { font-family: var(--mono); font-size: 10px; letter-spacing: .12em; color: var(--silver); }
+.nl-inline .nl-form { flex: 1 1 280px; }
+.nl-inline .nl-form input { min-width: 0; }
+
+/* iOS Safari zooms the page when a focused field's text is under 16px */
+@media (max-width: 720px) {
+  .modal-panel input, .modal-panel select, .modal-panel textarea,
+  .nl-form input, .nl-inline .nl-form input,
+  .s-form input, .s-form select, .s-form textarea { font-size: 16px !important; }
+}
+/* keep the close button off the title */
+.modal.center .modal-panel h2 { padding-right: 48px; }
+.modal-panel label i { color: var(--dim); font-style: normal; letter-spacing: .04em; }

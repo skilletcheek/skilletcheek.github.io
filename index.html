@@ -473,16 +473,16 @@
         <div><label for="f_venue">VENUE</label><input id="f_venue" name="venue" placeholder="The Free Man" required /></div>
         <div><label for="f_area">NEIGHBORHOOD / CITY</label><input id="f_area" name="area" placeholder="Deep Ellum, Dallas" required /></div>
         <div><label for="f_date">DATE</label><input id="f_date" name="date" type="date" required /></div>
-        <div><label for="f_time">START TIME</label><input id="f_time" name="time" placeholder="7:00 PM" /></div>
-        <div><label for="f_recurring">REPEATS</label>
+        <div><label for="f_time">START TIME <i>(optional)</i></label><input id="f_time" name="time" placeholder="7:00 PM" /></div>
+        <div><label for="f_recurring">REPEATS <i>(optional)</i></label>
           <select id="f_recurring" name="recurring">
             <option value="once">One-off</option>
             <option value="weekly">Every week</option>
             <option value="monthly">Every month</option>
           </select></div>
-        <div><label for="f_cost">COST (USD, 0 = FREE)</label><input id="f_cost" name="cost" type="number" min="0" /></div>
+        <div><label for="f_cost">COST (USD, 0 = FREE) <i>(optional)</i></label><input id="f_cost" name="cost" type="number" min="0" /></div>
       </div>
-      <label for="f_category">CATEGORY</label>
+      <label for="f_category">CATEGORY <i>(optional)</i></label>
       <select id="f_category" name="category">
         <option value="music">Live Music</option>
         <option value="food">Food &amp; Drink</option>
@@ -494,9 +494,9 @@
         <option value="nightlife">Nightlife</option>
         <option value="festival">Festivals</option>
       </select>
-      <label for="f_url">LINK (TICKETS OR INFO)</label>
+      <label for="f_url">LINK (TICKETS OR INFO) <i>(optional)</i></label>
       <input id="f_url" name="url" type="url" placeholder="https://…" />
-      <label for="f_description">SHORT DESCRIPTION</label>
+      <label for="f_description">SHORT DESCRIPTION <i>(optional)</i></label>
       <textarea id="f_description" name="description" rows="3" placeholder="One or two lines — what makes it worth leaving the house for?"></textarea>
       <div class="form-grid">
         <div><label for="f_contact_name">YOUR NAME</label><input id="f_contact_name" name="contact_name" required /></div>

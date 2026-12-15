@@ -1507,6 +1507,12 @@ TICKETS or EVENT INFO / details: a known price, or an unknown one on a
 ticketing site. **A new ticketing source means adding its host to both.**
 `_mark_ended()` matches both labels.
 
+`_fmt_time()`, `_event_about()` and `_end_cleanly()` (`fetch_events.py`) /
+`fmtTime()`, `cardDesc()` and `endCleanly()` (`js/app.js`) clean up a listing's
+time and description for display, on the event pages and on the homepage.
+Display only: ids and dedupe read the raw strings. Both produced identical
+output over all 1,162 rows of the feed on 2026-12-15.
+
 `_event_slug()` (`fetch_events.py`) / `eventSlug()` (`js/app.js`) build the
 `/event/` URL a `?e=` deep link names as its canonical. Both lean on mirrors
 already listed here (`_split_area()`, `_is_real_venue()`, the alias table via
