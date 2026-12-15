@@ -61,6 +61,12 @@
 .s-steps{margin:22px 0 0;padding:0;list-style:none;max-width:64ch;counter-reset:s}
 .s-steps li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px;counter-increment:s}
 .s-steps li::before{content:"0" counter(s) " / ";color:var(--em);font-family:var(--mono);font-size:11px}
+@media(max-width:720px){
+.a-hero{padding:28px 0 24px}
+.a-hero .a-sub{display:none}
+.a-sec{padding:28px 0}
+.s-form input,.s-form select,.s-form textarea{font-size:16px}
+}
 
 .a-foot{display:block;background:none}
 .sitenav{margin-top:40px;border-top:1px solid #191C22;padding-top:20px}
@@ -98,22 +104,9 @@ li span a{display:inline-block;padding:6px 0}
 </div></header>
 
 <section class="a-sec"><div class="wrap">
-  <p class="a-lead">/ WHY BOTHER</p>
-  <h2>What you get out of it</h2>
-  <div class="a-cols">
-    <div><h3>A real listing</h3><p>Your event shows up on the day it happens,
-      in the right category, with your ticket link — not buried in a feed.</p></div>
-    <div><h3>Search pages</h3><p>Listings feed our nightly-built pages for tonight,
-      this weekend, free events, and each district. Those are indexed by Google.</p></div>
-    <div><h3>Recurring is fine</h3><p>Tell us it's every Thursday and we'll set it up
-      once. You don't have to submit it 52 times.</p></div>
-  </div>
-</div></section>
-
-<section class="a-sec"><div class="wrap">
   <p class="a-lead">/ THE FORM</p>
   <h2>Tell us what's happening</h2>
-  <p class="a-sub">Takes about a minute. Only the marked fields are required —
+  <p class="a-sub">Takes about a minute. Skip anything marked optional —
   send what you have and we'll chase the rest if we need it.</p>
   <form class="s-form" action="https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec" method="POST" id="submitPageForm">
 <label for="f_name">EVENT NAME</label><input id="f_name" name="name" type="text" placeholder="Thursday Night Residency" required/>
@@ -130,6 +123,19 @@ li span a{display:inline-block;padding:6px 0}
 <button class="s-btn" type="submit">SUBMIT EVENT →</button>
 <p class="s-msg">Free. No account needed.</p>
 </form>
+</div></section>
+
+<section class="a-sec"><div class="wrap">
+  <p class="a-lead">/ WHY BOTHER</p>
+  <h2>What you get out of it</h2>
+  <div class="a-cols">
+    <div><h3>A real listing</h3><p>Your event shows up on the day it happens,
+      in the right category, with your ticket link — not buried in a feed.</p></div>
+    <div><h3>Search pages</h3><p>Listings feed our nightly-built pages for tonight,
+      this weekend, free events, and each district. Those are indexed by Google.</p></div>
+    <div><h3>Recurring is fine</h3><p>Tell us it's every Thursday and we'll set it up
+      once. You don't have to submit it 52 times.</p></div>
+  </div>
 </div></section>
 
 <section class="a-sec"><div class="wrap">

@@ -3,8 +3,8 @@
  "counts": {
   "ticketmaster": 358,
   "seatgeek": 299,
-  "tribe_rest": 301,
-  "ics_feeds": 26,
+  "tribe_rest": 249,
+  "ics_feeds": 227,
   "civicplus": 384,
   "prekindle": 34,
   "singles_pages": 0,
@@ -12,9 +12,9 @@
   "do214": 0,
   "dallasites101": 23,
   "seated": 1,
-  "tribe_rest (whatsupfortworth.com)": 279,
+  "tribe_rest (whatsupfortworth.com)": 0,
   "tribe_rest (lostoakwinery.com)": 22,
-  "ics_feeds (whatsupfortworth.com)": 26,
+  "ics_feeds (whatsupfortworth.com)": 0,
   "ics_feeds (calendar.unt.edu)": 0,
   "prekindle (Granada Theater)": 12,
   "prekindle (The Kessler Theater)": 7,
@@ -24,33 +24,11 @@
   "club_pages (Candleroom)": 2
  },
  "alarms": [],
+ "blocked": {
+  "tribe_rest (whatsupfortworth.com)": 227,
+  "ics_feeds (whatsupfortworth.com)": 227
+ },
  "history": [
-  {
-   "date": "2026-12-10",
-   "counts": {
-    "ticketmaster": 367,
-    "seatgeek": 298,
-    "tribe_rest": 369,
-    "ics_feeds": 27,
-    "civicplus": 460,
-    "prekindle": 41,
-    "singles_pages": 0,
-    "club_pages": 12,
-    "do214": 0,
-    "dallasites101": 21,
-    "seated": 1,
-    "tribe_rest (whatsupfortworth.com)": 343,
-    "tribe_rest (lostoakwinery.com)": 26,
-    "ics_feeds (whatsupfortworth.com)": 26,
-    "ics_feeds (calendar.unt.edu)": 1,
-    "prekindle (Granada Theater)": 10,
-    "prekindle (The Kessler Theater)": 12,
-    "prekindle (Poor David's Pub)": 15,
-    "prekindle (Trees)": 4,
-    "club_pages (CTRL Room)": 9,
-    "club_pages (Candleroom)": 3
-   }
-  },
   {
    "date": "2026-12-11",
    "counts": {
@@ -392,6 +370,34 @@
     "club_pages (CTRL Room)": 9,
     "club_pages (Candleroom)": 2
    }
+  },
+  {
+   "date": "2026-12-15",
+   "counts": {
+    "ticketmaster": 358,
+    "seatgeek": 299,
+    "tribe_rest": 249,
+    "ics_feeds": 227,
+    "civicplus": 384,
+    "prekindle": 34,
+    "singles_pages": 0,
+    "club_pages": 11,
+    "do214": 0,
+    "dallasites101": 23,
+    "seated": 1,
+    "tribe_rest (lostoakwinery.com)": 22,
+    "ics_feeds (calendar.unt.edu)": 0,
+    "prekindle (Granada Theater)": 12,
+    "prekindle (The Kessler Theater)": 7,
+    "prekindle (Poor David's Pub)": 13,
+    "prekindle (Trees)": 2,
+    "club_pages (CTRL Room)": 9,
+    "club_pages (Candleroom)": 2
+   },
+   "blocked": [
+    "ics_feeds (whatsupfortworth.com)",
+    "tribe_rest (whatsupfortworth.com)"
+   ]
   }
  ]
 }
