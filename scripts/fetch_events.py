@@ -2392,7 +2392,8 @@ def _display_area(area: str) -> str:
     venue, _street, city = _split_area(area)
     if venue and city and city.lower() not in venue.lower():
         return f"{venue} · {city}"
-    return venue or (area or "")
+    # No venue means the area was empty or only a state ("TX"): say the region.
+    return venue or "Dallas–Fort Worth"
 
 
 # Venues carrying at least this many upcoming events get their own page. Below
@@ -3024,6 +3025,33 @@ def _published_lastmods() -> dict:
         return {}
 
 
+# Sites that sell tickets. Mirrored as TICKET_HOSTS in js/app.js.
+_TICKET_HOSTS = (
+    "ticketmaster.com", "ticketweb.com", "seatgeek.com", "prekindle.com",
+    "universe.com", "seated.com", "axs.com", "eventbrite.com", "dice.fm",
+    "etix.com", "tixr.com", "showclix.com", "stubhub.com", "vividseats.com",
+    "livenation.com", "speakeasygo.com", "spkeasy.com", "punchup.live",
+)
+
+
+def _sells_tickets(e) -> bool:
+    """Whether a row's outbound link may be labelled "tickets": a known price,
+    or an unknown one on a ticketing site. Most unpriced rows are library and
+    city programs. Mirrored by sellsTickets() in js/app.js."""
+    cost = e.get("cost")
+    if cost is not None and cost != "":
+        try:
+            return float(cost) > 0
+        except (TypeError, ValueError):
+            pass
+    host = (urllib.parse.urlparse(str(e.get("url") or "")).hostname or "").lower()
+    return any(host == h or host.endswith("." + h) for h in _TICKET_HOSTS)
+
+
+def _link_word(e) -> str:
+    return "tickets" if _sells_tickets(e) else "details"
+
+
 def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     """One listing line. Everything from a feed is escaped.
 
@@ -3055,7 +3083,7 @@ def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     # link moves beside it: internal links are what get event pages crawled.
     if ev in _EVENT_PAGES:
         if url != "#":
-            bits.append(f'<a href="{_html.escape(url, quote=True)}" rel="noopener">tickets ↗</a>')
+            bits.append(f'<a href="{_html.escape(url, quote=True)}" rel="noopener">{_link_word(e)} ↗</a>')
         head = f'<a href="/event/{ev}/"><strong>{_html.escape(e["name"])}</strong></a>'
     else:
         head = (f'<a href="{_html.escape(url, quote=True)}" rel="noopener">'
@@ -3927,7 +3955,7 @@ def _event_html(slug, rows) -> str:
     dates = "\n".join(
         f'<li><strong>{_day_label(r["date"])}</strong> '
         f'<span>/ {_html.escape(r.get("time") or "See details")}'
-        + (f' · <a href="{_html.escape(r["url"], quote=True)}" rel="noopener">tickets ↗</a>'
+        + (f' · <a href="{_html.escape(r["url"], quote=True)}" rel="noopener">{_link_word(r)} ↗</a>'
            if str(r.get("url") or "").startswith(("http://", "https://"))
            and r.get("url") != e.get("url") else "")
         + '</span></li>'
@@ -3935,7 +3963,7 @@ def _event_html(slug, rows) -> str:
     about = _clip(_event_about(rows), 600)
     about_html = f"<p>{_html.escape(about)}</p>" if about else ""
     tickets = (f'<a class="cta" href="{_html.escape(e["url"], quote=True)}" rel="noopener">'
-               f'( TICKETS &amp; DETAILS ↗ )</a>'
+               f'( {"TICKETS &amp; DETAILS" if _sells_tickets(e) else "EVENT DETAILS"} ↗ )</a>'
                if str(e.get("url") or "").startswith(("http://", "https://")) else "")
     radar = (f'<a class="cta" href="/?date={e["date"]}&amp;e='
              f'{urllib.parse.quote(_event_uid(e))}">( SEE WHAT ELSE IS ON THAT DAY ↗ )</a>')
@@ -4015,7 +4043,7 @@ def _mark_ended(page: str, last: str) -> str:
     page = re.sub(r'(</h1>\n<p class="k">.*?</p>)',
                   lambda m: m.group(1) + "\n" + notice, page, count=1, flags=re.S)
     page = page.replace("( TICKETS &amp; DETAILS ↗ )", "( EVENT DETAILS ↗ )")
-    page = re.sub(r' · <a href="[^"]*" rel="noopener">tickets ↗</a>', "", page)
+    page = re.sub(r' · <a href="[^"]*" rel="noopener">(?:tickets|details) ↗</a>', "", page)
     return re.sub(r'<a class="cta" href="/\?date=[^"]*"[^>]*>\( SEE WHAT ELSE IS ON THAT DAY ↗ \)</a>',
                   '<a class="cta" href="/this-weekend/">( SEE WHAT’S ON THIS WEEKEND ↗ )</a>',
                   page)
@@ -5979,6 +6007,45 @@ def _same_event(tokens, venue, mins, p_tokens, p_venue, p_mins) -> bool:
     return bool(venue) and venue == p_venue and mins is not None and mins == p_mins
 
 
+# How many words in a row two descriptions must share for _same_listing().
+_SHARED_WORDS = 12
+
+
+def _venueless(area) -> bool:
+    """`area` names no venue at all: empty, only a state or country ("TX"), or
+    a bare city ("Fort Worth"). Mirrored by _venueless() in js/sources.js."""
+    venue, _street, city = _split_area(area or "")
+    return not venue or (not city and venue.strip().lower() in DFW_CITIES)
+
+
+def _word_runs(text) -> set:
+    w = re.sub(r"[^a-z0-9]+", " ", str(text or "").lower()).split()
+    n = _SHARED_WORDS
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def _same_listing(a, b) -> bool:
+    """One event where a row has no venue to compare, so _same_event() can't
+    say: a source posted "Sounds of the Season" three times on 2026-12-15, at
+    White's Chapel, at "Fort Worth" (wrong city) and at "TX", and all three
+    were listed.
+
+    All four are required: the same normalized title, the same KNOWN start
+    minute, at least one side venue-less, and _SHARED_WORDS words in a row in
+    common between the descriptions. Title and time alone would merge one
+    city's "National Night Out" into another's. Two rows that both name a
+    venue never match here. The caller has already matched the date.
+    Mirrored by _sameListing() in js/sources.js."""
+    if _norm_name(a["name"]) != _norm_name(b["name"]):
+        return False
+    mins = _time_minutes(a.get("time"))
+    if mins is None or mins != _time_minutes(b.get("time")):
+        return False
+    if not (_venueless(a.get("area")) or _venueless(b.get("area"))):
+        return False
+    return bool(_word_runs(a.get("description")) & _word_runs(b.get("description")))
+
+
 # (kept row, row that pass 1 merged into it before 2026-10-02 and no longer
 # does because the venues differ). Printed by main() so a true duplicate --
 # one venue under two spellings -- shows up in the log as an alias to add.
@@ -6005,7 +6072,7 @@ def dedupe(rows):
     venue-aliases.json, the same as for pass 2. Pairs it now keeps apart are
     recorded in _DEDUPE_VENUE_SPLITS for the nightly log."""
     _DEDUPE_VENUE_SPLITS.clear()
-    by_date, unique = {}, []
+    by_date = {}
     for r in rows:
         if not r.get("date") or not r.get("name"):
             continue
@@ -6014,7 +6081,8 @@ def dedupe(rows):
         venue = _venue_tokens(r.get("area"))
         mins = _time_minutes(r.get("time"))
         dup, split_from = False, None
-        for p_norm, p_tokens, p_venue, p_mins, p_row in by_date.get(r["date"], []):
+        day = by_date.setdefault(r["date"], [])
+        for i, (p_norm, p_tokens, p_venue, p_mins, p_row) in enumerate(day):
             # identical title on the same day at a compatible venue — a
             # duplicate unless the times are far enough apart to be genuinely
             # separate performances (a 2:00 PM matinee and an 8:00 PM show are
@@ -6027,12 +6095,18 @@ def dedupe(rows):
             if _same_event(tokens, venue, mins, p_tokens, p_venue, p_mins):
                 dup = True
                 break
+            if _same_listing(r, p_row):
+                dup = True
+                # The one exception to first-wins: keep the row that says where.
+                if _venueless(p_row.get("area")) and not _venueless(r.get("area")):
+                    day[i] = (norm, tokens, venue, mins, r)
+                break
         if dup:
             continue
         if split_from is not None:
             _DEDUPE_VENUE_SPLITS.append((split_from, r))
-        by_date.setdefault(r["date"], []).append((norm, tokens, venue, mins, r))
-        unique.append(r)
+        day.append((norm, tokens, venue, mins, r))
+    unique = [entry[4] for day in by_date.values() for entry in day]
     unique.sort(key=lambda r: (r["date"], r["name"]))
     return unique
 

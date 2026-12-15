@@ -211,7 +211,8 @@ function cityOf(a) {
 function displayArea(area) {
   const [venue, , city] = splitArea(area);
   if (venue && city && !venue.toLowerCase().includes(city.toLowerCase())) return `${venue} · ${city}`;
-  return venue || area || "";
+  // No venue means the area was empty or only a state ("TX"); callers say DFW.
+  return venue || "";
 }
 
 /* Card location line. A district match used to REPLACE the venue outright
@@ -461,11 +462,29 @@ function buildVibes() {
 }
 
 /* ---- cards --------------------------------------------------------------- */
-/* Static — used in the drawer, where the price sits beside the real TICKETS &
-   INFO button and doesn't need to double as one. */
+/* Whether we can honestly call the outbound link "tickets": a known price, or
+   an unknown one on a site that sells tickets. Most unpriced rows are library
+   and city programs. MIRRORS _sells_tickets() + _TICKET_HOSTS in
+   scripts/fetch_events.py, which labels the generated pages. */
+const TICKET_HOSTS = [
+  "ticketmaster.com", "ticketweb.com", "seatgeek.com", "prekindle.com",
+  "universe.com", "seated.com", "axs.com", "eventbrite.com", "dice.fm",
+  "etix.com", "tixr.com", "showclix.com", "stubhub.com", "vividseats.com",
+  "livenation.com", "speakeasygo.com", "spkeasy.com", "punchup.live",
+];
+function sellsTickets(a) {
+  if (a.cost != null) return a.cost > 0;
+  try {
+    const host = new URL(a.url).hostname.toLowerCase();
+    return TICKET_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
+  } catch (_) { return false; }
+}
+
+/* Static — used in the drawer, where the price sits beside the real outbound
+   button and doesn't need to double as one. */
 function costBadge(a) {
   if (a.cost === 0) return `<span class="badge free">FREE</span>`;
-  if (a.cost == null) return `<span class="badge">TICKETED</span>`;
+  if (a.cost == null) return sellsTickets(a) ? `<span class="badge">TICKETED</span>` : "";
   return `<span class="badge">${priceText(a)}</span>`;
 }
 
@@ -483,8 +502,14 @@ function costAction(a) {
   if (a.url === "#advertise") return "";
   const hasLink = a.url && a.url !== "#";
   // "TICKETED" reads as a static label; "TICKETS" reads as the start of an
-  // action -- use whichever one actually matches what the chip does.
-  const priceLabel = a.cost === 0 ? "FREE" : (a.cost == null ? (hasLink ? "TICKETS" : "TICKETED") : priceText(a));
+  // action -- use whichever one actually matches what the chip does. Neither,
+  // unless sellsTickets() says so.
+  let priceLabel;
+  if (a.cost === 0) priceLabel = "FREE";
+  else if (a.cost != null) priceLabel = priceText(a);
+  else if (sellsTickets(a)) priceLabel = hasLink ? "TICKETS" : "TICKETED";
+  else if (hasLink) priceLabel = "EVENT INFO";
+  else return "";
   const label = hasLink ? `${priceLabel} →` : priceLabel;
   const cls = "badge" + (a.cost === 0 ? " free" : "") + (hasLink ? " link" : "");
   if (!hasLink) return `<span class="${cls}">${label}</span>`;
@@ -724,6 +749,14 @@ function render() {
   const activeFilterCount = state.activeCats.size + state.vibes.size
     + (state.freeOnly ? 1 : 0) + (state.favesOnly ? 1 : 0)
     + (state.district ? 1 : 0) + (state.city ? 1 : 0) + (q ? 1 : 0);
+  // Category, city and vibe live behind this button on a phone, so it has to
+  // say when one of them is on.
+  const tucked = state.activeCats.size + state.vibes.size + (state.city ? 1 : 0);
+  const filtersToggle = el("filtersToggle");
+  if (filtersToggle) {
+    filtersToggle.textContent = tucked ? `FILTERS (${tucked})` : "FILTERS";
+    filtersToggle.classList.toggle("on", !!tucked);
+  }
   const skyFilters = el("skyFilters");
   if (skyFilters) {
     skyFilters.hidden = !activeFilterCount;
@@ -1245,7 +1278,7 @@ function openDrawer(a) {
     <div class="modal-actions">
       ${isHouseAd
         ? `<button class="btn primary" id="advertiseBtn">GET STARTED ↗</button>`
-        : (a.url && a.url !== "#" ? `<a class="btn primary" href="${esc(safeUrl(outUrl))}" target="_blank" rel="noopener">TICKETS & INFO ↗</a>` : "")}
+        : (a.url && a.url !== "#" ? `<a class="btn primary" href="${esc(safeUrl(outUrl))}" target="_blank" rel="noopener">${sellsTickets(a) ? "TICKETS & INFO" : "EVENT INFO"} ↗</a>` : "")}
       ${isHouseAd ? "" : `<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${mapQ}" target="_blank" rel="noopener">DIRECTIONS ↗</a>
       <button class="btn" id="icsBtn">ADD TO CALENDAR</button>
       <button class="btn" id="shareBtn">SHARE</button>
@@ -1614,7 +1647,25 @@ function wireControls() {
   // this already knows a filter is on and wants to change it, not re-meet the
   // brand.
   const consoleEl = document.querySelector(".console");
-  el("skyFilters").onclick = () => consoleEl && consoleEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  const openFilters = (open) => {
+    consoleEl.classList.toggle("filters-open", open);
+    el("filtersToggle")?.setAttribute("aria-expanded", String(open));
+  };
+  const filtersToggle = el("filtersToggle");
+  if (filtersToggle) filtersToggle.onclick = () => openFilters(!consoleEl.classList.contains("filters-open"));
+  el("skyFilters").onclick = () => {
+    if (!consoleEl) return;
+    openFilters(true);
+    consoleEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  /* On a phone the OPEN NOW rail is its heading until tapped: open, it is
+     ~190px of cards between the visitor and the day's list. */
+  const onnow = el("onnow");
+  onnow.querySelector(".onnow-head").onclick = () => {
+    if (!window.matchMedia("(max-width: 720px)").matches) return;
+    onnow.classList.toggle("open");
+    updateOnNowArrows();
+  };
   window.addEventListener("scroll", () => {
     const past = consoleEl && consoleEl.getBoundingClientRect().bottom < 0;
     const bar = el("skybar");

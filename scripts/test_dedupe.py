@@ -134,6 +134,36 @@ def test_seasonal_words():
                    ev("New Years Eve!", "Trees, Dallas", "10:00 PM"))), 1)
 
 
+def test_venueless_listing():
+    print("a venue-less copy of a listing (2026-12-15)")
+    about = ("The Sounds of the Season concert has become a beloved Southlake family "
+             "tradition, bringing audiences together for an evening of favorites.")
+    church = "Whites Chapel Methodist Church, 185 S White Chapel Blvd, Southlake, 76092"
+
+    def sots(area, desc="Overview " + about, **kw):
+        return dict(ev("Sounds of the Season", area, **kw), description=desc)
+
+    venued = sots(church, "Dec 15 at 7pm | White's Chapel " + about)
+    for label, order in [("venue-less first", [sots("Fort Worth"), venued, sots("TX")]),
+                         ("venue first", [venued, sots("TX"), sots("Fort Worth")]),
+                         ("venue last", [sots("TX"), sots("Fort Worth"), venued])]:
+        check(f"three copies -> one, at the church ({label})",
+              [r["area"] for r in F.dedupe(order)], [church])
+    check("different descriptions -> two",
+          len(F.dedupe([sots("Fort Worth"), sots(church, "A completely separate evening "
+              "of carols performed by the high school choir and their invited guests.")])), 2)
+    check("a description too short to prove anything -> two",
+          len(F.dedupe([sots("Fort Worth", "Holiday concert."), sots(church, "Holiday concert.")])), 2)
+    check("a different minute -> two",
+          len(F.dedupe([sots("Fort Worth"), sots(church, time="7:30 PM")])), 2)
+    check("unknown time -> two",
+          len(F.dedupe([sots("Fort Worth", time="See details"), sots(church, time="See details")])), 2)
+    check("both name a venue -> two, however alike the text",
+          len(F.dedupe([sots("Trees, Dallas"), sots(church)])), 2)
+    check("another date -> two",
+          len(F.dedupe([sots("Fort Worth"), sots(church, date="2026-10-07")])), 2)
+
+
 def test_districts():
     print("districts: a named venue beats a city word")
     check("Cowtown Coliseum is the Stockyards, not Fort Worth",
@@ -149,7 +179,7 @@ def test_districts():
 
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_districts):
+              test_seasonal_words, test_venueless_listing, test_districts):
         t()
         print()
     if FAILURES:

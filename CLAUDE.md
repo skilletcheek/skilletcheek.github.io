@@ -305,6 +305,13 @@ Lives in `dedupe()` / `_same_event()` / `_norm_name()` / `_venue_tokens()` in
 `_same_event()` requires **all three**: a shared meaningful title token AND
 venue-token equality-or-subset AND start times within 90 minutes.
 
+- **One exception, for a row with no venue to compare, since 2026-12-15**
+  (`_same_listing()` / `_sameListing()`): same normalized title, date and
+  known start minute, one side venue-less (bare DFW city or state-only
+  `area`), and 12 words in a row shared between the descriptions. The row
+  with the venue is kept, even if it came second. All four are required;
+  `scripts/test_dedupe.py` pins them. Replayed over the 128 feeds published
+  Oct 15 - Dec 15, it removed 4 rows.
 - Every clause is load-bearing. Dropping the title-token check merged two
   different comedians playing the same room at the same nominal time.
 - **Seasonal words are not a shared title word, since 2026-12-01.**
@@ -1487,6 +1494,12 @@ source description get a factual "`<name>` at `<venue>, <city>`." line
 (`_jsonld_description()`, mirrored inline in `updateSeo()`). Missing `price` is
 left alone on purpose: `cost` is null on ~85% of rows and inventing one is
 worse than the warning.
+
+`_sells_tickets()` + `_TICKET_HOSTS` (`fetch_events.py`) / `sellsTickets()` +
+`TICKET_HOSTS` (`js/app.js`) decide whether an outbound link is labelled
+TICKETS or EVENT INFO / details: a known price, or an unknown one on a
+ticketing site. **A new ticketing source means adding its host to both.**
+`_mark_ended()` matches both labels.
 
 `_event_slug()` (`fetch_events.py`) / `eventSlug()` (`js/app.js`) build the
 `/event/` URL a `?e=` deep link names as its canonical. Both lean on mirrors

@@ -982,3 +982,42 @@ body.drawer-open { overflow: hidden; }
   .od-date { grid-row: auto; }
   .od-date em { display: inline; margin-left: 6px; }
 }
+
+/* ---- phones: get events onto the first screen -----------------------------
+   At 375x812 the first card used to start 1,080px down, under nine stacked
+   sections. Category/city/vibe fold behind FILTERS, OPEN NOW folds to its
+   heading, and the marquee, the Advertise button (still in the footer) and the
+   hero CTA for returning visitors (TONIGHT does the same job) come out. */
+.filters-toggle { display: none; }
+@media (max-width: 720px) {
+  .nav-actions .nav-advertise, .marquee { display: none; }
+  .hero { min-height: 0; }
+  .hero-badge, .hero-sub { display: none !important; }
+  .hero-copy { padding-top: 14px; padding-bottom: 14px; gap: 10px; }
+  .hero h1 { font-size: clamp(14px, 4.9vw, 32px); white-space: nowrap; margin: 0; }
+  .hero h1 br { display: none; }
+  body.returning .hero-copy { padding-top: 12px; padding-bottom: 12px; }
+  .console > .console-row:first-child { gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+  .console .search { flex: 1 1 calc(100% - 115px); min-width: 0; }
+  .filters-toggle {
+    display: inline-flex; align-items: center; justify-content: center; flex: none;
+    min-height: 44px; padding: 0 12px; cursor: pointer; background: transparent;
+    border: 1px solid var(--line); border-radius: 0; color: var(--silver);
+    font-family: var(--mono); font-size: 11px; letter-spacing: .08em;
+  }
+  .filters-toggle.on, .console.filters-open .filters-toggle { color: var(--em); border-color: var(--em-dim); }
+  .console:not(.filters-open) > .chips-row { display: none; }
+  .onnow-head { min-height: 44px; cursor: pointer; }
+  .onnow-head::after { content: "+"; margin-left: auto; }
+  .onnow.open .onnow-head::after { content: "−"; }
+  .onnow:not(.open) .onnow-rail { display: none; }
+  /* the filter button is always reachable from the sticky bar here, and the
+     bar has to fit it in 375px */
+  .skybar { gap: 4px; padding-left: 6px; padding-right: 6px; }
+  .skybar .sky-date { min-width: 0; flex: 1 1 auto; padding: 0 2px; }
+  .skybar button { padding: 8px 9px; min-width: 40px; }
+  .skybar .sky-top { margin-left: 0; }
+  .skybar #skyTonight { padding: 8px 4px; font-size: 10px; letter-spacing: .02em; }
+  .skybar .sky-filters[hidden] { display: inline-flex; align-items: center; justify-content: center; }
+  .skybar .sky-filters[hidden] #skyFilterCount { display: none; }
+}

@@ -361,9 +361,45 @@ async function loadLiveEvents(date) {
       venue: _venueTokens(e.area),
       mins: _timeMinutes(e.time),
     };
-    if (!kept.some((k) => _sameEvent(cand, k.key))) kept.push({ event: e, key: cand });
+    let dup = false;
+    for (const k of kept) {
+      if (_sameEvent(cand, k.key)) { dup = true; break; }
+      if (_sameListing(e, k.event)) {
+        dup = true;
+        // keep the row that says where -- as dedupe() does
+        if (_venueless(k.event.area) && !_venueless(e.area)) { k.event = e; k.key = cand; }
+        break;
+      }
+    }
+    if (!dup) kept.push({ event: e, key: cand });
   }
   return kept.map((k) => k.event);
+}
+
+/* One event where a row has no venue to compare. Mirrors _venueless() /
+   _same_listing() in scripts/fetch_events.py -- see the docstring there.
+   splitArea() and DFW_CITIES come from app.js, loaded by the time this runs. */
+const _SHARED_WORDS = 12;
+
+function _venueless(area) {
+  const [venue, , city] = splitArea(area);
+  return !venue || (!city && DFW_CITIES.has(venue.trim().toLowerCase()));
+}
+
+function _wordRuns(text) {
+  const w = String(text || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ");
+  const runs = new Set();
+  for (let i = 0; i + _SHARED_WORDS <= w.length; i++) runs.add(w.slice(i, i + _SHARED_WORDS).join(" "));
+  return runs;
+}
+
+function _sameListing(a, b) {
+  if (_dedupeKey(a.name) !== _dedupeKey(b.name)) return false;
+  const mins = _timeMinutes(a.time);
+  if (mins == null || mins !== _timeMinutes(b.time)) return false;
+  if (!_venueless(a.area) && !_venueless(b.area)) return false;
+  const runs = _wordRuns(b.desc);
+  return [..._wordRuns(a.desc)].some((r) => runs.has(r));
 }
 
 /* Normalized title used for de-duplication. Mirrors _norm_name() in

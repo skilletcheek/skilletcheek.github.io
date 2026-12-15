@@ -102,6 +102,16 @@ def main():
           'id="daytime"' in F._tonight_listing([row("Only", time="8:00 PM")]), False)
     check("no events renders nothing", F._tonight_listing([]), "")
 
+    print("\nwhat the outbound link is called")
+    for label, cost, url, want in [
+            ("a city program", None, "https://www.cedarhilltx.com/Calendar.aspx?EID=1", False),
+            ("unpriced on a ticketing site", None, "https://www.ticketmaster.com/e/1", True),
+            ("a known price anywhere", 24, "https://example.com/e", True),
+            ("free, even on Eventbrite", 0, "https://www.eventbrite.com/e/1", False),
+            ("a lookalike host", None, "https://notseatgeek.com/e", False),
+            ("no link at all", None, "", False)]:
+        check(label, F._sells_tickets({"cost": cost, "url": url}), want)
+
     print("\nthe other list pages")
     many = [row(f"Show {n:03d}") for n in range(F.LIST_MAX)]
     check("lists far past 60 titles",

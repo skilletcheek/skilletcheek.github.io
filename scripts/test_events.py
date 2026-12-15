@@ -34,7 +34,7 @@ def check(label, got, want):
 
 def row(name, offset):
     return {"name": name, "date": day(offset), "time": "7:00 PM",
-            "area": "Test Hall, Dallas", "url": "https://example.com/tix",
+            "area": "Test Hall, Dallas", "url": "https://www.ticketmaster.com/tix",
             "category": "music", "source": "test", "cost": None}
 
 
