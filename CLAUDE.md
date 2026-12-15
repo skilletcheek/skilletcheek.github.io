@@ -201,6 +201,16 @@ City-calendar rows titled for adults or seniors are re-filed from `family` to
 `community`. Oak Cliff and East Dallas are not Bishop Arts or Lower Greenville:
 those districts match their own names only.
 
+**A dallasites101 run is listed on each day it is on** (`_run_days()`, since
+2026-12-15). The page's `"recurrence"` field gives daily or weekly, but it says
+daily for things that are not, so the listing's own words win: "on Wednesdays"
+is Wednesdays, "one night only" is its one named date, a series of "four teas"
+is left on the single day the RSS gives. Where only the ticket page has the
+real dates, add them to `run_schedules` in `feeds.json`. Later days go in
+`_D101_EXTRA`, outside the source's yield, so January is not a collapse.
+Event pages show the price and a Directions link; search treats "christmas"
+and "holiday" as one word.
+
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
 `history.state` through. **Search also lists matches on other dates**

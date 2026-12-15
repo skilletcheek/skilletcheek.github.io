@@ -2015,6 +2015,88 @@ DALLASITES101_BASE = "https://www.dallasites101.com"
 DALLASITES101_RSS = f"{DALLASITES101_BASE}/event/rss/"
 
 
+# The second and later days of dallasites101 runs. Kept out of the fetcher's
+# return value so its yield stays one row per listing: counted in, a season's
+# worth would set a baseline that January trips as a collapse.
+_D101_EXTRA = []
+
+_WEEKDAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+_WD = "|".join(_WEEKDAYS)
+_MONTH_NUM = {m: i for i, m in enumerate(
+    "jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+_MONTH_DAY = re.compile(
+    r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b", re.I)
+
+
+def _one_night_date(text, first, last):
+    """The date of a listing that says it is one night only and names one date
+    inside its own run, or None. dallasites101 files these as daily runs: a
+    Dec 11 concert was listed on Dec 15."""
+    if not re.search(r"\bone (?:night|day) only\b", text, re.I):
+        return None
+    found = set()
+    for m in _MONTH_DAY.finditer(text):
+        for y in {first[:4], last[:4]}:
+            try:
+                d = datetime(int(y), _MONTH_NUM[m.group(1).lower()], int(m.group(2))).strftime("%Y-%m-%d")
+            except ValueError:
+                continue
+            if first <= d <= last:
+                found.add(d)
+    return found.pop() if len(found) == 1 else None
+
+
+def _run_days(recurrence, text, first, last, lo, hi):
+    """Every date in the window a run is on, or None when we cannot tell.
+
+    The page's own "recurrence" field ("Recurring daily", "Recurring weekly on
+    Tuesday") is the starting point, but it says daily for things that are not,
+    so the listing's words win: "on Wednesdays" is Wednesdays, "one night only"
+    is its one date, and "four themed teas" or "select nights" is unknowable.
+    None leaves the listing as it was, on the single day the RSS gives.
+    """
+    one = _one_night_date(text, first, last)
+    if one:
+        return [one] if lo <= one <= hi else []
+    low = text.lower()
+    if re.search(r"\b(?:one (?:night|day) only|select (?:dates|nights|days)|"
+                 r"(?:two|three|four|five|six)\s(?!million|hundred|thousand|hours)[^.,]{0,40}\b(?:events|experiences|shows|dates|nights|teas))", low):
+        return None
+    closed = set()
+    for m in re.finditer(rf"\bclosed (?:on )?((?:(?:{_WD})s?(?:,| and| &)?\s*)+)", low):
+        closed |= {i for i, w in enumerate(_WEEKDAYS) if w in m.group(1)}
+    open_text = re.sub(rf"\bclosed (?:on )?(?:(?:{_WD})s?(?:,| and| &)?\s*)+", "", low)
+    named = {i for i, w in enumerate(_WEEKDAYS) if re.search(rf"\b(?:{w}s|every {w})\b", open_text)}
+    rec = (recurrence or "").lower()
+    if named:
+        days = named
+    elif rec.startswith("recurring weekly on "):
+        days = {i for i, w in enumerate(_WEEKDAYS) if w in rec}
+    elif rec == "recurring daily":
+        days = set(range(7))
+    else:
+        return None
+    days -= closed
+    out, d = [], datetime.strptime(max(first, lo), "%Y-%m-%d")
+    stop = min(last, hi)
+    while d.strftime("%Y-%m-%d") <= stop:
+        iso = d.strftime("%Y-%m-%d")
+        # Christmas Day only for a run that says it is on every night.
+        if d.weekday() in days and (iso[5:] != "12-25" or "nightly" in low):
+            out.append(iso)
+        d += timedelta(days=1)
+    return out
+
+
+def _run_schedule(url):
+    """{date: [times]} from feeds.json `run_schedules` for this listing, or None."""
+    try:
+        table = json.loads(FEEDS_FILE.read_text()).get("run_schedules") or {}
+    except (OSError, ValueError):
+        return None
+    return next((v["dates"] for k, v in table.items() if k in url), None)
+
+
 def fetch_dallasites101(start, end):
     lo, hi = start.strftime("%Y-%m-%d"), end.strftime("%Y-%m-%d")
     try:
@@ -2053,6 +2135,7 @@ def fetch_dallasites101(start, end):
     ongoing = 0
 
     out = []
+    del _D101_EXTRA[:]
     for url in urls:
         try:
             html = http_text(url)
@@ -2085,12 +2168,29 @@ def fetch_dallasites101(start, end):
 
         date, _ = _jsonld_start(ev.get("startDate"))
         run_note = ""
-        if date and date < lo:
+        later = []
+        last, _ = _jsonld_start(ev.get("endDate"))
+        days = None
+        if date and last and date < last:
+            rec = re.search(r'"recurrence":"(Recurring [^"]+)"', html)
+            days = _run_days(rec.group(1) if rec else "",
+                             f"{ev['name']}. {ev.get('description') or ''}", date, last, lo, hi)
+        times = _run_schedule(url)
+        if times is not None:
+            days = sorted(d for d in times if lo <= d <= hi)
+        if days is not None:
+            if not days:
+                skipped["past"] += 1
+                continue
+            if len(days) > 1 or days[0] != _one_night_date(
+                    f"{ev['name']}. {ev.get('description') or ''}", date, last):
+                run_note = f"Runs {_fmt_day(date)} – {_fmt_day(last)}. "
+            date, later = days[0], days[1:]
+        elif date and date < lo:
             # A run already under way: list it on the day the feed says this
             # occurrence falls, if that day is inside both the run and our
             # window. Only that day -- a run's range does not say which days
             # have a show (Rudolph plays some dates, not all of them).
-            last, _ = _jsonld_start(ev.get("endDate"))
             on = occurs.get(url.strip())
             if last and on and date <= on <= last and lo <= on <= hi:
                 run_note = f"Runs {_fmt_day(date)} – {_fmt_day(last)}. "
@@ -2137,6 +2237,13 @@ def fetch_dallasites101(start, end):
         # reuses Eventbrite's generic keyword pass (no Eventbrite-specific tags
         # involved when `tags` is None) rather than duplicating EB_KEYWORDS
         desc = ev.get("description")
+        shows = [(d, t) for d in [date] + later
+                 for t in ((times or {}).get(d) or [time_str])]
+        time_str = shows[0][1]
+        _D101_EXTRA.extend(row(
+            ev["name"], eb_category(None, ev["name"] + " " + (desc or "")),
+            area, d, t, cost, (run_note + (desc or "")).strip() or None,
+            ticket_url, image) for d, t in shows[1:])
         out.append(row(
             ev["name"], eb_category(None, ev["name"] + " " + (desc or "")),
             area, date, time_str, cost, (run_note + (desc or "")).strip() or None,
@@ -4151,6 +4258,32 @@ def _date_runs(rows) -> list:
     return out
 
 
+def _price_text(r) -> str:
+    """"Free", "$20" or "$34+", as priceText() in js/app.js writes it: a feed
+    price is a floor, a hand-entered one is exact."""
+    cost = r.get("cost")
+    if not isinstance(cost, (int, float)) or isinstance(cost, bool) or cost < 0:
+        return ""
+    if cost == 0:
+        return "Free"
+    n = f"{cost:.2f}".removesuffix(".00")
+    return f"${n}" + ("+" if cost >= 25 and not r.get("_exact") else "")
+
+
+def _directions_href(e, venue, real, street, city):
+    """A maps search for where the event is, or None when all we know is a city."""
+    where = venue if real else e.get("place")
+    if not (where or street):
+        return None
+    # For a place read from the listing, a bare-city `area` IS the city.
+    bits = [b for b in (where, street, city or (None if real else venue)) if b]
+    if not where and venue and venue != city:
+        bits = [b for b in (venue, street, city) if b]
+    q = ", ".join(dict.fromkeys(bits)) + ", TX"
+    return ("https://www.google.com/maps/search/?api=1&amp;query="
+            + urllib.parse.quote_plus(q))
+
+
 def _event_date_line(run, e) -> str:
     r = run[0]
     time = _fmt_time(r.get("time") or "See details")
@@ -4162,7 +4295,9 @@ def _event_date_line(run, e) -> str:
     if (str(r.get("url") or "").startswith(("http://", "https://"))
             and r.get("url") != e.get("url")):
         link = f' · <a href="{_html.escape(r["url"], quote=True)}" rel="noopener">{_link_word(r)} ↗</a>'
-    return f'<li><strong>{day}</strong> <span>/ {_html.escape(time)}{link}</span></li>'
+    price = _price_text(r)
+    price = f" · {price}" if price else ""
+    return f'<li><strong>{day}</strong> <span>/ {_html.escape(time)}{price}{link}</span></li>'
 
 
 def _event_html(slug, rows) -> str:
@@ -4210,6 +4345,9 @@ def _event_html(slug, rows) -> str:
     # printed: "Bass Performance Hall · Fort Worth · Fort Worth".
     if d_label and d_label.lower() not in {place.lower(), (city or "").lower()}:
         where_bits.append(f'<a href="/district/{district}/">{_html.escape(d_label)}</a>')
+    maps = _directions_href(e, canon or venue, real, street, city)
+    if maps:
+        where_bits.append(f'<a href="{maps}" rel="noopener nofollow">Directions ↗</a>')
 
     dates = "\n".join(_event_date_line(run, e) for run in _date_runs(rows[:60]))
     about = _clip(_event_about(rows), 600)
@@ -6798,6 +6936,7 @@ def load_curated(start, end) -> list:
             r.get("description") or r.get("desc"),
             r.get("url"), r.get("image"), r.get("organizer"),
         ))
+        out[-1]["_exact"] = True      # a person typed the price; see _price_text()
     print(f"curated (events.json): {len(out)} of {len(raw)} rows in the "
           f"{lo}..{hi} window")
     return out
@@ -6853,6 +6992,8 @@ def main():
     source_counts = {name: len(got) for name, got in sources}
     rows = [r for _name, got in _prefer_rest(sources) for r in got]
     source_counts.update(_SUB_YIELDS)
+    rows += _D101_EXTRA
+    print(f"dallasites101: {len(_D101_EXTRA)} more rows for the later days of runs")
 
     # Every page writer, the feeds and calendar.ics parse `date` strictly; one
     # malformed row from one minor source crashed the whole build on

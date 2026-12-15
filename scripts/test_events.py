@@ -133,7 +133,54 @@ def test_location_line_and_photo():
     print("  ok  location line and photo")
 
 
+def test_runs():
+    lo, hi = "2026-12-15", "2027-01-14"
+    def days(rec, text, first, last):
+        return F._run_days(rec, text, first, last, lo, hi)
+    daily = "Recurring daily"
+    print("which days a run is on")
+    d = days(daily, "Lights, illuminated nightly from 5 to 11 p.m.", "2026-11-28", "2027-01-03")
+    check("a nightly run is every day to its end", (d[0], d[-1], len(d)), ("2026-12-15", "2027-01-03", 20))
+    d = days(daily, "A winter wonderland of ice sculptures.", "2026-11-13", "2027-01-03")
+    check("a daily one that doesn't say nightly skips Christmas Day", "2026-12-25" in d, False)
+    check("the description's weekday beats the daily label",
+          days(daily, "Join us on Wednesdays, Nov. 18-Dec. 23 from 6 p.m.", "2026-11-18", "2026-12-23"),
+          ["2026-12-16", "2026-12-23"])
+    check("a weekly label gives its weekday",
+          days("Recurring weekly on Tuesday", "A live podcast.", "2026-09-15", "2026-12-31"),
+          ["2026-12-15", "2026-12-22", "2026-12-29"])
+    check("closed Mondays is taken out",
+          [x for x in days(daily, "An exhibit. Closed Mondays.", "2026-12-15", "2026-12-23")],
+          ["2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"])
+    one = "Returns to the Winspear on Friday, December 11. For one night only."
+    check("one night only, already past", days(daily, one, "2026-12-02", "2026-12-21"), [])
+    check("one night only, still ahead",
+          days(daily, one.replace("11", "19"), "2026-12-02", "2026-12-21"), ["2026-12-19"])
+    check("a series of four is not daily",
+          days(daily, "Hosting four themed Holiday High Tea experiences.", "2026-12-05", "2026-12-27"), None)
+    d = days(daily, "More than two million pounds of ice, two-story slides, and holiday experiences.", "2026-11-13", "2027-01-03")
+    check("a number in the sales copy is not a series", len(d), 19)
+    check("no label, no guess", days("", "A circus.", "2026-12-10", "2027-01-03"), None)
+
+
+def test_price_and_directions():
+    print("price and directions on an event page")
+    check("free", F._price_text({"cost": 0}), "Free")
+    check("a feed price is a floor", F._price_text({"cost": 34.0}), "$34+")
+    check("a small one is as is", F._price_text({"cost": 20.0}), "$20")
+    check("cents survive", F._price_text({"cost": 4.99}), "$4.99")
+    check("a typed price is exact", F._price_text({"cost": 50, "_exact": True}), "$50")
+    check("unknown says nothing", F._price_text({"cost": None}), "")
+    href = F._directions_href({}, "American Airlines Center", True, "", "Dallas")
+    check("a venue gets a map search", href.endswith("American+Airlines+Center%2C+Dallas%2C+TX"), True)
+    href = F._directions_href({"place": "TUPPS Brewery"}, "McKinney", False, "", "")
+    check("so does a place read from the listing", href.endswith("TUPPS+Brewery%2C+McKinney%2C+TX"), True)
+    check("a bare city gets none", F._directions_href({}, "McKinney", False, "", "McKinney"), None)
+
+
 def main():
+    test_runs()
+    test_price_and_directions()
     test_descriptions()
     test_polish()
     test_location_line_and_photo()

@@ -468,8 +468,10 @@ const SEARCH_ALIASES = new Map(Object.entries({
   mavs: ["dallas mavericks"], wings: ["dallas wings"], fcd: ["fc dallas"],
   dso: ["dallas symphony"], fwso: ["fort worth symphony"],
   dma: ["dallas museum of art"], aac: ["american airlines center"],
-  hob: ["house of blues"], xmas: ["christmas"], nye: ["new year"],
+  hob: ["house of blues"], xmas: ["christmas", "holiday"], nye: ["new year"],
   standup: ["stand up", "comedy"], cowtown: ["fort worth"],
+  // half of December's events say "holiday" and half say "Christmas"
+  christmas: ["christmas", "holiday", "xmas"], holiday: ["holiday", "christmas"],
 }));
 
 /* Typos. A word of 6+ letters that starts no word in any listing, and is one

@@ -121,6 +121,68 @@ const SPONSORED = [
    location.
    -------------------------------------------------------------------------- */
 const ACTIVITIES = [
+  /* Winter hours from galleriaiceskatingcenter.com, read 2026-12-15. Some days
+     have two public sessions, so those are two entries. */
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [1] } }, time: "10:00 AM – 5:30 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [1] } }, time: "7:45 PM – 9:30 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [2] } }, time: "10:00 AM – 9:00 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [3] } }, time: "10:00 AM – 5:45 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [3] } }, time: "7:45 PM – 9:30 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [4] } }, time: "10:00 AM – 5:00 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [4] } }, time: "8:00 PM – 9:30 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [5] } }, time: "10:00 AM – 10:00 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [6] } }, time: "12:00 PM – 10:00 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
+  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [0] } }, time: "12:00 PM – 6:00 PM", cost: 14,
+    hoursOn: { "12-25": null },
+    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
+    url: "https://galleriaiceskatingcenter.com/" },
+
   // Markets
   { name: "Dallas Farmers Market", cat: "market", area: "Downtown Dallas", venue: "Dallas Farmers Market",
     recur: { weekly: [6] }, time: "9:00 AM – 5:00 PM", cost: 0,
