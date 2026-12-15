@@ -85,6 +85,8 @@ const state = {
   pendingEvent: null,    // ?e= read at boot, opened once the day's list exists
   landingEvent: false,   // that ?e= came with the page load: no history entry to push
   faves: new Set(JSON.parse(localStorage.getItem("rjdd:faves") || "[]")),
+  savedList: null,        // SAVED view: saved events across dates, once loaded
+  savedLoading: false,
 };
 
 const el = (id) => document.getElementById(id);
@@ -339,6 +341,7 @@ function dateOf(a) {
 const cardKey = (a) => (a._day ? `${a._day}|${uid(a)}` : uid(a));
 let _viewCache = { key: null, list: null };
 function viewList() {
+  if (state.favesOnly) return state.savedList || [];
   const days = viewDates();
   if (days.length < 2) return baseListForDate(state.date);
   const key = isoDate(state.date) + "|" + state.liveStamp;
@@ -356,6 +359,7 @@ function viewSponsored() {
     .filter((a) => !seen.has(uid(a)) && seen.add(uid(a)));
 }
 function viewLabel() {
+  if (state.favesOnly) return "Saved";
   const days = viewDates();
   if (days.length < 2) return fmtDate(state.date);
   const f = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -379,7 +383,7 @@ const VIBES = {
   "chill":      { label: "CHILL & ACOUSTIC", test: (a) => ["arts", "outdoors", "market"].includes(a.cat) || /jazz|acoustic|garden|trail|museum|story|stroll/i.test(a.name + " " + (a.desc || "")) },
   "high":       { label: "HIGH ENERGY", test: (a) => ["sports", "nightlife", "festival"].includes(a.cat) || /crawl|rodeo|honky|concert|country/i.test(a.name + " " + (a.desc || "")) },
   "late":       { label: "LATE NIGHT", test: (a) => parseTimeToMinutes(a.time) >= 21 * 60 || /late|midnight|2:00 AM/i.test(a.time) },
-  "date":       { label: "FIRST DATE APPROVED", test: (a) => ["arts", "food", "music"].includes(a.cat) && (a.cost == null || a.cost <= 30) },
+  "date":       { label: "FIRST DATE APPROVED", test: (a) => ["arts", "food", "music", "comedy"].includes(a.cat) && (a.cost == null || a.cost <= 30) },
   "solo":       { label: "SOLO EXPLORER", test: (a) => ["arts", "outdoors", "market"].includes(a.cat) },
   "group":      { label: "GROUP OUTING", test: (a) => ["sports", "nightlife", "festival", "food"].includes(a.cat) },
   "next2h":     { label: "IN NEXT 2 HOURS", test: (a) => { if (!isToday(dateOf(a))) return false; const s = parseTimeToMinutes(a.time); const n = nowMins(); return s >= n && s <= n + 120; } },
@@ -423,8 +427,16 @@ function matchesQuery(text, q) {
   const hay = _searchable(text);
   return _searchable(q).split(/\s+/).every((w) =>
     SEARCH_ALIASES.has(w)
-      ? new RegExp(`\\b${w}\\b`).test(hay) || SEARCH_ALIASES.get(w).some((alt) => hay.includes(alt))
-      : hay.includes(w));
+      ? new RegExp(`\\b${w}\\b`).test(hay) || SEARCH_ALIASES.get(w).some((alt) => _startsAWord(hay, alt))
+      : _startsAWord(hay, w));
+}
+/* At the start of a word, not anywhere in it: "rink" used to find every
+   Food & Drink event, and "drag" the Old Dragon Stadium Park. */
+function _startsAWord(hay, w) {
+  for (let i = hay.indexOf(w); i !== -1; i = hay.indexOf(w, i + 1)) {
+    if (i === 0 || !/[a-z0-9]/.test(hay[i - 1]) || !/^[a-z0-9]/.test(w)) return true;
+  }
+  return false;
 }
 /* "new years" has to find "New Year's", and "standup" or "stand up", "Stand-Up". */
 function _searchable(s) {
@@ -440,49 +452,66 @@ const SEARCH_ALIASES = new Map(Object.entries({
   standup: ["stand up", "comedy"], cowtown: ["fort worth"],
 }));
 
-/* One typo is forgiven. A word of 5+ letters that appears nowhere in any
-   listing is replaced by a listing word one edit away, the most common one if
-   there are several. A word that does match something is never touched. */
-let _vocab = null, _vocabLoading = false, _fixed = { raw: null, q: "" };
+/* Typos. A word of 6+ letters that starts no word in any listing, and is one
+   dropped, doubled or swapped letter away from one that does, is corrected. A
+   wrong LETTER is only ever offered as "did you mean": that is as often a
+   different word as a typo ("skating" is one letter from "seating"). Shorter
+   words are left alone entirely ("oasis" is one letter from "basis"). */
+let _vocab = null, _vocabLoading = false, _fixed = { raw: null, q: "", suggest: "" };
 function loadSearchVocab() {
   if (_vocab || _vocabLoading) return;
   _vocabLoading = true;
   allFeedRows().then((rows) => {
-    const counts = new Map();
+    const counts = new Map(), names = new Set();
+    const addName = (text) => {
+      for (const w of _searchable(text).split(/[^a-z0-9]+/)) if (w) names.add(w);
+    };
+    for (const r of rows) addName(r.name);
+    for (const a of ACTIVITIES) addName(a.name);
     const add = (text) => {
       for (const w of _searchable(text).split(/[^a-z0-9]+/)) if (w) counts.set(w, (counts.get(w) || 0) + 1);
     };
     for (const r of rows) add(`${r.name} ${r.description || r.desc || ""} ${r.area || ""}`);
     for (const a of ACTIVITIES) add(`${a.name} ${a.desc || ""} ${a.area || ""}`);
     for (const c of Object.values(CATEGORIES)) add(c.label);
-    _vocab = { counts, text: [...counts.keys()].join(" ") };
+    _vocab = { counts, names, text: [...counts.keys()].join(" ") };
     _fixed.raw = null;
     if (state.search.trim()) render();
   }).catch(() => { _vocabLoading = false; });
 }
-function _oneEditApart(a, b) {
-  if (a === b || Math.abs(a.length - b.length) > 1) return false;
+/* "slip" = a letter dropped, added or two swapped; "letter" = one wrong letter. */
+function _typoKind(a, b) {
+  if (a === b || Math.abs(a.length - b.length) > 1) return null;
   let i = 0;
   while (i < a.length && i < b.length && a[i] === b[i]) i++;
   if (a.length === b.length) {
-    return a.slice(i + 1) === b.slice(i + 1)                                      // one wrong letter
-      || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2)); // two swapped
+    if (a.slice(i + 1) === b.slice(i + 1)) return "letter";
+    return a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2) ? "slip" : null;
   }
   const [short, long] = a.length < b.length ? [a, b] : [b, a];
-  return short.slice(i) === long.slice(i + 1);                                    // one missing or extra
+  return short.slice(i) === long.slice(i + 1) ? "slip" : null;
 }
 function searchQuery() {
   const raw = state.search.trim().toLowerCase();
   if (!raw) return "";
   if (_fixed.raw === raw) return _fixed.q;
   if (!_vocab) { loadSearchVocab(); return raw; }
-  const q = _searchable(raw).split(/\s+/).map((w) => {
-    if (w.length < 5 || !/^[a-z]+$/.test(w) || SEARCH_ALIASES.has(w) || _vocab.text.includes(w)) return w;
-    let best = w, n = 0;
-    for (const [cand, c] of _vocab.counts) if (c > n && _oneEditApart(w, cand)) { best = cand; n = c; }
-    return best;
+  let unsure = false;
+  const typed = _searchable(raw).split(/\s+/);
+  const guess = typed.slice();
+  const q = typed.map((w, k) => {
+    if (w.length < 6 || !/^[a-z]+$/.test(w) || SEARCH_ALIASES.has(w) || _startsAWord(_vocab.text, w)) return w;
+    const best = { slip: [w, 0], letter: [w, 0] };
+    for (const [cand, c] of _vocab.counts) {
+      const kind = _typoKind(w, cand);
+      // a suggested different word has to come from an event's name
+      if (kind && c > best[kind][1] && (kind === "slip" || _vocab.names.has(cand))) best[kind] = [cand, c];
+    }
+    if (best.slip[1]) return (guess[k] = best.slip[0]);
+    if (best.letter[1]) { guess[k] = best.letter[0]; unsure = true; }
+    return w;
   }).join(" ");
-  _fixed = { raw, q };
+  _fixed = { raw, q, suggest: unsure ? guess.join(" ") : "" };
   return q;
 }
 
@@ -666,6 +695,13 @@ function cardDesc(a) {
   return _ABOUT_FILLER.test(text) ? "" : text;
 }
 
+/* Feed art is sized for a hero: one source hands out 1200px PNGs, 1.9 MB for a
+   box 211px wide. Its image host takes the size in the URL, so ask for less. */
+function thumbUrl(url, w) {
+  return safeUrl(url).replace(
+    /^(https:\/\/assets\.simpleviewinc\.com\/simpleview\/image\/upload\/)c_limit,h_1200,q_75,w_1200\//,
+    `$1c_limit,f_jpg,h_${w},q_70,w_${w}/`);
+}
 function cardHtml(a, i) {
   const c = CATEGORIES[a.cat] || { label: "Event" };
   const fav = state.faves.has(uid(a));
@@ -676,7 +712,7 @@ function cardHtml(a, i) {
   // width/height match the .card-thumb box so the browser can reserve the space
   // before the remote image lands (and it satisfies Lighthouse's sizing audit)
   const thumb = a.image
-    ? `<div class="card-thumb"><img src="${esc(safeUrl(a.image))}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.parentElement.remove()"></div>`
+    ? `<div class="card-thumb"><img src="${esc(thumbUrl(a.image, 200))}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.parentElement.remove()"></div>`
     : "";
   return `
     <article class="card ${sponsored ? "sponsored" : ""}" data-id="${esc(cardKey(a))}"
@@ -801,8 +837,9 @@ function render() {
   el("faveToggle").innerHTML = `♥ <span class="nav-lbl">SAVED </span>(${state.faves.size})`;
   el("faveToggle").setAttribute("aria-label", `Saved events (${state.faves.size})`);
 
+  if (state.favesOnly && !state.savedList) loadSaved();
   const q = searchQuery();
-  const sponsored = viewSponsored().filter((s) => {
+  const sponsored = (state.favesOnly ? [] : viewSponsored()).filter((s) => {
     if (state.activeCats.size && !state.activeCats.has(s.cat)) return false;
     if (state.freeOnly && s.cost !== 0) return false;
     if (state.district && RADAR.districtOf(s) !== state.district) return false;
@@ -825,27 +862,43 @@ function render() {
   // (an entire screen of it on a phone) before a single real event.
   const paid = sponsored.filter((s) => !s.house);
   const house = sponsored.filter((s) => s.house);
-  const list = [...paid, ...organic];
+  const { shown, folded } = weekendSplit(organic, q);
+  const list = [...paid, ...shown];
   const total = list.length;                 // the ad is not an event; don't count it
   // and don't run it at all on a day with nothing to advertise against
   if (house.length && total) list.splice(Math.min(HOUSE_AD_SLOT, list.length), 0, ...house);
   el("count").innerHTML = state.loadingLive
     ? `${total} LISTED · <span class="live-loading">SYNCING LIVE FEEDS…</span>`
-    : `${total} ${total === 1 ? "EVENT" : "EVENTS"} — ${viewLabel().toUpperCase()}${state.district ? " / " + state.district.replace(/-/g, " ").toUpperCase() : ""}${state.city ? " / " + esc(state.city.toUpperCase()) : ""}`;
+    : state.favesOnly ? savedCountLabel(total)
+    : `${total + folded} ${total + folded === 1 ? "EVENT" : "EVENTS"} — ${countLabel(q)}${state.district ? " / " + state.district.replace(/-/g, " ").toUpperCase() : ""}${state.city ? " / " + esc(state.city.toUpperCase()) : ""}`;
 
   const grid = el("grid");
-  if (!total) {
+  if (state.favesOnly && !total && !q) {
+    grid.innerHTML = `<div class="empty" style="grid-column:1/-1">
+      <div><strong>${!state.savedList && state.faves.size ? "LOADING YOUR SAVED EVENTS…" : "NOTHING SAVED THAT’S STILL COMING UP."}</strong></div>
+      ${!state.savedList && state.faves.size ? "" : `<div>Tap ♡ on any event and it will be here, whatever day it’s on.</div>
+      <div class="empty-actions"><button class="btn" data-empty-saved>BACK TO EVENTS</button></div>`}
+    </div>`;
+    const back = grid.querySelector("[data-empty-saved]");
+    if (back) back.onclick = () => { state.favesOnly = false; render(); };
+    gridIndex = new Map();
+  } else if (!total && !folded) {
     // Offer the way out, don't just describe it — the console is a scroll away.
     const filtered = state.activeCats.size || state.vibes.size || state.freeOnly
       || state.favesOnly || state.district || state.city || q;
     grid.innerHTML = `<div class="empty" style="grid-column:1/-1">
       <div><strong class="empty-head">${q ? "SEARCHING OTHER DATES…" : "NO SIGNALS ON THIS FREQUENCY."}</strong></div>
       <div class="empty-sub">${filtered ? "Nothing matches those filters on this date." : "Nothing listed for this date yet."}</div>
+      ${q && _fixed.suggest ? `<div class="empty-suggest">Did you mean <button type="button" data-suggest>${esc(_fixed.suggest)}</button>?</div>` : ""}
       <div class="empty-actions">
         ${filtered ? `<button class="btn" data-empty="clear">CLEAR FILTERS</button>` : ""}
         <button class="btn" data-empty="next">NEXT DAY ›</button>
         <button class="btn" data-empty="weekend">THIS WEEKEND</button>
       </div></div>`;
+    const suggest = grid.querySelector("[data-suggest]");
+    if (suggest) suggest.onclick = () => {
+      state.search = _fixed.suggest; el("searchInput").value = state.search; render();
+    };
     grid.querySelectorAll("[data-empty]").forEach((b) => {
       b.onclick = () => {
         const act = b.dataset.empty;
@@ -922,17 +975,8 @@ function render() {
     // cards meant 400 linear scans, each rebuilding uid() strings — ~80k
     // needless string ops. The click handlers themselves are delegated once in
     // wireControls() rather than re-bound on every render.
-    gridIndex = new Map(list.map((a) => [cardKey(a), a]));
-    // Sunday is a few hundred cards down, so say it is there.
-    const second = grid.querySelectorAll(".day-break")[1];
-    if (second && !state.loadingLive) {
-      const jump = document.createElement("button");
-      jump.type = "button";
-      jump.className = "od-jump";
-      jump.textContent = "JUMP TO SUNDAY ↓";
-      jump.onclick = () => second.scrollIntoView({ behavior: "smooth", block: "start" });
-      el("count").append(" ", jump);
-    }
+    // Both weekend days, so a shared link to a Sunday event still opens.
+    gridIndex = new Map([...list, ...organic].map((a) => [cardKey(a), a]));
   }
 
   const typed = _searchable(state.search.trim());
@@ -942,8 +986,10 @@ function render() {
     note.textContent = ` · SHOWING “${q.toUpperCase()}”`;
     el("count").append(note);
   }
-  renderOtherDates(q);
-  renderPicks(organic);
+  renderOtherDates(state.favesOnly ? "" : q);
+  renderPicks(shown);
+  renderDayTabs(organic, q);
+  renderPastNote();
   RADAR.update(viewList().concat(sponsored));
   renderOnNow();
   const sky = el("skyDate");
@@ -981,6 +1027,65 @@ function render() {
     if (target) { state.pendingEvent = null; openDrawer(target); }
   }
   syncUrl();
+}
+
+/* ---- the weekend view's tabs, and the saved view's count ------------------
+   Both days on one page was 115 screens on a phone, with Sunday 61,000px down.
+   One day at a time, with the places that are simply open all day folded away.
+   A search looks at both days, unfolded. ---------------------------------- */
+let weekendDay = 0, showAllDay = false;
+function weekendTabbed(q) {
+  return !state.favesOnly && !q && viewDates().length > 1;
+}
+function isAllDayPlace(a) {
+  if (a.source !== "curated") return false;
+  const [s, e] = timeRange(a.time);
+  return parseTimeToMinutes(a.time) < 24 * 60 && e - s >= 6 * 60;
+}
+function weekendSplit(organic, q) {
+  if (!weekendTabbed(q)) return { shown: organic, folded: 0 };
+  const iso = isoDate(viewDates()[weekendDay]);
+  const day = organic.filter((a) => a._day === iso);
+  const places = day.filter(isAllDayPlace);
+  if (showAllDay) return { shown: [...day.filter((a) => !isAllDayPlace(a)), ...places], folded: 0 };
+  return { shown: day.filter((a) => !isAllDayPlace(a)), folded: places.length };
+}
+function countLabel(q) {
+  if (!weekendTabbed(q)) return viewLabel().toUpperCase();
+  return fmtDate(viewDates()[weekendDay]).toUpperCase();
+}
+function savedCountLabel(total) {
+  if (!state.savedList) return "SAVED";
+  const gone = state.faves.size - state.savedList.length;
+  return `${total} SAVED — ALL DATES${gone > 0 ? ` · ${gone} PASSED OR NO LONGER LISTED` : ""}`;
+}
+function renderDayTabs(organic, q) {
+  const box = el("dayTabs");
+  if (!box) return;
+  if (!weekendTabbed(q) || state.loadingLive) { box.hidden = true; return; }
+  const days = viewDates();
+  const inDay = (i) => organic.filter((a) => a._day === isoDate(days[i]));
+  const places = inDay(weekendDay).filter(isAllDayPlace).length;
+  box.innerHTML = days.map((d, i) =>
+    `<button type="button" data-day="${i}" aria-pressed="${i === weekendDay}">${d.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase()} <span>${inDay(i).length}</span></button>`
+  ).join("") + (places ? `<button type="button" class="allday" data-allday aria-expanded="${showAllDay}">${showAllDay ? "HIDE" : "SHOW"} ${places} PLACES OPEN ALL DAY</button>` : "");
+  box.onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.allday !== undefined) showAllDay = !showAllDay;
+    else weekendDay = +b.dataset.day;
+    render();
+  };
+  box.hidden = false;
+}
+function renderPastNote() {
+  const box = el("pastNote");
+  if (!box) return;
+  const past = !state.favesOnly && isoDate(viewDates().slice(-1)[0]) < isoDate(new Date());
+  box.hidden = !past;
+  if (!past) return;
+  box.querySelector("span").textContent = `THIS DATE HAS PASSED — ${fmtDate(state.date).toUpperCase()}`;
+  box.querySelector("button").onclick = () => goToDate(new Date());
 }
 
 /* ---- search: matches on other dates ---------------------------------------
@@ -1110,7 +1215,7 @@ async function renderOtherDates(q) {
    poster's select_picks(): score on proxies for "a night out", then spread
    over venues and categories. Shown only on an unfiltered single day. -------- */
 const PICKS_MAX = 4;
-const PICK_CAT = { music: 3, arts: 2, sports: 2, nightlife: 2, festival: 2, food: 2, market: 1, outdoors: 0, family: -3 };
+const PICK_CAT = { music: 3, comedy: 3, arts: 2, sports: 2, nightlife: 2, festival: 2, food: 2, market: 1, outdoors: 0, family: -3 };
 const PICK_NOT_A_NIGHT_OUT = /\b(teen[sz]?|seniors?|story ?time|ages?|kids?|youth|toddlers?|bab(y|ies)|librar(y|ies)|camp|class(es)?|workshop|grade|meeting|after[- ]?school|open mic|tour)\b/i;
 function pickScore(a) {
   const t = parseTimeToMinutes(a.time);
@@ -1124,12 +1229,12 @@ function pickScore(a) {
   if (a.source === "curated") s -= 3;   // standing hours, the same every week
   return s;
 }
-function choosePicks(list) {
+function choosePicks(list, date) {
   const now = nowMins();
   const scored = list
     .filter((a) => {
       const t = parseTimeToMinutes(a.time);
-      return t < 24 * 60 && !(isToday(state.date) && t < now - 30);
+      return t < 24 * 60 && !(isToday(date) && t < now - 30);
     })
     .map((a) => ({ a, s: pickScore(a) }))
     .filter((x) => x.s >= 4)
@@ -1147,18 +1252,40 @@ function choosePicks(list) {
   }
   return out.sort((x, y) => timeSortKey(x) - timeSortKey(y));
 }
+const PICKS_TOMORROW_FROM = 21 * 60;   // by 9 PM "tonight" is mostly over
+let _picksToken = 0;
 function renderPicks(list) {
   const box = el("picks");
   if (!box) return;
-  const plain = !state.loadingLive && !state.weekend && !state.search.trim()
+  const token = ++_picksToken;
+  const past = isoDate(viewDates().slice(-1)[0]) < isoDate(new Date());
+  const plain = !state.loadingLive && !past && !state.search.trim()
     && !state.activeCats.size && !state.vibes.size && !state.freeOnly
     && !state.favesOnly && !state.district && !state.city && state.sort === "time";
-  const picks = plain ? choosePicks(list) : [];
+  const hide = () => { box.hidden = true; el("picksRail").innerHTML = ""; };
+  if (!plain) return hide();
+  const days = viewDates();
+  const date = days.length > 1 ? days[weekendDay] : state.date;
+  const weekday = date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase();
+  if (days.length === 1 && isToday(date) && nowMins() >= PICKS_TOMORROW_FROM) {
+    hide();
+    const t = new Date(); t.setDate(t.getDate() + 1);
+    const iso = isoDate(t);
+    otherDateList(iso).then((next) => {
+      if (token !== _picksToken) return;
+      showPicks(choosePicks(next, t).map((a) => ({ ...a, _day: iso })), "/ TOMORROW'S PICKS");
+    });
+    return;
+  }
+  showPicks(choosePicks(list, date),
+    days.length > 1 ? `/ ${weekday}'S PICKS` : isToday(date) ? "/ TONIGHT'S PICKS" : `/ PICKS FOR ${weekday}`);
+}
+function showPicks(picks, label) {
+  const box = el("picks");
   if (picks.length < 2) { box.hidden = true; el("picksRail").innerHTML = ""; return; }
-  el("picksLabel").textContent = isToday(state.date) ? "/ TONIGHT'S PICKS"
-    : `/ PICKS FOR ${state.date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase()}`;
+  el("picksLabel").textContent = label;
   el("picksRail").innerHTML = picks.map((a, i) => {
-    const img = a.image ? safeUrl(a.image) : "";
+    const img = a.image ? thumbUrl(a.image, 520) : "";
     return `<button type="button" class="pick" data-i="${i}">
       <span class="pick-art">${img && img !== "#" ? `<img src="${esc(img)}" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()">` : ""}<span>${esc(((CATEGORIES[a.cat] || {}).label || "EVENT").toUpperCase())}</span></span>
       <span class="pick-name">${esc(a.name)}</span>
@@ -1486,11 +1613,59 @@ function updateStatusCount() {
 }
 
 /* ---- favorites ----------------------------------------------------------- */
+function savedDays() {
+  try { return JSON.parse(localStorage.getItem("rjdd:favedays") || "{}") || {}; } catch (_) { return {}; }
+}
 function toggleFav(item) {
   const id = uid(item);
-  state.faves.has(id) ? state.faves.delete(id) : state.faves.add(id);
+  const days = savedDays();
+  if (state.faves.has(id)) { state.faves.delete(id); delete days[id]; }
+  else { state.faves.add(id); days[id] = isoDate(dateOf(item)); }
   localStorage.setItem("rjdd:faves", JSON.stringify([...state.faves]));
+  localStorage.setItem("rjdd:favedays", JSON.stringify(days));
+  state.savedList = null;
   render();
+}
+/* SAVED is a plan, not a filter on the day being looked at: find each saved
+   event on whichever upcoming date it falls, preferring the date it was saved
+   from. A uid carries no date, so a run is shown once. */
+let _savedToken = 0;
+async function loadSaved() {
+  if (state.savedLoading) return;
+  state.savedLoading = true;
+  const token = ++_savedToken;
+  const wanted = new Set(state.faves);
+  const nameKey = (name) => uid({ name, area: "", time: "" }).split("|")[0];
+  const names = new Set([...wanted].map((id) => id.split("|")[0]));
+  const today = isoDate(new Date()), chosen = savedDays();
+  const dates = new Set();
+  const found = new Map();
+  try {
+    if (wanted.size) {
+      for (const r of await allFeedRows()) {
+        const iso = r.date || r.dateISO;
+        if (iso && iso >= today && names.has(nameKey(r.name))) dates.add(iso);
+      }
+      const d = new Date();
+      for (let i = 0; i < CURATED_SEARCH_DAYS; i++, d.setDate(d.getDate() + 1)) {
+        if (ACTIVITIES.some((a) => names.has(nameKey(a.name)) && happensOn(a, d))) dates.add(isoDate(d));
+      }
+      for (const iso of [...dates].sort()) {
+        const [y, m, dd] = iso.split("-").map(Number);
+        const list = (await otherDateList(iso)).concat(sponsoredForDate(new Date(y, m - 1, dd)));
+        for (const a of list) {
+          const id = uid(a);
+          if (wanted.has(id) && (!found.has(id) || chosen[id] === iso)) found.set(id, { ...a, _day: iso });
+        }
+      }
+    }
+  } finally {
+    state.savedLoading = false;
+  }
+  // a heart tapped while this ran makes the answer stale: go again
+  const same = token === _savedToken && wanted.size === state.faves.size && [...wanted].every((id) => state.faves.has(id));
+  state.savedList = same ? [...found.values()] : null;
+  if (state.favesOnly) render();
 }
 
 /* ---- drawer (event detail) -----------------------------------------------
@@ -1568,7 +1743,7 @@ function openDrawer(a) {
   const live = isLiveNow(a);
   el("modalBody").innerHTML = `
     <div class="dr-tag">/ ${esc(c.label.toUpperCase())} ${live ? `<span class="live-ring"><i></i>${liveWord()} NOW</span>` : ""}</div>
-    ${a.image ? `<div class="dr-img"><img src="${esc(safeUrl(a.image))}" alt="" width="640" height="360" decoding="async" onerror="this.parentElement.remove()"></div>` : ""}
+    ${a.image ? `<div class="dr-img"><img src="${esc(thumbUrl(a.image, 800))}" alt="" width="640" height="360" decoding="async" onerror="this.parentElement.remove()"></div>` : ""}
     <h2 id="drawerTitle">${esc(a.name)}</h2>
     <div class="dr-meta">/ ${fmtDate(dateOf(a)).toUpperCase()}</div>
     <div class="dr-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
@@ -1861,11 +2036,13 @@ async function refreshLive() {
 }
 
 /* ---- navigation ------------------------------------------------------------ */
-function goToDate(d) { state.date = d; state.weekend = false; refreshLive(); }
+function goToDate(d) { state.date = d; state.weekend = false; state.favesOnly = false; refreshLive(); }
 /* Saturday and Sunday together. On a Sunday there is only today left. */
 function goToWeekend() {
   state.date = nextWeekend(new Date());
   state.weekend = state.date.getDay() === 6;
+  state.favesOnly = false;
+  weekendDay = 0; showAllDay = false;
   refreshLive();
 }
 

@@ -205,9 +205,31 @@ def test_mojibake():
     print("  ok  garbled apostrophes")
 
 
+def test_refile_category():
+    def f(cat, name, area):
+        return F.refile_category({"category": cat, "name": name, "area": area})
+    cases = [
+        ("comedy", "festival", "Paul Varghese", "Addison Improv, Addison"),
+        ("comedy", "arts", "Marlon Wayans", "Addison Improv, Addison"),
+        ("comedy", "music", "Ugly Sweater Comedy Show", "Poor David's Pub, Dallas"),
+        ("arts", "festival", "The Nutcracker", "Bass Performance Hall, Fort Worth"),
+        ("arts", "food", "A Very Merry Circus", "McKinney"),
+        ("music", "festival", "Randy Rogers Band", "Billy Bob's, Fort Worth"),
+        ("music", "festival", "Pepe Tovar", "Club Dada, Dallas"),
+        ("festival", "festival", "Winter Music Festival", "Club Dada, Dallas"),
+        ("festival", "festival", "Texas Christkindl Market", "Globe Life Field, Arlington"),
+        ("family", "family", "Kids Comedy Workshop", "Central Library, Garland"),
+        ("sports", "sports", "Comedy Night at the Stars", "American Airlines Center, Dallas"),
+    ]
+    for want, cat, name, area in cases:
+        got = f(cat, name, area)
+        assert got == want, f"{name}: {cat} -> {got}, want {want}"
+    print("  ok  category re-filing")
+
+
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_districts):
+              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_refile_category, test_districts):
         t()
         print()
     if FAILURES:

@@ -48,6 +48,7 @@ const CONFIG = {
 /* ---- CATEGORIES --------------------------------------------------------- */
 const CATEGORIES = {
   music:     { label: "Live Music",       color: "#ff5d8f", emoji: "🎸" },
+  comedy:    { label: "Comedy",           color: "#facc15", emoji: "🎤" },
   food:      { label: "Food & Drink",     color: "#ffb020", emoji: "🍽️" },
   arts:      { label: "Arts & Museums",   color: "#a78bfa", emoji: "🎨" },
   outdoors:  { label: "Outdoors & Parks", color: "#22d3a6", emoji: "🌳" },

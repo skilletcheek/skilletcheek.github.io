@@ -176,6 +176,15 @@ unfiltered single day. **Search** forgives one typo and knows a few nicknames
 (`searchQuery()`, `SEARCH_ALIASES`), and when the day has no matches the other
 dates' matches are the results.
 
+Also since 2026-12-15: **SAVED lists saved events across all upcoming dates**
+(`loadSaved()`; a uid carries no date). **The weekend view shows one day at a
+time** (`weekendSplit()`), with hand-written places open 6+ hours folded away;
+a search looks at both days. **From 9 PM the picks are tomorrow's.** Search
+matches from the start of a word, auto-corrects only a dropped, added or
+swapped letter in words of 6+, and offers a wrong-letter guess as "did you
+mean". `refile_category()` re-files feed rows with a clear signal (stand-up
+to `comedy`, The Nutcracker out of `festival`) after dedupe in `main()`.
+
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
 `history.state` through. **Search also lists matches on other dates**

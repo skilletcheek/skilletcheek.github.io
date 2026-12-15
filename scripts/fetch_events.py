@@ -211,6 +211,37 @@ def _fix_mojibake(text: str) -> str:
     return re.sub(r"(?<=[A-Za-z])\?{2}(?!\?)", "", text)
 
 
+# Ticketing feeds file whatever doesn't fit a segment under "festival", which
+# put The Nutcracker, country bands and stand-up all in one chip, and have no
+# comedy segment at all. refile_category() moves only rows with a clear signal
+# in the title or the room; anything else keeps the source's category.
+_COMEDY_TITLE = re.compile(r"\b(comedy|comedians?|stand[- ]?up)\b", re.I)
+_COMEDY_VENUE = re.compile(r"\b(improv|comedy|laugh|hyena'?s|punch ?line)\b", re.I)
+_STILL_FESTIVAL = re.compile(r"\b(festival|fest|market|fair|crawl|parade|expo)\b", re.I)
+_ARTS_TITLE = re.compile(r"\b(nutcracker|christmas carol|ballet|symphony|orchestra|musical|opera|"
+                         r"circus|cirque|shared reality)\b", re.I)
+_MUSIC_TITLE = re.compile(r"\b(band|concert|live music)\b", re.I)
+_MUSIC_VENUE = re.compile(r"\b(music hall|house of blues|granada theater|kessler|longhorn ballroom|"
+                          r"poor david'?s|tulips|billy bob'?s|club dada|trees)\b", re.I)
+
+
+def refile_category(row_) -> str:
+    """The category a listing should show under. See the note above."""
+    cat, name = row_.get("category"), str(row_.get("name") or "")
+    venue = _split_area(row_.get("area") or "")[0] or ""
+    if cat in ("festival", "arts", "music", "nightlife", "food"):
+        if _COMEDY_TITLE.search(name) or _COMEDY_VENUE.search(venue):
+            return "comedy"
+    if cat == "food" and re.search(r"\b(circus|cirque)\b", name, re.I):
+        return "arts"
+    if cat == "festival" and not _STILL_FESTIVAL.search(name):
+        if _ARTS_TITLE.search(name):
+            return "arts"
+        if _MUSIC_TITLE.search(name) or _MUSIC_VENUE.search(venue):
+            return "music"
+    return cat
+
+
 def row(name, category, area, date, time, cost, desc, url, image=None, organizer=None):
     # city is derived from the CAPPED area, not the raw one, so the stored
     # field always matches what cityOf() in js/app.js computes from the same
@@ -4091,6 +4122,9 @@ def _event_html(slug, rows) -> str:
     # The listing's own art only, never the site card _og_image() falls back to.
     art = next((str(r["image"]) for r in rows
                 if str(r.get("image") or "").startswith("https://")), "")
+    # One source's art is a 1200px original, up to ~2 MB; its host resizes by URL.
+    art = art.replace("/upload/c_limit,h_1200,q_75,w_1200/", "/upload/c_limit,f_jpg,h_800,q_70,w_800/") \
+        if art.startswith("https://assets.simpleviewinc.com/") else art
     photo = (f'<img class="ev-photo" src="{_html.escape(art, quote=True)}" alt="" '
              f'width="640" height="360" decoding="async" onerror="this.remove()">'
              if art else "")
@@ -4798,7 +4832,7 @@ def write_advertise():
 _SUBMIT_CATEGORIES = [
     ("music", "Live Music"), ("food", "Food & Drink"), ("arts", "Arts & Museums"),
     ("outdoors", "Outdoors & Parks"), ("sports", "Sports"), ("family", "Family & Kids"),
-    ("market", "Markets"), ("nightlife", "Nightlife"), ("festival", "Festivals"),
+    ("comedy", "Comedy"), ("market", "Markets"), ("nightlife", "Nightlife"), ("festival", "Festivals"),
 ]
 _SUBMIT_RECUR = [
     ("once", "One-off"), ("weekly", "Every week"), ("monthly", "Every month"),
@@ -6723,6 +6757,12 @@ def main():
         for a, b in _DEDUPE_VENUE_SPLITS:
             print(f"  {a['date']} {a['name'][:50]!r}: {a.get('area')!r} | {b.get('area')!r}")
     print(f"home teams: tagged {tag_home_teams(unique)} games")
+    refiled = 0
+    for r in unique:
+        cat = refile_category(r)
+        refiled += cat != r["category"]
+        r["category"] = cat
+    print(f"categories: re-filed {refiled} rows")
 
     previous_count = None
     if OUT_FILE.exists():
