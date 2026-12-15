@@ -1021,3 +1021,6 @@ body.drawer-open { overflow: hidden; }
   .skybar .sky-filters[hidden] { display: inline-flex; align-items: center; justify-content: center; }
   .skybar .sky-filters[hidden] #skyFilterCount { display: none; }
 }
+
+/* THIS WEEKEND: the Saturday / Sunday headings, a level above the dayparts */
+.time-break.day-break { position: static; color: var(--white); font-size: 13px; padding-top: 28px; border-top: 2px solid var(--em-dim); }

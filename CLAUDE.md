@@ -160,6 +160,12 @@ list stopped partway through Saturday on a 167-title weekend. The other hubs
 and venue pages still list one row per title, up to `LIST_MAX` (400, was 60
 until 2026-12-08), and say how many are left out if it is ever reached.
 
+The homepage's THIS WEEKEND is a two-day view (since 2026-12-15):
+`state.weekend` with `state.date` on the Saturday. Code that means "the events
+on screen" reads `viewList()`, and code that means "this event's date" reads
+`dateOf(a)`; `state.date` alone is Saturday for a Sunday row. Generated pages
+open with `_SITE_HEADER`.
+
 `/tonight/` has its own listing too (`_tonight_listing()`, since 2026-12-15):
 starts from 5 PM first in time order, then untimed, then "Earlier in the day".
 It was the shared name-ordered list, which put morning storytimes up top.

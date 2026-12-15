@@ -67,6 +67,9 @@ function happensOn(activity, date) {
 /* ---- state -------------------------------------------------------------- */
 const state = {
   date: new Date(),
+  weekend: false,         // THIS WEEKEND: state.date is the Saturday and Sunday shows too
+  live2: [],              // that Sunday's feed rows
+  openDay: null,          // which of the two days the open event is on
   activeCats: new Set(),
   vibes: new Set(),
   district: null,
@@ -304,12 +307,63 @@ function nowMins() { const n = new Date(); return n.getHours() * 60 + n.getMinut
    untouched: "what's happening later today" only means something for today. */
 function timeSortKey(a) {
   const t = parseTimeToMinutes(a.time);
-  if (!isToday(state.date) || t >= 24 * 60) return t;
+  if (t >= 24 * 60) return 1800;               // no time listed: after the late shows
+  if (isLateStart(a)) return t + 24 * 60;      // a 2 AM set ends the night
+  if (!isToday(dateOf(a))) return t;
   return t >= nowMins() ? t : t + 2000;
 }
 
+/* Starts before 5 AM and is over by noon: the end of a night out, not the
+   start of a morning. An all-day "12:00 AM – 11:59 PM" is neither. */
+function isLateStart(a) {
+  const t = parseTimeToMinutes(a.time);
+  if (t >= 5 * 60) return false;
+  return timeRange(a.time)[1] <= 12 * 60 || /late/i.test(a.time);
+}
+
+/* ---- the days on screen ---------------------------------------------------
+   Normally one. THIS WEEKEND shows Saturday and Sunday together; rows are then
+   tagged with their day (_day), because time sorting, the drawer's date and
+   the calendar download all depend on which of the two an event is on. */
+function viewDates() {
+  if (!state.weekend || state.date.getDay() !== 6) return [state.date];
+  const sun = new Date(state.date);
+  sun.setDate(sun.getDate() + 1);
+  return [state.date, sun];
+}
+function dateOf(a) {
+  if (!a._day) return state.date;
+  const [y, m, d] = a._day.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+const cardKey = (a) => (a._day ? `${a._day}|${uid(a)}` : uid(a));
+let _viewCache = { key: null, list: null };
+function viewList() {
+  const days = viewDates();
+  if (days.length < 2) return baseListForDate(state.date);
+  const key = isoDate(state.date) + "|" + state.liveStamp;
+  if (_viewCache.key !== key) {
+    const tag = (date, live) => dayListFrom(date, live).map((a) => ({ ...a, _day: isoDate(date) }));
+    _viewCache = { key, list: [...tag(days[0], state.live), ...tag(days[1], state.live2)] };
+  }
+  return _viewCache.list;
+}
+function viewSponsored() {
+  const days = viewDates();
+  if (days.length < 2) return sponsoredForDate(state.date);
+  const seen = new Set();
+  return days.flatMap((d) => sponsoredForDate(d).map((a) => ({ ...a, _day: isoDate(d) })))
+    .filter((a) => !seen.has(uid(a)) && seen.add(uid(a)));
+}
+function viewLabel() {
+  const days = viewDates();
+  if (days.length < 2) return fmtDate(state.date);
+  const f = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  return `Sat–Sun, ${f(days[0])} – ${f(days[1])}`;
+}
+
 function isLiveNow(a) {
-  if (!isToday(state.date)) return false;
+  if (!isToday(dateOf(a))) return false;
   if (parseTimeToMinutes(a.time) >= 24 * 60) return false;
   const [s, e] = timeRange(a.time);
   const n = nowMins();
@@ -328,7 +382,7 @@ const VIBES = {
   "date":       { label: "FIRST DATE APPROVED", test: (a) => ["arts", "food", "music"].includes(a.cat) && (a.cost == null || a.cost <= 30) },
   "solo":       { label: "SOLO EXPLORER", test: (a) => ["arts", "outdoors", "market"].includes(a.cat) },
   "group":      { label: "GROUP OUTING", test: (a) => ["sports", "nightlife", "festival", "food"].includes(a.cat) },
-  "next2h":     { label: "IN NEXT 2 HOURS", test: (a) => { if (!isToday(state.date)) return false; const s = parseTimeToMinutes(a.time); const n = nowMins(); return s >= n && s <= n + 120; } },
+  "next2h":     { label: "IN NEXT 2 HOURS", test: (a) => { if (!isToday(dateOf(a))) return false; const s = parseTimeToMinutes(a.time); const n = nowMins(); return s >= n && s <= n + 120; } },
   "gems":       { label: "HIDDEN GEMS", test: (a) => HAND_ENTERED.has(a.source) && (a.cost == null || a.cost <= 15) },
 };
 // "+ SHOW" told a visitor there was more, never how much -- eight secondary
@@ -382,6 +436,7 @@ function applyFilters(list) {
   if (q) out = out.filter((a) =>
     matchesQuery(`${a.name} ${a.desc} ${a.area} ${(CATEGORIES[a.cat] || {}).label || ""}`, q));
   out.sort((a, b) => {
+    if (a._day !== b._day) return String(a._day).localeCompare(String(b._day));
     if (state.sort === "name") return a.name.localeCompare(b.name);
     if (state.sort === "cost") return (a.cost ?? 999) - (b.cost ?? 999) || a.name.localeCompare(b.name);
     return timeSortKey(a) - timeSortKey(b) || a.name.localeCompare(b.name);
@@ -420,7 +475,7 @@ function buildCities() {
   const sel = el("citySel");
   if (!sel) return;
   const counts = new Map();
-  for (const a of baseListForDate(state.date)) {
+  for (const a of viewList()) {
     const c = cityOf(a);
     if (c) counts.set(c, (counts.get(c) || 0) + 1);
   }
@@ -530,7 +585,7 @@ function cardHtml(a, i) {
     ? `<div class="card-thumb"><img src="${esc(safeUrl(a.image))}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.parentElement.remove()"></div>`
     : "";
   return `
-    <article class="card ${sponsored ? "sponsored" : ""}" data-id="${esc(uid(a))}"
+    <article class="card ${sponsored ? "sponsored" : ""}" data-id="${esc(cardKey(a))}"
              style="--d:${Math.min((i || 0) * 40, 400)}ms">
       <div class="card-toprow">
         <span class="idx">(${String((i || 0) + 1).padStart(2, "0")})</span>
@@ -604,7 +659,7 @@ function wireGridDelegation() {
 }
 
 function render() {
-  el("dateDisplay").textContent = fmtDate(state.date);
+  el("dateDisplay").textContent = viewLabel();
   el("datePicker").value = isoDate(state.date);
   buildFilters();
   buildCities();
@@ -625,7 +680,7 @@ function render() {
   el("faveToggle").setAttribute("aria-label", `Saved events (${state.faves.size})`);
 
   const q = state.search.trim().toLowerCase();
-  const sponsored = sponsoredForDate(state.date).filter((s) => {
+  const sponsored = viewSponsored().filter((s) => {
     if (state.activeCats.size && !state.activeCats.has(s.cat)) return false;
     if (state.freeOnly && s.cost !== 0) return false;
     if (state.district && RADAR.districtOf(s) !== state.district) return false;
@@ -638,7 +693,7 @@ function render() {
     if (q && !matchesQuery(`${s.name} ${s.desc} ${s.area}`, q)) return false;
     return true;
   });
-  const base = applyFilters(baseListForDate(state.date));
+  const base = applyFilters(viewList());
   const sponsoredIds = new Set(sponsored.map(uid));
   const organic = base.filter((b) => !sponsoredIds.has(uid(b)));
 
@@ -654,7 +709,7 @@ function render() {
   if (house.length && total) list.splice(Math.min(HOUSE_AD_SLOT, list.length), 0, ...house);
   el("count").innerHTML = state.loadingLive
     ? `${total} LISTED · <span class="live-loading">SYNCING LIVE FEEDS…</span>`
-    : `${total} ${total === 1 ? "EVENT" : "EVENTS"} — ${fmtDate(state.date).toUpperCase()}${state.district ? " / " + state.district.replace(/-/g, " ").toUpperCase() : ""}${state.city ? " / " + esc(state.city.toUpperCase()) : ""}`;
+    : `${total} ${total === 1 ? "EVENT" : "EVENTS"} — ${viewLabel().toUpperCase()}${state.district ? " / " + state.district.replace(/-/g, " ").toUpperCase() : ""}${state.city ? " / " + esc(state.city.toUpperCase()) : ""}`;
 
   const grid = el("grid");
   if (!total) {
@@ -681,7 +736,7 @@ function render() {
         } else if (act === "next") {
           el("nextDay").click();
         } else {
-          state.date = nextWeekend(new Date()); render();
+          goToWeekend();
         }
       };
     });
@@ -693,11 +748,11 @@ function render() {
     // started to the bottom -- label that stretch explicitly rather than
     // silently replaying MORNING/AFTERNOON a second time under cards that
     // are, confusingly, sorted after TONIGHT.
-    const nowM = isToday(state.date) ? nowMins() : null;
     const daypart = (a) => {
       const t = parseTimeToMinutes(a.time);
       if (t >= 24 * 60) return "/ ALSO ON — SEE LISTINGS FOR TIMES";
-      if (nowM != null && t < nowM) return "/ EARLIER TODAY";
+      if (isLateStart(a)) return "/ LATE NIGHT";
+      if (isToday(dateOf(a)) && t < nowMins()) return "/ EARLIER TODAY";
       if (t < 12 * 60) return "/ MORNING";
       if (t < 17 * 60) return "/ AFTERNOON";
       if (t < 21 * 60) return "/ TONIGHT";
@@ -710,12 +765,19 @@ function render() {
     // otherwise-empty tile. No-ops on a group that already divides evenly, or
     // before the very first header (groupCount still 0).
     const padGroup = (n) => { if (n % cols) return `<div class="card-filler" aria-hidden="true"></div>`.repeat(cols - (n % cols)); return ""; };
-    let html = "", lastPart = null, groupCount = 0;
+    let html = "", lastPart = null, lastDay = null, groupCount = 0;
+    const perDay = {};
+    for (const a of organic) if (a._day) perDay[a._day] = (perDay[a._day] || 0) + 1;
     list.forEach((a, i) => {
       // pinned sponsored cards sit above the timeline — no header over them,
       // and being full-width (.card.sponsored spans 1/-1) they don't belong
       // to either the group before or after for padding purposes
       const isPinned = a.source === "sponsored" || a.sponsor;
+      if (a._day && !isPinned && a._day !== lastDay) {
+        html += padGroup(groupCount);
+        html += `<div class="time-break day-break" data-day="${a._day}">${esc(fmtDate(dateOf(a)).toUpperCase())} — ${perDay[a._day] || 0}</div>`;
+        lastDay = a._day; lastPart = null; groupCount = 0;
+      }
       if (useBreaks && !isPinned) {
         const part = daypart(a);
         if (part !== lastPart) {
@@ -734,14 +796,24 @@ function render() {
     // cards meant 400 linear scans, each rebuilding uid() strings — ~80k
     // needless string ops. The click handlers themselves are delegated once in
     // wireControls() rather than re-bound on every render.
-    gridIndex = new Map(list.map((a) => [uid(a), a]));
+    gridIndex = new Map(list.map((a) => [cardKey(a), a]));
+    // Sunday is a few hundred cards down, so say it is there.
+    const second = grid.querySelectorAll(".day-break")[1];
+    if (second && !state.loadingLive) {
+      const jump = document.createElement("button");
+      jump.type = "button";
+      jump.className = "od-jump";
+      jump.textContent = "JUMP TO SUNDAY ↓";
+      jump.onclick = () => second.scrollIntoView({ behavior: "smooth", block: "start" });
+      el("count").append(" ", jump);
+    }
   }
 
   renderOtherDates(q);
-  RADAR.update(baseListForDate(state.date).concat(sponsored));
+  RADAR.update(viewList().concat(sponsored));
   renderOnNow();
   const sky = el("skyDate");
-  if (sky) sky.textContent = fmtDate(state.date).toUpperCase();
+  if (sky) sky.textContent = viewLabel().toUpperCase();
   // Every other filter control scrolls away with the console. This is the
   // only surviving sign, once you've scrolled past it, that the list is
   // narrowed -- and the one place on the whole page a scrolled-down visitor
@@ -816,6 +888,7 @@ async function findOtherDates(q) {
     }
   }
   dates.delete(here);
+  for (const d of viewDates()) dates.delete(isoDate(d));
   const shows = new Map();
   for (const iso of [...dates].sort()) {
     for (const a of applyFilters(await otherDateList(iso))) {
@@ -886,8 +959,9 @@ async function renderOtherDates(q) {
 function renderOnNow() {
   const box = el("onnow");
   if (!box) return;
-  let live = isToday(state.date)
-    ? baseListForDate(state.date).concat(sponsoredForDate(state.date)).filter(isLiveNow)
+  // Same filters as the list below it, and out of the way during a search.
+  let live = isToday(state.date) && !state.search.trim()
+    ? applyFilters(viewList().concat(viewSponsored())).filter(isLiveNow)
     : [];
   const count = live.length;
   live.sort((a, b) => timeRange(a.time)[1] - timeRange(b.time)[1]); // ending soonest first
@@ -942,9 +1016,9 @@ function updateQuickButtons() {
     const q = b.dataset.quick;
     // TONIGHT wins when the date is today; WEEKEND only lights on a non-today weekend
     b.classList.toggle("active",
-      (q === "today" && diff === 0) ||
+      (q === "today" && diff === 0 && !state.weekend) ||
       (q === "tomorrow" && diff === 1) ||
-      (q === "weekend" && isWeekend && diff !== 0));
+      (q === "weekend" && (state.weekend || (isWeekend && diff !== 0))));
   });
 }
 
@@ -1035,7 +1109,7 @@ function updateSeo(list) {
   const where = state.district
     ? state.district.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
     : "Dallas–Fort Worth";
-  const when = isToday(state.date) ? "Tonight" : fmtDate(state.date);
+  const when = viewDates().length > 1 ? "This Weekend" : isToday(state.date) ? "Tonight" : fmtDate(state.date);
   /* Only retitle once the view is actually filtered. In the default state this
      used to render "Things to Do in Dallas–Fort Worth Tonight | ...", which is
      character-for-character the <title> of the /tonight/ hub — and since Google
@@ -1060,7 +1134,7 @@ function updateSeo(list) {
   // One lookup per render, not per event: every row in `list` is the same day.
   const tz = dallasOffset(iso);
   const fallbackImg = `${location.origin}/og-image.png`;
-  const events = list.slice(0, 30).filter((a) => a.url && a.url !== "#" && a.url !== "#advertise").map((a) => {
+  const events = list.filter((a) => !a._day || a._day === iso).slice(0, 30).filter((a) => a.url && a.url !== "#" && a.url !== "#advertise").map((a) => {
     const startMins = parseTimeToMinutes(a.time);
     const timed = startMins < 24 * 60;
     // Mirrors _split_area() in scripts/fetch_events.py — both layers emit the
@@ -1115,7 +1189,12 @@ function updateSeo(list) {
 
 function syncUrl() {
   const p = new URLSearchParams();
-  if (!isToday(state.date)) p.set("date", isoDate(state.date));
+  // A shared event link names the event's own day; the weekend view names itself.
+  if (state.weekend && !state.openEvent) p.set("view", "weekend");
+  else {
+    const day = state.openEvent && state.openDay ? state.openDay : isoDate(state.date);
+    if (day !== isoDate(new Date())) p.set("date", day);
+  }
   if (state.district) p.set("district", state.district);
   if (state.city) p.set("city", state.city);
   if (state.activeCats.size) p.set("cat", [...state.activeCats].join(","));
@@ -1137,7 +1216,10 @@ function readUrl() {
     state.date = new Date(y, m - 1, dd);
   }
   const view = p.get("view");
-  if (view === "weekend") state.date = nextWeekend(new Date());
+  if (view === "weekend") {
+    state.date = nextWeekend(new Date());
+    state.weekend = state.date.getDay() === 6;
+  }
   if (view === "tonight") state.date = new Date();
   if (p.get("free") === "1") state.freeOnly = true;
   const cat = p.get("cat");
@@ -1270,7 +1352,7 @@ function openDrawer(a) {
     <div class="dr-tag">/ ${esc(c.label.toUpperCase())} ${live ? `<span class="live-ring"><i></i>${liveWord()} NOW</span>` : ""}</div>
     ${a.image ? `<div class="dr-img"><img src="${esc(safeUrl(a.image))}" alt="" width="640" height="360" decoding="async" onerror="this.parentElement.remove()"></div>` : ""}
     <h2 id="drawerTitle">${esc(a.name)}</h2>
-    <div class="dr-meta">/ ${fmtDate(state.date).toUpperCase()}</div>
+    <div class="dr-meta">/ ${fmtDate(dateOf(a)).toUpperCase()}</div>
     <div class="dr-meta">/ ${esc(String(a.time).toUpperCase())}</div>
     <div class="dr-meta">/ ${esc((a.area || "DFW").toUpperCase())}</div>
     <p class="dr-desc">${esc(a.desc || "No description provided.")}</p>
@@ -1294,6 +1376,7 @@ function openDrawer(a) {
   else if (!(history.state && history.state.drawer)) history.pushState({ drawer: true }, "");
   // deep-link the open event so SHARE and a browser reload both land on it
   state.openEvent = uid(a);
+  state.openDay = a._day || null;
   syncUrl();
   setCanonical(_HOME_CANONICAL);
   if (!isHouseAd) canonicalForEvent(a);
@@ -1320,6 +1403,7 @@ function closeDrawer(fromHistory) {
   modal.classList.remove("open");
   document.body.classList.remove("drawer-open");
   state.openEvent = null;
+  state.openDay = null;
   // When going back, popstate syncs the URL. Doing it here would strip ?e= from
   // the drawer's own entry, and Forward could no longer reopen it.
   if (goBack) history.back(); else syncUrl();
@@ -1331,7 +1415,7 @@ function closeDrawer(fromHistory) {
 
 /* ---- calendar (.ics) ------------------------------------------------------ */
 function downloadIcs(a) {
-  const start = new Date(state.date);
+  const start = new Date(dateOf(a));
   const mins = parseTimeToMinutes(a.time);
   if (mins < 24 * 60) start.setHours(Math.floor(mins / 60), mins % 60, 0, 0);
   else start.setHours(10, 0, 0, 0);
@@ -1541,18 +1625,26 @@ async function refreshLive() {
   const my = ++liveToken;
   state.loadingLive = true;
   state.live = [];
+  state.live2 = [];
   state.liveStamp++;
   render();
-  const events = await loadLiveEvents(state.date);
+  const [events, events2] = await Promise.all(viewDates().map((d) => loadLiveEvents(d)));
   if (my !== liveToken) return;
   state.live = events;
+  state.live2 = events2 || [];
   state.liveStamp++;
   state.loadingLive = false;
   render();
 }
 
 /* ---- navigation ------------------------------------------------------------ */
-function goToDate(d) { state.date = d; refreshLive(); }
+function goToDate(d) { state.date = d; state.weekend = false; refreshLive(); }
+/* Saturday and Sunday together. On a Sunday there is only today left. */
+function goToWeekend() {
+  state.date = nextWeekend(new Date());
+  state.weekend = state.date.getDay() === 6;
+  refreshLive();
+}
 
 /* "LIVE IN DALLAS — EXPLORE TONIGHT" CTA: clear filters, jump to today,
    and scroll the full event list into view. */
@@ -1620,7 +1712,7 @@ function wireControls() {
     b.onclick = () => {
       const q = b.dataset.quick; const t = new Date();
       if (q === "tomorrow") t.setDate(t.getDate() + 1);
-      else if (q === "weekend") return goToDate(nextWeekend(t));
+      else if (q === "weekend") return goToWeekend();
       goToDate(t);
     };
   });
@@ -1726,9 +1818,11 @@ function wireControls() {
     };
   });
   window.addEventListener("popstate", () => {
-    const e = new URLSearchParams(location.search).get("e");
+    const p = new URLSearchParams(location.search);
+    const e = p.get("e");
     if (history.state && history.state.drawer) {
-      const item = e && gridIndex.get(e);                 // Forward
+      const day = p.get("date") || isoDate(new Date());
+      const item = e && (gridIndex.get(`${day}|${e}`) || gridIndex.get(e));   // Forward
       if (item && state.openEvent !== e) openDrawer(item);
       return;
     }
@@ -1765,7 +1859,7 @@ function boot() {
   // no-JS fallback, so this override is no longer needed.
   readUrl();
   RADAR.init({
-    getDayList: () => baseListForDate(state.date).concat(sponsoredForDate(state.date)),
+    getDayList: () => viewList().concat(viewSponsored()),
     onDistrict: (slug) => {
       state.district = slug;
       render();

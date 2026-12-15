@@ -112,15 +112,25 @@ def main():
             ("no link at all", None, "", False)]:
         check(label, F._sells_tickets({"cost": cost, "url": url}), want)
 
+    print("\nwhat a search visitor reads")
+    line = F._hub_row({"name": "Show", "area": "Trees, Dallas", "date": "2026-12-15",
+                      "time": "8:00 PM", "cost": None, "url": "https://example.com/e"})
+    check("a date a person would write", ("Tue, Dec 15" in line, "2026-12-15" in line), (True, False))
+    html = F._hub_html("t", "d", "https://x/", [], "/?district=deep-ellum", "DEEP ELLUM",
+                       "DISTRICT HUB", "district/deep-ellum")
+    check("the site header is at the top", html.split("<body>")[1].lstrip().startswith('<header class="top">'), True)
+    check("the button says where it goes", "( SEE ALL EVENTS IN DEEP ELLUM ↗ )" in html, True)
+    check("no 'live radar' wording", "live radar" in html.lower(), False)
+
     print("\nthe other list pages")
     many = [row(f"Show {n:03d}") for n in range(F.LIST_MAX)]
     check("lists far past 60 titles",
           len(names(F._list_rows(many[:183], "/?x=1"))), 183)
     check("at the ceiling nothing is said to be missing",
-          "more on the live radar" in F._list_rows(many, "/?x=1"), False)
+          "more events" in F._list_rows(many, "/?x=1"), False)
     over = F._list_rows(many + [row("One More"), row("Two More")], "/?x=1")
     check("past it, the page says how many are left and where",
-          ('href="/?x=1">2 more on the live radar' in over, "Two More" in over), (True, False))
+          ('href="/?x=1">2 more events' in over, "Two More" in over), (True, False))
     print(f"\n{len(FAILURES)} failure(s)")
     return 1 if FAILURES else 0
 

@@ -2957,6 +2957,22 @@ _SITENAV_CSS = """
 """
 
 
+# The top of every listing and event page: the homepage's wordmark and the
+# three lists people want next. Without it someone arriving from search landed
+# on what looked like a different site, with all navigation at the bottom.
+_SITE_HEADER = """<header class="top"><a class="logo" href="/">LETS DO IT <b>DALLAS</b></a>
+<nav aria-label="Main"><a href="/tonight/">TONIGHT</a><a href="/this-weekend/">THIS WEEKEND</a><a href="/free-events/">FREE</a></nav></header>"""
+_HEADER_CSS = """
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;
+  margin:-40px -6vw 28px;padding:8px 6vw;border-bottom:1px solid #191C22}
+.top .logo{color:#fff;font-weight:800;font-size:17px;letter-spacing:.06em;padding:12px 0}
+.top .logo b{color:#00FF87;font-weight:inherit}
+.top nav{display:flex;gap:18px}
+.top nav a{color:#C7CBD4;font:11px ui-monospace,monospace;letter-spacing:.1em;padding:15px 0}
+.top nav a:hover{color:#00FF87}
+"""
+
+
 # One copy of the generated-page stylesheet. The hub, venue and venue-index
 # templates all inline it; keeping three near-identical copies in sync by hand
 # is how the nav ends up styled on two pages out of three.
@@ -2973,7 +2989,7 @@ li span{display:block;font-family:ui-monospace,monospace;font-size:11px;color:#8
   border:1px solid #191C22;background:none;color:#C7CBD4;cursor:pointer;
   font:11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
 .share-top button:hover,.share-top a:hover{border-color:#0E3A2F;color:#00FF87}
-""" + _SITENAV_CSS + _TOUCH_CSS
+""" + _HEADER_CSS + _SITENAV_CSS + _TOUCH_CSS
 
 
 # url -> did this run actually change the file. Read when the sitemap is built.
@@ -3075,7 +3091,7 @@ def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     elif count > 1 and last and last != e["date"]:
         bits = [f'{count} dates', f'{_fmt_day(e["date"])} – {_fmt_day(last)}']
     else:
-        bits = [e["date"], _html.escape(e["time"])]
+        bits = [_day_label(e["date"]), _html.escape(e["time"])]
     if slug != omit_venue:
         where = _html.escape(_display_area(e["area"]))
         bits.append(f'<a href="/venue/{slug}/">{where}</a>' if slug in _VENUE_PAGES else where)
@@ -3112,7 +3128,7 @@ def _list_rows(events, link, **row) -> str:
     rows = [_hub_row(e, count=n, last=last, **row) for e, n, last in groups[:LIST_MAX]]
     if len(groups) > LIST_MAX:
         rows.append(f'<li><a href="{_html.escape(link)}">{len(groups) - LIST_MAX} more '
-                    'on the live radar ↗</a></li>')
+                    'events ↗</a></li>')
     return "\n".join(rows)
 
 
@@ -3270,9 +3286,22 @@ def _tonight_listing(events) -> str:
     return intro + "\n".join(sections)
 
 
+def _app_label(path, heading) -> str:
+    """What a hub's button to the homepage says. It was "OPEN THE LIVE RADAR",
+    which tells someone arriving from search nothing about where it goes."""
+    fixed = {"tonight": "SEE ALL EVENTS TONIGHT",
+             "this-weekend": "SEE ALL EVENTS THIS WEEKEND",
+             "free-events": "SEE TODAY’S FREE EVENTS"}
+    if path in fixed:
+        return fixed[path]
+    if path.startswith(("district/", "city/")):
+        return f"SEE ALL EVENTS IN {heading.upper()}"
+    return "BROWSE ALL EVENTS BY DATE"
+
+
 def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
               cal_url=None, extra="", listing=""):
-    rows = _list_rows(events, app_link) or "<li>Fresh listings load nightly — check the live radar.</li>"
+    rows = _list_rows(events, app_link) or "<li>Fresh listings are added every night.</li>"
     # A hub with no listings is boilerplate plus nav — there is nothing on it to
     # index, and asking anyway is how 41 URLs ended up in "Discovered/Crawled -
     # currently not indexed". Say so honestly instead; `follow` keeps the crawl
@@ -3304,9 +3333,10 @@ def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
 <script type="application/ld+json">{_jsonld(events)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(_hub_trail(path, heading))}</script>
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — {note}</p>
 <h1>{heading}</h1>
-<a class="cta" href="{app_link}">( OPEN THE LIVE RADAR ↗ )</a>
+<a class="cta" href="{app_link}">( {_app_label(path, heading)} ↗ )</a>
 {subscribe}
 {listing or f"<ul>{rows}</ul>"}
 {extra}
@@ -3535,10 +3565,11 @@ def _venue_html(name, city, street, canonical, events, slug, district,
 <script type="application/ld+json">{json.dumps(place)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(trail)}</script>
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_SITE_HEADER}
 {breadcrumb}
 <h1>{esc_name}</h1>
 <p class="k">{where}</p>
-{about}<a class="cta" href="/?q={urllib.parse.quote(name)}">( OPEN THE LIVE RADAR ↗ )</a>
+{about}<a class="cta" href="/?q={urllib.parse.quote(name)}">( SEE ALL EVENTS AT {esc_name.upper() if "&" not in esc_name else esc_name} ↗ )</a>
 {subscribe}
 <ul>{rows}</ul>
 {nearby}
@@ -3779,11 +3810,12 @@ def write_venue_index():
 {_FEED_LINK}
 <meta name="twitter:image" content="{SITE}/og-image.png"/>
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — VENUE DIRECTORY</p>
 <h1>DFW VENUES</h1>
 <p>{len(_VENUE_META)} rooms across Dallas–Fort Worth, each with its own page of
 upcoming shows.</p>
-<a class="cta" href="/">( OPEN THE LIVE RADAR ↗ )</a>
+<a class="cta" href="/">( BROWSE ALL EVENTS BY DATE ↗ )</a>
 {"".join(blocks)}
 <p class="foot">Run one of these rooms? <a href="/submit/">List your shows free</a>.</p>
 {_site_nav("/venue/")}
@@ -3997,6 +4029,7 @@ def _event_html(slug, rows) -> str:
 <script type="application/ld+json">{_jsonld(rows)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(trail)}</script>
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — <a href="/event/">EVENTS</a></p>
 <h1>{esc_name}</h1>
 <p class="k">{" · ".join(where_bits)}</p>
@@ -4151,10 +4184,11 @@ def _write_event_index(ended) -> str:
 {_FEED_LINK}
 <meta name="twitter:image" content="{SITE}/og-image.png"/>
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — EVENT DIRECTORY</p>
 <h1>EVERY UPCOMING EVENT IN DFW</h1>
 <p>{len(_EVENT_PAGES)} shows, games and happenings across Dallas–Fort Worth in the
-next {DAYS_AHEAD} days. Pick a day on the <a href="/">live radar</a> to see them by time.</p>
+next {DAYS_AHEAD} days. <a href="/">Pick a day on the homepage</a> to see them by time.</p>
 {"".join(blocks)}
 {_site_nav("/event/")}
 </body></html>""")
@@ -4283,12 +4317,13 @@ def write_city_index(by_city):
 {_FEED_LINK}
 <meta name="twitter:image" content="{SITE}/og-image.png"/>
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — CITY DIRECTORY</p>
 <h1>BY CITY</h1>
 <p>{len(by_city)} Dallas–Fort Worth cities on the radar right now. The busiest
 have their own page of upcoming events; the rest are listed here with what's
-on, and show up on the live radar.</p>
-<a class="cta" href="/">( OPEN THE LIVE RADAR ↗ )</a>
+on, and show up on the homepage.</p>
+<a class="cta" href="/">( BROWSE ALL EVENTS BY DATE ↗ )</a>
 <ul>{"".join(rows)}</ul>
 <p class="foot">Putting on something we're missing?
 <a href="/submit/">Submit an event free</a>.</p>
