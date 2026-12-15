@@ -31,6 +31,27 @@ import social_post as SP                                        # noqa: E402
 FAILURES = []
 
 
+def _fixture_events():
+    """Six events a day, Fri Dec 11 - Sun Dec 20 2026, each at its own venue.
+
+    Never live-events.json: the nightly run drops past dates, so a test that
+    picks from it on a fixed date starts failing days after it was written.
+    """
+    cats = ["music", "arts", "food", "sports", "family", "market"]
+    words = ["Alder", "Birch", "Cedar", "Dogwood", "Elm", "Fir",
+             "Ginkgo", "Hazel", "Ironwood", "Juniper"]
+    return [{"name": f"{word} {cat.title()} Night",
+             "date": f"2026-12-{11 + d}", "time": "7:00 PM",
+             "area": f"{word} {cat.title()} Theater, Dallas",
+             "category": cat, "cost": 0 if i < 3 else 20,
+             "url": "https://example.com/"}
+            for d, word in enumerate(words) for i, cat in enumerate(cats)]
+
+
+EVENTS = _fixture_events()
+TODAY = "2026-12-11"
+
+
 def check(label, got, want):
     if got == want:
         print(f"  PASS  {label}")
@@ -61,10 +82,8 @@ def test_out_of_order_slots():
     check("yesterday's picks are not a same-day exclusion",
           SP.already_posted_today(log, "2026-11-05", "morning"), frozenset())
 
-    print("  against the real feed: the second slot of the day picks different events")
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
-    import collections
-    today = collections.Counter(e["date"] for e in events).most_common(1)[0][0]
+    print("  the second slot of the day picks different events")
+    events, today = EVENTS, TODAY
     first = SP.select_picks(events, today, set())
     names = [p["event"]["name"] for p in first]
     check(f"the first slot on {today} picks {SP.PICKS}", len(names), SP.PICKS)
@@ -140,9 +159,7 @@ def test_carousel_renders():
     print("the carousel path still renders and verifies")
     import social_card
     tmp = pathlib.Path(tempfile.mkdtemp())
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
-    import collections
-    today = collections.Counter(e["date"] for e in events).most_common(1)[0][0]
+    events, today = EVENTS, TODAY
     picks = SP.select_picks(events, today, set())
     text = SP.compose(picks, today, "afternoon")
     real = SP.CARD_DIR
@@ -165,10 +182,7 @@ def test_weekend():
     check("Sunday -> that day alone", wd("2026-12-20"), ["2026-12-20"])
     check("Monday -> the coming weekend", wd("2026-12-14"), ["2026-12-19", "2026-12-20"])
 
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
-    if not any(e["date"] == "2026-12-19" for e in events):
-        print("  (feed has no Dec 19; skipping the real-feed checks)")
-        return
+    events = EVENTS
     dates = wd("2026-12-17")
     picks = SP.select_weekend(events, "2026-12-17", set())
     check("five picks", len(picks), SP.WEEKEND_PICKS)
@@ -214,10 +228,11 @@ def test_week():
     check("Sunday -> the next day's Monday to Friday", wk("2026-12-13"), mon_to_fri)
     check("Thursday -> the Monday after", wk("2026-12-10"), mon_to_fri)
     check("a Monday -> the following week, never today", wk("2026-12-14")[0], "2026-12-21")
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    events = EVENTS
     picks = SP.select_week(events, "2026-12-11", set(), frozenset())
     days = [p["event"]["date"] for p in picks]
     check("no pick outside the week", all(d in SP._week_dates("2026-12-11") for d in days), True)
+    check("there are picks", len(picks) > 0, True)
     check("at most one pick a day", len(days), len(set(days)))
     text = SP.compose(picks, "2026-12-11", "week")
     check("headline names the week", "THE WEEK AHEAD IN DFW" in text["facebook"], True)
@@ -226,22 +241,21 @@ def test_week():
 
 def test_free():
     print("the Friday free-this-weekend post")
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    events = EVENTS
     picks = SP.select_multi(events, "2026-12-11", set(), frozenset(), "free")
     check("every pick is cost 0", all(p["event"].get("cost") == 0 for p in picks), True)
-    check("at least FREE_MIN or nothing", len(picks) == 0 or len(picks) >= SP.FREE_MIN, True)
+    check("at least FREE_MIN", len(picks) >= SP.FREE_MIN, True)
     thin = [e for e in events if e.get("cost") == 0][:2]
     check("a thin weekend posts nothing", SP.select_multi(thin, "2026-12-11", set(), frozenset(), "free"), [])
-    if picks:
-        text = SP.compose(picks, "2026-12-11", "free")
-        check("headline says free", "FREE THIS WEEKEND IN DFW" in text["facebook"], True)
-        check("links the free hub", "letsdoitdallas.com/free-events/" in text["facebook"], True)
-        check("free hashtag", "#freethingstodoindallas" in text["instagram"], True)
+    text = SP.compose(picks, "2026-12-11", "free")
+    check("headline says free", "FREE THIS WEEKEND IN DFW" in text["facebook"], True)
+    check("links the free hub", "letsdoitdallas.com/free-events/" in text["facebook"], True)
+    check("free hashtag", "#freethingstodoindallas" in text["instagram"], True)
 
 
 def test_mentions():
     print("venue @-mentions")
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    events = EVENTS
     picks = SP.select_picks(events, "2026-12-11", set())
     slug = picks[0]["venue_slug"]
     real = SP.load_handles
@@ -265,7 +279,7 @@ def test_mentions():
 
 def test_tracking_and_save():
     print("tracking links and the save ask")
-    events = json.loads((SP.ROOT / "live-events.json").read_text())
+    events = EVENTS
     picks = SP.select_picks(events, "2026-12-11", set())
     fb = SP.compose(picks, "2026-12-11", "afternoon")["facebook"]
     urls = [w for w in fb.split() if w.startswith("https://letsdoitdallas.com/")]
