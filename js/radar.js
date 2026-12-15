@@ -22,7 +22,8 @@ const RADAR = (function () {
     // "Cowtown Coliseum, Fort Worth" would otherwise never reach Stockyards.
     const venue = typeof venueDistrictOf === "function" ? venueDistrictOf(a.area) : null;
     if (venue) return venue;
-    const area = (a.area || "").toLowerCase();
+    // Not the street: "285 Uptown Blvd., Cedar Hill" is not in Uptown.
+    const area = (a.area || "").toLowerCase().split(",").filter((p) => !/^\s*\d/.test(p)).join(", ");
     for (const d of DISTRICTS) {
       if (d.match.some((m) => area.includes(m))) return d.slug;
     }

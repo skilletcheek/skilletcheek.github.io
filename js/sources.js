@@ -30,6 +30,7 @@ function _normalize(e) {
     source: e.source || "local",
     sponsor: e.sponsor || null,
     image: e.image || null,          // optional artwork (duotone-treated in CSS)
+    place: e.place || null,          // venue read from the description; display only
     // {name, url} of the host when the source knows it (city calendars). Read
     // only by updateSeo() in app.js; mirrors `organizer` from row() in
     // scripts/fetch_events.py, which writes it only when set.
@@ -271,6 +272,7 @@ function _fromRows(rows, date, source) {
       cost: r.cost === "" || r.cost == null ? null : Number(r.cost),
       desc: r.description || r.desc,
       url: r.url,
+      place: r.place || null,
       dateISO: r.date || r.dateISO,
       source,
       sponsor: r.sponsor || null,

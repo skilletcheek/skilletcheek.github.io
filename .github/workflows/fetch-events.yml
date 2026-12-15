@@ -51,6 +51,8 @@ jobs:
           # away at the end of the job while sitemap.xml still advertises it --
           # which is how 14 venue pages 404'd for 18 days. If you add a writer
           # to fetch_events.py, add its directory here in the same commit.
+          # index.html is listed for its two generated blocks (the footer nav
+          # and the follow strip); the rest of it is hand-written.
           # feed.xml and calendar.ics are the site-wide RSS/iCalendar feeds.
           # The .txt is IndexNow's ownership proof, named after INDEXNOW_KEY in
           # fetch_events.py -- rotate that constant and this line changes too.
@@ -59,7 +61,7 @@ jobs:
           # The per-district, per-city and per-venue calendar.ics files live
           # inside directories already listed here, so those are covered.
           git add -A live-events.json press.json sitemap.xml robots.txt eventbrite.json \
-                     source-counts.json \
+                     source-counts.json index.html \
                      feed.xml calendar.ics ffd9813217969d9353baca4cea7b0cb1.txt \
                      tonight this-weekend free-events district venue city things-to-do event advertise submit
           if git diff --cached --quiet; then

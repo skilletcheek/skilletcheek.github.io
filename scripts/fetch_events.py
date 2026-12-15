@@ -169,8 +169,10 @@ DISTRICTS = [
     ("grapevine", "Grapevine", ["grapevine"]),
     ("irving", "Irving", ["irving", "las colinas"]),
     ("frisco", "Frisco", ["frisco"]),
-    ("plano", "Plano", ["plano", "coppell", "addison", "richardson", "northwest dallas"]),
-    ("mckinney", "McKinney", ["mckinney", "allen"]),
+    # City districts match their own city only. Addison, Coppell and Richardson
+    # were filed under Plano until 2026-12-15, 45 of the 48 rows on its page.
+    ("plano", "Plano", ["plano"]),
+    ("mckinney", "McKinney", ["mckinney"]),
 ]
 
 
@@ -240,6 +242,44 @@ def refile_category(row_) -> str:
         if _MUSIC_TITLE.search(name) or _MUSIC_VENUE.search(venue):
             return "music"
     return cat
+
+
+# Phrases that say the public gets in for nothing. Deliberately narrow: a
+# false "free" sends someone to a box office without money.
+_SAYS_FREE = re.compile(
+    r"\b(?:free admission|admission is free|free to attend|free (?:and|&) open to the public|"
+    r"free (?:public |community |holiday )?(?:event|wonderland|celebration|festival|workout|concert)|"
+    r"free community \w+)\b", re.I)
+# ...unless the same sentence puts a condition on it.
+_FREE_CONDITION = re.compile(
+    r"\b(?:members?|with (?:purchase|paid|admission|a |your)|when you|if you|until|before \d|"
+    r"kids?|children|ages?|under \d+|ladies|military|seniors?|students?|residents?|"
+    r"not (?:a )?free)\b", re.I)
+
+
+def says_free(row_) -> bool:
+    """True when a listing with no price states that entry is free."""
+    text = f"{row_.get('name') or ''}. {row_.get('description') or ''}"
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if _SAYS_FREE.search(sentence) and not _FREE_CONDITION.search(sentence):
+            return True
+    return False
+
+
+def place_from_description(row_):
+    """The venue a description names, for a row whose `area` is only a city:
+    "... to TUPPS Brewery in McKinney." Display only. It is kept out of `area`
+    because uid, dedupe and the /event/ slug are all built from that."""
+    city = str(row_.get("area") or "").strip()
+    if city.lower() not in DFW_CITIES:
+        return None
+    found = {m.group(1) for m in re.finditer(
+        r"\b(?:at|to|inside|into) (?:the )?((?:[A-Z0-9][\w'’&.-]*)(?: (?:[A-Z0-9][\w'’&.-]*|of|and|&)){0,5})"
+        r" in (?:downtown )?" + re.escape(city) + r"\b", row_.get("description") or "")}
+    if len(found) != 1:
+        return None
+    name = found.pop()
+    return name if _is_real_venue(name) else None
 
 
 def row(name, category, area, date, time, cost, desc, url, image=None, organizer=None):
@@ -2148,7 +2188,9 @@ def _slugify_matches(area: str):
     venue = _VENUE_DISTRICTS.get(_venue_key(area))
     if venue:
         return venue
-    a = (area or "").lower()
+    # Not the street: "285 Uptown Blvd., Cedar Hill" is not in Uptown.
+    a = ", ".join(p for p in (area or "").lower().split(",")
+                  if not re.match(r"\s*\d", p))
     for slug, _label, match in DISTRICTS:
         if any(m in a for m in match):
             return slug
@@ -3148,7 +3190,7 @@ def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     else:
         bits = [_day_label(e["date"]), _html.escape(_fmt_time(e["time"]))]
     if slug != omit_venue:
-        where = _html.escape(_display_area(e["area"]))
+        where = _html.escape(_display_area(f'{e["place"]}, {e["area"]}' if e.get("place") else e["area"]))
         bits.append(f'<a href="/venue/{slug}/">{where}</a>' if slug in _VENUE_PAGES else where)
     # The title goes to the show's own page when it has one, and the ticket
     # link moves beside it: internal links are what get event pages crawled.
@@ -3282,6 +3324,53 @@ def _weekend_listing(events, sat) -> str:
         when = f"{listed[0].strftime('%A')}, {_short_day(listed[0])}."
     intro = f"<p>Things to do in Dallas, Fort Worth and the suburbs on {when}</p>"
     return intro + "\n" + "\n".join(sections)
+
+
+def _season_listing(events, highlights) -> str:
+    """A topic hub with `highlights` (the Christmas page): what is on each day.
+
+    It was one list of every title, 13 screens on a phone, with no way to see
+    what is on Christmas Eve. A title on one or two dates is listed under its
+    day, a longer run once under "All season" -- except on a highlighted day
+    ("MM-DD" -> name), which lists everything on it, runs included, because
+    that day is the question being asked.
+    """
+    dates = {}
+    for e in events:
+        dates.setdefault((e["name"].strip().lower(), e["area"]), set()).add(e["date"])
+    runs = {k for k, v in dates.items() if len(v) > 2}
+    is_run = lambda e: (e["name"].strip().lower(), e["area"]) in runs
+
+    def order(e):
+        t = _time_minutes(e.get("time"))
+        return (t is None, t or 0, e["name"].lower())
+
+    jumps, sections = [], []
+    for iso in sorted({e["date"] for e in events}):
+        special = highlights.get(iso[5:])
+        day = [e for e in events if e["date"] == iso and (special or not is_run(e))]
+        shows = {}
+        for e in sorted(day, key=order):
+            shows.setdefault((e["name"].strip().lower(), e["area"]), e)
+        if not shows:
+            continue
+        d = datetime.strptime(iso, "%Y-%m-%d")
+        label = f"{d.strftime('%A')}, {_short_day(d)}"
+        if special:
+            jumps.append(f'<a href="#d-{iso}">{_html.escape(special)} ({len(shows)})</a>')
+            label = f"{special} — {label}"
+        rows = "\n".join(_hub_row(e, when=_html.escape(_fmt_time(e.get("time") or "")))
+                         for e in shows.values())
+        sections.append(f'<h2 class="k" id="d-{iso}">/ {_html.escape(label.upper())}</h2>\n<ul>{rows}</ul>')
+    season = [e for e in events if is_run(e)]
+    if season:
+        jumps.append(f'<a href="#all-season">Running all season ({len(runs)})</a>')
+        sections.append('<h2 class="k" id="all-season">/ RUNNING ALL SEASON</h2>\n'
+                        f'<ul>{_list_rows(season, "/")}</ul>')
+    if not sections:
+        return ""
+    intro = f"<p>Jump to {' · '.join(jumps)}</p>\n" if jumps else ""
+    return intro + "\n".join(sections)
 
 
 def _tonight_listing(events) -> str:
@@ -5851,7 +5940,8 @@ def write_hubs(events):
         app_link = f"/?cat={','.join(cats)}" if cats else "/"
         emit(f"things-to-do/{t['slug']}",
              _fit_title(t["title"], t["title"].split(" | ")[0]), t["desc"], evs, app_link,
-             t["heading"], "THINGS TO DO", calendar=True)
+             t["heading"], "THINGS TO DO", calendar=True,
+             listing=_season_listing(evs, t["highlights"]) if t.get("highlights") else "")
 
     pages += write_cities(events)
     pages += write_events()
@@ -6763,6 +6853,16 @@ def main():
         refiled += cat != r["category"]
         r["category"] = cat
     print(f"categories: re-filed {refiled} rows")
+    freed = placed = 0
+    for r in unique:
+        if r.get("cost") is None and says_free(r):
+            r["cost"] = 0
+            freed += 1
+        place = place_from_description(r)
+        if place:
+            r["place"] = place
+            placed += 1
+    print(f"listings: {freed} marked free from their description, {placed} given a venue")
 
     previous_count = None
     if OUT_FILE.exists():

@@ -1101,3 +1101,12 @@ body.drawer-open { overflow: hidden; }
   padding: 12px 16px; border-bottom: 1px solid var(--line); background: rgba(255, 176, 32, .08);
   font-family: var(--mono); font-size: 11px; letter-spacing: .1em; color: #ffb020; }
 .past-note .btn { min-height: 44px; }
+
+.meta.holiday, .dr-meta.holiday { color: #ffb020; }
+
+.season { display: flex; border-bottom: 1px solid var(--line); }
+.season[hidden], .season a[hidden] { display: none; }
+.season a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 10px;
+  text-align: center; color: var(--em); text-decoration: none; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; }
+.season a + a { border-left: 1px solid var(--line); }
+.season a:hover, .season a:focus-visible { background: var(--bg-2); }

@@ -227,9 +227,69 @@ def test_refile_category():
     print("  ok  category re-filing")
 
 
+def test_district_city():
+    cases = [
+        ("Addison Improv, Addison", None),
+        ("Coppell Arts Center, Coppell", None),
+        ("Hill Performance Hall at Eisemann Center, Richardson", None),
+        ("Credit Union of Texas Event Center, Allen", None),
+        ("285 Uptown Blvd., Cedar Hill", None),
+        ("Love & War in Texas, Plano", "plano"),
+        ("Uptown Dallas", "uptown"),
+    ]
+    for area, want in cases:
+        got = F._slugify_matches(area)
+        assert got == want, f"{area}: {got}, want {want}"
+    print("  ok  districts match their own city, not a street")
+
+
+def test_says_free():
+    def f(desc):
+        return F.says_free({"name": "Event", "description": desc})
+    for yes in ["North Texas' most magical FREE holiday wonderland.",
+                "Admission is free.", "This event is free and open to the public.",
+                "Join us for a free community workout at Lost Oak."]:
+        assert f(yes), yes
+    for no in ["Free entry when you show your Jeep keys at the box office.",
+               "Free admission for members.", "Free admission for kids under 12.",
+               "Free parking on site.", "A free-flight aviary.", "Feel free to bring a chair.",
+               "Free admission with purchase of a drink.", ""]:
+        assert not f(no), no
+    print("  ok  free only when the listing says so")
+
+
+def test_place_from_description():
+    def f(area, desc):
+        return F.place_from_description({"area": area, "description": desc})
+    assert f("McKinney", "A holiday big-top experience to TUPPS Brewery in McKinney.") == "TUPPS Brewery"
+    assert f("Dallas", "Shows at Granada Theater in Dallas and at Trees in Dallas.") is None
+    assert f("Dallas", "The best brunch in Dallas.") is None
+    assert f("Deep Ellum, Dallas", "Music at Club Dada in Dallas.") is None
+    assert f("Dallas", "Lights at Downtown in Dallas.") is None
+    print("  ok  venue read from a description")
+
+
+def test_season_listing():
+    def e(name, date):
+        return {"name": name, "area": "Room, Dallas", "date": date, "time": "7:00 PM",
+                "url": "https://example.com", "category": "arts"}
+    rows = [e("Lights", f"2026-12-{d}") for d in (22, 23, 24, 25)]
+    rows += [e("Carol Sing", "2026-12-22"), e("Eve Mass", "2026-12-24")]
+    html = F._season_listing(rows, {"12-24": "Christmas Eve", "12-25": "Christmas Day"})
+    def section(anchor):
+        part = html.split(f'id="{anchor}"', 1)[1]
+        return part.split("<h2", 1)[0]
+    assert "Carol Sing" in section("d-2026-12-22") and "Lights" not in section("d-2026-12-22")
+    assert 'id="d-2026-12-23"' not in html, "a day with only runs gets no heading"
+    assert "Eve Mass" in section("d-2026-12-24") and "Lights" in section("d-2026-12-24")
+    assert "Lights" in section("d-2026-12-25") and "Lights" in section("all-season")
+    assert "Christmas Eve (2)" in html and "Christmas Day (1)" in html
+    print("  ok  the Christmas page is grouped by day")
+
+
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_refile_category, test_districts):
+              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_districts):
         t()
         print()
     if FAILURES:

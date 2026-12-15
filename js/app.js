@@ -35,6 +35,16 @@ function _withHours(activity, date) {
   return t === undefined ? activity : { ...activity, time: t };
 }
 
+/* Standing hours are not to be trusted on these days. A place with its own
+   `hoursOn` entry for the date, or one listed in `holidayOpen`, has been
+   checked; every other one says so on its card. */
+const HOLIDAYS = new Set(["12-24", "12-25", "12-31", "01-01"]);
+function holidayNote(activity, date) {
+  const day = _mmdd(date);
+  if (!HOLIDAYS.has(day) || _hoursOn(activity, date) !== undefined) return null;
+  if ((activity.holidayOpen || []).includes(day)) return null;
+  return "Holiday — check hours before you go";
+}
 function happensOn(activity, date) {
   const r = activity.recur;
   if (!r) return false;
@@ -231,7 +241,17 @@ function displayArea(area) {
    bidirectional .includes() guard covers a bare-city area ("Downtown
    Dallas", no comma) where splitArea's "venue" and the district label are
    the same string; showing it twice would be noise, not information. */
+/* Whether there is anywhere to give directions to. A city alone is not. */
+function hasPlace(a) {
+  if (a.place || a.venue) return true;
+  const area = String(a.area || "").trim().toLowerCase();
+  return !!area && !DFW_CITIES.has(area) && area !== "dallas–fort worth";
+}
+function areaLabel(a) {
+  return a.place ? `${a.place} · ${a.area}` : displayArea(a.area);
+}
 function locationLabel(a, dLabel) {
+  if (a.place) return areaLabel(a);
   if (!dLabel) return displayArea(a.area) || "DFW";
   const [venue] = splitArea(a.area);
   if (venue) {
@@ -410,7 +430,7 @@ function sponsoredForDate(date) {
    the stamp, so this can never serve a stale day. */
 let _dayCache = { key: null, list: null };
 function dayListFrom(date, live) {
-  const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ..._withHours(a, date), source: "curated" }));
+  const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ..._withHours(a, date), source: "curated", holidayNote: holidayNote(a, date) }));
   const seen = new Set(curated.map((c) => c.name.toLowerCase()));
   return [...curated, ...live.filter((l) => !seen.has((l.name || "").toLowerCase()))];
 }
@@ -735,6 +755,7 @@ function cardHtml(a, i) {
                eliminates most rows on a metroplex this size, so it gets a
                distinct signal instead of the time line's exact treatment. -->
           <div class="meta loc">◎ ${esc(locationLabel(a, dLabel).toUpperCase())}</div>
+          ${a.holidayNote ? `<div class="meta holiday">! ${esc(a.holidayNote.toUpperCase())}</div>` : ""}
         </div>
         ${thumb}
       </div>
@@ -990,6 +1011,7 @@ function render() {
   renderPicks(shown);
   renderDayTabs(organic, q);
   renderPastNote();
+  renderSeason();
   RADAR.update(viewList().concat(sponsored));
   renderOnNow();
   const sky = el("skyDate");
@@ -1077,6 +1099,17 @@ function renderDayTabs(organic, q) {
     render();
   };
   box.hidden = false;
+}
+function renderSeason() {
+  const box = el("season");
+  if (!box) return;
+  const today = _mmdd(new Date());
+  let any = false;
+  box.querySelectorAll("a[data-from]").forEach((a) => {
+    a.hidden = today < a.dataset.from || today > a.dataset.until;
+    any = any || !a.hidden;
+  });
+  box.hidden = !any;
 }
 function renderPastNote() {
   const box = el("pastNote");
@@ -1234,7 +1267,8 @@ function choosePicks(list, date) {
   const scored = list
     .filter((a) => {
       const t = parseTimeToMinutes(a.time);
-      return t < 24 * 60 && !(isToday(date) && t < now - 30);
+      // not a place whose holiday hours nobody has checked
+      return t < 24 * 60 && !a.holidayNote && !(isToday(date) && t < now - 30);
     })
     .map((a) => ({ a, s: pickScore(a) }))
     .filter((x) => x.s >= 4)
@@ -1290,7 +1324,7 @@ function showPicks(picks, label) {
       <span class="pick-art">${img && img !== "#" ? `<img src="${esc(img)}" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()">` : ""}<span>${esc(((CATEGORIES[a.cat] || {}).label || "EVENT").toUpperCase())}</span></span>
       <span class="pick-name">${esc(a.name)}</span>
       <span class="pick-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</span>
-      <span class="pick-meta">◎ ${esc((displayArea(a.area) || "DFW").toUpperCase())}</span>
+      <span class="pick-meta">◎ ${esc((areaLabel(a) || "DFW").toUpperCase())}</span>
     </button>`;
   }).join("");
   el("picksRail").onclick = (e) => {
@@ -1737,7 +1771,7 @@ function canonicalForEvent(a) {
 function openDrawer(a) {
   drawerOpener = document.activeElement;
   const c = CATEGORIES[a.cat] || { label: "Event" };
-  const mapQ = encodeURIComponent(`${a.name} ${a.area}`);
+  const mapQ = encodeURIComponent(a.place ? `${a.place} ${a.area}` : `${a.name} ${a.area}`);
   const outUrl = withAffiliate(a.url);
   const isHouseAd = a.url === "#advertise";
   const live = isLiveNow(a);
@@ -1747,14 +1781,15 @@ function openDrawer(a) {
     <h2 id="drawerTitle">${esc(a.name)}</h2>
     <div class="dr-meta">/ ${fmtDate(dateOf(a)).toUpperCase()}</div>
     <div class="dr-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
-    <div class="dr-meta">/ ${esc((a.area || "DFW").toUpperCase())}</div>
+    ${a.holidayNote ? `<div class="dr-meta holiday">! ${esc(a.holidayNote.toUpperCase())}</div>` : ""}
+    <div class="dr-meta">/ ${esc(((a.place ? areaLabel(a) : a.area) || "DFW").toUpperCase())}</div>
     ${cardDesc(a) ? `<p class="dr-desc">${esc(cardDesc(a))}</p>` : ""}
     <div class="dr-meta">${costBadge(a)} ${a.sponsor ? `<span class="badge">SPONSORED · ${esc(a.sponsor.toUpperCase())}</span>` : ""}</div>
     <div class="modal-actions">
       ${isHouseAd
         ? `<button class="btn primary" id="advertiseBtn">GET STARTED ↗</button>`
         : (a.url && a.url !== "#" ? `<a class="btn primary" href="${esc(safeUrl(outUrl))}" target="_blank" rel="noopener">${sellsTickets(a) ? "TICKETS & INFO" : "EVENT INFO"} ↗</a>` : "")}
-      ${isHouseAd ? "" : `<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${mapQ}" target="_blank" rel="noopener">DIRECTIONS ↗</a>
+      ${isHouseAd ? "" : `${hasPlace(a) ? `<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${mapQ}" target="_blank" rel="noopener">DIRECTIONS ↗</a>` : ""}
       <button class="btn" id="icsBtn">ADD TO CALENDAR</button>
       <button class="btn" id="shareBtn">SHARE</button>
       <button class="btn ${state.faves.has(uid(a)) ? "primary" : ""}" id="modalFav">${state.faves.has(uid(a)) ? "♥ SAVED" : "♡ SAVE"}</button>`}
