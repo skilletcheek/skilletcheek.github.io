@@ -10,16 +10,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-winthrop-eagles-mens-basketb
- all|unt-superpit-denton|see-details-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+ all|unt-superpit-denton|7-00-pm-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261217T010000Z
+DTSTART:20261217T010000Z
+DTEND:20261217T040000Z
 SUMMARY:North Texas Mean Green Men's Basketball vs. Winthrop Eagles Mens Ba
  sketball
 LOCATION:UNT Superpit · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=north-texas-mean-green-me
  n-s-basketball-vs-winthrop-eagles-mens-basketball%7Cunt-superpit-denton%7C
- see-details
+ 7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
 END:VEVENT
@@ -76,21 +76,6 @@ DESCRIPTION:music festival event via SeatGeek. — More: https://letsdoitda
  llas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
-UID:north-texas-mean-green-men-s-basketball-vs-bethune-cookman-wildcats-men
- s-basketball|unt-superpit-denton|see-details-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:North Texas Mean Green Men's Basketball vs. Bethune-Cookman Wildcat
- s Mens Basketball
-LOCATION:UNT Superpit · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=north-texas-mean-green-me
- n-s-basketball-vs-bethune-cookman-wildcats-mens-basketball%7Cunt-superpit-
- denton%7Csee-details
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:bethune-cookman-at-north-texas|unt-coliseum-super-pit-denton|3-00-pm-20
  26-12-20@letsdoitdallas.com
 DTSTAMP:20261220T210000Z
@@ -104,18 +89,32 @@ DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
+UID:north-texas-mean-green-men-s-basketball-vs-bethune-cookman-wildcats-men
+ s-basketball|unt-superpit-denton|3-00-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T210000Z
+DTSTART:20261220T210000Z
+DTEND:20261221T000000Z
+SUMMARY:North Texas Mean Green Men's Basketball vs. Bethune-Cookman Wildcat
+ s Mens Basketball
+LOCATION:UNT Superpit · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=north-texas-mean-green-me
+ n-s-basketball-vs-bethune-cookman-wildcats-mens-basketball%7Cunt-superpit-
+ denton%7C3-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-southwest-new-mexico-mustang
- s-men-basketball|unt-superpit-denton|see-details-2026-12-22@letsdoitdallas
- .com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+ s-men-basketball|unt-superpit-denton|1-00-pm-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261222T190000Z
+DTSTART:20261222T190000Z
+DTEND:20261222T220000Z
 SUMMARY:North Texas Mean Green Men's Basketball vs. Southwest New Mexico Mu
  stangs Men Basketball
 LOCATION:UNT Superpit · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-22&e=north-texas-mean-green-me
  n-s-basketball-vs-southwest-new-mexico-mustangs-men-basketball%7Cunt-super
- pit-denton%7Csee-details
+ pit-denton%7C1-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
 END:VEVENT
