@@ -120,9 +120,23 @@ def test_polish():
     check("nights with their own ticket links stay separate", len(F._date_runs(tix)), 5)
 
 
+def test_location_line_and_photo():
+    e = {"name": "The Nutcracker", "area": "Bass Performance Hall, Fort Worth", "date": "2026-12-17",
+         "time": "7:00 PM", "category": "arts", "cost": None, "description": "",
+         "url": "https://example.com/n", "image": "https://example.com/n.jpg"}
+    body = F._event_html("x", [e]).split("</head>", 1)[1]
+    line = body.split("</h1>", 1)[1].split("</p>", 1)[0]
+    assert line.count("Fort Worth") == 1, line
+    assert 'class="ev-photo" src="https://example.com/n.jpg"' in body
+    bare = F._event_html("x", [dict(e, image=None)]).split("</head>", 1)[1]
+    assert "ev-photo" not in bare, "no listing art, no photo"
+    print("  ok  location line and photo")
+
+
 def main():
     test_descriptions()
     test_polish()
+    test_location_line_and_photo()
     saved = (F.ROOT, F.EVENT_REGISTRY)
     F.ROOT = pathlib.Path(tempfile.mkdtemp())
     F.EVENT_REGISTRY = F.ROOT / "event" / "pages.json"

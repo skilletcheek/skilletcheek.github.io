@@ -363,7 +363,7 @@ async function loadLiveEvents(date) {
     };
     let dup = false;
     for (const k of kept) {
-      if (_sameEvent(cand, k.key)) { dup = true; break; }
+      if (_sameEvent(cand, k.key) || _sameNamedPlace(e, k.event)) { dup = true; break; }
       if (_sameListing(e, k.event)) {
         dup = true;
         // keep the row that says where -- as dedupe() does
@@ -374,6 +374,18 @@ async function loadLiveEvents(date) {
     if (!dup) kept.push({ event: e, key: cand });
   }
   return kept.map((k) => k.event);
+}
+
+/* One show under two names for the building its title names. Mirrors
+   _same_named_place() in scripts/fetch_events.py -- see the docstring there. */
+const _GENERIC_PLACE = new Set(["library", "center", "centre", "theater", "theatre", "church", "museum"]);
+function _sameNamedPlace(a, b) {
+  if (_dedupeKey(a.name) !== _dedupeKey(b.name)) return false;
+  const mins = _timeMinutes(a.time);
+  if (mins == null || mins !== _timeMinutes(b.time)) return false;
+  const m = String(a.name).toLowerCase().match(/\bat (?:the )?([a-z0-9]{5,})\W*$/);
+  if (!m || _GENERIC_PLACE.has(m[1])) return false;
+  return _venueTokens(a.area).has(m[1]) && _venueTokens(b.area).has(m[1]);
 }
 
 /* One event where a row has no venue to compare. Mirrors _venueless() /

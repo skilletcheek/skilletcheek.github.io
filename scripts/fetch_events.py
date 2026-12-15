@@ -196,13 +196,25 @@ def pretty_time(hhmm: str) -> str:
     return f"{h}:{mi} {ap}"
 
 
+def _fix_mojibake(text: str) -> str:
+    """Undo an apostrophe a source turned into question marks, one per UTF-8
+    byte: "George Balanchine???s The Nutcracker??". The two-byte "??" left
+    behind by a (R) or (TM) is dropped, but only in text that also has the
+    apostrophe damage -- "Say What??" is a real title."""
+    broken = r"(?<=[A-Za-z])\?{3}(?=[a-z])"
+    if not re.search(broken, text):
+        return text
+    text = re.sub(broken, "\u2019", text)
+    return re.sub(r"(?<=[A-Za-z])\?{2}(?!\?)", "", text)
+
+
 def row(name, category, area, date, time, cost, desc, url, image=None, organizer=None):
     # city is derived from the CAPPED area, not the raw one, so the stored
     # field always matches what cityOf() in js/app.js computes from the same
     # stored string.
     area = (area or "Dallas–Fort Worth").strip()[:160]
     out = {
-        "name": (name or "").strip()[:140],
+        "name": _fix_mojibake((name or "").strip())[:140],
         "category": category or "festival",
         # 80 used to cut this before _split_area() ever saw a city: a real ICS
         # LOCATION ("The National Multicultural Western Heritage Museum, 2201
@@ -222,7 +234,7 @@ def row(name, category, area, date, time, cost, desc, url, image=None, organizer
         "date": date,
         "time": time or "See details",
         "cost": cost,
-        "description": (desc or "").strip()[:280],
+        "description": _fix_mojibake((desc or "").strip())[:280],
         "url": url or "#",
         "image": image,
     }
@@ -2989,6 +3001,7 @@ li span{display:block;font-family:ui-monospace,monospace;font-size:11px;color:#8
   border:1px solid #191C22;background:none;color:#C7CBD4;cursor:pointer;
   font:11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
 .share-top button:hover,.share-top a:hover{border-color:#0E3A2F;color:#00FF87}
+.ev-photo{display:block;width:100%;max-width:520px;height:auto;aspect-ratio:16/9;object-fit:cover;margin:18px 0}
 """ + _HEADER_CSS + _SITENAV_CSS + _TOUCH_CSS
 
 
@@ -4047,7 +4060,9 @@ def _event_html(slug, rows) -> str:
     if city and city.lower() not in place.lower():
         where_bits.append(f'<a href="{c_href}">{_html.escape(city)}</a>'
                           if c_href and c_href != "/" else _html.escape(city))
-    if d_label:
+    # Not when the district has the same name as the city or the place already
+    # printed: "Bass Performance Hall · Fort Worth · Fort Worth".
+    if d_label and d_label.lower() not in {place.lower(), (city or "").lower()}:
         where_bits.append(f'<a href="/district/{district}/">{_html.escape(d_label)}</a>')
 
     dates = "\n".join(_event_date_line(run, e) for run in _date_runs(rows[:60]))
@@ -4070,6 +4085,12 @@ def _event_html(slug, rows) -> str:
     _img, _alt = _og_image(rows)
     og_img = _html.escape(_img, quote=True)
     og_alt = _html.escape(_alt, quote=True)
+    # The listing's own art only, never the site card _og_image() falls back to.
+    art = next((str(r["image"]) for r in rows
+                if str(r.get("image") or "").startswith("https://")), "")
+    photo = (f'<img class="ev-photo" src="{_html.escape(art, quote=True)}" alt="" '
+             f'width="640" height="360" decoding="async" onerror="this.remove()">'
+             if art else "")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -4094,6 +4115,7 @@ def _event_html(slug, rows) -> str:
 <p class="k">{" · ".join(where_bits)}</p>
 {tickets}
 <p class="share-top">{_share_links(f"/event/{slug}/")}</p>
+{photo}
 {about_html}
 <p class="k">/ {"DATES" if len(rows) > 1 else "WHEN"}</p>
 <ul>{dates}</ul>
@@ -6146,6 +6168,30 @@ def _same_listing(a, b) -> bool:
     return bool(_word_runs(a.get("description")) & _word_runs(b.get("description")))
 
 
+# Words that end a title after "at" without identifying one building.
+_GENERIC_PLACE = frozenset("library center centre theater theatre church museum".split())
+
+
+def _same_named_place(a, b) -> bool:
+    """One show listed under two names for the building its title names:
+    "Three Wide at Scout, Live at The Statler" came in on 2026-12-15 at
+    "Apothecary Social at The Statler" and at "Statler Hotel". Not an alias:
+    the hotel has several rooms. All required: the same normalized title, the
+    same KNOWN start minute, and both venue names containing the word the
+    title ends on after "at". The caller has already matched the date.
+    Mirrored by _sameNamedPlace() in js/sources.js."""
+    if _norm_name(a["name"]) != _norm_name(b["name"]):
+        return False
+    mins = _time_minutes(a.get("time"))
+    if mins is None or mins != _time_minutes(b.get("time")):
+        return False
+    m = re.search(r"\bat (?:the )?([a-z0-9]{5,})\W*$", str(a["name"]).lower())
+    if not m or m.group(1) in _GENERIC_PLACE:
+        return False
+    word = m.group(1)
+    return word in _venue_tokens(a.get("area")) and word in _venue_tokens(b.get("area"))
+
+
 # (kept row, row that pass 1 merged into it before 2026-10-02 and no longer
 # does because the venues differ). Printed by main() so a true duplicate --
 # one venue under two spellings -- shows up in the log as an alias to add.
@@ -6193,6 +6239,9 @@ def dedupe(rows):
                     break
                 split_from = split_from or p_row
             if _same_event(tokens, venue, mins, p_tokens, p_venue, p_mins):
+                dup = True
+                break
+            if _same_named_place(r, p_row):
                 dup = True
                 break
             if _same_listing(r, p_row):

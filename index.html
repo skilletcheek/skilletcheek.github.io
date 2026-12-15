@@ -209,33 +209,26 @@
     <span class="row-label">/ CATEGORY</span>
     <div class="filters" id="filters"></div>
   </div>
-  <!-- Options are populated by buildCities() from the selected day's events, so
-       the list only ever offers cities that actually have something on. -->
-  <div class="console-row chips-row">
+  <!-- City and vibe share a row: each on its own cost ~60px before the first
+       event. City options are populated by buildCities() from the selected
+       day's events, so the list only offers cities with something on. -->
+  <div class="console-row chips-row vibes-row collapsed" id="vibesRow">
     <span class="row-label">/ CITY</span>
     <select class="sortsel citysel" id="citySel" aria-label="Filter events by city">
       <option value="">ALL CITIES</option>
     </select>
-  </div>
-  <div class="console-row chips-row vibes-row collapsed" id="vibesRow">
-    <span class="row-label">/ VIBE <button class="vibes-toggle" id="vibesToggle" aria-expanded="false">+ SHOW</button></span>
+    <span class="row-label vibe-label">/ VIBE <button class="vibes-toggle" id="vibesToggle" aria-expanded="false">+ SHOW</button></span>
     <div class="filters" id="vibes"></div>
   </div>
 </section>
 
-<!-- ============ MARQUEE (decorative — see css/styles.css) ============ -->
-<!-- Used to be nine buttons duplicating the .chip category row above, wired
-     to the same state but never showing which one was active — two controls,
-     one of which silently lied about the filter. The .chip row is the only
-     real category filter now; this is texture, and not in the tab order. -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span class="marquee-set">LIVE MUSIC / FOOD &amp; DRINK / ARTS &amp; MUSEUMS / OUTDOORS &amp; PARKS / SPORTS / FAMILY &amp; KIDS / MARKETS / NIGHTLIFE / FESTIVALS /&nbsp;</span><span class="marquee-set" aria-hidden="true">LIVE MUSIC / FOOD &amp; DRINK / ARTS &amp; MUSEUMS / OUTDOORS &amp; PARKS / SPORTS / FAMILY &amp; KIDS / MARKETS / NIGHTLIFE / FESTIVALS /&nbsp;</span>
-  </div>
-</div>
-
 <!-- ============ EVENT GRID ============ -->
 <main>
+  <!-- A few of the day's best, above the time-ordered list. renderPicks() in app.js. -->
+  <section class="picks" id="picks" aria-labelledby="picksLabel" hidden>
+    <h2 class="picks-head" id="picksLabel"></h2>
+    <div class="picks-rail" id="picksRail"></div>
+  </section>
   <div class="onnow" id="onnow" hidden>
     <div class="onnow-head">
       <i class="pulse"></i><span id="onnowLabel">ON NOW</span>

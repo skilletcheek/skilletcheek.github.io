@@ -177,9 +177,35 @@ def test_districts():
           F._slugify_matches("Some Unknown Room, Dallas"), None)
 
 
+def test_named_place():
+    def r(name, area, time="5:30 PM"):
+        return {"name": name, "area": area, "date": "2026-12-15", "time": time,
+                "category": "music", "description": ""}
+    def n(a, b):
+        return len(F.dedupe([a, b]))
+    t = "Three Wide at Scout, Live at The Statler"
+    a, b = r(t, "Apothecary Social at The Statler, Dallas"), r(t, "Statler Hotel, Dallas")
+    assert n(a, b) == 1, "one show under two names for the building in its title"
+    assert n(a, r(t, "Statler Hotel, Dallas", "8:00 PM")) == 2, "a later show stays"
+    assert n(a, r(t, "Kessler Theater, Dallas")) == 2, "the other venue must carry the name"
+    g = "Family Night at the Library"
+    assert n(r(g, "North Garland Library, Garland"), r(g, "South Garland Library, Garland")) == 2, \
+        "a generic last word identifies nothing"
+    print("  ok  same named place")
+
+
+def test_mojibake():
+    f = F._fix_mojibake
+    assert f("George Balanchine???s The Nutcracker?? in Shared Reality") == \
+        "George Balanchine\u2019s The Nutcracker in Shared Reality"
+    assert f("Say What??") == "Say What??"
+    assert f("Who is it???") == "Who is it???"
+    print("  ok  garbled apostrophes")
+
+
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_venueless_listing, test_districts):
+              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_districts):
         t()
         print()
     if FAILURES:

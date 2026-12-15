@@ -420,12 +420,74 @@ function baseListForDate(date) {
 /* Every word of the query must appear, in any order: "christmas lights" has to
    find "Christmas in the Park: lights and music". `q` is already lowercased. */
 function matchesQuery(text, q) {
-  const hay = text.toLowerCase();
-  return q.split(/\s+/).every((w) => hay.includes(w));
+  const hay = _searchable(text);
+  return _searchable(q).split(/\s+/).every((w) =>
+    SEARCH_ALIASES.has(w)
+      ? new RegExp(`\\b${w}\\b`).test(hay) || SEARCH_ALIASES.get(w).some((alt) => hay.includes(alt))
+      : hay.includes(w));
+}
+/* "new years" has to find "New Year's", and "standup" or "stand up", "Stand-Up". */
+function _searchable(s) {
+  return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f'\u2019]/g, "").replace(/-/g, " ");
+}
+/* What people type for what the listing says. Whole words only, so "hob" does
+   not find every hobby class. Values are written as _searchable() leaves them. */
+const SEARCH_ALIASES = new Map(Object.entries({
+  mavs: ["dallas mavericks"], wings: ["dallas wings"], fcd: ["fc dallas"],
+  dso: ["dallas symphony"], fwso: ["fort worth symphony"],
+  dma: ["dallas museum of art"], aac: ["american airlines center"],
+  hob: ["house of blues"], xmas: ["christmas"], nye: ["new year"],
+  standup: ["stand up", "comedy"], cowtown: ["fort worth"],
+}));
+
+/* One typo is forgiven. A word of 5+ letters that appears nowhere in any
+   listing is replaced by a listing word one edit away, the most common one if
+   there are several. A word that does match something is never touched. */
+let _vocab = null, _vocabLoading = false, _fixed = { raw: null, q: "" };
+function loadSearchVocab() {
+  if (_vocab || _vocabLoading) return;
+  _vocabLoading = true;
+  allFeedRows().then((rows) => {
+    const counts = new Map();
+    const add = (text) => {
+      for (const w of _searchable(text).split(/[^a-z0-9]+/)) if (w) counts.set(w, (counts.get(w) || 0) + 1);
+    };
+    for (const r of rows) add(`${r.name} ${r.description || r.desc || ""} ${r.area || ""}`);
+    for (const a of ACTIVITIES) add(`${a.name} ${a.desc || ""} ${a.area || ""}`);
+    for (const c of Object.values(CATEGORIES)) add(c.label);
+    _vocab = { counts, text: [...counts.keys()].join(" ") };
+    _fixed.raw = null;
+    if (state.search.trim()) render();
+  }).catch(() => { _vocabLoading = false; });
+}
+function _oneEditApart(a, b) {
+  if (a === b || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  if (a.length === b.length) {
+    return a.slice(i + 1) === b.slice(i + 1)                                      // one wrong letter
+      || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2)); // two swapped
+  }
+  const [short, long] = a.length < b.length ? [a, b] : [b, a];
+  return short.slice(i) === long.slice(i + 1);                                    // one missing or extra
+}
+function searchQuery() {
+  const raw = state.search.trim().toLowerCase();
+  if (!raw) return "";
+  if (_fixed.raw === raw) return _fixed.q;
+  if (!_vocab) { loadSearchVocab(); return raw; }
+  const q = _searchable(raw).split(/\s+/).map((w) => {
+    if (w.length < 5 || !/^[a-z]+$/.test(w) || SEARCH_ALIASES.has(w) || _vocab.text.includes(w)) return w;
+    let best = w, n = 0;
+    for (const [cand, c] of _vocab.counts) if (c > n && _oneEditApart(w, cand)) { best = cand; n = c; }
+    return best;
+  }).join(" ");
+  _fixed = { raw, q };
+  return q;
 }
 
 function applyFilters(list) {
-  const q = state.search.trim().toLowerCase();
+  const q = searchQuery();
   let out = list.slice();
   if (state.activeCats.size) out = out.filter((a) => state.activeCats.has(a.cat));
   if (state.district) out = out.filter((a) => RADAR.districtOf(a) === state.district);
@@ -739,7 +801,7 @@ function render() {
   el("faveToggle").innerHTML = `♥ <span class="nav-lbl">SAVED </span>(${state.faves.size})`;
   el("faveToggle").setAttribute("aria-label", `Saved events (${state.faves.size})`);
 
-  const q = state.search.trim().toLowerCase();
+  const q = searchQuery();
   const sponsored = viewSponsored().filter((s) => {
     if (state.activeCats.size && !state.activeCats.has(s.cat)) return false;
     if (state.freeOnly && s.cost !== 0) return false;
@@ -777,8 +839,8 @@ function render() {
     const filtered = state.activeCats.size || state.vibes.size || state.freeOnly
       || state.favesOnly || state.district || state.city || q;
     grid.innerHTML = `<div class="empty" style="grid-column:1/-1">
-      <div><strong>NO SIGNALS ON THIS FREQUENCY.</strong></div>
-      <div>${filtered ? "Nothing matches those filters on this date." : "Nothing listed for this date yet."}</div>
+      <div><strong class="empty-head">${q ? "SEARCHING OTHER DATES…" : "NO SIGNALS ON THIS FREQUENCY."}</strong></div>
+      <div class="empty-sub">${filtered ? "Nothing matches those filters on this date." : "Nothing listed for this date yet."}</div>
       <div class="empty-actions">
         ${filtered ? `<button class="btn" data-empty="clear">CLEAR FILTERS</button>` : ""}
         <button class="btn" data-empty="next">NEXT DAY ›</button>
@@ -873,7 +935,15 @@ function render() {
     }
   }
 
+  const typed = _searchable(state.search.trim());
+  if (q && !state.loadingLive && q !== typed) {
+    const note = document.createElement("span");
+    note.className = "count-fix";
+    note.textContent = ` · SHOWING “${q.toUpperCase()}”`;
+    el("count").append(note);
+  }
   renderOtherDates(q);
+  renderPicks(organic);
   RADAR.update(viewList().concat(sponsored));
   renderOnNow();
   const sky = el("skyDate");
@@ -975,9 +1045,24 @@ async function renderOtherDates(q) {
     el("grid").after(box);
   }
   // "In the next 2 hours" is a question about today only.
-  if (!q || state.loadingLive || state.vibes.has("next2h")) { box.hidden = true; box.innerHTML = ""; return; }
+  if (!q || state.loadingLive || state.vibes.has("next2h")) {
+    box.hidden = true; box.innerHTML = "";
+    const head = el("grid").querySelector(".empty-head");
+    if (head) head.textContent = "NO SIGNALS ON THIS FREQUENCY.";
+    return;
+  }
   const shows = await findOtherDates(q);
   if (token !== _otherToken) return;
+  // With nothing on this date, the other dates ARE the results: say so in place
+  // of the empty state, which would otherwise fill the screen above them.
+  const empty = el("grid").querySelector(".empty");
+  if (empty) {
+    empty.classList.toggle("has-other", !!shows.length);
+    empty.querySelector(".empty-head").textContent = shows.length
+      ? `NOTHING ${isToday(state.date) ? "TODAY" : "ON THIS DATE"} — ${shows.length} ON OTHER DATES`
+      : "NO SIGNALS ON THIS FREQUENCY.";
+    empty.querySelector(".empty-sub").hidden = !!shows.length;
+  }
   if (!shows.length) { box.hidden = true; box.innerHTML = ""; return; }
   const day = (iso) => {
     const [y, m, d] = iso.split("-").map(Number);
@@ -1017,6 +1102,75 @@ async function renderOtherDates(q) {
   jump.textContent = `+ ${shows.length} ON OTHER DATES ↓`;
   jump.onclick = () => box.scrollIntoView({ behavior: "smooth", block: "center" });
   count.append(" ", jump);
+}
+
+/* ---- picks: a few of the day's best, above the list -----------------------
+   The list is in time order, so on a weekday it opens with after-school
+   programs and the headline show is screens down. Same idea as the social
+   poster's select_picks(): score on proxies for "a night out", then spread
+   over venues and categories. Shown only on an unfiltered single day. -------- */
+const PICKS_MAX = 4;
+const PICK_CAT = { music: 3, arts: 2, sports: 2, nightlife: 2, festival: 2, food: 2, market: 1, outdoors: 0, family: -3 };
+const PICK_NOT_A_NIGHT_OUT = /\b(teen[sz]?|seniors?|story ?time|ages?|kids?|youth|toddlers?|bab(y|ies)|librar(y|ies)|camp|class(es)?|workshop|grade|meeting|after[- ]?school|open mic|tour)\b/i;
+function pickScore(a) {
+  const t = parseTimeToMinutes(a.time);
+  let s = PICK_CAT[a.cat] ?? 0;
+  if (t >= 17 * 60 && t <= 23 * 60) s += 3;
+  if (a.url && sellsTickets(a)) s += 3;
+  if (a.image) s += 2;
+  if (a.cost != null) s += 1;
+  if (PICK_NOT_A_NIGHT_OUT.test(`${a.name} ${a.area}`)) s -= 9;
+  if (/^City of /i.test((a.organizer && a.organizer.name) || "")) s -= 6;
+  if (a.source === "curated") s -= 3;   // standing hours, the same every week
+  return s;
+}
+function choosePicks(list) {
+  const now = nowMins();
+  const scored = list
+    .filter((a) => {
+      const t = parseTimeToMinutes(a.time);
+      return t < 24 * 60 && !(isToday(state.date) && t < now - 30);
+    })
+    .map((a) => ({ a, s: pickScore(a) }))
+    .filter((x) => x.s >= 4)
+    .sort((x, y) => y.s - x.s || timeSortKey(x.a) - timeSortKey(y.a));
+  const out = [], venues = new Set(), cats = new Set(), names = new Set();
+  for (const distinctCat of [true, false]) {
+    for (const { a } of scored) {
+      if (out.length === PICKS_MAX) break;
+      const venue = (displayArea(a.area) || a.area || "").toLowerCase();
+      const name = a.name.toLowerCase();
+      if (out.includes(a) || venues.has(venue) || names.has(name)) continue;
+      if (distinctCat && cats.has(a.cat)) continue;
+      out.push(a); venues.add(venue); cats.add(a.cat); names.add(name);
+    }
+  }
+  return out.sort((x, y) => timeSortKey(x) - timeSortKey(y));
+}
+function renderPicks(list) {
+  const box = el("picks");
+  if (!box) return;
+  const plain = !state.loadingLive && !state.weekend && !state.search.trim()
+    && !state.activeCats.size && !state.vibes.size && !state.freeOnly
+    && !state.favesOnly && !state.district && !state.city && state.sort === "time";
+  const picks = plain ? choosePicks(list) : [];
+  if (picks.length < 2) { box.hidden = true; el("picksRail").innerHTML = ""; return; }
+  el("picksLabel").textContent = isToday(state.date) ? "/ TONIGHT'S PICKS"
+    : `/ PICKS FOR ${state.date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase()}`;
+  el("picksRail").innerHTML = picks.map((a, i) => {
+    const img = a.image ? safeUrl(a.image) : "";
+    return `<button type="button" class="pick" data-i="${i}">
+      <span class="pick-art">${img && img !== "#" ? `<img src="${esc(img)}" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()">` : ""}<span>${esc(((CATEGORIES[a.cat] || {}).label || "EVENT").toUpperCase())}</span></span>
+      <span class="pick-name">${esc(a.name)}</span>
+      <span class="pick-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</span>
+      <span class="pick-meta">◎ ${esc((displayArea(a.area) || "DFW").toUpperCase())}</span>
+    </button>`;
+  }).join("");
+  el("picksRail").onclick = (e) => {
+    const b = e.target.closest(".pick");
+    if (b) openDrawer(picks[+b.dataset.i]);
+  };
+  box.hidden = false;
 }
 
 /* ---- ON NOW rail: what's literally happening at this minute --------------- */

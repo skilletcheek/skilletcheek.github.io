@@ -1044,3 +1044,44 @@ body.drawer-open { overflow: hidden; }
 /* keep the close button off the title */
 .modal.center .modal-panel h2 { padding-right: 48px; }
 .modal-panel label i { color: var(--dim); font-style: normal; letter-spacing: .04em; }
+
+/* ---- picks: the day's best, above the list ---- */
+.picks { border-bottom: 1px solid var(--line); padding: 14px var(--pad, 32px) 16px; }
+.picks[hidden] { display: none; }
+.picks-head { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; color: var(--em); margin: 0 0 12px; }
+.picks-rail { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.pick { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 0 0 10px; text-align: left;
+  background: transparent; color: inherit; border: 1px solid var(--line); cursor: pointer; font: inherit; }
+.pick:hover, .pick:focus-visible { border-color: var(--em-dim); }
+.pick-art { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 2 / 1; overflow: hidden;
+  background: rgba(255,255,255,.03); font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--em); }
+.pick-art img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
+.pick-name { padding: 4px 10px 0; font-size: 14px; font-weight: 600; line-height: 1.25;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.pick-meta { padding: 0 10px; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; opacity: .7;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 900px) {
+  .picks { padding-left: 16px; padding-right: 16px; }
+  .picks-rail { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(62%, 260px);
+    overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: -16px; padding-right: 16px; }
+  .picks-rail::-webkit-scrollbar { display: none; }
+  .pick { scroll-snap-align: start; }
+}
+
+/* search found nothing on this date but something on others: one line, then the results */
+.empty.has-other { padding-top: 20px !important; padding-bottom: 16px !important; min-height: 0 !important; }
+.empty.has-other .empty-actions { display: none; }
+.count-fix { color: var(--em); }
+
+/* city + vibe on one row */
+.vibes-row .row-label:not(.vibe-label) { width: auto; }
+.vibes-row .vibe-label { margin-left: 10px; }
+.vibes-row .filters { flex-basis: 100%; min-width: 0; }
+@media (min-width: 721px) {
+  .console-row { padding-top: 10px; padding-bottom: 10px; }
+  .vibes-row.collapsed { padding-top: 10px; padding-bottom: 10px; }
+}
+/* TICKETS / EVENT INFO is the click that matters; it was a 26px target on a phone */
+@media (pointer: coarse), (max-width: 720px) {
+  .card .badge.link[data-act="ticket"] { display: inline-flex; align-items: center; min-height: 44px; padding-left: 14px; padding-right: 14px; }
+}

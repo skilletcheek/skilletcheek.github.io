@@ -170,6 +170,12 @@ open with `_SITE_HEADER`.
 starts from 5 PM first in time order, then untimed, then "Earlier in the day".
 It was the shared name-ordered list, which put morning storytimes up top.
 
+The homepage shows **picks** above the list (`renderPicks()`, since
+2026-12-15): up to four of the day's events scored as a night out, only on an
+unfiltered single day. **Search** forgives one typo and knows a few nicknames
+(`searchQuery()`, `SEARCH_ALIASES`), and when the day has no matches the other
+dates' matches are the results.
+
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
 `history.state` through. **Search also lists matches on other dates**
@@ -318,6 +324,12 @@ venue-token equality-or-subset AND start times within 90 minutes.
   with the venue is kept, even if it came second. All four are required;
   `scripts/test_dedupe.py` pins them. Replayed over the 128 feeds published
   Oct 15 - Dec 15, it removed 4 rows.
+- **A second exception, for one building under two names, since 2026-12-15**
+  (`_same_named_place()` / `_sameNamedPlace()`): same normalized title, date
+  and known start minute, the title ends "at [the] <word>", and both venue
+  names contain that word ("Apothecary Social at The Statler" / "Statler
+  Hotel"). This is not an alias, because the building has several rooms.
+  Replayed over the feed that day, it removed 1 row.
 - Every clause is load-bearing. Dropping the title-token check merged two
   different comedians playing the same room at the same nominal time.
 - **Seasonal words are not a shared title word, since 2026-12-01.**
