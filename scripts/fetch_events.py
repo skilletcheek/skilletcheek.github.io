@@ -198,13 +198,16 @@ def pretty_time(hhmm: str) -> str:
 
 def _fix_mojibake(text: str) -> str:
     """Undo an apostrophe a source turned into question marks, one per UTF-8
-    byte: "George Balanchine???s The Nutcracker??". The two-byte "??" left
+    byte: "George Balanchine???s The Nutcracker??", "the ???90s". In the same
+    text "Oops???I" is a lost ellipsis. The two-byte "??" left
     behind by a (R) or (TM) is dropped, but only in text that also has the
     apostrophe damage -- "Say What??" is a real title."""
     broken = r"(?<=[A-Za-z])\?{3}(?=[a-z])"
-    if not re.search(broken, text):
+    decade = r"\?{3}(?=\d0s)"
+    if not re.search(f"{broken}|{decade}", text):
         return text
-    text = re.sub(broken, "\u2019", text)
+    text = re.sub(f"{broken}|{decade}", "\u2019", text)
+    text = re.sub(r"(?<=[A-Za-z])\?{3}(?=[A-Z])", "\u2026", text)
     return re.sub(r"(?<=[A-Za-z])\?{2}(?!\?)", "", text)
 
 

@@ -198,6 +198,8 @@ def test_mojibake():
     f = F._fix_mojibake
     assert f("George Balanchine???s The Nutcracker?? in Shared Reality") == \
         "George Balanchine\u2019s The Nutcracker in Shared Reality"
+    assert f("Oops???I Sang It Again! Pop Queens of the ???90s & ???00s") == \
+        "Oops\u2026I Sang It Again! Pop Queens of the \u201990s & \u201900s"
     assert f("Say What??") == "Say What??"
     assert f("Who is it???") == "Who is it???"
     print("  ok  garbled apostrophes")
