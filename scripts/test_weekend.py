@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Tests for the listing pages: _weekend_listing() and _list_rows() in
+"""Tests for the listing pages: _weekend_listing(), _tonight_listing() and
+_list_rows() in
 fetch_events.py.
 
     python3 scripts/test_weekend.py
@@ -77,6 +78,29 @@ def main():
     sunday = F._weekend_listing([row("Sunday Market", date="2026-12-13")], SAT)
     check("a one-day listing does not promise Saturday",
           ("on Sunday, Dec 13." in sunday, "Saturday" in sunday), (True, False))
+
+    print("\nthe tonight listing")
+    ev = [dict(row("Zumba", time="06:00 PM"),
+               organizer={"name": "City of Test", "url": f"https://www.{civic}"}),
+          row("A Storytime", time="10:30 AM"),
+          row("Z Early Show", time="5:00 PM"),
+          row("B Late Show", time="09:30 PM"),
+          row("After Hours", time="2:00 AM"),
+          row("Lights", time="See details"),
+          row("Matinee", time="2:00 PM"),
+          row("Matinee", time="8:00 PM")]
+    html = F._tonight_listing(ev)
+    eve, _, rest = html.partition('id="any-time"')
+    untimed, _, day = rest.partition('id="daytime"')
+    shows, _, city = eve.partition("LIBRARIES, PARKS")
+    check("evening shows lead, by start time, not name",
+          names(shows), ["Z Early Show", "Matinee", "B Late Show", "After Hours"])
+    check("evening city programs follow the shows", names(city), ["Zumba"])
+    check("untimed events come between", names(untimed), ["Lights"])
+    check("daytime starts are last", names(day), ["A Storytime", "Matinee"])
+    check("a part with nothing in it has no heading",
+          'id="daytime"' in F._tonight_listing([row("Only", time="8:00 PM")]), False)
+    check("no events renders nothing", F._tonight_listing([]), "")
 
     print("\nthe other list pages")
     many = [row(f"Show {n:03d}") for n in range(F.LIST_MAX)]

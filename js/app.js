@@ -80,6 +80,7 @@ const state = {
   loadingLive: false,
   openEvent: null,       // uid of the event in the drawer, mirrored to ?e=
   pendingEvent: null,    // ?e= read at boot, opened once the day's list exists
+  landingEvent: false,   // that ?e= came with the page load: no history entry to push
   faves: new Set(JSON.parse(localStorage.getItem("rjdd:faves") || "[]")),
 };
 
@@ -349,14 +350,23 @@ function sponsoredForDate(date) {
    live payload; refreshLive() and any state change that swaps state.live bumps
    the stamp, so this can never serve a stale day. */
 let _dayCache = { key: null, list: null };
+function dayListFrom(date, live) {
+  const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ..._withHours(a, date), source: "curated" }));
+  const seen = new Set(curated.map((c) => c.name.toLowerCase()));
+  return [...curated, ...live.filter((l) => !seen.has((l.name || "").toLowerCase()))];
+}
 function baseListForDate(date) {
   const key = isoDate(date) + "|" + state.liveStamp;
   if (_dayCache.key === key) return _dayCache.list;
-  const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ..._withHours(a, date), source: "curated" }));
-  const seen = new Set(curated.map((c) => c.name.toLowerCase()));
-  const liveClean = state.live.filter((l) => !seen.has((l.name || "").toLowerCase()));
-  _dayCache = { key, list: [...curated, ...liveClean] };
+  _dayCache = { key, list: dayListFrom(date, state.live) };
   return _dayCache.list;
+}
+
+/* Every word of the query must appear, in any order: "christmas lights" has to
+   find "Christmas in the Park: lights and music". `q` is already lowercased. */
+function matchesQuery(text, q) {
+  const hay = text.toLowerCase();
+  return q.split(/\s+/).every((w) => hay.includes(w));
 }
 
 function applyFilters(list) {
@@ -369,7 +379,7 @@ function applyFilters(list) {
   if (state.freeOnly) out = out.filter((a) => a.cost === 0);
   if (state.favesOnly) out = out.filter((a) => state.faves.has(uid(a)));
   if (q) out = out.filter((a) =>
-    `${a.name} ${a.desc} ${a.area} ${(CATEGORIES[a.cat] || {}).label || ""}`.toLowerCase().includes(q));
+    matchesQuery(`${a.name} ${a.desc} ${a.area} ${(CATEGORIES[a.cat] || {}).label || ""}`, q));
   out.sort((a, b) => {
     if (state.sort === "name") return a.name.localeCompare(b.name);
     if (state.sort === "cost") return (a.cost ?? 999) - (b.cost ?? 999) || a.name.localeCompare(b.name);
@@ -600,7 +610,7 @@ function render() {
     if (state.favesOnly && !state.faves.has(uid(s))) return false;
     // sponsored pins must match an active search too — otherwise a fruitless
     // query returns the house ad as its only "result"
-    if (q && !`${s.name} ${s.desc} ${s.area}`.toLowerCase().includes(q)) return false;
+    if (q && !matchesQuery(`${s.name} ${s.desc} ${s.area}`, q)) return false;
     return true;
   });
   const base = applyFilters(baseListForDate(state.date));
@@ -702,6 +712,7 @@ function render() {
     gridIndex = new Map(list.map((a) => [uid(a), a]));
   }
 
+  renderOtherDates(q);
   RADAR.update(baseListForDate(state.date).concat(sponsored));
   renderOnNow();
   const sky = el("skyDate");
@@ -731,6 +742,111 @@ function render() {
     if (target) { state.pendingEvent = null; openDrawer(target); }
   }
   syncUrl();
+}
+
+/* ---- search: matches on other dates ---------------------------------------
+   The grid holds one day, so search used to answer "0 events" for a show that
+   opens on Thursday. With a query typed, every upcoming date is searched as
+   well and the matches are listed under the grid, one row per show per place.
+   Each date is built exactly as its own day view is (same sources, dedupe and
+   filters), so a row's uid resolves once we navigate to it. ----------------- */
+const OTHER_MAX = 30;
+const CURATED_SEARCH_DAYS = 30;   // recurring entries have no last date
+const _otherDays = new Map();     // iso -> Promise<that day's full list>
+let _otherToken = 0;
+
+function otherDateList(iso) {
+  if (!_otherDays.has(iso)) {
+    const [y, m, d] = iso.split("-").map(Number);
+    const date = new Date(y, m - 1, d);
+    _otherDays.set(iso, loadLiveEvents(date).then((live) => dayListFrom(date, live)));
+  }
+  return _otherDays.get(iso);
+}
+
+async function findOtherDates(q) {
+  const today = isoDate(new Date()), here = isoDate(state.date);
+  const hit = (name, desc, area, cat) =>
+    matchesQuery(`${name} ${desc || ""} ${area || ""} ${(CATEGORIES[cat] || {}).label || ""}`, q);
+  // Cheap pass over the raw rows first: only dates that can match get built.
+  const dates = new Set();
+  for (const r of await allFeedRows()) {
+    const iso = r.date || r.dateISO;
+    if (iso && iso >= today
+        && hit(r.name, r.description || r.desc, r.area, (r.category || r.cat || "festival").toLowerCase())) dates.add(iso);
+  }
+  const curated = ACTIVITIES.filter((a) => hit(a.name, a.desc, a.area, a.cat));
+  if (curated.length) {
+    const d = new Date();
+    for (let i = 0; i < CURATED_SEARCH_DAYS; i++, d.setDate(d.getDate() + 1)) {
+      if (curated.some((a) => happensOn(a, d))) dates.add(isoDate(d));
+    }
+  }
+  dates.delete(here);
+  const shows = new Map();
+  for (const iso of [...dates].sort()) {
+    for (const a of applyFilters(await otherDateList(iso))) {
+      const key = `${a.name}|${a.area}`.toLowerCase();
+      if (!shows.has(key)) shows.set(key, { a, iso, dates: new Set() });
+      shows.get(key).dates.add(iso);
+    }
+  }
+  return [...shows.values()];
+}
+
+async function renderOtherDates(q) {
+  const token = ++_otherToken;
+  let box = el("otherDates");
+  if (!box) {
+    box = document.createElement("section");
+    box.id = "otherDates";
+    box.className = "other-dates";
+    box.setAttribute("aria-live", "polite");
+    el("grid").after(box);
+  }
+  // "In the next 2 hours" is a question about today only.
+  if (!q || state.loadingLive || state.vibes.has("next2h")) { box.hidden = true; box.innerHTML = ""; return; }
+  const shows = await findOtherDates(q);
+  if (token !== _otherToken) return;
+  if (!shows.length) { box.hidden = true; box.innerHTML = ""; return; }
+  const day = (iso) => {
+    const [y, m, d] = iso.split("-").map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }).toUpperCase();
+  };
+  const row = (s, i) => {
+    const more = s.dates.size - 1;
+    return `<button type="button" class="od-row" data-i="${i}"${i >= OTHER_MAX ? " hidden" : ""}>
+      <span class="od-date">${day(s.iso)}${more ? ` <em>+${more} ${more === 1 ? "DATE" : "DATES"}</em>` : ""}</span>
+      <span class="od-name">${esc(s.a.name)}</span>
+      <span class="od-meta">/ ${esc(String(s.a.time).toUpperCase())} · ${esc((displayArea(s.a.area) || "DFW").toUpperCase())}</span>
+    </button>`;
+  };
+  box.innerHTML = `<h3 class="od-head">/ ON OTHER DATES — ${shows.length} ${shows.length === 1 ? "MATCH" : "MATCHES"}</h3>
+    ${shows.map(row).join("")}
+    ${shows.length > OTHER_MAX ? `<button type="button" class="btn od-more">SHOW ${shows.length - OTHER_MAX} MORE</button>` : ""}`;
+  box.onclick = (e) => {
+    if (e.target.closest(".od-more")) {
+      box.querySelectorAll(".od-row[hidden]").forEach((r) => { r.hidden = false; });
+      e.target.closest(".od-more").remove();
+      return;
+    }
+    const r = e.target.closest(".od-row");
+    if (!r) return;
+    const s = shows[+r.dataset.i];
+    const [y, m, d] = s.iso.split("-").map(Number);
+    state.pendingEvent = uid(s.a);      // opened by render() once that day is loaded
+    goToDate(new Date(y, m - 1, d));
+  };
+  box.hidden = false;
+  // With results today this section is below the grid, so say it exists.
+  const count = el("count");
+  count.querySelector(".od-jump")?.remove();
+  const jump = document.createElement("button");
+  jump.type = "button";
+  jump.className = "od-jump";
+  jump.textContent = `+ ${shows.length} ON OTHER DATES ↓`;
+  jump.onclick = () => box.scrollIntoView({ behavior: "smooth", block: "center" });
+  count.append(" ", jump);
 }
 
 /* ---- ON NOW rail: what's literally happening at this minute --------------- */
@@ -975,7 +1091,9 @@ function syncUrl() {
   // event — the recipient landed on 91 cards with no idea which one you meant.
   if (state.openEvent) p.set("e", state.openEvent);
   const qs = p.toString();
-  history.replaceState(null, "", qs ? "?" + qs : location.pathname);
+  // history.state is carried over: {drawer:true} marks the entry openDrawer()
+  // pushed, and overwriting it with null would break Back-to-close.
+  history.replaceState(history.state, "", qs ? "?" + qs : location.pathname);
 }
 
 function readUrl() {
@@ -1001,6 +1119,7 @@ function readUrl() {
   if (city) state.city = cityOf({ area: city });
   // resolved in render(), once the day's events have actually been built
   state.pendingEvent = p.get("e") || null;
+  state.landingEvent = !!state.pendingEvent;
 }
 
 /* ---- status bar ---------------------------------------------------------- */
@@ -1135,6 +1254,11 @@ function openDrawer(a) {
   const modal = el("modal");
   modal.classList.add("open");
   document.body.classList.add("drawer-open");
+  // An opened event gets its own history entry, so Back closes the drawer
+  // instead of leaving the site. Not for a ?e= link someone arrived on: there
+  // is nothing of ours underneath it, and Back should go where they came from.
+  if (state.landingEvent) state.landingEvent = false;
+  else if (!(history.state && history.state.drawer)) history.pushState({ drawer: true }, "");
   // deep-link the open event so SHARE and a browser reload both land on it
   state.openEvent = uid(a);
   syncUrl();
@@ -1153,13 +1277,19 @@ function openDrawer(a) {
     el("modalFav").onclick = () => { toggleFav(a); openDrawer(a); };
   }
 }
-function closeDrawer() {
+/* X, Escape and the backdrop go back through history, so they consume the entry
+   openDrawer() pushed. `fromHistory` is the popstate handler, where the browser
+   has already moved. */
+function closeDrawer(fromHistory) {
   const modal = el("modal");
   if (!modal.classList.contains("open")) return;
+  const goBack = fromHistory !== true && history.state && history.state.drawer;
   modal.classList.remove("open");
   document.body.classList.remove("drawer-open");
   state.openEvent = null;
-  syncUrl();
+  // When going back, popstate syncs the URL. Doing it here would strip ?e= from
+  // the drawer's own entry, and Forward could no longer reopen it.
+  if (goBack) history.back(); else syncUrl();
   setCanonical(_HOME_CANONICAL);
   // back to the card they came from, not the top of the document
   if (drawerOpener && document.contains(drawerOpener)) drawerOpener.focus();
@@ -1543,6 +1673,17 @@ function wireControls() {
     b.onkeydown = (e) => {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); exploreTonight(); }
     };
+  });
+  window.addEventListener("popstate", () => {
+    const e = new URLSearchParams(location.search).get("e");
+    if (history.state && history.state.drawer) {
+      const item = e && gridIndex.get(e);                 // Forward
+      if (item && state.openEvent !== e) openDrawer(item);
+      return;
+    }
+    closeDrawer(true);
+    // the entry underneath may predate a date change made with the drawer open
+    syncUrl();
   });
   el("modalClose").onclick = closeDrawer;
   el("modal").onclick = (e) => { if (e.target.id === "modal") closeDrawer(); };

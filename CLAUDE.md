@@ -160,6 +160,15 @@ list stopped partway through Saturday on a 167-title weekend. The other hubs
 and venue pages still list one row per title, up to `LIST_MAX` (400, was 60
 until 2026-12-08), and say how many are left out if it is ever reached.
 
+`/tonight/` has its own listing too (`_tonight_listing()`, since 2026-12-15):
+starts from 5 PM first in time order, then untimed, then "Earlier in the day".
+It was the shared name-ordered list, which put morning storytimes up top.
+
+On the homepage, **opening an event pushes a history entry** so Back closes
+the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
+`history.state` through. **Search also lists matches on other dates**
+(`renderOtherDates()`), each date built the same way as its own day view.
+
 A hub page with **no listings** is written and stays linked from `_site_nav()`,
 but gets `robots: noindex,follow` and is held out of the sitemap until it has
 something (`emit()` / `_hub_html()`). Boilerplate-plus-nav is what Google parks

@@ -244,6 +244,19 @@ async function _loadJsonFile(fileUrl, date, source) {
   return _fromRows(await _fetchRows(fileUrl), date, source);
 }
 
+/* Every raw row from every browser source, all dates -- for the search box,
+   which needs to know which dates could match before it builds any of them.
+   Same cached fetches the day loaders use. */
+async function allFeedRows() {
+  const files = [CONFIG.eventsJsonUrl, CONFIG.aggregatedJsonUrl, CONFIG.eventbriteJsonUrl]
+    .filter(Boolean).map(_fetchRows);
+  if (CONFIG.googleSheetCsvUrl) {
+    await loadGoogleSheet(new Date());
+    if (_sheetRows) files.push(_sheetRows);
+  }
+  return (await Promise.all(files)).flatMap((rows) => (Array.isArray(rows) ? rows : []));
+}
+
 /* ---- helpers ----------------------------------------------------------- */
 function _fromRows(rows, date, source) {
   const iso = _isoDate(date);

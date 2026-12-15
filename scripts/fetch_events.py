@@ -3185,6 +3185,63 @@ def _weekend_listing(events, sat) -> str:
     return intro + "\n" + "\n".join(sections)
 
 
+def _tonight_listing(events) -> str:
+    """/tonight/: what starts from 5 PM first, in start-time order.
+
+    It used to be the shared list, which is in name order: on Dec 15, 2026,
+    48 of its 84 rows started before 5 PM and a 10:30 AM storytime sat on the
+    first screens. Daytime starts keep their place on the page, below the
+    evening. City calendar programs follow the shows in each part, as on
+    /this-weekend/. A title is merged only with itself at the same place in
+    the same part, so a 2 PM matinee and the 8 PM show are listed in both.
+    """
+    civic = _city_calendar_hosts()
+
+    def is_civic(e):
+        site = (e.get("organizer") or {}).get("url") or e.get("url") or ""
+        return urllib.parse.urlparse(site).netloc.removeprefix("www.") in civic
+
+    def part(e):
+        t = _time_minutes(e.get("time"))
+        if t is None:
+            return 1
+        return 0 if t >= 17 * 60 or t < 300 else 2
+
+    def order(e):
+        t = _time_minutes(e.get("time"))
+        # Before 5 AM is the end of the night, so it sorts last.
+        return (t is not None and t < 300, t or 0, e["name"].lower())
+
+    labels = [("evening", "Tonight, from 5 PM", "TONIGHT, FROM 5 PM"),
+              ("any-time", "Time not listed", "TIME NOT LISTED"),
+              ("daytime", "Earlier in the day", "EARLIER IN THE DAY")]
+    jumps, sections = [], []
+    for i, (anchor, short, heading) in enumerate(labels):
+        shows = {}
+        for e in sorted((e for e in events if part(e) == i), key=order):
+            shows.setdefault((e["name"].strip().lower(), e["area"]), []).append(e)
+        if not shows:
+            continue
+        main, city = [], []
+        for group in shows.values():
+            times = list(dict.fromkeys((g.get("time") or "").lstrip("0") for g in group))
+            times = [t for t in times if t]
+            when = ", ".join(times[:3]) + (f" +{len(times) - 3} more" if len(times) > 3 else "")
+            (city if is_civic(group[0]) else main).append(_hub_row(group[0], when=when))
+        jumps.append(f'<a href="#{anchor}">{short} ({len(shows)})</a>')
+        block = f'<h2 class="k" id="{anchor}">/ {heading}</h2>'
+        if main:
+            block += "\n<ul>" + "\n".join(main) + "</ul>"
+        if city:
+            block += (f'\n<h3 class="k">/ {heading} — LIBRARIES, PARKS &amp; CITY '
+                      'PROGRAMS</h3>\n<ul>' + "\n".join(city) + "</ul>")
+        sections.append(block)
+    if not sections:
+        return ""
+    intro = f"<p>Jump to {' · '.join(jumps)}</p>\n" if len(jumps) > 1 else ""
+    return intro + "\n".join(sections)
+
+
 def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
               cal_url=None, extra="", listing=""):
     rows = _list_rows(events, app_link) or "<li>Fresh listings load nightly — check the live radar.</li>"
@@ -5566,7 +5623,8 @@ def write_hubs(events):
              f"Things to Do in Dallas Tonight ({tn})"),
          f"What's on tonight, {tn}, in Dallas–Fort Worth: concerts, comedy, "
          "pop-ups and nightlife, refreshed every night.",
-         tonight, "/?view=tonight", "TONIGHT IN DALLAS–FORT WORTH", "TIME HUB")
+         tonight, "/?view=tonight", "TONIGHT IN DALLAS–FORT WORTH", "TIME HUB",
+         listing=_tonight_listing(tonight))
 
     sat, wknd, ws = _this_weekend(now)
     weekend = [e for e in events if e["date"] in wknd]
