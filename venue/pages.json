@@ -3,7 +3,7 @@
  "venues": {
   "addison-improv": {
    "city": "Addison",
-   "district": "plano",
+   "district": null,
    "last": "2027-01-10",
    "name": "Addison Improv",
    "street": null
@@ -143,7 +143,7 @@
   },
   "coppell-arts-center": {
    "city": "Coppell",
-   "district": "plano",
+   "district": null,
    "last": "2026-12-23",
    "name": "Coppell Arts Center",
    "street": null
@@ -171,7 +171,7 @@
   },
   "credit-union-of-texas-event-center": {
    "city": "Allen",
-   "district": "mckinney",
+   "district": null,
    "last": "2027-01-10",
    "name": "Credit Union of Texas Event Center",
    "street": null
@@ -304,7 +304,7 @@
   },
   "hill-performance-hall-at-eisemann-center": {
    "city": "Richardson",
-   "district": "plano",
+   "district": null,
    "last": "2026-12-23",
    "name": "Hill Performance Hall at Eisemann Center",
    "street": null

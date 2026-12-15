@@ -694,6 +694,18 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:dillstradamus-18-|silo-dallas|9-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T030000Z
+DTSTART:20261219T030000Z
+DTEND:20261219T060000Z
+SUMMARY:Dillstradamus (18+)
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=dillstradamus-18-%7Csilo-
+ dallas%7C9-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:flosstradamus-b2b-4b-ages-18-|silo-dallas|9-00-pm-2026-12-18@letsdoitda
  llas.com
 DTSTAMP:20261219T030000Z
@@ -1262,8 +1274,8 @@ SUMMARY:Randy Rogers Band
 LOCATION:Billy Bob's · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-19&e=randy-rogers-band%7Cbilly
  -bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/live-music/
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:kenny-hunter-s-annual-christmas-baggage|poor-david-s-pub-dallas|doors-s
