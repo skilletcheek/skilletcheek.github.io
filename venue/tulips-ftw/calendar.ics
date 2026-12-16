@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
- -fort-worth-76104|8-00-pm-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261216T020000Z
-DTSTART:20261216T020000Z
-DTEND:20261216T050000Z
-SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
-LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=-2-dollar-tuesdays-live-a
- t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
- m
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
- -ftw/
-END:VEVENT
-BEGIN:VEVENT
 UID:le-cure|tulips-ftw-fort-worth|8-00-pm-2026-12-18@letsdoitdallas.com
 DTSTAMP:20261219T020000Z
 DTSTART:20261219T020000Z
@@ -111,6 +97,33 @@ SUMMARY:Electric Tongues
 LOCATION:Tulips FTW · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=electric-tongues%7Ctulips
  -ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:nik-parr-the-selfless-lovers|tulips-ftw-112-saint-louis-avenue-fort-wor
+ th-76104|7-30-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:Nik Parr & The Selfless Lovers
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=nik-parr-the-selfless-lov
+ ers%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C7-30-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
+ -ftw/
+END:VEVENT
+BEGIN:VEVENT
+UID:crimewave-a-goth-post-punk-darkwave-party|tulips-ftw-112-saint-louis-av
+ enue-fort-worth-76104|10-00-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T040000Z
+DTSTART:20270116T040000Z
+DTEND:20270116T070000Z
+SUMMARY:CRIMEWAVE: A GOTH\, POST-PUNK & DARKWAVE PARTY
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=crimewave-a-goth-post-pun
+ k-darkwave-party%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C10
+ -00-pm
 DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
  -ftw/
 END:VEVENT

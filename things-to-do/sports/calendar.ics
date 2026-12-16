@@ -11,49 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-15@letsdoitdallas.com
-DTSTAMP:20261215T140000Z
-DTSTART:20261215T140000Z
-DTEND:20261215T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:frisco-football-classic-north-texas-mean-green-vs-buffalo-bulls|the-for
- d-center-at-the-star-frisco|8-00-pm-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261216T020000Z
-DTSTART:20261216T020000Z
-DTEND:20261216T050000Z
-SUMMARY:Frisco Football Classic: North Texas Mean Green vs Buffalo Bulls
-LOCATION:The Ford Center at the Star · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=frisco-football-classic-n
- orth-texas-mean-green-vs-buffalo-bulls%7Cthe-ford-center-at-the-star-frisc
- o%7C8-00-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-stars-vs-washington-capitals|american-airlines-center-dallas|8-3
- 0-pm-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261216T023000Z
-DTSTART:20261216T023000Z
-DTEND:20261216T053000Z
-SUMMARY:Dallas Stars vs. Washington Capitals
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=dallas-stars-vs-washingto
- n-capitals%7Camerican-airlines-center-dallas%7C8-30-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
  -2026-12-16@letsdoitdallas.com
 DTSTAMP:20261216T140000Z
 DTSTART:20261216T140000Z
@@ -866,6 +823,19 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|2-00-pm-2
+ 026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T200000Z
+DTSTART:20261226T200000Z
+DTEND:20261226T230000Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
+ ally-day-tour%7Cat-t-stadium-arlington%7C2-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-mavericks-vs-phoenix-suns|american-airlines-center-dallas|7-00-p
  m-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261227T010000Z
@@ -1526,6 +1496,35 @@ SUMMARY:Dallas Stars vs. Ottawa Senators
 LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-12&e=dallas-stars-vs-ottawa-se
  nators%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:north-texas-mean-green-men-s-basketball-vs-tulane-green-wave-mens-baske
+ tball|unt-superpit-denton|see-details-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:North Texas Mean Green Men's Basketball vs. Tulane Green Wave Mens 
+ Basketball
+LOCATION:UNT Superpit · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=north-texas-mean-green-me
+ n-s-basketball-vs-tulane-green-wave-mens-basketball%7Cunt-superpit-denton%
+ 7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-ft-wayne-komets-school-day-game|credit-union-of-texa
+ s-event-center-allen|10-00-am-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270114T160000Z
+DTSTART:20270114T160000Z
+DTEND:20270114T190000Z
+SUMMARY:Allen Americans vs Ft. Wayne Komets - School Day Game
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=allen-americans-vs-ft-way
+ ne-komets-school-day-game%7Ccredit-union-of-texas-event-center-allen%7C10-
+ 00-am
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
 END:VEVENT

@@ -11,38 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
-LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=ice-featuring-harry-potte
- r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
- t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
- rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
-  breathtaking frozen displays\, two-story ice slides\, and interactive hol
-  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:virtual-author-talk-with-matthew-shindell|grapevine|01-00-pm-2026-12-15
- @letsdoitdallas.com
-DTSTAMP:20261215T190000Z
-DTSTART:20261215T190000Z
-DTEND:20261215T220000Z
-SUMMARY:Virtual Author Talk with Matthew Shindell
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=virtual-author-talk-with-
- matthew-shindell%7Cgrapevine%7C01-00-pm
-DESCRIPTION:The Moon captivates our collective imagination\, serving as a c
- alendar\, a mythic deity\, an artistic muse\, and a scientific frontier. J
- oin us for a fascinating virtual conversation with Smithsonian National Ai
- r and Space Museum curator Matthew Shindell as we delve into his book\, Lu
-  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
  -details-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -1552,6 +1520,22 @@ DTEND:20270110T170000Z
 SUMMARY:Phenomenomaly at Meow Wolf
 LOCATION:Meow Wolf · Grapevine
 URL:https://letsdoitdallas.com/?date=2027-01-10&e=phenomenomaly-at-meow-wol
+ f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
+DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
+ a live immersive performance series inside The Real Unreal . Blending inte
+ ractive theater with a rotating lineup of North Texas talent\, the experie
+ nce unfolds around guests as they explore\, featuring music\, dance\, come
+ d — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenomenomaly-at-meow-wolf|meow-wolf-3000-grapevine-mills-pkwy-grapevin
+ e-76051|8-00-am-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270115T140000Z
+DTSTART:20270115T140000Z
+DTEND:20270115T170000Z
+SUMMARY:Phenomenomaly at Meow Wolf
+LOCATION:Meow Wolf · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=phenomenomaly-at-meow-wol
  f%7Cmeow-wolf-3000-grapevine-mills-pkwy-grapevine-76051%7C8-00-am
 DESCRIPTION:This summer\, Meow Wolf Grapevine brings back Phenomenomaly \, 
  a live immersive performance series inside The Real Unreal . Blending inte

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:honky-tonk-tuesday-with-cory-cross|poor-david-s-pub-dallas|doors-see-li
- sting-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Honky Tonk Tuesday with Cory Cross
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=honky-tonk-tuesday-with-c
- ory-cross%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- venue/poor-david-s-pub/
-END:VEVENT
-BEGIN:VEVENT
 UID:grits|poor-david-s-pub-dallas|8-00-pm-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261217T020000Z
 DTSTART:20261217T020000Z
@@ -173,6 +160,19 @@ LOCATION:Poor David's Pub · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=austin-meets-dallas-the-c
  hili-dawgs-willy-the-wildcards%7Cpoor-david-s-pub-dallas%7Cdoors-see-listi
  ng
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ venue/poor-david-s-pub/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-drive|poor-david-s-pub-dallas|doors-see-listing-2027-01-15@letsdoit
+ dallas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:THE DRIVE
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=the-drive%7Cpoor-david-s-
+ pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT

@@ -10,61 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:honky-tonk-tuesday-with-cory-cross|poor-david-s-pub-dallas|doors-see-li
- sting-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Honky Tonk Tuesday with Cory Cross
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=honky-tonk-tuesday-with-c
- ory-cross%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261215T140000Z
-DTSTART:20261215T140000Z
-DTEND:20261215T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:david-bisbal-tour-eternos-2026|house-of-blues-dallas-dallas|7-00-pm-202
- 6-12-15@letsdoitdallas.com
-DTSTAMP:20261216T010000Z
-DTSTART:20261216T010000Z
-DTEND:20261216T040000Z
-SUMMARY:David Bisbal - Tour Eternos 2026
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=david-bisbal-tour-eternos
- -2026%7Chouse-of-blues-dallas-dallas%7C7-00-pm
-DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
- m/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-stars-vs-washington-capitals|american-airlines-center-dallas|8-3
- 0-pm-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261216T023000Z
-DTSTART:20261216T023000Z
-DTEND:20261216T053000Z
-SUMMARY:Dallas Stars vs. Washington Capitals
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=dallas-stars-vs-washingto
- n-capitals%7Camerican-airlines-center-dallas%7C8-30-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261216T140000Z
@@ -1342,6 +1287,35 @@ DTEND:20270114T170000Z
 SUMMARY:Tea Around Town® Dallas
 LOCATION:Tea Around Town · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-drive|poor-david-s-pub-dallas|doors-see-listing-2027-01-15@letsdoit
+ dallas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:THE DRIVE
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=the-drive%7Cpoor-david-s-
+ pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270115T140000Z
+DTSTART:20270115T140000Z
+DTEND:20270115T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=tea-around-town-dallas%7C
  tea-around-town-646-main-street-dallas-75202%7C8-00-am
 DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  as brings vibrant city views and a cozy afternoon tea experience aboard ou

@@ -11,35 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-12-15@letsdoitdallas.com
-DTSTAMP:20261215T170000Z
-DTSTART:20261215T170000Z
-DTEND:20261215T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:shaun-cassidy|arlington-music-hall-arlington|7-30-pm-2026-12-15@letsdoi
- tdallas.com
-DTSTAMP:20261216T013000Z
-DTSTART:20261216T013000Z
-DTEND:20261216T043000Z
-SUMMARY:Shaun Cassidy
-LOCATION:Arlington Music Hall
-URL:https://letsdoitdallas.com/?date=2026-12-15&e=shaun-cassidy%7Carlington
- -music-hall-arlington%7C7-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
  6011|11-00-am-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261216T170000Z
 DTSTART:20261216T170000Z
@@ -730,6 +701,19 @@ SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Jerry Jones Experience
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
  ally-day-tour-jerry-jones-experience%7Cat-t-stadium-arlington%7C12-20-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|2-00-pm-2
+ 026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T200000Z
+DTSTART:20261226T200000Z
+DTEND:20261226T230000Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
+ ally-day-tour%7Cat-t-stadium-arlington%7C2-00-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
