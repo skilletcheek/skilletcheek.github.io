@@ -688,7 +688,7 @@ body.ads .ad-leader { display: block; }
 
 /* ============================== BRIDGE ============================== */
 .bridge {
-  position: relative; border-bottom: 1px solid var(--line); padding: 30px 0 14px; overflow: hidden;
+  position: relative; border-bottom: 1px solid var(--line); padding: 30px 0 42px; overflow: hidden;
   background: radial-gradient(60% 120% at 50% 0%, rgba(0, 255, 135, .07), transparent 70%);
 }
 .bridge svg { display: block; width: 100%; height: auto; }
@@ -1175,6 +1175,22 @@ main.booting > :is(.jump-tonight, .onnow, .toolbar, .district-panel, .ad-leader,
 }
 
 /* drawer: related events under a listing with no description */
+.dr-dates h3 { font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: .14em; color: var(--em); margin: 28px 0 10px; }
+.dr-dates-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.dr-date { min-height: 48px; padding: 8px 11px; cursor: pointer; text-align: left; background: none;
+  border: 1px solid var(--line); border-radius: 0; color: var(--white);
+  font-family: var(--mono); font-size: 10px; letter-spacing: .08em; }
+.dr-date[hidden] { display: none; }
+.dr-date span { display: block; margin-top: 3px; color: var(--silver); }
+.dr-date:hover { border-color: var(--em-dim); }
+.dr-date.on { background: var(--em); border-color: var(--em); color: var(--bg); cursor: default; }
+.dr-date.on span { color: var(--bg); }
+.empty-next:not(:empty) { margin-top: 18px; }
+@media (max-width: 720px) {
+  /* while searching, results start right under the box */
+  body.searching main > :is(.season, .jump-tonight, .onnow, .district-panel),
+  body.searching .toolbar :is(.toggle, .sortsel) { display: none !important; }
+}
 .dr-more h3 { font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: .14em; color: var(--em); margin: 28px 0 6px; }
 .dr-row { display: block; width: 100%; min-height: 48px; padding: 10px 0; cursor: pointer; text-align: left;
   background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0;

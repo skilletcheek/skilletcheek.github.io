@@ -3138,7 +3138,8 @@ _TOUCH_CSS = """
 @media(pointer:coarse),(max-width:720px){
 li{padding:2px 0}
 li>a{display:block;padding:10px 0}
-li span a{display:inline-block;padding:6px 0}
+li span{line-height:2.3}
+li span a{padding:9px 0}
 .sitenav .nav a,.sitenav .nav span{padding:12px 0;margin:0 16px 0 0}
 .a-nav{padding:2px var(--pad)}
 .a-nav a,.a-foot a{display:inline-block;padding:15px 0}
@@ -3205,6 +3206,17 @@ _HEADER_CSS = """
 """
 
 
+# Generated pages wear the homepage's type. Loaded without blocking render.
+_FONT_URL = ("https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800"
+             "&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap")
+_FONT_HEAD = f"""<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="{_FONT_URL}" media="print" onload="this.media='all';this.onload=null"/>"""
+_FONT_CSS = """
+h1,.top .logo{font-family:Syne,"Avenir Next",sans-serif}
+h1{font-weight:800;line-height:1.15;font-size:clamp(1.4rem,6.6vw,2rem);overflow-wrap:break-word}
+.k,.top nav a,li span,.sitenav .k{font-family:"JetBrains Mono",ui-monospace,monospace}
+"""
+
 # One copy of the generated-page stylesheet. The hub, venue and venue-index
 # templates all inline it; keeping three near-identical copies in sync by hand
 # is how the nav ends up styled on two pages out of three.
@@ -3222,7 +3234,7 @@ li span{display:block;font-family:ui-monospace,monospace;font-size:11px;color:#8
   font:11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
 .share-top button:hover,.share-top a:hover{border-color:#0E3A2F;color:#00FF87}
 .ev-photo{display:block;width:100%;max-width:520px;height:auto;aspect-ratio:16/9;object-fit:cover;margin:18px 0}
-""" + _HEADER_CSS + _SITENAV_CSS + _TOUCH_CSS
+""" + _HEADER_CSS + _SITENAV_CSS + _TOUCH_CSS + _FONT_CSS
 
 
 # url -> did this run actually change the file. Read when the sitemap is built.
@@ -3347,7 +3359,9 @@ def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     else:
         head = (f'<a href="{_html.escape(url, quote=True)}" rel="noopener">'
                 f'<strong>{_html.escape(e["name"])}</strong></a>')
-    return f'<li>{head} <span>/ {" · ".join(bits)}</span></li>'
+    # no-break before each dot: a wrapped line must not start with "· tickets"
+    sep = "\u00a0· "
+    return f'<li>{head} <span>/ {sep.join(bits)}</span></li>'
 
 
 
@@ -3686,6 +3700,7 @@ def _hub_html(title, desc, canonical, events, app_link, heading, note, path,
 <meta name="twitter:image" content="{og_img}"/>
 <script type="application/ld+json">{_jsonld(events)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(_hub_trail(path, heading))}</script>
+{_FONT_HEAD}
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — {note}</p>
@@ -3918,6 +3933,7 @@ def _venue_html(name, city, street, canonical, events, slug, district,
 <script type="application/ld+json">{_jsonld(events)}</script>
 <script type="application/ld+json">{json.dumps(place)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(trail)}</script>
+{_FONT_HEAD}
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 {breadcrumb}
@@ -4163,6 +4179,7 @@ def write_venue_index():
 <meta name="twitter:card" content="summary_large_image"/>
 {_FEED_LINK}
 <meta name="twitter:image" content="{SITE}/og-image.png"/>
+{_FONT_HEAD}
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — VENUE DIRECTORY</p>
@@ -4382,10 +4399,6 @@ def _event_date_line(run, e) -> str:
 
 # Event pages are where search traffic lands, so they wear the homepage's
 # type and buttons. Event pages only: _PAGE_CSS is in every generated page.
-_EVENT_FONTS = ("https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800"
-                "&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap")
-_EVENT_HEAD = f"""<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link rel="stylesheet" href="{_EVENT_FONTS}" media="print" onload="this.media='all';this.onload=null"/>"""
 _EVENT_CSS = """
 h1,.top .logo{font-family:Syne,"Avenir Next",sans-serif}
 h1{font-weight:800;line-height:1.15}
@@ -4507,7 +4520,7 @@ def _event_html(slug, rows) -> str:
 <meta name="twitter:image" content="{og_img}"/>
 <script type="application/ld+json">{_jsonld(rows)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(trail)}</script>
-{_EVENT_HEAD}
+{_FONT_HEAD}
 <style>{_PAGE_CSS}{_EVENT_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — <a href="/event/">EVENTS</a></p>
@@ -4703,6 +4716,17 @@ def write_events() -> list:
     return urls
 
 
+_DAYBAR_CSS = """
+.daybar{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;margin:20px -6vw 8px;
+  padding:8px 6vw;background:#08090B;border-bottom:1px solid #191C22;scrollbar-width:none}
+.daybar::-webkit-scrollbar{display:none}
+.daybar a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #191C22;
+  color:#C7CBD4;font:11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.daybar a:hover,.daybar a:focus-visible{border-color:#0E3A2F;color:#00FF87}
+h2.day{margin:24px 0 0;font-weight:400;scroll-margin-top:72px}
+"""
+
+
 def _write_event_index(ended) -> str:
     """/event/ -- every upcoming show, by its first upcoming date. The one page
     guaranteed to link every event page: a listing row on a hub moves nightly,
@@ -4721,7 +4745,10 @@ def _write_event_index(ended) -> str:
                if len(rows) > 1 else "")
             + '</span></li>'
             for slug, rows in items)
-        blocks.append(f'<p class="k">/ {_html.escape(_day_label(day).upper())}</p><ul>{lis}</ul>')
+        blocks.append(f'<h2 class="k day" id="d-{day}">/ {_html.escape(_day_label(day).upper())}</h2><ul>{lis}</ul>')
+    bar = "".join(f'<a href="#d-{day}">{_html.escape(_day_label(day))}</a>' for day in sorted(by_day))
+    if bar:
+        blocks.insert(0, f'<nav class="daybar" aria-label="Jump to a date">{bar}</nav>')
     if ended:
         lis = "".join(f'<li><a href="/event/{s}/">{_html.escape(r.get("name") or s)}</a></li>'
                       for s, r in sorted(ended.items(), key=lambda sr: sr[1].get("last", ""),
@@ -4745,7 +4772,8 @@ def _write_event_index(ended) -> str:
 <meta name="twitter:card" content="summary_large_image"/>
 {_FEED_LINK}
 <meta name="twitter:image" content="{SITE}/og-image.png"/>
-<style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_FONT_HEAD}
+<style>{_PAGE_CSS}{_DAYBAR_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — EVENT DIRECTORY</p>
 <h1>EVERY UPCOMING EVENT IN DFW</h1>
@@ -4878,6 +4906,7 @@ def write_city_index(by_city):
 <meta name="twitter:card" content="summary_large_image"/>
 {_FEED_LINK}
 <meta name="twitter:image" content="{SITE}/og-image.png"/>
+{_FONT_HEAD}
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — CITY DIRECTORY</p>
@@ -7209,6 +7238,30 @@ def load_curated(start, end) -> list:
     return out
 
 
+def rename_split_shows(rows):
+    """Give one show one title. `title_aliases` in feeds.json: Ticketmaster
+    lists Bass Hall's Nutcracker under two names, half the performances each,
+    and Cosm prefixes its afternoon showings "Matinee:". Runs before dedupe."""
+    try:
+        aliases = json.loads(FEEDS_FILE.read_text()).get("title_aliases") or []
+    except (OSError, ValueError):
+        return rows
+    n = 0
+    for r in rows:
+        area = (r.get("area") or "").lower()
+        for a in aliases:
+            if a["area"].lower() not in area:
+                continue
+            name, pre = r["name"], a.get("strip_prefix")
+            if pre and name.startswith(pre):
+                r["name"] = name[len(pre):]
+            elif a.get("from") == name:
+                r["name"] = a["to"]
+            n += r["name"] != name
+    print(f"listings: retitled {n} rows of split shows")
+    return rows
+
+
 def drop_misfiled(rows):
     """Drop a marketplace row that names the wrong room, and blocked listings.
 
@@ -7391,6 +7444,7 @@ def main():
         rows = [r for r in rows if r not in bad]
 
     rows = drop_misfiled(rows)
+    rows = rename_split_shows(rows)
     unique = dedupe(rows)
     for title, season in season_warnings(unique).items():
         print(f"SEASON CHECK: {title[:70]!r} says 'this {season}' but is listed out of season")

@@ -254,11 +254,18 @@ function fullArea(area) {
   if (!m || !DFW_CITIES.has(m[2].trim().toLowerCase())) return area;
   return m[1].toLowerCase().endsWith(" " + m[2].trim().toLowerCase()) ? m[1] : area;
 }
+/* Pop-up experiences are often their own "venue": the city is the location. */
+function venueIsTitle(a) {
+  const flat = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+  const [venue, , city] = splitArea(a.area);
+  return venue && city && flat(venue) === flat(a.name) ? city : null;
+}
 function areaLabel(a) {
   return a.place ? `${a.place} · ${a.area}` : displayArea(a.area);
 }
 function locationLabel(a, dLabel) {
   if (a.place) return areaLabel(a);
+  if (venueIsTitle(a)) return dLabel || venueIsTitle(a);
   if (!dLabel) return displayArea(a.area) || "DFW";
   const [venue] = splitArea(a.area);
   if (venue) {
@@ -955,6 +962,7 @@ function updateJumpTonight(on) {
 function render() {
   if (el("jumpTonight")) el("jumpTonight").hidden = true;
   document.body.classList.toggle("saved-view", state.favesOnly);
+  document.body.classList.toggle("searching", !!state.search.trim());
   el("savedHead").hidden = !state.favesOnly;
   fitLabels();
   el("datePicker").value = isoDate(state.date);
@@ -1029,6 +1037,7 @@ function render() {
     grid.innerHTML = `<div class="empty" style="grid-column:1/-1">
       <div><strong class="empty-head">${q ? "SEARCHING OTHER DATES…" : "NO SIGNALS ON THIS FREQUENCY."}</strong></div>
       <div class="empty-sub">${filtered ? "Nothing matches those filters on this date." : "Nothing listed for this date yet."}</div>
+      <div class="empty-next" aria-live="polite"></div>
       ${q && _fixed.suggest ? `<div class="empty-suggest">Did you mean <button type="button" data-suggest>${esc(_fixed.suggest)}</button>?</div>` : ""}
       <div class="empty-actions">
         ${filtered ? `<button class="btn" data-empty="clear">CLEAR FILTERS</button>` : ""}
@@ -1055,6 +1064,7 @@ function render() {
         }
       };
     });
+    if (filtered && !q) fillNextMatch(grid.querySelector(".empty-next"));
     gridIndex = new Map();   // otherwise a stale ?e= could resolve against the last day
   } else {
     // Group the day into scannable stretches when sorted by time. Unparseable
@@ -1295,6 +1305,35 @@ function otherDateList(iso) {
   return _otherDays.get(iso);
 }
 
+/* An empty filtered day names the next day that isn't. */
+let _nextMatchToken = 0;
+async function fillNextMatch(box) {
+  const token = ++_nextMatchToken;
+  if (!box || state.loadingLive || state.favesOnly || state.weekend || state.vibes.has("next2h")) return;
+  const stale = () => token !== _nextMatchToken || !document.contains(box);
+  const d = new Date(Math.max(state.date, siteToday()));
+  box.textContent = "Looking for the next one…";
+  for (let i = 0; i < 30; i++) {
+    d.setDate(d.getDate() + 1);
+    const list = applyFilters(await otherDateList(isoDate(d)));
+    if (stale()) return;
+    if (!list.length) continue;
+    const cats = [...state.activeCats];
+    const what = cats.length === 1 ? (CATEGORIES[cats[0]] || {}).label || "match" : "match";
+    const where = state.city ? ` in ${state.city}` : "";
+    const when = d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn primary";
+    b.textContent = `NEXT ${what}${where}: ${when} →`.toUpperCase();
+    const to = new Date(d);
+    b.onclick = () => goToDate(to);
+    box.replaceChildren(b);
+    return;
+  }
+  box.textContent = "Nothing matching in the next 30 days.";
+}
+
 async function findOtherDates(q) {
   const today = isoDate(siteToday()), here = isoDate(state.date);
   const hit = (name, desc, area, cat) =>
@@ -1379,10 +1418,10 @@ async function renderOtherDates(q) {
     }
     const r = e.target.closest(".od-row");
     if (!r) return;
+    // Opened over the results, on its own day, without moving the page to that
+    // day: Back has to return to the search as it was.
     const s = shows[+r.dataset.i];
-    const [y, m, d] = s.iso.split("-").map(Number);
-    state.pendingEvent = uid(s.a);      // opened by render() once that day is loaded
-    goToDate(new Date(y, m - 1, d));
+    openDrawer({ ...s.a, _day: s.iso });
   };
   box.hidden = false;
   // With results today this section is below the grid, so say it exists.
@@ -2049,6 +2088,55 @@ async function fillThinDrawer(a) {
   };
 }
 
+/* A run's other performances, as buttons: "can I go a different night?" */
+let _drDatesToken = 0;
+const DR_DATES_MAX = 8;
+async function fillDrawerDates(a) {
+  const token = ++_drDatesToken;
+  const box = el("drDates");
+  if (!box) return;
+  const key = (name, area) => {
+    const [v] = splitArea(area);
+    return `${String(name || "").trim().toLowerCase()}|${v && isRealVenue(v) ? _canonicalVenue(v) : String(area || "").toLowerCase()}`;
+  };
+  const mine = key(a.name, a.area), today = isoDate(siteToday()), here = isoDate(dateOf(a));
+  const rows = await allFeedRows();
+  if (token !== _drDatesToken || !document.contains(box)) return;
+  const slots = new Map();
+  for (const r of rows) {
+    const iso = r.date || r.dateISO;
+    if (!iso || iso < today || key(r.name, r.area) !== mine) continue;
+    const mins = parseTimeToMinutes(r.time || "");
+    slots.set(`${iso}|${mins}`, { iso, mins, time: r.time || "" });
+  }
+  const all = [...slots.values()].sort((x, y) => x.iso.localeCompare(y.iso) || x.mins - y.mins);
+  if (all.length < 2) return;
+  const isHere = (x) => x.iso === here && x.mins === parseTimeToMinutes(a.time);
+  const short = (iso) => {
+    const [y, m, d] = iso.split("-").map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }).toUpperCase();
+  };
+  const chip = (x, i) => `<button type="button" class="dr-date${isHere(x) ? " on" : ""}" data-i="${i}"${isHere(x) ? ` aria-current="true"` : ""}${i >= DR_DATES_MAX ? " hidden" : ""}>
+      ${short(x.iso)}${x.mins < 24 * 60 ? `<span>${esc(fmtTime(x.time.split(/\s*[–—-]\s*/)[0]).toUpperCase())}</span>` : ""}</button>`;
+  box.innerHTML = `<h3>/ DATES</h3><div class="dr-dates-list">${all.map(chip).join("")}
+    ${all.length > DR_DATES_MAX ? `<button type="button" class="dr-date" data-more>+ ${all.length - DR_DATES_MAX} MORE</button>` : ""}</div>`;
+  box.hidden = false;
+  box.onclick = (e) => {
+    const b = e.target.closest(".dr-date");
+    if (!b || b.classList.contains("on")) return;
+    if ("more" in b.dataset) {
+      box.querySelectorAll(".dr-date[hidden]").forEach((c) => { c.hidden = false; });
+      return b.remove();
+    }
+    const x = all[+b.dataset.i];
+    otherDateList(x.iso).then((list) => {
+      const same = list.filter((i) => key(i.name, i.area) === mine);
+      const item = same.find((i) => parseTimeToMinutes(i.time) === x.mins) || same[0];
+      if (item && document.contains(box)) openDrawer({ ...item, _day: x.iso });
+    });
+  };
+}
+
 function openDrawer(a) {
   // moving between events inside the drawer keeps the original opener
   if (!el("modal").classList.contains("open")) drawerOpener = document.activeElement;
@@ -2064,7 +2152,7 @@ function openDrawer(a) {
     <div class="dr-meta">/ ${fmtDate(dateOf(a)).toUpperCase()}</div>
     <div class="dr-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
     ${a.holidayNote ? `<div class="dr-meta holiday">! ${esc(a.holidayNote.toUpperCase())}</div>` : ""}
-    <div class="dr-meta">/ ${esc(((a.place ? areaLabel(a) : fullArea(a.area)) || "DFW").toUpperCase())}</div>
+    <div class="dr-meta">/ ${esc(((a.place ? areaLabel(a) : venueIsTitle(a) || fullArea(a.area)) || "DFW").toUpperCase())}</div>
     ${cardDesc(a) ? `<p class="dr-desc">${esc(cardDesc(a))}</p>` : ""}
     <div class="dr-meta">${costBadge(a)} ${a.sponsor ? `<span class="badge">SPONSORED · ${esc(a.sponsor.toUpperCase())}</span>` : ""}</div>
     <div class="modal-actions">
@@ -2076,7 +2164,9 @@ function openDrawer(a) {
       <button class="btn" id="shareBtn">SHARE</button>
       <button class="btn ${state.faves.has(uid(a)) ? "primary" : ""}" id="modalFav">${state.faves.has(uid(a)) ? "♥ SAVED" : "♡ SAVE"}</button>`}
     </div>
+    ${isHouseAd ? "" : `<div class="dr-dates" id="drDates" hidden></div>`}
     ${isHouseAd || cardDesc(a) ? "" : `<div class="dr-more" id="drMore"></div>`}`;
+  fillDrawerDates(a);
   fillThinDrawer(a);
   const modal = el("modal");
   modal.classList.add("open");
@@ -2506,7 +2596,14 @@ function wireControls() {
      Coalesce to one render per input pause instead. */
   let searchTimer;
   el("searchInput").oninput = (e) => {
+    const starting = !state.search.trim() && e.target.value.trim();
     state.search = e.target.value;
+    if (starting && _phoneScreen.matches) {
+      // the keyboard takes the bottom half of the screen: put the box at the top
+      // now, so the results under it are in the half that's left
+      document.body.classList.add("searching");
+      scrollTo(0, scrollY + e.target.getBoundingClientRect().top - 68);
+    }
     clearTimeout(searchTimer);
     searchTimer = setTimeout(render, 120);
   };

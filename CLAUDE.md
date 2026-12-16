@@ -160,6 +160,10 @@ quiet kept serving a 200 while dropping out of the sitemap and every listing —
 an orphan Google can never confirm. It refuses to prune when it would delete
 more pages than it kept, on the same reasoning as `COLLAPSE_GUARD_RATIO`.
 
+Every generated page loads the homepage's fonts (`_FONT_HEAD` + `_FONT_CSS`);
+a new template that inlines `_PAGE_CSS` needs `{_FONT_HEAD}` above it. `/event/`
+has a sticky row of date links.
+
 `/this-weekend/` has its own listing (`_weekend_listing()`, since
 2026-12-08): Saturday and Sunday headed separately, **every** listing, shows
 first and city-calendar programs under a sub-heading. **On a Sunday it lists
@@ -202,6 +206,13 @@ City districts match their own city only, and never a street ("Uptown Blvd").
 `says_free()` and `place_from_description()` set `cost: 0` and a display-only
 `place` from a listing's own words. The Christmas topic page is grouped by day
 (`highlights` in `feeds.json`). The nightly commit includes `index.html`.
+
+A search result on another date **opens over the results** (`openDrawer()`
+with `_day`) and must not move `state.date`, or Back strands the visitor on
+that day. On a phone `body.searching` hides what sits between the search box
+and the results. The drawer lists a run's other performances
+(`fillDrawerDates()`), and an empty filtered day names the next date that
+matches (`fillNextMatch()`).
 
 SHARE sends the show's `/event/` page when it has one, else a `?date=&e=`
 link; an open event always carries its date in the URL. `is_not_event()` /
@@ -414,6 +425,10 @@ venue-token equality-or-subset AND start times within 90 minutes.
   with only a city for a venue, since 2026-12-16** (`_same_city_copy()` /
   `_sameCityCopy()`): same title and known start minute, those two hosts, and
   the bare city appears in the other row's `area`. Not for other hosts.
+- **Before dedupe, `rename_split_shows()` gives one show one title**, from
+  `title_aliases` in `feeds.json` (Bass Hall's Nutcracker came under two names,
+  Cosm's afternoon showings as "Matinee: ..."). A new event page slug follows
+  from the title, and the old page becomes a redirect by itself.
 - **Before dedupe, `drop_misfiled()` applies two lists from `feeds.json`:**
   `venue_mixups` (SeatGeek files some Addison Improv shows under Hyena's
   Dallas; dropped only with a same-minute, shared-title twin at the real club)

@@ -3,6 +3,11 @@
   "venue_mixups": [
    {"host": "seatgeek.com", "listed_as": "Hyena's Comedy Nightclub - Dallas", "really": "Addison Improv"}
   ],
+  "_title_aliases_note": "One show a source lists under two titles, renamed before dedupe so its performances are one listing and one event page. `area` is a substring of the row's area. `from` + `to` renames an exact title; `strip_prefix` drops a label from the front. Check the venue's own calendar before adding a `from`.",
+  "title_aliases": [
+   {"area": "Bass Performance Hall", "from": "The Nutcracker", "to": "Texas Ballet Theater: The Nutcracker"},
+   {"area": "Cosm Dallas", "strip_prefix": "Matinee: "}
+  ],
   "_blocked_listings_note": "Titles (case-insensitive substring) a source keeps publishing after the show is over. Check the event's own page before adding one, and remove it if the show returns. The nightly log prints SEASON CHECK lines for candidates. An entry with `date` (and optionally `area`, `time`) blocks one wrong row on one night: a second title for a show already listed, or a wrong start time. Check the venue's own calendar first.",
   "blocked_listings": [
    {"title": "Phenomenomaly at Meow Wolf", "why": "summer 2026 series; last listed act Aug 9, still repeated into January by whatsupfortworth.com (checked 2026-12-16)"},

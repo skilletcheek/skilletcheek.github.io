@@ -188,6 +188,20 @@ def test_blocked_one_night():
     print("  one-night blocks and early-closing notices")
 
 
+def test_split_titles():
+    """One show listed under two titles becomes one title, only at its venue."""
+    r = lambda name, area: {"name": name, "area": area}
+    out = [x["name"] for x in F.rename_split_shows([
+        r("The Nutcracker", "Bass Performance Hall, Fort Worth"),
+        r("Texas Ballet Theater: The Nutcracker", "Bass Performance Hall, Fort Worth"),
+        r("The Nutcracker", "Coppell Arts Center, Coppell"),
+        r("Matinee: Shrek Experience in Shared Reality", "Cosm Dallas, The Colony"),
+        r("Matinee: Cabaret", "Theatre Three, Dallas")])]
+    assert out == ["Texas Ballet Theater: The Nutcracker", "Texas Ballet Theater: The Nutcracker",
+                   "The Nutcracker", "Shrek Experience in Shared Reality", "Matinee: Cabaret"], out
+    print("  split show titles")
+
+
 def test_holidays():
     def r(name, date, city=True):
         out = {"name": name, "date": date, "area": "Somewhere, Lancaster",
@@ -299,6 +313,7 @@ def main():
     test_dallas_today()
     test_misfiled()
     test_blocked_one_night()
+    test_split_titles()
     test_holidays()
     test_event_actions()
     test_stale_month()
