@@ -232,6 +232,21 @@ description gets "more at this venue" and "also that night" in its drawer
 applies to it. Event pages have Save and Add to calendar (`_event_actions()` +
 `js/share.js`); Save writes the same `rjdd:faves` keys as `toggleFav()`.
 
+**Holidays** (`holiday_rules()`, since 2026-12-16): city calendars don't pull
+their weekly programs for holidays, so a city row is dropped on Dec 25 and Jan 1
+unless its title is about the holiday, and on any date if it is only the
+holiday's name. A listing repeated on 4+ dates gets `checkHours` on Dec 24, 25,
+31 and Jan 1; `sources.js` carries it through and the homepage shows it as the
+"check hours" note. Christmas-type topic pages (`highlights`) open with photo
+cards (`_season_cards()`).
+
+On a phone **an open bottom sheet owns a history entry**, so Back closes it
+(`syncSheets()` / `sheetPopped()`). `_sheetLeaving` stops a second
+`history.back()` before the first lands, which would leave the site, and
+anything that scrolls after a sheet closes goes through `afterSheet()`.
+`<main class="booting">` hides the list until the picks have their height
+(`settled()`), which is what keeps layout shift at zero on load.
+
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
 `history.state` through. **Search also lists matches on other dates**

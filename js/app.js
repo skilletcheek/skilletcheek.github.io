@@ -247,6 +247,13 @@ function hasPlace(a) {
   const area = String(a.area || "").trim().toLowerCase();
   return !!area && !DFW_CITIES.has(area) && area !== "dallas–fort worth";
 }
+/* The full address for the drawer, minus a city the venue name already ends
+   with: "House of Blues Dallas, Dallas" says Dallas twice. */
+function fullArea(area) {
+  const m = String(area || "").match(/^([^,]+?)\s*,\s*([^,\d]+)$/);
+  if (!m || !DFW_CITIES.has(m[2].trim().toLowerCase())) return area;
+  return m[1].toLowerCase().endsWith(" " + m[2].trim().toLowerCase()) ? m[1] : area;
+}
 function areaLabel(a) {
   return a.place ? `${a.place} · ${a.area}` : displayArea(a.area);
 }
@@ -387,6 +394,17 @@ function viewSponsored() {
   return days.flatMap((d) => sponsoredForDate(d).map((a) => ({ ...a, _day: isoDate(d) })))
     .filter((a) => !seen.has(uid(a)) && seen.add(uid(a)));
 }
+/* The date between the arrows: short where the long form wraps to two lines. */
+const _tinyScreen = window.matchMedia("(max-width: 400px)");
+const _phoneScreen = window.matchMedia("(max-width: 720px)");
+function dateDisplayLabel() {
+  if (!_tinyScreen.matches || state.favesOnly || viewDates().length > 1) return viewLabel();
+  return state.date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+}
+function fitLabels() {
+  el("dateDisplay").textContent = dateDisplayLabel();
+  el("searchInput").placeholder = _phoneScreen.matches ? "SEARCH" : "SEARCH EVENTS / VENUES / DISTRICTS";
+}
 function viewLabel() {
   if (state.favesOnly) return "Saved";
   const days = viewDates();
@@ -443,7 +461,9 @@ let _dayCache = { key: null, list: null };
 function dayListFrom(date, live) {
   const curated = ACTIVITIES.filter((a) => happensOn(a, date)).map((a) => ({ ..._withHours(a, date), source: "curated", holidayNote: holidayNote(a, date) }));
   const seen = new Set(curated.map((c) => c.name.toLowerCase()));
-  return [...curated, ...live.filter((l) => !seen.has((l.name || "").toLowerCase()))];
+  // checkHours comes from holiday_rules() in fetch_events.py
+  return [...curated, ...live.filter((l) => !seen.has((l.name || "").toLowerCase()))
+    .map((l) => l.checkHours ? { ...l, holidayNote: "Holiday — check hours before you go" } : l)];
 }
 function baseListForDate(date) {
   const key = isoDate(date) + "|" + state.liveStamp;
@@ -801,6 +821,12 @@ function isCityProgram(a) {
     && !["festival", "music", "market"].includes(a.cat)
     && parseTimeToMinutes(a.time) < 17 * 60;
 }
+/* On a holiday nobody has confirmed most of these are open, so don't say so. */
+function placesLabel(items) {
+  const unsure = items.filter((a) => a.holidayNote).length;
+  if (!unsure) return "PLACES OPEN ALL DAY";
+  return unsure === items.length ? "PLACES · CHECK HOLIDAY HOURS" : "PLACES · SOME MAY BE CLOSED";
+}
 function splitFolds(list, q) {
   const plain = !q && !state.favesOnly && !state.activeCats.size && !state.vibes.size
     && !state.freeOnly && !state.district && !state.city && state.sort === "time";
@@ -810,6 +836,7 @@ function splitFolds(list, q) {
       items: weekendTabbed(q) ? [] : list.filter((a) => isAllDayPlace(a) && parseTimeToMinutes(a.time) < 17 * 60) },
     { key: "programs", label: "CITY CLASSES & PROGRAMS", items: list.filter(isCityProgram) },
   ].filter((f) => f.items.length >= 3);
+  folds.forEach((f) => { if (f.key === "places") f.label = placesLabel(f.items); });
   const gone = new Set(folds.flatMap((f) => f.items));
   const main = list.filter((a) => !gone.has(a));
   // never fold a thin day down to almost nothing
@@ -915,7 +942,7 @@ function render() {
   if (el("jumpTonight")) el("jumpTonight").hidden = true;
   document.body.classList.toggle("saved-view", state.favesOnly);
   el("savedHead").hidden = !state.favesOnly;
-  el("dateDisplay").textContent = viewLabel();
+  fitLabels();
   el("datePicker").value = isoDate(state.date);
   buildFilters();
   buildCities();
@@ -1172,10 +1199,11 @@ function renderDayTabs(organic, q) {
   if (!weekendTabbed(q) || state.loadingLive) { box.hidden = true; return; }
   const days = viewDates();
   const inDay = (i) => organic.filter((a) => a._day === isoDate(days[i]));
-  const places = inDay(weekendDay).filter(isAllDayPlace).length;
+  const placeRows = inDay(weekendDay).filter(isAllDayPlace);
+  const places = placeRows.length;
   box.innerHTML = days.map((d, i) =>
     `<button type="button" data-day="${i}" aria-pressed="${i === weekendDay}">${d.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase()} <span>${inDay(i).length}</span></button>`
-  ).join("") + (places ? `<button type="button" class="allday" data-allday aria-expanded="${showAllDay}">${showAllDay ? "HIDE" : "SHOW"} ${places} PLACES OPEN ALL DAY</button>` : "");
+  ).join("") + (places ? `<button type="button" class="allday" data-allday aria-expanded="${showAllDay}">${showAllDay ? "HIDE" : "SHOW"} ${places} ${placesLabel(placeRows)}</button>` : "");
   box.onclick = (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -1407,7 +1435,7 @@ function choosePicks(list, date) {
     .filter((a) => {
       const t = parseTimeToMinutes(a.time);
       // not a place whose holiday hours nobody has checked
-      return t < 24 * 60 && !a.holidayNote && !(isToday(date) && t < now - 30);
+      return t < 24 * 60 && !(a.holidayNote && a.source === "curated") && !(isToday(date) && t < now - 30);
     })
     .map((a) => ({ a, s: pickScore(a) }))
     .filter((x) => x.s >= 4)
@@ -1427,6 +1455,10 @@ function choosePicks(list, date) {
 }
 const PICKS_TOMORROW_FROM = 21 * 60;   // by 9 PM "tonight" is mostly over
 let _picksToken = 0;
+/* Ends the hold on <main> from index.html: once, after the first real render. */
+function settled() {
+  document.querySelector("main")?.classList.remove("booting");
+}
 function renderPicks(list) {
   const box = el("picks");
   if (!box) return;
@@ -1436,12 +1468,13 @@ function renderPicks(list) {
     && !state.activeCats.size && !state.vibes.size && !state.freeOnly
     && !state.favesOnly && !state.district && !state.city && state.sort === "time";
   const hide = () => { box.hidden = true; el("picksRail").innerHTML = ""; };
-  if (!plain) return hide();
+  if (!plain) { hide(); if (!state.loadingLive) settled(); return; }
   const days = viewDates();
   const date = days.length > 1 ? days[weekendDay] : state.date;
   const weekday = date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase();
   if (days.length === 1 && isToday(date) && nowMins() >= PICKS_TOMORROW_FROM) {
     hide();
+    settled();
     const t = new Date(); t.setDate(t.getDate() + 1);
     const iso = isoDate(t);
     otherDateList(iso).then((next) => {
@@ -1456,6 +1489,7 @@ function renderPicks(list) {
     if (token !== _picksToken) return;
     showPicks(choosePicks(list, date),
       days.length > 1 ? `/ ${weekday}'S PICKS` : isToday(date) ? "/ TONIGHT'S PICKS" : `/ PICKS FOR ${weekday}`);
+    settled();
   });
 }
 function showPicks(picks, label) {
@@ -1993,7 +2027,7 @@ function openDrawer(a) {
     <div class="dr-meta">/ ${fmtDate(dateOf(a)).toUpperCase()}</div>
     <div class="dr-meta">/ ${esc(fmtTime(a.time).toUpperCase())}</div>
     ${a.holidayNote ? `<div class="dr-meta holiday">! ${esc(a.holidayNote.toUpperCase())}</div>` : ""}
-    <div class="dr-meta">/ ${esc(((a.place ? areaLabel(a) : a.area) || "DFW").toUpperCase())}</div>
+    <div class="dr-meta">/ ${esc(((a.place ? areaLabel(a) : fullArea(a.area)) || "DFW").toUpperCase())}</div>
     ${cardDesc(a) ? `<p class="dr-desc">${esc(cardDesc(a))}</p>` : ""}
     <div class="dr-meta">${costBadge(a)} ${a.sponsor ? `<span class="badge">SPONSORED · ${esc(a.sponsor.toUpperCase())}</span>` : ""}</div>
     <div class="modal-actions">
@@ -2320,11 +2354,40 @@ function goToWeekend() {
 
 /* On a phone, filters and districts open as bottom sheets over the page. */
 const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
+/* An open sheet owns one history entry, so Back closes it. _sheetLeaving is set
+   between history.back() and its popstate: Escape reaches two handlers in one
+   keypress, and a second back() would leave the site. */
+let _sheetLeaving = false;
+let _afterSheet = null;
 function syncSheets() {
   const open = isPhone() && (document.querySelector(".console").classList.contains("filters-open")
     || !el("districtPanel").hidden);
   el("sheetScrim").hidden = !open;
   document.body.classList.toggle("sheet-open", open);
+  if (_sheetLeaving) return;
+  const owned = !!(history.state && history.state.sheet);
+  if (open && !owned) history.pushState({ sheet: true }, "");
+  else if (!open && owned) { _sheetLeaving = true; history.back(); }
+}
+/* Run `fn` once the sheet's history entry is gone: going back restores that
+   entry's scroll position, which would undo a scroll made before it. */
+function afterSheet(fn) {
+  if (_sheetLeaving) _afterSheet = fn; else fn();
+}
+function sheetPopped() {
+  _sheetLeaving = false;
+  document.querySelector(".console").classList.remove("filters-open");
+  el("filtersToggle")?.setAttribute("aria-expanded", "false");
+  if (isPhone()) {
+    el("districtPanel").hidden = true;
+    el("radarJump").setAttribute("aria-expanded", "false");
+  }
+  el("sheetScrim").hidden = true;
+  document.body.classList.remove("sheet-open");
+  syncUrl();   // the entry underneath predates any filter picked in the sheet
+  const fn = _afterSheet;
+  _afterSheet = null;
+  if (fn) setTimeout(fn, 30);
 }
 function openFilters(open) {
   document.querySelector(".console").classList.toggle("filters-open", open);
@@ -2334,7 +2397,10 @@ function openFilters(open) {
 }
 function openDistrictPanel(open) {
   const p = el("districtPanel");
-  if (open) openFilters(false);
+  if (open) {
+    document.querySelector(".console").classList.remove("filters-open");
+    el("filtersToggle")?.setAttribute("aria-expanded", "false");
+  }
   p.hidden = !open;
   el("radarJump").setAttribute("aria-expanded", String(open));
   syncSheets();
@@ -2444,12 +2510,17 @@ function wireControls() {
   // brand.
   const consoleEl = document.querySelector(".console");
   el("filterSheetClose").onclick = () => openFilters(false);
-  el("filterShow").onclick = () => { openFilters(false); scrollToResults(); };
+  el("filterShow").onclick = () => { openFilters(false); afterSheet(scrollToResults); };
+  // everything that narrows the list, not just what this sheet shows
   el("filterClear").onclick = () => {
-    state.activeCats.clear(); state.vibes.clear(); state.city = null; render();
+    state.activeCats.clear(); state.vibes.clear();
+    state.city = null; state.district = null; state.freeOnly = false;
+    state.search = ""; el("searchInput").value = "";
+    render();
   };
   el("sheetScrim").onclick = () => { openFilters(false); openDistrictPanel(false); };
-  window.matchMedia("(max-width: 720px)").addEventListener?.("change", syncSheets);
+  _phoneScreen.addEventListener?.("change", () => { syncSheets(); fitLabels(); });
+  _tinyScreen.addEventListener?.("change", fitLabels);
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !el("sheetScrim").hidden) { openFilters(false); openDistrictPanel(false); }
   });
@@ -2523,7 +2594,10 @@ function wireControls() {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); exploreTonight(); }
     };
   });
+  if (history.state && history.state.sheet) history.replaceState(null, "");   // reloaded with a sheet open
   window.addEventListener("popstate", () => {
+    if (history.state && history.state.sheet) { _sheetLeaving = false; return; }   // Forward
+    if (_sheetLeaving || !el("sheetScrim").hidden) return sheetPopped();
     const p = new URLSearchParams(location.search);
     const e = p.get("e");
     if (history.state && history.state.drawer) {
@@ -2576,7 +2650,7 @@ function boot() {
       const p = el("districtPanel");
       if (p && !p.hidden) {
         openDistrictPanel(false);
-        if (isPhone()) scrollToResults();
+        if (isPhone()) afterSheet(scrollToResults);
       }
     },
     activeDistrict: () => state.district,
@@ -2598,5 +2672,6 @@ function boot() {
   setInterval(updateStatusCount, 60 * 1000);
   render();
   refreshLive();
+  setTimeout(settled, 3500);   // never hold the list for a feed that hangs
 }
 document.addEventListener("DOMContentLoaded", boot);

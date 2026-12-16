@@ -236,7 +236,9 @@
 <div class="sheet-scrim" id="sheetScrim" hidden></div>
 
 <!-- ============ EVENT GRID ============ -->
-<main>
+<!-- Held invisible until the picks know their height (settled() in app.js);
+     otherwise they land ~half a second in and push the list down under a thumb. -->
+<main class="booting">
   <!-- Seasonal hubs, in the markup so they are crawlable; renderSeason() in app.js hides them out of season. -->
   <nav class="season" id="season" aria-label="Holiday events">
     <a href="/things-to-do/christmas/" data-from="11-15" data-until="12-25">CHRISTMAS IN DFW ↗</a>

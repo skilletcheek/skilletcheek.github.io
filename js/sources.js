@@ -31,6 +31,7 @@ function _normalize(e) {
     sponsor: e.sponsor || null,
     image: e.image || null,          // optional artwork (duotone-treated in CSS)
     place: e.place || null,          // venue read from the description; display only
+    checkHours: !!e.checkHours,      // a repeating listing on a holiday
     // {name, url} of the host when the source knows it (city calendars). Read
     // only by updateSeo() in app.js; mirrors `organizer` from row() in
     // scripts/fetch_events.py, which writes it only when set.
@@ -278,6 +279,7 @@ function _fromRows(rows, date, source) {
       sponsor: r.sponsor || null,
       image: r.image || null,
       organizer: r.organizer || null,
+      checkHours: r.checkHours,
     }));
 }
 

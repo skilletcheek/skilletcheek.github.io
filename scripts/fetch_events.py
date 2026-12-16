@@ -3336,6 +3336,8 @@ def _hub_row(e, omit_venue=None, count=1, last=None, when=None):
     if slug != omit_venue:
         where = _html.escape(_display_area(f'{e["place"]}, {e["area"]}' if e.get("place") else e["area"]))
         bits.append(f'<a href="/venue/{slug}/">{where}</a>' if slug in _VENUE_PAGES else where)
+    if e.get("checkHours") and count == 1:
+        bits.append("check holiday hours")
     # The title goes to the show's own page when it has one, and the ticket
     # link moves beside it: internal links are what get event pages crawled.
     if ev in _EVENT_PAGES:
@@ -3470,6 +3472,66 @@ def _weekend_listing(events, sat) -> str:
     return intro + "\n" + "\n".join(sections)
 
 
+SEASON_CARDS_MAX = 8
+
+
+def _season_cards(events) -> str:
+    """Photo cards above a season hub's list: the longest-running and soonest
+    listings that have art of their own, one per title and one per image. City
+    calendar programs are left to the list. Styled here rather than in
+    _PAGE_CSS, which is in every generated page."""
+    civic = _city_calendar_hosts()
+    shows = {}
+    for e in events:
+        site = (e.get("organizer") or {}).get("url") or e.get("url") or ""
+        if urllib.parse.urlparse(site).netloc.removeprefix("www.") in civic:
+            continue
+        if not str(e.get("image") or "").startswith("https://"):
+            continue
+        shows.setdefault(e["name"].strip().lower(), []).append(e)
+    ranked = sorted(shows.values(),
+                    key=lambda g: (-len({e["date"] for e in g}),
+                                   min(e["date"] for e in g), g[0]["name"].lower()))
+    cards, images = [], set()
+    for group in ranked:
+        e = min(group, key=lambda r: r["date"])
+        if e["image"] in images:
+            continue
+        slug = _event_slug(e)
+        if slug in _EVENT_PAGES:
+            href, rel = f"/event/{slug}/", ""
+        elif str(e.get("url") or "").startswith(("http://", "https://")):
+            href, rel = e["url"], ' rel="noopener"'
+        else:
+            continue
+        images.add(e["image"])
+        last = max(r["date"] for r in group)
+        when = (_fmt_day(e["date"]) if last == e["date"]
+                else f'{_fmt_day(e["date"])} – {_fmt_day(last)}')
+        cards.append(
+            f'<a href="{_html.escape(href, quote=True)}"{rel}>'
+            f'<img src="{_html.escape(e["image"], quote=True)}" alt="" loading="lazy" '
+            'decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'"/>'
+            f'<strong>{_html.escape(e["name"])}</strong>'
+            f'<span>/ {_html.escape(when)}</span></a>')
+        if len(cards) == SEASON_CARDS_MAX:
+            break
+    if len(cards) < 4:
+        return ""
+    cards = cards[:len(cards) // 2 * 2]   # no orphan in a two-column grid
+    return ("""<style>
+.season-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 28px}
+@media(min-width:720px){.season-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.season-cards a{display:flex;flex-direction:column;gap:6px;text-decoration:none;border:1px solid rgba(255,255,255,.12);padding-bottom:10px}
+.season-cards a:hover{border-color:currentColor}
+.season-cards img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#101216;display:block}
+.season-cards strong,.season-cards span{padding:0 10px}
+.season-cards strong{color:#fff;font-size:.88rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.season-cards span{font:11px ui-monospace,monospace;color:#9aa0a6;margin-top:auto}
+</style>
+<div class="season-cards">""" + "".join(cards) + "</div>\n")
+
+
 def _season_listing(events, highlights) -> str:
     """A topic hub with `highlights` (the Christmas page): what is on each day.
 
@@ -3514,7 +3576,7 @@ def _season_listing(events, highlights) -> str:
     if not sections:
         return ""
     intro = f"<p>Jump to {' · '.join(jumps)}</p>\n" if jumps else ""
-    return intro + "\n".join(sections)
+    return _season_cards(events) + intro + "\n".join(sections)
 
 
 def _tonight_listing(events) -> str:
@@ -7160,6 +7222,48 @@ def drop_misfiled(rows):
     return out
 
 
+# City calendars post weekly programs on a repeating schedule and don't pull
+# them for holidays, so Christmas Day listed library story times.
+_CLOSED_DAYS = {"12-25", "01-01"}
+_HOLIDAY_DATES = {"12-24", "12-25", "12-31", "01-01"}
+_HOLIDAY_TITLE = re.compile(
+    r"\b(?:christmas|xmas|holiday|santa|lights|new year|nye|first day|polar|"
+    r"hanukkah|chanukah|kwanzaa)", re.I)
+_HOLIDAY_NAME_ONLY = re.compile(
+    r"^(?:christmas(?: eve| day)?|new year['\u2019]?s?(?: eve| day)?)"
+    r"(?:\s*[-\u2013(]?\s*(?:city )?(?:holiday|observed)\)?)*$", re.I)
+
+
+def holiday_rules(rows):
+    """What a holiday does to a day's listings.
+
+    From a city calendar: a row that is only the holiday's name is dropped, and
+    on Christmas Day and New Year's Day so is any program whose title says
+    nothing about the holiday. From any source: a listing that repeats on four
+    or more dates is a schedule, not a promise, so on the four holiday dates it
+    gets `checkHours`, which the site shows as "check hours before you go"."""
+    civic = _city_calendar_hosts()
+    key = lambda r: (r["name"].strip().lower(), r.get("area") or "")
+    dates = {}
+    for r in rows:
+        dates.setdefault(key(r), set()).add(r["date"])
+    out = []
+    for r in rows:
+        org = r.get("organizer") or {}
+        host = urllib.parse.urlparse(org.get("url") or r.get("url") or "").netloc
+        city_row = (str(org.get("name") or "").startswith("City of ")
+                    or host.removeprefix("www.") in civic)
+        day, name = r["date"][5:], r["name"].strip()
+        if city_row and _HOLIDAY_NAME_ONLY.match(name):
+            continue
+        if city_row and day in _CLOSED_DAYS and not _HOLIDAY_TITLE.search(name):
+            continue
+        if day in _HOLIDAY_DATES and len(dates[key(r)]) >= 4:
+            r["checkHours"] = True
+        out.append(r)
+    return out
+
+
 _SEASON_MONTHS = {"spring": (2, 3, 4, 5, 6), "summer": (5, 6, 7, 8, 9),
                   "fall": (8, 9, 10, 11), "autumn": (8, 9, 10, 11)}
 
@@ -7267,6 +7371,10 @@ def main():
     before = len(unique)
     unique = [r for r in unique if not is_not_event(r)]
     print(f"listings: dropped {before - len(unique)} parking, suite and closure rows")
+    before = len(unique)
+    unique = holiday_rules(unique)
+    print(f"listings: dropped {before - len(unique)} city programs on holidays, "
+          f"{sum(1 for r in unique if r.get('checkHours'))} rows marked check hours")
     refiled = 0
     for r in unique:
         cat = refile_category(r)

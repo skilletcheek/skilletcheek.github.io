@@ -168,6 +168,27 @@ def test_stale_month():
     assert not w("2026-12-16", "Walk through the March of the Toys")
 
 
+def test_holidays():
+    def r(name, date, city=True):
+        out = {"name": name, "date": date, "area": "Somewhere, Lancaster",
+               "url": "https://example.com/x"}
+        if city:
+            out["organizer"] = {"name": "City of Lancaster", "url": "https://lancaster-tx.com/"}
+        return out
+    kept = lambda rows: [x["name"] for x in F.holiday_rules(rows)]
+    check("story time on Christmas", kept([r("Toddler Story Time", "2026-12-25")]), [])
+    check("story time on Dec 23", kept([r("Toddler Story Time", "2026-12-23")]), ["Toddler Story Time"])
+    check("holiday event on Christmas", kept([r("Christmas Lights Walk", "2026-12-25")]), ["Christmas Lights Walk"])
+    check("first day hike", kept([r("First Day Hike", "2027-01-01")]), ["First Day Hike"])
+    check("bare holiday name", kept([r("Christmas Day", "2026-12-25"), r("New Year's Day Holiday", "2027-01-01"),
+                                     r("Christmas Eve (Observed)", "2026-12-24")]), [])
+    check("ticketed show on Christmas", kept([r("Lincoln Jesser", "2026-12-25", False)]), ["Lincoln Jesser"])
+    check("non-city bare name", kept([r("New Year's Eve", "2026-12-31", False)]), ["New Year's Eve"])
+    run_ = F.holiday_rules([r("Forces at Play", f"2026-12-{d}", False) for d in (22, 23, 25, 26)])
+    check("repeating listing flagged on the holiday only",
+          [x["date"] for x in run_ if x.get("checkHours")], ["2026-12-25"])
+
+
 def test_misfiled():
     def r(name, area, time, url="https://seatgeek.com/x"):
         return {"name": name, "area": area, "date": "2026-12-20", "time": time, "url": url}
@@ -257,6 +278,7 @@ def test_price_and_directions():
 def main():
     test_dallas_today()
     test_misfiled()
+    test_holidays()
     test_event_actions()
     test_stale_month()
     test_successor()
