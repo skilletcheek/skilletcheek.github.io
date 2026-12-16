@@ -316,6 +316,21 @@ DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-cultural-arts-department-presents-an-evening-of-elegance-sounds-of-
+ the-season-a-chamber-music-concert|211-e-pleasant-run-rd-desoto|07-00-pm-2
+ 026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T010000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:The Cultural Arts Department Presents: An Evening of Elegance\, Sou
+ nds of the Season\, A Chamber Music Concert
+LOCATION:211 E Pleasant Run Rd. · DeSoto
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-cultural-arts-departm
+ ent-presents-an-evening-of-elegance-sounds-of-the-season-a-chamber-music-c
+ oncert%7C211-e-pleasant-run-rd-desoto%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-symphony-orchestra|morton-meyerson-symphony-center-dallas|7-30-p
  m-2026-12-18@letsdoitdallas.com
 DTSTAMP:20261219T013000Z
@@ -327,6 +342,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=dallas-symphony-orchestra
  %7Cmorton-meyerson-symphony-center-dallas%7C7-30-pm
 DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
  las.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:lucky-poets-open-mic|100-james-collins-boulevard-duncanville|07-30-pm-2
+ 026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T013000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Lucky Poets Open Mic
+LOCATION:100 James Collins Boulevard · Duncanville
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=lucky-poets-open-mic%7C10
+ 0-james-collins-boulevard-duncanville%7C07-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:michael-martin-murphey|arlington-music-hall-arlington|7-30-pm-2026-12-1
@@ -1645,6 +1672,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-01&e=r-b-only-live-dallas-tx%7
  Chouse-of-blues-dallas-dallas%7C8-00-pm
 DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:max-dean-b2b-luke-dean-18-and-over-|silo-dallas|9-00-pm-2027-01-01@lets
+ doitdallas.com
+DTSTAMP:20270102T030000Z
+DTSTART:20270102T030000Z
+DTEND:20270102T060000Z
+SUMMARY:Max Dean b2b Luke Dean (18 and Over)
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=max-dean-b2b-luke-dean-18
+ -and-over-%7Csilo-dallas%7C9-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:chris-cagle-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-01@let
