@@ -9,30 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:musical-story-time-adventures|1400-main-street-suite-130-southlake|10-4
- 5-am-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261216T164500Z
-DTSTART:20261216T164500Z
-DTEND:20261216T194500Z
-SUMMARY:Musical Story Time Adventures
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=musical-story-time-advent
- ures%7C1400-main-street-suite-130-southlake%7C10-45-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
-UID:preschool-open-play|1400-main-street-suite-130-southlake|11-15-am-2026-
- 12-16@letsdoitdallas.com
-DTSTAMP:20261216T171500Z
-DTSTART:20261216T171500Z
-DTEND:20261216T201500Z
-SUMMARY:Preschool Open Play
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=preschool-open-play%7C140
- 0-main-street-suite-130-southlake%7C11-15-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
 UID:baby-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-12-2
  2@letsdoitdallas.com
 DTSTAMP:20261222T160000Z

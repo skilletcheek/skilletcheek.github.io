@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:turbo-toddlers-storytime-18-months-3-years-|desoto|10-30-am-2026-12-16@
- letsdoitdallas.com
-DTSTAMP:20261216T163000Z
-DTSTART:20261216T163000Z
-DTEND:20261216T193000Z
-SUMMARY:Turbo Toddlers Storytime (18 Months - 3 Years)
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=turbo-toddlers-storytime-
- 18-months-3-years-%7Cdesoto%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:medicare-information-session-special-date|211-e-pleasant-run-rd-suite-c
  -desoto|11-00-am-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261216T170000Z
@@ -141,17 +129,6 @@ SUMMARY:Computer Classes for Adults - Computer Refresher
 LOCATION:211 E. Pleasant Run Rd. · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-23&e=computer-classes-for-adul
  ts-computer-refresher%7C211-e-pleasant-run-rd-desoto%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-day|desoto|see-details-2026-12-25@letsdoitdallas.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Christmas Day
-LOCATION:DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-25&e=christmas-day%7Cdesoto%7C
- see-details
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 BEGIN:VEVENT
