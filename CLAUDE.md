@@ -220,6 +220,18 @@ real dates, add them to `run_schedules` in `feeds.json`. Later days go in
 Event pages show the price and a Directions link; search treats "christmas"
 and "holiday" as one word.
 
+Since 2026-12-16, on the homepage: an unfiltered list folds **places open all
+day** and **daytime city-calendar programs** into one row each
+(`splitFolds()`; any search or filter unfolds them). On a phone, FILTERS and
+DISTRICTS open as **bottom sheets** (`openFilters()`, `openDistrictPanel()`);
+in the page flow both opened below the fold and looked broken. The first quick
+button reads TODAY until 4 PM (`todayWord()`). Picks treat a portrait or square
+image as a flyer and score it down (`measurePickArt()`). A listing with no
+description gets "more at this venue" and "also that night" in its drawer
+(`fillThinDrawer()`). SAVED has no date or filter controls, so no filter
+applies to it. Event pages have Save and Add to calendar (`_event_actions()` +
+`js/share.js`); Save writes the same `rjdd:faves` keys as `toggleFav()`.
+
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
 `history.state` through. **Search also lists matches on other dates**
@@ -382,7 +394,8 @@ venue-token equality-or-subset AND start times within 90 minutes.
   Dallas; dropped only with a same-minute, shared-title twin at the real club)
   and `blocked_listings` (a source still publishing a show that is over). The
   log prints `SEASON CHECK:` for descriptions that say "this summer" out of
-  season; those are for a person to check.
+  season or "through September" in the months after it; those are for a person
+  to check.
 - Every clause is load-bearing. Dropping the title-token check merged two
   different comedians playing the same room at the same nominal time.
 - **Seasonal words are not a shared title word, since 2026-12-01.**

@@ -1006,7 +1006,7 @@ body.drawer-open { overflow: hidden; }
     font-family: var(--mono); font-size: 11px; letter-spacing: .08em;
   }
   .filters-toggle.on, .console.filters-open .filters-toggle { color: var(--em); border-color: var(--em-dim); }
-  .console:not(.filters-open) > .chips-row { display: none; }
+  .console:not(.filters-open) .filter-sheet { display: none; }
   .onnow-head { min-height: 44px; cursor: pointer; }
   .onnow-head::after { content: "+"; margin-left: auto; }
   .onnow.open .onnow-head::after { content: "−"; }
@@ -1119,3 +1119,66 @@ body.drawer-open { overflow: hidden; }
 
 .far-note[hidden] { display: none; }
 .far-note span { line-height: 1.5; }
+
+/* ---- bottom sheets (phones): filters and districts ------------------------
+   Both used to open in the flow of the page, below the bottom of the screen:
+   the Districts button looked dead and a filter tap showed no result. */
+.filter-sheet { display: contents; }
+.sheet-head, .sheet-foot, .sheet-scrim { display: none; }
+@media (max-width: 720px) {
+  .sheet-scrim:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 140; background: rgba(0, 0, 0, .65); }
+  body.sheet-open { overflow: hidden; }
+  .console.filters-open .filter-sheet, .district-panel:not([hidden]) {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 150;
+    max-height: 82vh; max-height: 82dvh; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--bg-2); border-top: 1px solid var(--em-dim); border-bottom: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .sheet-head, .district-panel-head {
+    display: flex; justify-content: space-between; align-items: center;
+    position: sticky; top: 0; z-index: 2; background: var(--bg-2);
+    padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--line);
+  }
+  .sheet-head .row-label { width: auto; }
+  .filter-sheet .chips-row { flex-wrap: wrap; }
+  .filter-sheet .chips-row .row-label { width: 100%; }
+  .filter-sheet .chips-row .filters {
+    flex-wrap: wrap; overflow: visible; width: 100%; margin: 0; padding: 0;
+    -webkit-mask-image: none; mask-image: none;
+  }
+  .sheet-foot {
+    display: flex; gap: 8px; position: sticky; bottom: 0; z-index: 2;
+    background: var(--bg-2); border-top: 1px solid var(--line);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  }
+  .sheet-foot .btn { min-height: 48px; }
+  .sheet-foot .btn.primary { flex: 1; }
+}
+
+/* folded groups above the day's list */
+.fold-row { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  min-height: 48px; padding: 0 var(--pad); cursor: pointer; background: var(--bg-2); border: 0; border-radius: 0;
+  color: var(--white); font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-align: left; }
+.fold-row i { font-style: normal; color: var(--em); flex: none; }
+.fold-row:hover { color: var(--em); }
+@media (max-width: 660px) {
+  .card.compact { min-height: 0; padding: 14px 16px; gap: 8px; }
+  .card.compact .desc { display: none; }
+  .card.compact .card-foot { padding-top: 0; }
+  .card.compact h3 { font-size: 17px; }
+}
+
+/* drawer: related events under a listing with no description */
+.dr-more h3 { font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: .14em; color: var(--em); margin: 28px 0 6px; }
+.dr-row { display: block; width: 100%; min-height: 48px; padding: 10px 0; cursor: pointer; text-align: left;
+  background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
+  color: var(--white); font-family: var(--body); font-size: 14px; line-height: 1.35; }
+.dr-row span { display: block; margin-bottom: 3px; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; color: var(--silver); }
+.dr-row:hover { color: var(--em); }
+
+/* Saved is its own view: no date or filter controls, and an obvious way out */
+.saved-head { display: flex; align-items: center; gap: 16px; padding: 14px var(--pad); border-bottom: 1px solid var(--line); }
+.saved-head[hidden] { display: none; }
+.saved-head .btn { min-height: 44px; }
+.saved-head h2 { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; color: var(--em); }
+body.saved-view :is(.console, .season, .onnow, .skybar, #freeToggle, #soonToggle, #radarJump, #sort) { display: none; }

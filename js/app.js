@@ -526,7 +526,7 @@ function _typoKind(a, b) {
 }
 function searchQuery() {
   let raw = state.search.trim().toLowerCase();
-  if (!raw) return "";
+  if (!raw || state.favesOnly) return "";   // Saved shows everything saved
   // "jazz tonight" is a search for jazz; the day is already picked above
   raw = raw.replace(/\s+(tonight|today)$/, "").replace(/^(tonight|today)\s+(?=\S)/, "");
   if (_fixed.raw === raw) return _fixed.q;
@@ -553,12 +553,16 @@ function searchQuery() {
 function applyFilters(list) {
   const q = searchQuery();
   let out = list.slice();
+  // Saved has no filter controls on screen, so no filter may hide anything in it
+  if (state.favesOnly) {
+    return out.filter((a) => state.faves.has(uid(a)))
+      .sort((a, b) => String(a._day).localeCompare(String(b._day)) || timeSortKey(a) - timeSortKey(b));
+  }
   if (state.activeCats.size) out = out.filter((a) => state.activeCats.has(a.cat));
   if (state.district) out = out.filter((a) => RADAR.districtOf(a) === state.district);
   if (state.city) out = out.filter((a) => cityOf(a) === state.city);
   for (const v of state.vibes) out = out.filter((a) => VIBES[v].test(a));
   if (state.freeOnly) out = out.filter((a) => a.cost === 0);
-  if (state.favesOnly) out = out.filter((a) => state.faves.has(uid(a)));
   if (q) out = out.filter((a) =>
     matchesQuery(`${a.name} ${a.desc} ${a.area} ${(CATEGORIES[a.cat] || {}).label || ""}`, q));
   out.sort((a, b) => {
@@ -741,6 +745,8 @@ function cardHtml(a, i) {
   const c = CATEGORIES[a.cat] || { label: "Event" };
   const fav = state.faves.has(uid(a));
   const sponsored = a.source === "sponsored" || a.sponsor;
+  // no photo and nothing to read: a shorter card on a phone
+  const compact = !sponsored && !a.image && !cardDesc(a);
   const live = isLiveNow(a);
   const districtSlug = RADAR.districtOf(a);
   const dLabel = districtSlug ? (DISTRICTS.find((d) => d.slug === districtSlug) || {}).label : null;
@@ -750,7 +756,7 @@ function cardHtml(a, i) {
     ? `<div class="card-thumb"><img src="${esc(thumbUrl(a.image, 200))}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.parentElement.remove()"></div>`
     : "";
   return `
-    <article class="card ${sponsored ? "sponsored" : ""}" data-id="${esc(cardKey(a))}"
+    <article class="card ${sponsored ? "sponsored" : ""}${compact ? " compact" : ""}" data-id="${esc(cardKey(a))}"
              style="--d:${Math.min((i || 0) * 40, 400)}ms">
       <div class="card-toprow">
         <span class="idx">(${String((i || 0) + 1).padStart(2, "0")})</span>
@@ -783,6 +789,40 @@ function cardHtml(a, i) {
         </div>
       </div>
     </article>`;
+}
+
+/* ---- folded groups ---------------------------------------------------------
+   A weekday is ~130 listings, and a third of them are museums that are open
+   every day or daytime programs from a city calendar. Unfiltered, each kind
+   is one row above the list until tapped. Any search or filter unfolds them. */
+const openFolds = new Set();
+function isCityProgram(a) {
+  return /^City of /i.test((a.organizer && a.organizer.name) || "")
+    && !["festival", "music", "market"].includes(a.cat)
+    && parseTimeToMinutes(a.time) < 17 * 60;
+}
+function splitFolds(list, q) {
+  const plain = !q && !state.favesOnly && !state.activeCats.size && !state.vibes.size
+    && !state.freeOnly && !state.district && !state.city && state.sort === "time";
+  if (!plain) return { main: list, folds: [] };
+  const folds = [
+    { key: "places", label: "PLACES OPEN ALL DAY",
+      items: weekendTabbed(q) ? [] : list.filter((a) => isAllDayPlace(a) && parseTimeToMinutes(a.time) < 17 * 60) },
+    { key: "programs", label: "CITY CLASSES & PROGRAMS", items: list.filter(isCityProgram) },
+  ].filter((f) => f.items.length >= 3);
+  const gone = new Set(folds.flatMap((f) => f.items));
+  const main = list.filter((a) => !gone.has(a));
+  // never fold a thin day down to almost nothing
+  return main.length >= 5 ? { main, folds } : { main: list, folds: [] };
+}
+function foldsHtml(folds) {
+  return folds.map((f) => {
+    const open = openFolds.has(f.key);
+    return `<button type="button" class="fold-row" data-fold="${f.key}" aria-expanded="${open}">
+        <span>${f.items.length} ${f.label}</span><i>${open ? "− HIDE" : "+ SHOW"}</i>
+      </button>${open ? f.items.map((a, i) => cardHtml(a, i)).join("")
+        + `<div class="card-filler" aria-hidden="true"></div>`.repeat((currentGridCols() - f.items.length % currentGridCols()) % currentGridCols()) : ""}`;
+  }).join("");
 }
 
 /* Mirrors the two breakpoints on .grid in css/styles.css (1020px, 660px) --
@@ -839,6 +879,14 @@ function wireGridDelegation() {
     subscribe(form);
   });
   grid.addEventListener("click", (e) => {
+    const fold = e.target.closest("[data-fold]");
+    if (fold) {
+      const k = fold.dataset.fold;
+      openFolds.has(k) ? openFolds.delete(k) : openFolds.add(k);
+      render();
+      el("grid").querySelector(`[data-fold="${k}"]`)?.focus({ preventScroll: true });
+      return;
+    }
     const cardEl = e.target.closest(".card");
     if (!cardEl) return;
     const item = gridIndex.get(cardEl.dataset.id);
@@ -865,6 +913,8 @@ function updateJumpTonight(on) {
 
 function render() {
   if (el("jumpTonight")) el("jumpTonight").hidden = true;
+  document.body.classList.toggle("saved-view", state.favesOnly);
+  el("savedHead").hidden = !state.favesOnly;
   el("dateDisplay").textContent = viewLabel();
   el("datePicker").value = isoDate(state.date);
   buildFilters();
@@ -911,8 +961,9 @@ function render() {
   const paid = sponsored.filter((s) => !s.house);
   const house = sponsored.filter((s) => s.house);
   const { shown, folded } = weekendSplit(organic, q);
-  const list = [...paid, ...shown];
-  const total = list.length;                 // the ad is not an event; don't count it
+  const { main, folds } = splitFolds(shown, q);
+  const list = [...paid, ...main];
+  const total = paid.length + shown.length;  // the ad is not an event; don't count it
   // and don't run it at all on a day with nothing to advertise against
   if (house.length && total) list.splice(Math.min(HOUSE_AD_SLOT, list.length), 0, ...house);
   el("count").innerHTML = state.loadingLive
@@ -981,14 +1032,14 @@ function render() {
       if (t < 21 * 60) return "/ TONIGHT";
       return "/ LATE NIGHT";
     };
-    const useBreaks = state.sort === "time" && list.length > 9;
+    const useBreaks = state.sort === "time" && total > 9;
     const cols = currentGridCols();
     // Pads whatever group just closed out to a full row, so a trailing 1 or 2
     // cards don't leave the grid's own gap color showing through an
     // otherwise-empty tile. No-ops on a group that already divides evenly, or
     // before the very first header (groupCount still 0).
     const padGroup = (n) => { if (n % cols) return `<div class="card-filler" aria-hidden="true"></div>`.repeat(cols - (n % cols)); return ""; };
-    let html = "", lastPart = null, lastDay = null, groupCount = 0;
+    let html = foldsHtml(folds), lastPart = null, lastDay = null, groupCount = 0;
     const perDay = {};
     for (const a of organic) if (a._day) perDay[a._day] = (perDay[a._day] || 0) + 1;
     list.forEach((a, i) => {
@@ -1055,6 +1106,11 @@ function render() {
   // Category, city and vibe live behind this button on a phone, so it has to
   // say when one of them is on.
   const tucked = state.activeCats.size + state.vibes.size + (state.city ? 1 : 0);
+  const filterShow = el("filterShow");
+  if (filterShow) {
+    const n = total + folded;
+    filterShow.textContent = n ? `SHOW ${n} ${n === 1 ? "EVENT" : "EVENTS"}` : "NO EVENTS MATCH";
+  }
   const filtersToggle = el("filtersToggle");
   if (filtersToggle) {
     filtersToggle.textContent = tucked ? `FILTERS (${tucked})` : "FILTERS";
@@ -1070,7 +1126,7 @@ function render() {
     ? `◎ ${esc(state.district.replace(/-/g, " ").toUpperCase())} ✕`
     : "◎ DISTRICTS";
   updateStatusCount();
-  updateSeo(list.filter((a) => !a.house));
+  updateSeo([...paid, ...shown]);
   // A shared ?e= link. Held until the event actually exists in the day's list —
   // live feeds land after the first render, so the target often isn't there yet.
   if (state.pendingEvent) {
@@ -1304,13 +1360,41 @@ async function renderOtherDates(q) {
    over venues and categories. Shown only on an unfiltered single day. -------- */
 const PICKS_MAX = 4;
 const PICK_CAT = { music: 3, comedy: 3, arts: 2, sports: 2, nightlife: 2, festival: 2, food: 2, market: 1, outdoors: 0, family: -3 };
-const PICK_NOT_A_NIGHT_OUT = /\b(teen[sz]?|seniors?|story ?time|ages?|kids?|youth|toddlers?|bab(y|ies)|librar(y|ies)|camp|class(es)?|workshop|grade|meeting|after[- ]?school|open mic|tour)\b/i;
+const PICK_NOT_A_NIGHT_OUT = /\b(lectures?|seminars?|webinars?|info(rmation)? sessions?|neuroscience|medicare|support group|networking|book club|orientation|town hall|teen[sz]?|seniors?|story ?time|ages?|kids?|youth|toddlers?|bab(y|ies)|librar(y|ies)|camp|class(es)?|workshop|grade|meeting|after[- ]?school|open mic|tour)\b/i;
+/* A portrait or square image is nearly always a flyer, and a flyer cropped to
+   16:9 is unreadable. The shape is only known once the image loads, so
+   renderPicks() measures the leading candidates first. */
+const _pickShape = new Map();   // image url -> Promise; resolved value kept in _flyers
+const _flyers = new Set();
+function measurePickArt(list) {
+  const todo = list
+    .filter((a) => a.image)
+    .map((a) => ({ a, s: pickScore(a) }))
+    .filter((x) => x.s >= 4)
+    .sort((x, y) => y.s - x.s)
+    .slice(0, 12)
+    .map(({ a }) => {
+      if (!_pickShape.has(a.image)) {
+        _pickShape.set(a.image, new Promise((done) => {
+          const img = new Image();
+          img.onload = () => {
+            if (img.naturalWidth < img.naturalHeight * 1.2) _flyers.add(a.image);
+            done();
+          };
+          img.onerror = done;
+          img.src = thumbUrl(a.image, 520);
+        }));
+      }
+      return _pickShape.get(a.image);
+    });
+  return Promise.race([Promise.all(todo), new Promise((r) => setTimeout(r, 1200))]);
+}
 function pickScore(a) {
   const t = parseTimeToMinutes(a.time);
   let s = PICK_CAT[a.cat] ?? 0;
   if (t >= 17 * 60 && t <= 23 * 60) s += 3;
   if (a.url && sellsTickets(a)) s += 3;
-  if (a.image) s += 2;
+  if (a.image) s += _flyers.has(a.image) ? -3 : 2;
   if (a.cost != null) s += 1;
   if (PICK_NOT_A_NIGHT_OUT.test(`${a.name} ${a.area}`)) s -= 9;
   if (/^City of /i.test((a.organizer && a.organizer.name) || "")) s -= 6;
@@ -1361,13 +1445,18 @@ function renderPicks(list) {
     const t = new Date(); t.setDate(t.getDate() + 1);
     const iso = isoDate(t);
     otherDateList(iso).then((next) => {
-      if (token !== _picksToken) return;
-      showPicks(choosePicks(next, t).map((a) => ({ ...a, _day: iso })), "/ TOMORROW'S PICKS");
+      measurePickArt(next).then(() => {
+        if (token !== _picksToken) return;
+        showPicks(choosePicks(next, t).map((a) => ({ ...a, _day: iso })), "/ TOMORROW'S PICKS");
+      });
     });
     return;
   }
-  showPicks(choosePicks(list, date),
-    days.length > 1 ? `/ ${weekday}'S PICKS` : isToday(date) ? "/ TONIGHT'S PICKS" : `/ PICKS FOR ${weekday}`);
+  measurePickArt(list).then(() => {
+    if (token !== _picksToken) return;
+    showPicks(choosePicks(list, date),
+      days.length > 1 ? `/ ${weekday}'S PICKS` : isToday(date) ? "/ TONIGHT'S PICKS" : `/ PICKS FOR ${weekday}`);
+  });
 }
 function showPicks(picks, label) {
   const box = el("picks");
@@ -1441,7 +1530,15 @@ function updateOnNowArrows() {
   rail.classList.toggle("has-more", overflows);
 }
 
+/* "Tonight" at 10 AM is wrong: the list under it opens on a story time. */
+function todayWord() {
+  const h = new Date().getHours();
+  return h >= 16 || h < 5 ? "TONIGHT" : "TODAY";
+}
 function updateQuickButtons() {
+  const word = todayWord();
+  document.querySelector('.quick [data-quick="today"]').textContent = word;
+  if (el("skyTonight")) el("skyTonight").textContent = word;
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const sel = new Date(state.date); sel.setHours(0, 0, 0, 0);
   const diff = Math.round((sel - today) / 86400000);
@@ -1825,8 +1922,65 @@ function canonicalForEvent(a) {
   });
 }
 
+/* A listing with no description is a title and a black screen. Fill it with
+   what else is at that venue and what else is on that night in that city. */
+let _drMoreToken = 0;
+async function fillThinDrawer(a) {
+  const token = ++_drMoreToken;
+  const box = el("drMore");
+  if (!box) return;
+  const venueKey = (area) => {
+    const [v] = splitArea(area);
+    return v && isRealVenue(v) ? _canonicalVenue(v) : null;
+  };
+  const venue = venueKey(a.area), here = isoDate(dateOf(a)), today = isoDate(new Date());
+  const [rows, night] = await Promise.all([allFeedRows(), otherDateList(here)]);
+  if (token !== _drMoreToken || !document.contains(box)) return;
+  const atVenue = [], seen = new Set([a.name.toLowerCase()]);
+  if (venue) {
+    const upcoming = rows
+      .map((r) => ({ r, iso: r.date || r.dateISO }))
+      .filter((x) => x.iso && x.iso >= today && venueKey(x.r.area) === venue)
+      .sort((x, y) => x.iso.localeCompare(y.iso));
+    for (const x of upcoming) {
+      const k = String(x.r.name || "").toLowerCase();
+      if (seen.has(k) || atVenue.length === 4) continue;
+      seen.add(k);
+      atVenue.push({ name: x.r.name, iso: x.iso, time: x.r.time });
+    }
+  }
+  const city = cityOf(a);
+  const nearby = night
+    .filter((b) => b.source !== "curated" && city && cityOf(b) === city && !seen.has(b.name.toLowerCase()))
+    .filter((b) => { const t = parseTimeToMinutes(b.time); return t >= 16 * 60 && t < 24 * 60; })
+    .sort((x, y) => pickScore(y) - pickScore(x))
+    .filter((b) => !seen.has(b.name.toLowerCase()) && seen.add(b.name.toLowerCase()))
+    .slice(0, 4)
+    .map((b) => ({ name: b.name, iso: here, time: b.time }));
+  const short = (iso) => {
+    const [y, m, d] = iso.split("-").map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }).toUpperCase();
+  };
+  const all = [...atVenue, ...nearby];
+  const row = (x) => `<button type="button" class="dr-row" data-i="${all.indexOf(x)}">
+      <span>${short(x.iso)} · ${esc(fmtTime(x.time || "").toUpperCase())}</span>${esc(x.name)}</button>`;
+  box.innerHTML =
+    (atVenue.length ? `<h3>/ MORE AT THIS VENUE</h3>${atVenue.map(row).join("")}` : "") +
+    (nearby.length ? `<h3>/ ALSO THAT NIGHT IN ${esc(city.toUpperCase())}</h3>${nearby.map(row).join("")}` : "");
+  box.onclick = (e) => {
+    const b = e.target.closest(".dr-row");
+    if (!b) return;
+    const x = all[+b.dataset.i];
+    otherDateList(x.iso).then((list) => {
+      const item = list.find((i) => i.name === x.name && i.time === x.time) || list.find((i) => i.name === x.name);
+      if (item) openDrawer({ ...item, _day: x.iso });
+    });
+  };
+}
+
 function openDrawer(a) {
-  drawerOpener = document.activeElement;
+  // moving between events inside the drawer keeps the original opener
+  if (!el("modal").classList.contains("open")) drawerOpener = document.activeElement;
   const c = CATEGORIES[a.cat] || { label: "Event" };
   const mapQ = encodeURIComponent(a.place ? `${a.place} ${a.area}` : `${a.name} ${a.area}`);
   const outUrl = withAffiliate(a.url);
@@ -1850,7 +2004,9 @@ function openDrawer(a) {
       <button class="btn" id="icsBtn">ADD TO CALENDAR</button>
       <button class="btn" id="shareBtn">SHARE</button>
       <button class="btn ${state.faves.has(uid(a)) ? "primary" : ""}" id="modalFav">${state.faves.has(uid(a)) ? "♥ SAVED" : "♡ SAVE"}</button>`}
-    </div>`;
+    </div>
+    ${isHouseAd || cardDesc(a) ? "" : `<div class="dr-more" id="drMore"></div>`}`;
+  fillThinDrawer(a);
   const modal = el("modal");
   modal.classList.add("open");
   document.body.classList.add("drawer-open");
@@ -1866,6 +2022,7 @@ function openDrawer(a) {
   setCanonical(_HOME_CANONICAL);
   if (!isHouseAd) canonicalForEvent(a);
   const panel = modal.querySelector(".modal-panel");
+  panel.scrollTop = 0;
   panel.onkeydown = (e) => trapFocus(panel, e);
   el("modalClose").focus();
   if (isHouseAd) {
@@ -2161,6 +2318,33 @@ function goToWeekend() {
   refreshLive();
 }
 
+/* On a phone, filters and districts open as bottom sheets over the page. */
+const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
+function syncSheets() {
+  const open = isPhone() && (document.querySelector(".console").classList.contains("filters-open")
+    || !el("districtPanel").hidden);
+  el("sheetScrim").hidden = !open;
+  document.body.classList.toggle("sheet-open", open);
+}
+function openFilters(open) {
+  document.querySelector(".console").classList.toggle("filters-open", open);
+  el("filtersToggle")?.setAttribute("aria-expanded", String(open));
+  if (open) el("districtPanel").hidden = true;
+  syncSheets();
+}
+function openDistrictPanel(open) {
+  const p = el("districtPanel");
+  if (open) openFilters(false);
+  p.hidden = !open;
+  el("radarJump").setAttribute("aria-expanded", String(open));
+  syncSheets();
+  if (open && !isPhone()) p.scrollIntoView({ block: "nearest" });
+}
+function scrollToResults() {
+  const t = document.querySelector(".toolbar");
+  if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 60 });
+}
+
 /* "LIVE IN DALLAS — EXPLORE TONIGHT" CTA: clear filters, jump to today,
    and scroll the full event list into view. */
 function exploreTonight() {
@@ -2222,7 +2406,12 @@ function wireControls() {
     state.vibes.has("next2h") ? state.vibes.delete("next2h") : state.vibes.add("next2h");
     render();
   };
-  el("faveToggle").onclick = () => { state.favesOnly = !state.favesOnly; render(); };
+  el("faveToggle").onclick = () => {
+    state.favesOnly = !state.favesOnly;
+    render();
+    if (state.favesOnly) window.scrollTo(0, 0);
+  };
+  el("savedBack").onclick = () => { state.favesOnly = false; render(); };
   document.querySelectorAll(".quick button").forEach((b) => {
     b.onclick = () => {
       const q = b.dataset.quick; const t = new Date();
@@ -2254,16 +2443,22 @@ function wireControls() {
   // this already knows a filter is on and wants to change it, not re-meet the
   // brand.
   const consoleEl = document.querySelector(".console");
-  const openFilters = (open) => {
-    consoleEl.classList.toggle("filters-open", open);
-    el("filtersToggle")?.setAttribute("aria-expanded", String(open));
+  el("filterSheetClose").onclick = () => openFilters(false);
+  el("filterShow").onclick = () => { openFilters(false); scrollToResults(); };
+  el("filterClear").onclick = () => {
+    state.activeCats.clear(); state.vibes.clear(); state.city = null; render();
   };
+  el("sheetScrim").onclick = () => { openFilters(false); openDistrictPanel(false); };
+  window.matchMedia("(max-width: 720px)").addEventListener?.("change", syncSheets);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !el("sheetScrim").hidden) { openFilters(false); openDistrictPanel(false); }
+  });
   const filtersToggle = el("filtersToggle");
   if (filtersToggle) filtersToggle.onclick = () => openFilters(!consoleEl.classList.contains("filters-open"));
   el("skyFilters").onclick = () => {
     if (!consoleEl) return;
     openFilters(true);
-    consoleEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (!isPhone()) consoleEl.scrollIntoView({ behavior: "smooth", block: "start" });
   };
   /* On a phone the OPEN NOW rail is its heading until tapped: open, it is
      ~190px of cards between the visitor and the day's list. */
@@ -2311,10 +2506,6 @@ function wireControls() {
      now opens the same ranked list in place, right where the toolbar already
      is. The full radar section further down stays as a visual feature. */
   const districtPanel = el("districtPanel");
-  const openDistrictPanel = (open) => {
-    districtPanel.hidden = !open;
-    el("radarJump").setAttribute("aria-expanded", String(open));
-  };
   el("radarJump").onclick = () => openDistrictPanel(districtPanel.hidden);
   el("districtPanelClose").onclick = () => openDistrictPanel(false);
   document.addEventListener("click", (e) => {
@@ -2383,7 +2574,10 @@ function boot() {
       // the filtered feed is the payoff, not the list it came from. A no-op
       // if it's already closed (e.g. picked from the full radar section).
       const p = el("districtPanel");
-      if (p && !p.hidden) { p.hidden = true; el("radarJump").setAttribute("aria-expanded", "false"); }
+      if (p && !p.hidden) {
+        openDistrictPanel(false);
+        if (isPhone()) scrollToResults();
+      }
     },
     activeDistrict: () => state.district,
   });

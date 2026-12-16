@@ -147,6 +147,27 @@ def test_dallas_today():
     assert src.count("datetime.now(timezone.utc)") == 1, "use _now() for today, not the UTC clock"
 
 
+def test_event_actions():
+    e = {"name": "Actions & Co", "date": "2030-06-01", "time": "8:00 PM",
+         "area": "Kessler Theater, Dallas", "url": "https://example.com/x",
+         "category": "music", "description": "", "cost": None}
+    page = F._event_html("actions-co-kessler-theater", [e])
+    assert f'data-save="{F._event_uid(e)}"' in page, "save button uses the app's uid"
+    assert "data-ics=" in page and "BEGIN:VCALENDAR" in page
+    ended = F._mark_ended(page, "2030-06-01")
+    assert "data-save" not in ended and "data-ics" not in ended, "ended pages offer neither"
+    assert '<p class="share-top">' in ended, "share links stay"
+
+
+def test_stale_month():
+    w = lambda date, text: F.season_warnings([{"name": "x", "date": date, "description": text}])
+    assert w("2026-12-16", "Bins will be out through the end of September.")
+    assert w("2026-12-16", "Open until November")
+    assert not w("2026-12-16", "Lights are up through January")
+    assert not w("2026-09-10", "Bins will be out through the end of September.")
+    assert not w("2026-12-16", "Walk through the March of the Toys")
+
+
 def test_misfiled():
     def r(name, area, time, url="https://seatgeek.com/x"):
         return {"name": name, "area": area, "date": "2026-12-20", "time": time, "url": url}
@@ -236,6 +257,8 @@ def test_price_and_directions():
 def main():
     test_dallas_today()
     test_misfiled()
+    test_event_actions()
+    test_stale_month()
     test_successor()
     test_runs()
     test_price_and_directions()

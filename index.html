@@ -205,6 +205,13 @@
          this so the first events are on the first screen. -->
     <button class="filters-toggle" id="filtersToggle" type="button" aria-expanded="false">FILTERS</button>
   </div>
+  <!-- On desktop this wrapper is display:contents. On a phone it is the bottom
+       sheet the FILTERS button opens, with a button that shows the results. -->
+  <div class="filter-sheet" id="filterSheet">
+  <div class="sheet-head">
+    <span class="row-label">/ FILTERS</span>
+    <button type="button" class="district-panel-close" id="filterSheetClose" aria-label="Close filters">×</button>
+  </div>
   <div class="console-row chips-row">
     <span class="row-label">/ CATEGORY</span>
     <div class="filters" id="filters"></div>
@@ -220,7 +227,13 @@
     <span class="row-label vibe-label">/ VIBE <button class="vibes-toggle" id="vibesToggle" aria-expanded="false">+ SHOW</button></span>
     <div class="filters" id="vibes"></div>
   </div>
+  <div class="sheet-foot">
+    <button type="button" class="btn" id="filterClear">CLEAR</button>
+    <button type="button" class="btn primary" id="filterShow">SHOW EVENTS</button>
+  </div>
+  </div>
 </section>
+<div class="sheet-scrim" id="sheetScrim" hidden></div>
 
 <!-- ============ EVENT GRID ============ -->
 <main>
@@ -229,6 +242,10 @@
     <a href="/things-to-do/christmas/" data-from="11-15" data-until="12-25">CHRISTMAS IN DFW ↗</a>
     <a href="/things-to-do/new-years-eve/" data-from="12-01" data-until="12-31">NEW YEAR’S EVE ↗</a>
   </nav>
+  <div class="saved-head" id="savedHead" hidden>
+    <button type="button" class="btn" id="savedBack">← BACK TO EVENTS</button>
+    <h2>SAVED EVENTS</h2>
+  </div>
   <div class="past-note" id="pastNote" hidden><span></span><button type="button" class="btn">SEE TONIGHT →</button></div>
   <div class="past-note far-note" id="farNote" hidden><span></span></div>
   <div class="day-tabs" id="dayTabs" hidden></div>

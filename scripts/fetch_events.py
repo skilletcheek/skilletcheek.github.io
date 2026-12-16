@@ -4314,6 +4314,38 @@ def _event_date_line(run, e) -> str:
     return f'<li><strong>{day}</strong> <span>/ {_html.escape(time)}{price}{link}</span></li>'
 
 
+# Event pages are where search traffic lands, so they wear the homepage's
+# type and buttons. Event pages only: _PAGE_CSS is in every generated page.
+_EVENT_FONTS = ("https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800"
+                "&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap")
+_EVENT_HEAD = f"""<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="{_EVENT_FONTS}" media="print" onload="this.media='all';this.onload=null"/>"""
+_EVENT_CSS = """
+h1,.top .logo{font-family:Syne,"Avenir Next",sans-serif}
+h1{font-weight:800;line-height:1.15}
+.k,.top nav a,li span,.share-top button,.share-top a,.cta{font-family:"JetBrains Mono",ui-monospace,monospace}
+.cta{font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:14px 18px}
+.cta:not([href^="/"]){background:#00FF87;border-color:#00FF87;color:#08090B;font-weight:500}
+.share-top button,.share-top a{min-height:44px;box-sizing:border-box;padding:13px 14px;vertical-align:top}
+.share-top button.on{border-color:#0E3A2F;color:#00FF87}
+.ev-actions{margin-bottom:0}
+"""
+
+
+def _event_actions(slug, e, canonical) -> str:
+    """Save and Add to calendar for the next date. Hidden until js/share.js
+    shows them, because neither does anything without it. The uid is
+    _event_uid(), so a save here is the same save as on the homepage."""
+    ics = "\r\n".join(_ics_fold(l) for l in [
+        "BEGIN:VCALENDAR", "VERSION:2.0",
+        "PRODID:-//Lets Do It Dallas//DFW Events//EN",
+        *_vevent(e, canonical), "END:VCALENDAR"]) + "\r\n"
+    q = lambda v: _html.escape(v, quote=True)
+    return (f'<p class="share-top ev-actions" hidden>'
+            f'<button type="button" data-save="{q(_event_uid(e))}" data-day="{e["date"]}">♡ Save</button>'
+            f'<button type="button" data-ics="{q(ics)}" data-file="{slug}.ics">Add to calendar</button></p>')
+
+
 def _event_html(slug, rows) -> str:
     e = rows[0]
     name = e["name"]
@@ -4409,12 +4441,14 @@ def _event_html(slug, rows) -> str:
 <meta name="twitter:image" content="{og_img}"/>
 <script type="application/ld+json">{_jsonld(rows)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(trail)}</script>
-<style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>
+{_EVENT_HEAD}
+<style>{_PAGE_CSS}{_EVENT_CSS}</style>{_analytics_snippet()}</head><body>
 {_SITE_HEADER}
 <p class="k">/ LETS DO IT DALLAS — <a href="/event/">EVENTS</a></p>
 <h1>{esc_name}</h1>
 <p class="k">{" · ".join(where_bits)}</p>
 {tickets}
+{_event_actions(slug, e, canonical)}
 <p class="share-top">{_share_links(f"/event/{slug}/")}</p>
 {photo}
 {about_html}
@@ -4458,6 +4492,7 @@ def _mark_ended(page: str, last: str) -> str:
     page = re.sub(r'(</h1>\n<p class="k">.*?</p>)',
                   lambda m: m.group(1) + "\n" + notice, page, count=1, flags=re.S)
     page = page.replace("( TICKETS &amp; DETAILS ↗ )", "( EVENT DETAILS ↗ )")
+    page = re.sub(r'<p class="share-top ev-actions" hidden>.*?</p>\n', "", page, flags=re.S)
     page = re.sub(r' · <a href="[^"]*" rel="noopener">(?:tickets|details) ↗</a>', "", page)
     return re.sub(r'<a class="cta" href="/\?date=[^"]*"[^>]*>\( SEE WHAT ELSE IS ON THAT DAY ↗ \)</a>',
                   '<a class="cta" href="/this-weekend/">( SEE WHAT’S ON THIS WEEKEND ↗ )</a>',
@@ -7129,8 +7164,14 @@ _SEASON_MONTHS = {"spring": (2, 3, 4, 5, 6), "summer": (5, 6, 7, 8, 9),
                   "fall": (8, 9, 10, 11), "autumn": (8, 9, 10, 11)}
 
 
+_MONTH_NUMBERS = {m: i for i, m in enumerate(
+    ("january", "february", "march", "april", "may", "june", "july", "august",
+     "september", "october", "november", "december"), 1)}
+
+
 def season_warnings(rows):
-    """Titles whose own description says "this summer" on a date that isn't.
+    """Titles whose own description says "this summer" on a date that isn't, or
+    "through September" on a date in the months after September.
     Printed for a person to check and add to `blocked_listings`; never dropped
     automatically, because copy goes stale on events that are still on."""
     out = {}
@@ -7140,6 +7181,14 @@ def season_warnings(rows):
             season = m.group(1).lower()
             if int(r["date"][5:7]) not in _SEASON_MONTHS[season]:
                 out.setdefault(r["name"], season)
+        for m in re.finditer(
+                r"\b(?:through|thru|until) (?:the end of )?(%s)\b" % "|".join(_MONTH_NUMBERS),
+                r.get("description") or "", re.I):
+            month = m.group(1).lower()
+            # One to five months behind the listing's date. Further back than
+            # that reads as next year: "through January", said in December.
+            if 1 <= (int(r["date"][5:7]) - _MONTH_NUMBERS[month]) % 12 <= 5:
+                out.setdefault(r["name"], "through " + month)
     return out
 
 
