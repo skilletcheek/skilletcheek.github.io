@@ -3,10 +3,16 @@
   "venue_mixups": [
    {"host": "seatgeek.com", "listed_as": "Hyena's Comedy Nightclub - Dallas", "really": "Addison Improv"}
   ],
-  "_blocked_listings_note": "Titles (case-insensitive substring) a source keeps publishing after the show is over. Check the event's own page before adding one, and remove it if the show returns. The nightly log prints SEASON CHECK lines for candidates.",
+  "_blocked_listings_note": "Titles (case-insensitive substring) a source keeps publishing after the show is over. Check the event's own page before adding one, and remove it if the show returns. The nightly log prints SEASON CHECK lines for candidates. An entry with `date` (and optionally `area`, `time`) blocks one wrong row on one night: a second title for a show already listed, or a wrong start time. Check the venue's own calendar first.",
   "blocked_listings": [
    {"title": "Phenomenomaly at Meow Wolf", "why": "summer 2026 series; last listed act Aug 9, still repeated into January by whatsupfortworth.com (checked 2026-12-16)"},
-   {"title": "County Line Records & WMG Vinyl Take-Back Event", "why": "its own text says the bins are out through the end of September; still repeated daily into January by whatsupfortworth.com (checked 2026-12-16)"}
+   {"title": "County Line Records & WMG Vinyl Take-Back Event", "why": "its own text says the bins are out through the end of September; still repeated daily into January by whatsupfortworth.com (checked 2026-12-16)"},
+   {"title": "Home for the Holidays - Dallas", "date": "2026-12-16", "area": "Kessler", "why": "second title for A Holiday Ramble; thekessler.org lists one show that night"},
+   {"title": "Kevin Russell", "date": "2026-12-16", "area": "Kessler", "why": "third SeatGeek row for A Holiday Ramble; thekessler.org lists one show that night"},
+   {"title": "The Black Academy of Arts and Letters - Dallas", "date": "2026-12-17", "area": "Bruton", "why": "SeatGeek titled The Hip Hop Puppet Show with the presenter's name; same room, same minute"},
+   {"title": "Dillstradamus (18+)", "date": "2026-12-18", "area": "SILO", "why": "silodallas.com lists one show that night, Flosstradamus b2b 4B"},
+   {"title": "Dillon Francis (18+)", "date": "2026-12-18", "area": "SILO", "why": "silodallas.com lists one show that night, Flosstradamus b2b 4B"},
+   {"title": "Allen Americans vs. Savannah Ghost Pirates", "date": "2026-12-31", "time": "6:20 PM", "why": "wrong start; allenamericans.com has one game, NYE Celebration, puck drop 3:00 PM"}
   ],
   "_run_schedules_note": "Real performance dates for a dallasites101 run whose page gives only a range. Keyed by a substring of its dallasites101 URL; replaces whatever _run_days() would guess. Add one only from the event's own ticket page. 'See showtimes' = that day has shows but the times were not read.",
   "run_schedules": {
@@ -445,6 +451,7 @@
    "title": "New Year's Eve in Dallas–Fort Worth | Lets Do It Dallas",
    "desc": "New Year's Eve parties, countdowns, concerts and fireworks across Dallas–Fort Worth.",
    "months": [12, 1],
+   "highlights": {"12-31": "New Year's Eve"}, "lead": "12-31", "eventbrite": true,
    "terms": ["new year", "new years", "nye", "countdown", "ring in"]},
   {"slug": "kids", "heading": "Things to Do with Kids in DFW",
    "title": "Things to Do with Kids in Dallas–Fort Worth | Lets Do It Dallas",

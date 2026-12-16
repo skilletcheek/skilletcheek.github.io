@@ -168,6 +168,26 @@ def test_stale_month():
     assert not w("2026-12-16", "Walk through the March of the Toys")
 
 
+def test_blocked_one_night():
+    """A dated block takes one wrong row and nothing else by that name."""
+    def r(name, date, time, area):
+        return {"name": name, "date": date, "time": time, "area": area, "url": "", "description": ""}
+    game = "Allen Americans vs. Savannah Ghost Pirates"
+    rows = [r(game, "2026-12-31", "6:20 PM", "Credit Union of Texas Event Center, Allen"),
+            r("Allen Americans vs Savannah Ghost Pirates - NYE", "2026-12-31", "3:00 PM", "Credit Union of Texas Event Center, Allen"),
+            r(game, "2027-02-06", "6:20 PM", "Credit Union of Texas Event Center, Allen"),
+            r("Kevin Russell", "2026-12-16", "8:00 PM", "The Kessler Theater, Dallas"),
+            r("Kevin Russell", "2027-03-01", "8:00 PM", "The Kessler Theater, Dallas"),
+            r("Kevin Russell", "2026-12-16", "8:00 PM", "Poor David's Pub, Dallas")]
+    kept = F.drop_misfiled(rows)
+    assert kept == [rows[1], rows[2], rows[4], rows[5]], kept
+    for t in ("LIBRARY closes early Dec. 31st - No Programs December 30th & 31st",
+              "City Hall closing early for staff training"):
+        assert F.is_not_event({"name": t}), t
+    assert not F.is_not_event({"name": "Library closes out summer reading party"})
+    print("  one-night blocks and early-closing notices")
+
+
 def test_holidays():
     def r(name, date, city=True):
         out = {"name": name, "date": date, "area": "Somewhere, Lancaster",
@@ -278,6 +298,7 @@ def test_price_and_directions():
 def main():
     test_dallas_today()
     test_misfiled()
+    test_blocked_one_night()
     test_holidays()
     test_event_actions()
     test_stale_month()

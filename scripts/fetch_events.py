@@ -309,7 +309,7 @@ def place_from_description(row_):
 # Mirrored by isNotAnEvent() in js/sources.js, for eventbrite.json.
 _NOT_EVENT_TITLE = re.compile(
     r"^(?:parking\b|suites?\s*:)|\bparking (?:pass|only)\b|\bholiday hours\b|^closed\b|"
-    r"\b(?:library|offices?|city hall|computer lab|facilit(?:y|ies))\b.*\bclos(?:ed|ure)\b", re.I)
+    r"\b(?:library|offices?|city hall|computer lab|facilit(?:y|ies))\b.*\b(?:clos(?:ed|ure)|clos(?:es|ing) early)\b", re.I)
 _NOT_EVENT_DESC = re.compile(
     r"^\s*(?:all )?(?:city )?(?:offices|facilities) (?:will be|are) closed\b", re.I)
 
@@ -3532,14 +3532,16 @@ def _season_cards(events) -> str:
 <div class="season-cards">""" + "".join(cards) + "</div>\n")
 
 
-def _season_listing(events, highlights) -> str:
+def _season_listing(events, highlights, lead=None) -> str:
     """A topic hub with `highlights` (the Christmas page): what is on each day.
 
     It was one list of every title, 13 screens on a phone, with no way to see
     what is on Christmas Eve. A title on one or two dates is listed under its
     day, a longer run once under "All season" -- except on a highlighted day
     ("MM-DD" -> name), which lists everything on it, runs included, because
-    that day is the question being asked.
+    that day is the question being asked. `lead` ("MM-DD") puts that day first
+    and takes the photo cards from it alone: a New Year's Eve page should not
+    open on a library program from the 28th.
     """
     dates = {}
     for e in events:
@@ -3567,7 +3569,8 @@ def _season_listing(events, highlights) -> str:
             label = f"{special} — {label}"
         rows = "\n".join(_hub_row(e, when=_html.escape(_fmt_time(e.get("time") or "")))
                          for e in shows.values())
-        sections.append(f'<h2 class="k" id="d-{iso}">/ {_html.escape(label.upper())}</h2>\n<ul>{rows}</ul>')
+        section = f'<h2 class="k" id="d-{iso}">/ {_html.escape(label.upper())}</h2>\n<ul>{rows}</ul>'
+        sections.insert(0, section) if iso[5:] == lead else sections.append(section)
     season = [e for e in events if is_run(e)]
     if season:
         jumps.append(f'<a href="#all-season">Running all season ({len(runs)})</a>')
@@ -3576,7 +3579,8 @@ def _season_listing(events, highlights) -> str:
     if not sections:
         return ""
     intro = f"<p>Jump to {' · '.join(jumps)}</p>\n" if jumps else ""
-    return _season_cards(events) + intro + "\n".join(sections)
+    featured = [e for e in events if e["date"][5:] == lead] if lead else events
+    return _season_cards(featured) + intro + "\n".join(sections)
 
 
 def _tonight_listing(events) -> str:
@@ -6222,6 +6226,23 @@ def _district_title(slug, label, matches):
             f" — concerts, shows, markets and nightlife, refreshed nightly.")
 
 
+def _eventbrite_rows() -> list:
+    """eventbrite.json for the topic pages that ask for it (`eventbrite` in
+    `topic_pages`). The browser loads that file itself, so these rows are never
+    merged into live-events.json and have no /event/ pages: a listing links to
+    Eventbrite. New Year's Eve is mostly ticketed parties that are only there."""
+    try:
+        data = json.loads((ROOT / "eventbrite.json").read_text())
+    except (OSError, ValueError):
+        return []
+    today = _now().strftime("%Y-%m-%d")
+    rows = data if isinstance(data, list) else data.get("events", [])
+    return [r for r in rows
+            if isinstance(r, dict) and r.get("name") and r.get("area")
+            and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r.get("date")))
+            and r["date"] >= today and not is_not_event(r)]
+
+
 def write_hubs(events):
     today = _now().strftime("%Y-%m-%d")
     _check_city_drift()
@@ -6312,6 +6333,9 @@ def write_hubs(events):
     # calendar until the season comes round again.
     for t in _TOPICS:
         evs = [e for e in events if _topic_matcher(t)(e)]
+        if t.get("eventbrite"):
+            extra_rows = [e for e in _eventbrite_rows() if _topic_matcher(t)(e)]
+            evs = dedupe(evs + extra_rows)
         # The radar can filter by category (?cat=) but not by a title phrase,
         # so a terms-only topic (Christmas, comedy) opens the unfiltered radar.
         cats = t.get("categories") or ()
@@ -6319,7 +6343,8 @@ def write_hubs(events):
         emit(f"things-to-do/{t['slug']}",
              _fit_title(t["title"], t["title"].split(" | ")[0]), t["desc"], evs, app_link,
              t["heading"], "THINGS TO DO", calendar=True,
-             listing=_season_listing(evs, t["highlights"]) if t.get("highlights") else "")
+             listing=_season_listing(evs, t["highlights"], t.get("lead"))
+             if t.get("highlights") else "")
 
     pages += write_cities(events)
     pages += write_events()
@@ -7192,7 +7217,8 @@ def drop_misfiled(rows):
     has a row on the same date, at the same minute, sharing a title word --
     the same minute alone would drop a real show that happens to start with
     an unrelated one. `blocked_listings`: titles a source keeps publishing
-    after the show is over."""
+    after the show is over, or, with `date` / `area` / `time`, one wrong row
+    on one night."""
     try:
         cfg = json.loads(FEEDS_FILE.read_text())
     except (OSError, ValueError):
@@ -7200,10 +7226,16 @@ def drop_misfiled(rows):
     words = lambda r: {t for t in _norm_name(r["name"]).split()
                        if t not in _STOP and len(t) > 2}
     key = lambda r: (r["date"], _time_minutes(r.get("time")))
-    blocked = [b["title"].lower() for b in cfg.get("blocked_listings") or []]
+    blocked = cfg.get("blocked_listings") or []
+
+    def is_blocked(r, b):
+        return (b["title"].lower() in r["name"].lower()
+                and b.get("date", r["date"]) == r["date"]
+                and b.get("area", "").lower() in (r.get("area") or "").lower()
+                and b.get("time", r.get("time")) == r.get("time"))
     out = []
     for r in rows:
-        if any(b in r["name"].lower() for b in blocked):
+        if any(is_blocked(r, b) for b in blocked):
             continue
         area = (r.get("area") or "").lower()
         twin = None

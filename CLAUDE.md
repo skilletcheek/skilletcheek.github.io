@@ -188,7 +188,7 @@ dates' matches are the results.
 Also since 2026-12-15: **SAVED lists saved events across all upcoming dates**
 (`loadSaved()`; a uid carries no date). **The weekend view shows one day at a
 time** (`weekendSplit()`), with hand-written places open 6+ hours folded away;
-a search looks at both days. **From 9 PM the picks are tomorrow's.** Search
+a search looks at both days. **(Late-evening picks: see "the day ends at 3 AM".)** Search
 matches from the start of a word, auto-corrects only a dropped, added or
 swapped letter in words of 6+, and offers a wrong-letter guess as "did you
 mean". `refile_category()` re-files feed rows with a clear signal (stand-up
@@ -245,7 +245,17 @@ On a phone **an open bottom sheet owns a history entry**, so Back closes it
 `history.back()` before the first lands, which would leave the site, and
 anything that scrolls after a sheet closes goes through `afterSheet()`.
 `<main class="booting">` hides the list until the picks have their height
-(`settled()`), which is what keeps layout shift at zero on load.
+(`settled()`), for at most ~1s: while the feed is still loading
+`reservePicks()` draws empty cards in the picks' place, which is what keeps
+layout shift at zero without hiding the list on a slow connection. The open
+submit form owns a history entry too (`openSubmit()`), and closing it keeps
+what was typed.
+
+**On the homepage the day ends at 3 AM** (`siteToday()`): at 12:40 on New
+Year's morning "today" is still Dec 31, and `nowMins()` counts past 24:00 to
+match. Ask what day it is through `siteToday()`, never `new Date()`. From 9 PM
+the picks stay tonight's while three or more are still on, and only then
+become tomorrow's.
 
 On the homepage, **opening an event pushes a history entry** so Back closes
 the drawer (`openDrawer()` / `closeDrawer()`); `syncUrl()` must keep passing
@@ -407,7 +417,9 @@ venue-token equality-or-subset AND start times within 90 minutes.
 - **Before dedupe, `drop_misfiled()` applies two lists from `feeds.json`:**
   `venue_mixups` (SeatGeek files some Addison Improv shows under Hyena's
   Dallas; dropped only with a same-minute, shared-title twin at the real club)
-  and `blocked_listings` (a source still publishing a show that is over). The
+  and `blocked_listings` (a source still publishing a show that is over, or,
+  with a `date`, one wrong row on one night: a second title for a show already
+  listed, or a wrong start time, checked against the venue's own calendar). The
   log prints `SEASON CHECK:` for descriptions that say "this summer" out of
   season or "through September" in the months after it; those are for a person
   to check.
@@ -922,7 +934,10 @@ matcher, sample its titles from `live-events.json`: a phrase like "holiday"
 also catches "Thanksgiving Holiday | City Offices Closed".
 
 New Year's Eve stays empty (noindexed) until the 30-day feed window reaches
-Dec 31, i.e. from about Dec 1.
+Dec 31, i.e. from about Dec 1. It is the one topic with `eventbrite: true`
+(the ticketed parties are mostly only in `eventbrite.json`; those rows link to
+Eventbrite and have no `/event/` page), and `lead: "12-31"` puts that day first
+and takes the photo cards from it.
 
 ## Feeds — RSS and iCalendar
 

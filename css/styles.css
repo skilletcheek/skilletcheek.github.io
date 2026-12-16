@@ -1067,7 +1067,7 @@ body.drawer-open { overflow: hidden; }
 .pick-art img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
 .pick-name { padding: 4px 10px 0; font-size: 14px; font-weight: 600; line-height: 1.25;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.pick-meta { padding: 0 10px; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; opacity: .7;
+.pick-meta { padding: 0 10px; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; opacity: .85;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 900px) {
   .picks { padding-left: 16px; padding-right: 16px; }
@@ -1114,6 +1114,8 @@ body.drawer-open { overflow: hidden; }
 .meta.holiday, .dr-meta.holiday { color: #ffb020; }
 
 main.booting > :is(.jump-tonight, .onnow, .toolbar, .district-panel, .ad-leader, .grid) { visibility: hidden; }
+.pick-skel { pointer-events: none; }
+.pick .pick-name { min-height: 2.6em; }
 .season { display: flex; border-bottom: 1px solid var(--line); }
 .season[hidden], .season a[hidden] { display: none; }
 .season a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 10px;

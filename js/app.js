@@ -76,7 +76,7 @@ function happensOn(activity, date) {
 
 /* ---- state -------------------------------------------------------------- */
 const state = {
-  date: new Date(),
+  date: siteToday(),
   weekend: false,         // THIS WEEKEND: state.date is the Saturday and Sunday shows too
   live2: [],              // that Sunday's feed rows
   openDay: null,          // which of the two days the open event is on
@@ -326,11 +326,23 @@ function nextStart(a) {
   if (!starts.length) return 24 * 60;
   return starts.find((t) => t >= nowMins()) ?? starts[0];
 }
+/* A night out doesn't end at midnight: until 3 AM "today" is still yesterday,
+   so at 12:40 on New Year's morning the list is New Year's Eve. Anything that
+   asks what day it is goes through siteToday(), and nowMins() keeps counting
+   past 24:00 to match (12:40 AM is 24:40). */
+function siteToday() {
+  const d = new Date();
+  if (d.getHours() < 3) d.setDate(d.getDate() - 1);
+  return d;
+}
 function isToday(d) {
-  const n = new Date();
+  const n = siteToday();
   return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate();
 }
-function nowMins() { const n = new Date(); return n.getHours() * 60 + n.getMinutes(); }
+function nowMins() {
+  const h = new Date().getHours();
+  return (h < 3 ? h + 24 : h) * 60 + new Date().getMinutes();
+}
 
 /* SORT / TIME used to be "earliest first" unconditionally, so opening the
    site at 7 PM still put 6 AM markets and 10 AM museum openings at the very
@@ -347,6 +359,7 @@ function timeSortKey(a) {
   if (t >= 24 * 60) return 1800;               // no time listed: after the late shows
   if (isLateStart(a)) return t + 24 * 60;      // a 2 AM set ends the night
   if (!isToday(dateOf(a))) return t;
+  if (nowMins() >= 24 * 60 && t >= 17 * 60 && isLiveNow(a)) return t;   // after midnight, what's still going leads
   const next = nextStart(a);
   return next >= nowMins() ? next : t + 2000;
 }
@@ -425,7 +438,7 @@ function isLiveNow(a) {
 
 /* Before the evening, "12 LIVE NOW" mostly means parks and museums are open —
    say so. After 5 PM the word earns its stage energy. */
-function liveWord() { return new Date().getHours() < 17 ? "OPEN" : "LIVE"; }
+function liveWord() { return nowMins() < 17 * 60 ? "OPEN" : "LIVE"; }
 
 /* ---- vibes (derived from existing fields only) --------------------------- */
 const VIBES = {
@@ -934,6 +947,7 @@ function updateJumpTonight(on) {
   if (!btn) return;
   const heads = [...el("grid").querySelectorAll(".time-break")];
   const i = heads.findIndex((h) => h.textContent === "/ TONIGHT");
+  btn.style.visibility = "";
   btn.hidden = !(on && i > 0);
   btn.onclick = () => heads[i].scrollIntoView({ block: "start" });
 }
@@ -1053,6 +1067,7 @@ function render() {
       const t = isToday(dateOf(a)) ? nextStart(a) : parseTimeToMinutes(a.time);
       if (t >= 24 * 60) return "/ ALSO ON — SEE LISTINGS FOR TIMES";
       if (isLateStart(a)) return "/ LATE NIGHT";
+      if (isToday(dateOf(a)) && nowMins() >= 24 * 60 && t >= 17 * 60 && isLiveNow(a)) return "/ STILL GOING";
       if (isToday(dateOf(a)) && t < nowMins()) return "/ EARLIER TODAY";
       if (t < 12 * 60) return "/ MORNING";
       if (t < 17 * 60) return "/ AFTERNOON";
@@ -1216,7 +1231,7 @@ function renderDayTabs(organic, q) {
 function renderSeason() {
   const box = el("season");
   if (!box) return;
-  const today = _mmdd(new Date());
+  const today = _mmdd(siteToday());
   let any = false;
   box.querySelectorAll("a[data-from]").forEach((a) => {
     a.hidden = today < a.dataset.from || today > a.dataset.until;
@@ -1253,11 +1268,11 @@ function renderFarNote() {
 function renderPastNote() {
   const box = el("pastNote");
   if (!box) return;
-  const past = !state.favesOnly && isoDate(viewDates().slice(-1)[0]) < isoDate(new Date());
+  const past = !state.favesOnly && isoDate(viewDates().slice(-1)[0]) < isoDate(siteToday());
   box.hidden = !past;
   if (!past) return;
   box.querySelector("span").textContent = `THIS DATE HAS PASSED — ${fmtDate(state.date).toUpperCase()}`;
-  box.querySelector("button").onclick = () => goToDate(new Date());
+  box.querySelector("button").onclick = () => goToDate(siteToday());
 }
 
 /* ---- search: matches on other dates ---------------------------------------
@@ -1281,7 +1296,7 @@ function otherDateList(iso) {
 }
 
 async function findOtherDates(q) {
-  const today = isoDate(new Date()), here = isoDate(state.date);
+  const today = isoDate(siteToday()), here = isoDate(state.date);
   const hit = (name, desc, area, cat) =>
     matchesQuery(`${name} ${desc || ""} ${area || ""} ${(CATEGORIES[cat] || {}).label || ""}`, q);
   // Cheap pass over the raw rows first: only dates that can match get built.
@@ -1293,7 +1308,7 @@ async function findOtherDates(q) {
   }
   const curated = ACTIVITIES.filter((a) => hit(a.name, a.desc, a.area, a.cat));
   if (curated.length) {
-    const d = new Date();
+    const d = siteToday();
     for (let i = 0; i < CURATED_SEARCH_DAYS; i++, d.setDate(d.getDate() + 1)) {
       if (curated.some((a) => happensOn(a, d))) dates.add(isoDate(d));
     }
@@ -1417,9 +1432,10 @@ function measurePickArt(list) {
     });
   return Promise.race([Promise.all(todo), new Promise((r) => setTimeout(r, 1200))]);
 }
-function pickScore(a) {
+function pickScore(a, date) {
   const t = parseTimeToMinutes(a.time);
   let s = PICK_CAT[a.cat] ?? 0;
+  if (date && _mmdd(date) === "12-31" && /\b(?:nye|new year|countdown)/i.test(a.name)) s += 6;
   if (t >= 17 * 60 && t <= 23 * 60) s += 3;
   if (a.url && sellsTickets(a)) s += 3;
   if (a.image) s += _flyers.has(a.image) ? -3 : 2;
@@ -1435,9 +1451,11 @@ function choosePicks(list, date) {
     .filter((a) => {
       const t = parseTimeToMinutes(a.time);
       // not a place whose holiday hours nobody has checked
-      return t < 24 * 60 && !(a.holidayNote && a.source === "curated") && !(isToday(date) && t < now - 30);
+      // late in the evening, a party that started at 9 is still a pick
+      const over = isToday(date) && t < now - 30 && !(now >= PICKS_TOMORROW_FROM && t >= 20 * 60 && isLiveNow(a));
+      return t < 24 * 60 && !(a.holidayNote && a.source === "curated") && !over;
     })
-    .map((a) => ({ a, s: pickScore(a) }))
+    .map((a) => ({ a, s: pickScore(a, date) }))
     .filter((x) => x.s >= 4)
     .sort((x, y) => y.s - x.s || timeSortKey(x.a) - timeSortKey(y.a));
   const out = [], venues = new Set(), cats = new Set(), names = new Set();
@@ -1459,28 +1477,47 @@ let _picksToken = 0;
 function settled() {
   document.querySelector("main")?.classList.remove("booting");
 }
+/* While the feed loads, empty cards the size of the picks, and room for JUMP TO
+   TONIGHT: whatever arrives late then lands in its own space. */
+function reservePicks() {
+  el("picksLabel").textContent = "/ PICKS";
+  el("picksRail").onclick = null;
+  el("picksRail").innerHTML = `<span class="pick pick-skel" aria-hidden="true"><span class="pick-art"></span>
+      <span class="pick-name">&nbsp;</span><span class="pick-meta">&nbsp;</span><span class="pick-meta">&nbsp;</span></span>`.repeat(4);
+  el("picks").hidden = false;
+  const jump = el("jumpTonight");
+  if (jump && isToday(state.date) && !state.weekend) { jump.hidden = false; jump.style.visibility = "hidden"; }
+}
 function renderPicks(list) {
   const box = el("picks");
   if (!box) return;
   const token = ++_picksToken;
-  const past = isoDate(viewDates().slice(-1)[0]) < isoDate(new Date());
-  const plain = !state.loadingLive && !past && !state.search.trim()
+  const past = isoDate(viewDates().slice(-1)[0]) < isoDate(siteToday());
+  const calm = !past && !state.search.trim()
     && !state.activeCats.size && !state.vibes.size && !state.freeOnly
     && !state.favesOnly && !state.district && !state.city && state.sort === "time";
+  const plain = !state.loadingLive && calm;
   const hide = () => { box.hidden = true; el("picksRail").innerHTML = ""; };
+  if (state.loadingLive && calm) return reservePicks();
   if (!plain) { hide(); if (!state.loadingLive) settled(); return; }
   const days = viewDates();
   const date = days.length > 1 ? days[weekendDay] : state.date;
   const weekday = date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase();
   if (days.length === 1 && isToday(date) && nowMins() >= PICKS_TOMORROW_FROM) {
-    hide();
-    settled();
-    const t = new Date(); t.setDate(t.getDate() + 1);
-    const iso = isoDate(t);
-    otherDateList(iso).then((next) => {
-      measurePickArt(next).then(() => {
-        if (token !== _picksToken) return;
-        showPicks(choosePicks(next, t).map((a) => ({ ...a, _day: iso })), "/ TOMORROW'S PICKS");
+    measurePickArt(list).then(() => {
+      if (token !== _picksToken) return;
+      settled();
+      const tonight = choosePicks(list, date);
+      if (tonight.length >= 3) return showPicks(tonight, "/ TONIGHT'S PICKS");
+      hide();
+      if (nowMins() >= 24 * 60) return;   // past midnight, "tomorrow" would mislead
+      const t = siteToday(); t.setDate(t.getDate() + 1);
+      const iso = isoDate(t);
+      otherDateList(iso).then((next) => {
+        measurePickArt(next).then(() => {
+          if (token !== _picksToken) return;
+          showPicks(choosePicks(next, t).map((a) => ({ ...a, _day: iso })), "/ TOMORROW'S PICKS");
+        });
       });
     });
     return;
@@ -1573,7 +1610,7 @@ function updateQuickButtons() {
   const word = todayWord();
   document.querySelector('.quick [data-quick="today"]').textContent = word;
   if (el("skyTonight")) el("skyTonight").textContent = word;
-  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const today = siteToday(); today.setHours(0, 0, 0, 0);
   const sel = new Date(state.date); sel.setHours(0, 0, 0, 0);
   const diff = Math.round((sel - today) / 86400000);
   const isWeekend = sel.getDay() === 6 || sel.getDay() === 0;
@@ -1760,7 +1797,7 @@ function syncUrl() {
     const day = state.openEvent && state.openDay ? state.openDay : isoDate(state.date);
     // An open event always names its day: a link copied tonight without one
     // meant "today" to whoever opened it tomorrow, and the event was gone.
-    if (day !== isoDate(new Date()) || state.openEvent) p.set("date", day);
+    if (day !== isoDate(siteToday()) || state.openEvent) p.set("date", day);
   }
   if (state.district) p.set("district", state.district);
   if (state.city) p.set("city", state.city);
@@ -1784,10 +1821,10 @@ function readUrl() {
   }
   const view = p.get("view");
   if (view === "weekend") {
-    state.date = nextWeekend(new Date());
+    state.date = nextWeekend(siteToday());
     state.weekend = state.date.getDay() === 6;
   }
-  if (view === "tonight") state.date = new Date();
+  if (view === "tonight") state.date = siteToday();
   if (p.get("free") === "1") state.freeOnly = true;
   const cat = p.get("cat");
   if (cat) cat.split(",").forEach((c) => CATEGORIES[c] && state.activeCats.add(c));
@@ -1859,7 +1896,7 @@ async function loadSaved() {
   const wanted = new Set(state.faves);
   const nameKey = (name) => uid({ name, area: "", time: "" }).split("|")[0];
   const names = new Set([...wanted].map((id) => id.split("|")[0]));
-  const today = isoDate(new Date()), chosen = savedDays();
+  const today = isoDate(siteToday()), chosen = savedDays();
   const dates = new Set();
   const found = new Map();
   try {
@@ -1868,7 +1905,7 @@ async function loadSaved() {
         const iso = r.date || r.dateISO;
         if (iso && iso >= today && names.has(nameKey(r.name))) dates.add(iso);
       }
-      const d = new Date();
+      const d = siteToday();
       for (let i = 0; i < CURATED_SEARCH_DAYS; i++, d.setDate(d.getDate() + 1)) {
         if (ACTIVITIES.some((a) => names.has(nameKey(a.name)) && happensOn(a, d))) dates.add(isoDate(d));
       }
@@ -1967,7 +2004,7 @@ async function fillThinDrawer(a) {
     const [v] = splitArea(area);
     return v && isRealVenue(v) ? _canonicalVenue(v) : null;
   };
-  const venue = venueKey(a.area), here = isoDate(dateOf(a)), today = isoDate(new Date());
+  const venue = venueKey(a.area), here = isoDate(dateOf(a)), today = isoDate(siteToday());
   const [rows, night] = await Promise.all([allFeedRows(), otherDateList(here)]);
   if (token !== _drMoreToken || !document.contains(box)) return;
   const atVenue = [], seen = new Set([a.name.toLowerCase()]);
@@ -2173,9 +2210,13 @@ function toast(msg) {
 /* ---- newsletter + submit-event forms -------------------------------------- */
 /* Same focus contract as the drawer — take focus, keep it, hand it back. */
 let submitOpener = null;
+/* The open form owns a history entry, so Back closes it instead of leaving the
+   page. Nothing is reset on close: what was typed is there when it reopens. */
+let _submitLeaving = false;
 function openSubmit() {
   submitOpener = document.activeElement;
   const m = el("submitModal");
+  if (!_submitLeaving && !(history.state && history.state.submit)) history.pushState({ submit: true }, "");
   m.classList.add("open");
   document.body.classList.add("drawer-open");
   const panel = m.querySelector(".modal-panel");
@@ -2183,9 +2224,13 @@ function openSubmit() {
   // the first field, not the close button — they came here to type
   (m.querySelector('input[name="name"]') || el("submitClose")).focus();
 }
-function closeSubmit() {
+function closeSubmit(fromHistory) {
   const m = el("submitModal");
   if (!m.classList.contains("open")) return;
+  if (fromHistory !== true && !_submitLeaving && history.state && history.state.submit) {
+    _submitLeaving = true;
+    history.back();
+  }
   m.classList.remove("open");
   if (!el("modal").classList.contains("open")) document.body.classList.remove("drawer-open");
   if (submitOpener && document.contains(submitOpener)) submitOpener.focus();
@@ -2345,7 +2390,7 @@ async function refreshLive() {
 function goToDate(d) { state.date = d; state.weekend = false; state.favesOnly = false; refreshLive(); }
 /* Saturday and Sunday together. On a Sunday there is only today left. */
 function goToWeekend() {
-  state.date = nextWeekend(new Date());
+  state.date = nextWeekend(siteToday());
   state.weekend = state.date.getDay() === 6;
   state.favesOnly = false;
   weekendDay = 0; showAllDay = false;
@@ -2421,7 +2466,7 @@ function exploreTonight() {
   state.favesOnly = false;
   state.search = "";
   const s = el("searchInput"); if (s) s.value = "";
-  goToDate(new Date());
+  goToDate(siteToday());
   const main = document.querySelector("main");
   if (main) main.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -2480,7 +2525,7 @@ function wireControls() {
   el("savedBack").onclick = () => { state.favesOnly = false; render(); };
   document.querySelectorAll(".quick button").forEach((b) => {
     b.onclick = () => {
-      const q = b.dataset.quick; const t = new Date();
+      const q = b.dataset.quick; const t = siteToday();
       if (q === "tomorrow") t.setDate(t.getDate() + 1);
       else if (q === "weekend") return goToWeekend();
       goToDate(t);
@@ -2503,7 +2548,7 @@ function wireControls() {
   /* sticky date bar: slides in once the console scrolls out of view */
   el("skyPrev").onclick = () => el("prevDay").click();
   el("skyNext").onclick = () => el("nextDay").click();
-  el("skyTonight").onclick = () => goToDate(new Date());
+  el("skyTonight").onclick = () => goToDate(siteToday());
   el("skyTop").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
   // Scrolls to the controls, not the very top past the hero -- someone tapping
   // this already knows a filter is on and wants to change it, not re-meet the
@@ -2594,14 +2639,20 @@ function wireControls() {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); exploreTonight(); }
     };
   });
-  if (history.state && history.state.sheet) history.replaceState(null, "");   // reloaded with a sheet open
+  if (history.state && (history.state.sheet || history.state.submit)) history.replaceState(null, "");   // reloaded with one open
   window.addEventListener("popstate", () => {
     if (history.state && history.state.sheet) { _sheetLeaving = false; return; }   // Forward
+    if (history.state && history.state.submit) return;
+    if (_submitLeaving || el("submitModal").classList.contains("open")) {
+      _submitLeaving = false;
+      closeSubmit(true);
+      return syncUrl();
+    }
     if (_sheetLeaving || !el("sheetScrim").hidden) return sheetPopped();
     const p = new URLSearchParams(location.search);
     const e = p.get("e");
     if (history.state && history.state.drawer) {
-      const day = p.get("date") || isoDate(new Date());
+      const day = p.get("date") || isoDate(siteToday());
       const item = e && (gridIndex.get(`${day}|${e}`) || gridIndex.get(e));   // Forward
       if (item && state.openEvent !== e) openDrawer(item);
       return;
@@ -2672,6 +2723,6 @@ function boot() {
   setInterval(updateStatusCount, 60 * 1000);
   render();
   refreshLive();
-  setTimeout(settled, 3500);   // never hold the list for a feed that hangs
+  setTimeout(settled, 900);   // on a slow connection, show the list; reservePicks() holds the space
 }
 document.addEventListener("DOMContentLoaded", boot);

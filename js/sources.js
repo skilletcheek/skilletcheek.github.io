@@ -344,7 +344,7 @@ function _parseCsv(text) {
 /* Parking passes, arena suites and "we're closed" notices. Mirrors
    is_not_event() in scripts/fetch_events.py, which keeps them out of
    live-events.json; eventbrite.json never passes through there. */
-const _NOT_EVENT_TITLE = /^(?:parking\b|suites?\s*:)|\bparking (?:pass|only)\b|\bholiday hours\b|^closed\b|\b(?:library|offices?|city hall|computer lab|facilit(?:y|ies))\b.*\bclos(?:ed|ure)\b/i;
+const _NOT_EVENT_TITLE = /^(?:parking\b|suites?\s*:)|\bparking (?:pass|only)\b|\bholiday hours\b|^closed\b|\b(?:library|offices?|city hall|computer lab|facilit(?:y|ies))\b.*\b(?:clos(?:ed|ure)|clos(?:es|ing) early)\b/i;
 const _NOT_EVENT_DESC = /^\s*(?:all )?(?:city )?(?:offices|facilities) (?:will be|are) closed\b/i;
 function isNotAnEvent(e) {
   return _NOT_EVENT_TITLE.test(String(e.name || "").trim()) || _NOT_EVENT_DESC.test(String(e.desc || ""));
