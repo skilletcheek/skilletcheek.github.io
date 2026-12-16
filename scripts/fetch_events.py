@@ -3425,6 +3425,86 @@ def _city_calendar_hosts() -> set:
             .removeprefix("www.") for c in sites}
 
 
+# The photo picks above each day on /this-weekend/. Scored like the homepage's
+# pickScore() in js/app.js, without its flyer measurement (that needs the image).
+_PICK_CAT = {"music": 3, "comedy": 3, "arts": 2, "sports": 2, "nightlife": 2,
+             "festival": 2, "food": 2, "market": 1, "outdoors": 0, "family": -3}
+_PICK_NOT_A_NIGHT_OUT = re.compile(
+    r"\b(lectures?|seminars?|webinars?|info(rmation)? sessions?|neuroscience|medicare|"
+    r"support group|networking|book club|orientation|town hall|teen[sz]?|seniors?|"
+    r"story ?time|ages?|kids?|youth|toddlers?|bab(y|ies)|librar(y|ies)|camp|class(es)?|"
+    r"workshop|grade|meeting|after[- ]?school|open mic|tour)\b", re.I)
+WEEKEND_DAY_PICKS = 4
+_PICK_CSS = """<style>
+.day-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 22px}
+@media(min-width:720px){.day-picks{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.day-picks a{display:flex;flex-direction:column;gap:6px;text-decoration:none;border:1px solid rgba(255,255,255,.12);padding-bottom:10px}
+.day-picks a:hover{border-color:currentColor}
+.day-picks img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#101216;display:block}
+.day-picks b,.day-picks span{padding:0 10px}
+.day-picks b{color:#fff;font-size:.88rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.day-picks span{font:11px ui-monospace,monospace;color:#9aa0a6}
+.day-picks span:last-child{margin-top:auto}
+</style>
+"""
+
+
+def _day_picks(events) -> str:
+    """Photo cards for one day's best nights out: four, or two on a thin day,
+    one per venue and title, different categories first. `events` excludes
+    city-calendar programs."""
+    def score(e):
+        t = _time_minutes(e.get("time"))
+        s = _PICK_CAT.get(e.get("category"), 0) + 2
+        if t is not None and 17 * 60 <= t <= 23 * 60:
+            s += 3
+        if e.get("url") and _sells_tickets(e):
+            s += 3
+        if e.get("cost") is not None:
+            s += 1
+        if _PICK_NOT_A_NIGHT_OUT.search(f'{e["name"]} {e["area"]}'):
+            s -= 9
+        return s
+
+    pool = [e for e in events
+            if str(e.get("image") or "").startswith("https://")
+            and _time_minutes(e.get("time")) is not None]
+    scored = sorted(((score(e), e) for e in pool),
+                    key=lambda x: (-x[0], _time_minutes(x[1]["time"]), x[1]["name"].lower()))
+    picked, venues, cats, names = [], set(), set(), set()
+    for distinct_cat in (True, False):
+        for s, e in scored:
+            if len(picked) == WEEKEND_DAY_PICKS:
+                break
+            venue, name = e["area"].lower(), e["name"].strip().lower()
+            if s < 4 or venue in venues or name in names:
+                continue
+            if distinct_cat and e.get("category") in cats:
+                continue
+            slug = _event_slug(e)
+            if slug not in _EVENT_PAGES and not str(e.get("url") or "").startswith(("http://", "https://")):
+                continue
+            picked.append(e)
+            venues.add(venue); cats.add(e.get("category")); names.add(name)
+    picked = picked[:len(picked) // 2 * 2]   # no orphan in a two-column grid
+    if not picked:
+        return ""
+    cards = []
+    for e in sorted(picked, key=lambda e: (_time_minutes(e["time"]) < 300, _time_minutes(e["time"]))):
+        slug = _event_slug(e)
+        href, rel = ((f"/event/{slug}/", "") if slug in _EVENT_PAGES
+                     else (e["url"], ' rel="noopener"'))
+        where = _split_area(e["area"])[0] or e["area"]
+        cards.append(
+            f'<a href="{_html.escape(href, quote=True)}"{rel}>'
+            f'<img src="{_html.escape(e["image"], quote=True)}" alt="" loading="lazy" '
+            'decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'"/>'
+            f'<b>{_html.escape(e["name"])}</b>'
+            f'<span>/ {_html.escape(e["time"].lstrip("0"))}</span>'
+            f'<span>{_html.escape(where)}</span></a>')
+    return '\n<div class="day-picks">' + "".join(cards) + "</div>"
+
+
 def _weekend_listing(events, sat) -> str:
     """/this-weekend/: Saturday and Sunday under their own headings, every
     listing shown.
@@ -3459,6 +3539,8 @@ def _weekend_listing(events, sat) -> str:
         if not shows:
             continue
         main, city = [], []
+        picks = _day_picks([e for group in shows.values() for e in group
+                            if not is_civic(e)])
         for group in shows.values():
             times = list(dict.fromkeys((g.get("time") or "").lstrip("0") for g in group))
             times = [t for t in times if t]
@@ -3468,8 +3550,10 @@ def _weekend_listing(events, sat) -> str:
         listed.append(d)
         jumps.append(f'<a href="#{anchor}">{name} ({len(shows)})</a>')
         block = (f'<h2 class="k" id="{anchor}">/ {name.upper()}, '
-                 f'{_short_day(d).upper()}</h2>')
+                 f'{_short_day(d).upper()}</h2>') + picks
         if main:
+            if picks:
+                block += f'\n<h3 class="k">/ EVERYTHING ON {name.upper()}</h3>'
             block += "\n<ul>" + "\n".join(main) + "</ul>"
         if city:
             block += (f'\n<h3 class="k">/ {name.upper()} — LIBRARIES, PARKS &amp; CITY '
@@ -3483,7 +3567,8 @@ def _weekend_listing(events, sat) -> str:
     else:
         when = f"{listed[0].strftime('%A')}, {_short_day(listed[0])}."
     intro = f"<p>Things to do in Dallas, Fort Worth and the suburbs on {when}</p>"
-    return intro + "\n" + "\n".join(sections)
+    css = _PICK_CSS if any('class="day-picks"' in s for s in sections) else ""
+    return css + intro + "\n" + "\n".join(sections)
 
 
 SEASON_CARDS_MAX = 8
@@ -5361,6 +5446,8 @@ def _submit_field_html(field, cls=""):
     lab = f'<label for="f_{name}">{label}{"" if required else " <i>(optional)</i>"}</label>'
     if kind == "select":
         opts = "".join(f'<option value="{v}">{_html.escape(t)}</option>' for v, t in extra)
+        if name == "category":   # optional: untouched must not arrive as Live Music
+            opts = '<option value="">Choose one</option>' + opts
         return f'{lab}<select id="f_{name}" name="{name}"{req}>{opts}</select>'
     if kind == "textarea":
         return (f'{lab}<textarea id="f_{name}" name="{name}" rows="3" '
@@ -5537,7 +5624,8 @@ def write_submit(events):
 <input type="hidden" name="_subject" value="Event submission — letsdoitdallas.com"/>
 <button class="s-btn" type="submit">SUBMIT EVENT →</button>
 <p class="s-msg">Free. No account needed.</p>
-</form>"""
+</form>
+<script>document.getElementById("f_date").min = new Intl.DateTimeFormat("en-CA", {{ timeZone: "America/Chicago" }}).format(new Date());</script>"""
     else:
         # No endpoint configured yet — a mailto keeps the page honest rather
         # than rendering a form that silently posts nowhere.

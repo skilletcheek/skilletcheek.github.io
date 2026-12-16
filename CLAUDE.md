@@ -173,6 +173,14 @@ list stopped partway through Saturday on a 167-title weekend. The other hubs
 and venue pages still list one row per title, up to `LIST_MAX` (400, was 60
 until 2026-12-08), and say how many are left out if it is ever reached.
 
+Each day on `/this-weekend/` opens with up to four photo picks
+(`_day_picks()`, since 2026-12-16), scored like the homepage's `pickScore()`;
+change one scorer and look at the other. The full list follows.
+
+The homepage runs a `?q=` link as a search (venue pages' "See all events at"
+button), SAVED owns a history entry so Back leaves it (`openSaved()` /
+`savedPopped()`), and removing an event from SAVED offers UNDO.
+
 The homepage's THIS WEEKEND is a two-day view (since 2026-12-15):
 `state.weekend` with `state.date` on the Saturday. Code that means "the events
 on screen" reads `viewList()`, and code that means "this event's date" reads

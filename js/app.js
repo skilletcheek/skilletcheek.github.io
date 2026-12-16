@@ -271,6 +271,8 @@ function locationLabel(a, dLabel) {
   if (venue) {
     const v = venue.toLowerCase(), d = dLabel.toLowerCase();
     if (!v.includes(d) && !d.includes(v)) return `${venue} · ${dLabel}`;
+    // "Punch Line Irving" already says where it is, but it IS the venue
+    if (v !== d && v.includes(d) && isRealVenue(venue)) return venue;
   }
   return dLabel;
 }
@@ -1028,7 +1030,7 @@ function render() {
       <div class="empty-actions"><button class="btn" data-empty-saved>BACK TO EVENTS</button></div>`}
     </div>`;
     const back = grid.querySelector("[data-empty-saved]");
-    if (back) back.onclick = () => { state.favesOnly = false; render(); };
+    if (back) back.onclick = closeSaved;
     gridIndex = new Map();
   } else if (!total && !folded) {
     // Offer the way out, don't just describe it — the console is a scroll away.
@@ -1842,6 +1844,7 @@ function syncUrl() {
   if (state.city) p.set("city", state.city);
   if (state.activeCats.size) p.set("cat", [...state.activeCats].join(","));
   if (state.freeOnly) p.set("free", "1");
+  if (state.search.trim()) p.set("q", state.search.trim());
   // SHARE used to send location.href, which was the day + filters and not the
   // event — the recipient landed on 91 cards with no idea which one you meant.
   if (state.openEvent) p.set("e", state.openEvent);
@@ -1875,6 +1878,9 @@ function readUrl() {
   // junk param shows the full list rather than an empty one.
   const city = p.get("city");
   if (city) state.city = cityOf({ area: city });
+  // venue pages' "See all events at ..." button lands here
+  const q = (p.get("q") || "").trim();
+  if (q) { state.search = q; el("searchInput").value = q; }
   // resolved in render(), once the day's events have actually been built
   state.pendingEvent = p.get("e") || null;
   state.landingEvent = !!state.pendingEvent;
@@ -1914,10 +1920,49 @@ function updateStatusCount() {
 function savedDays() {
   try { return JSON.parse(localStorage.getItem("rjdd:favedays") || "{}") || {}; } catch (_) { return {}; }
 }
+/* SAVED owns a history entry, so Back returns to the list instead of leaving
+   the site. _savedLeaving is set between history.back() and its popstate. */
+let _savedLeaving = false;
+function openSaved() {
+  if (!(history.state && history.state.saved)) history.pushState({ saved: true }, "");
+  state.favesOnly = true;
+  render();
+  window.scrollTo(0, 0);
+}
+function closeSaved() {
+  if (history.state && history.state.saved && !_savedLeaving) {
+    _savedLeaving = true;
+    history.back();
+  }
+  state.favesOnly = false;
+  render();
+}
+function savedPopped() {
+  _savedLeaving = false;
+  const onSaved = !!(history.state && history.state.saved);
+  closeDrawer(true);
+  if (state.favesOnly !== onSaved) {
+    state.favesOnly = onSaved;
+    render();
+  }
+  syncUrl();
+}
 function toggleFav(item) {
   const id = uid(item);
   const days = savedDays();
-  if (state.faves.has(id)) { state.faves.delete(id); delete days[id]; }
+  if (state.faves.has(id)) {
+    const day = days[id];
+    state.faves.delete(id); delete days[id];
+    // in SAVED the card vanishes under the finger, so the tap can be taken back
+    if (state.favesOnly) toast("Removed from saved", { label: "UNDO", run: () => {
+      const now = savedDays();
+      state.faves.add(id); if (day) now[id] = day;
+      localStorage.setItem("rjdd:faves", JSON.stringify([...state.faves]));
+      localStorage.setItem("rjdd:favedays", JSON.stringify(now));
+      state.savedList = null;
+      render();
+    } });
+  }
   else { state.faves.add(id); days[id] = isoDate(dateOf(item)); }
   localStorage.setItem("rjdd:faves", JSON.stringify([...state.faves]));
   localStorage.setItem("rjdd:favedays", JSON.stringify(days));
@@ -2289,12 +2334,19 @@ function withAffiliate(url) {
 
 /* ---- toast ---------------------------------------------------------------- */
 let toastTimer;
-function toast(msg) {
+function toast(msg, action) {
   let t = el("toast");
-  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; document.body.appendChild(t); }
+  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
   t.textContent = msg; t.classList.add("show");
+  t.classList.toggle("has-action", !!action);
+  if (action) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = action.label;
+    b.onclick = () => { t.classList.remove("show", "has-action"); action.run(); };
+    t.appendChild(b);
+  }
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+  toastTimer = setTimeout(() => t.classList.remove("show", "has-action"), action ? 6000 : 2200);
 }
 
 /* ---- newsletter + submit-event forms -------------------------------------- */
@@ -2309,6 +2361,8 @@ function openSubmit() {
   if (!_submitLeaving && !(history.state && history.state.submit)) history.pushState({ submit: true }, "");
   m.classList.add("open");
   document.body.classList.add("drawer-open");
+  const date = m.querySelector('input[name="date"]');
+  if (date) date.min = isoDate(siteToday());
   const panel = m.querySelector(".modal-panel");
   panel.onkeydown = (e) => trapFocus(panel, e);
   // the first field, not the close button — they came here to type
@@ -2614,12 +2668,8 @@ function wireControls() {
     state.vibes.has("next2h") ? state.vibes.delete("next2h") : state.vibes.add("next2h");
     render();
   };
-  el("faveToggle").onclick = () => {
-    state.favesOnly = !state.favesOnly;
-    render();
-    if (state.favesOnly) window.scrollTo(0, 0);
-  };
-  el("savedBack").onclick = () => { state.favesOnly = false; render(); };
+  el("faveToggle").onclick = () => { state.favesOnly ? closeSaved() : openSaved(); };
+  el("savedBack").onclick = closeSaved;
   document.querySelectorAll(".quick button").forEach((b) => {
     b.onclick = () => {
       const q = b.dataset.quick; const t = siteToday();
@@ -2736,7 +2786,7 @@ function wireControls() {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); exploreTonight(); }
     };
   });
-  if (history.state && (history.state.sheet || history.state.submit)) history.replaceState(null, "");   // reloaded with one open
+  if (history.state && (history.state.sheet || history.state.submit || history.state.saved)) history.replaceState(null, "");   // reloaded with one open
   window.addEventListener("popstate", () => {
     if (history.state && history.state.sheet) { _sheetLeaving = false; return; }   // Forward
     if (history.state && history.state.submit) return;
@@ -2746,6 +2796,8 @@ function wireControls() {
       return syncUrl();
     }
     if (_sheetLeaving || !el("sheetScrim").hidden) return sheetPopped();
+    if (_savedLeaving || (history.state && history.state.saved)
+        || (state.favesOnly && !(history.state && history.state.drawer))) return savedPopped();
     const p = new URLSearchParams(location.search);
     const e = p.get("e");
     if (history.state && history.state.drawer) {

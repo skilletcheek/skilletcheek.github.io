@@ -1204,3 +1204,17 @@ main.booting > :is(.jump-tonight, .onnow, .toolbar, .district-panel, .ad-leader,
 .saved-head .btn { min-height: 44px; }
 .saved-head h2 { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; color: var(--em); }
 body.saved-view :is(.console, .season, .onnow, .skybar, #freeToggle, #soonToggle, #radarJump, #sort) { display: none; }
+
+.toast.has-action.show { pointer-events: auto; display: flex; align-items: center; gap: 14px; padding: 6px 6px 6px 16px; white-space: nowrap; }
+.toast button {
+  background: var(--bg); border: 0; color: var(--em); cursor: pointer;
+  font: inherit; letter-spacing: .12em; padding: 10px 14px; min-height: 40px;
+}
+/* 320px phones: these two pushed the page 41px wide */
+.nl-form { min-width: 0; max-width: min(460px, 100%); }
+.nl-form input { min-width: 0; }
+@media (max-width: 420px) {
+  .wire-row { flex-wrap: wrap; }
+  .wl-title { min-width: 0; }
+  .wl-src { flex: 1 1 100%; }
+}

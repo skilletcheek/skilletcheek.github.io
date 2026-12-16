@@ -67,6 +67,21 @@ def main():
           (["Zumba"], False))
     check("a 2 AM set does not open the day", names(shows)[-1], "After Hours")
     check("an empty weekend renders nothing", F._weekend_listing([], SAT), "")
+    check("no picks without photos", "day-picks\"" in html, False)
+    art = lambda n, cat, area, t="8:00 PM": dict(
+        row(n, time=t, area=area), category=cat, image=f"https://img.example/{n}.jpg", cost=20)
+    shows = [art("Big Band", "music", "Hall A, Dallas"), art("Stand Up", "comedy", "Club B, Dallas"),
+             art("Ballet", "arts", "Hall C, Dallas"), art("Hockey", "sports", "Arena D, Dallas"),
+             art("Kids Camp", "family", "Gym E, Dallas", "9:00 AM")]
+    picked = F._weekend_listing(shows, SAT)
+    cards = re.findall(r"<b>(.*?)</b>", picked)
+    check("four nights out lead the day", sorted(cards),
+          ["Ballet", "Big Band", "Hockey", "Stand Up"])
+    check("picks sit above the full list",
+          picked.index('class="day-picks"') < picked.index("EVERYTHING ON SATURDAY"), True)
+    check("the full list still has every show", len(names(picked)), 5)
+    check("three candidates make two cards, not an orphan",
+          len(re.findall(r"<b>", F._weekend_listing(shows[:3], SAT))), 2)
     print("\nwhich weekend")
     for label, day, dates, text in [
             ("midweek looks ahead", 8, ["2026-12-12", "2026-12-13"], "Dec 12–13"),
