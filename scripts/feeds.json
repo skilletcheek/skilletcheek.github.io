@@ -1,4 +1,12 @@
 {
+  "_venue_mixups_note": "A source that files some of one venue's shows under another. A row from `host` at `listed_as` is dropped only if `really` has a row the same date and minute sharing a title word. Verified 2026-12-16 against both clubs' own calendars.",
+  "venue_mixups": [
+   {"host": "seatgeek.com", "listed_as": "Hyena's Comedy Nightclub - Dallas", "really": "Addison Improv"}
+  ],
+  "_blocked_listings_note": "Titles (case-insensitive substring) a source keeps publishing after the show is over. Check the event's own page before adding one, and remove it if the show returns. The nightly log prints SEASON CHECK lines for candidates.",
+  "blocked_listings": [
+   {"title": "Phenomenomaly at Meow Wolf", "why": "summer 2026 series; last listed act Aug 9, still repeated into January by whatsupfortworth.com (checked 2026-12-16)"}
+  ],
   "_run_schedules_note": "Real performance dates for a dallasites101 run whose page gives only a range. Keyed by a substring of its dallasites101 URL; replaces whatever _run_days() would guess. Add one only from the event's own ticket page. 'See showtimes' = that day has shows but the times were not read.",
   "run_schedules": {
    "a-very-merry-circus/17935": {

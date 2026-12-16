@@ -1,0 +1,23 @@
+# Turns red (and so emails the owner) when yesterday's social posts never went
+# out. The posting workflow itself stays green when GitHub starts it too late.
+name: Social post watch
+
+on:
+  schedule:
+    - cron: "23 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts
+            social/posted.json
+          sparse-checkout-cone-mode: false
+      - run: python3 scripts/social_watch.py

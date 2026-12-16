@@ -1045,6 +1045,12 @@ body.drawer-open { overflow: hidden; }
 .modal.center .modal-panel h2 { padding-right: 48px; }
 .modal-panel label i { color: var(--dim); font-style: normal; letter-spacing: .04em; }
 
+.jump-tonight { display: block; width: 100%; min-height: 48px; background: none; border: 0; border-bottom: 1px solid var(--line);
+  color: var(--em); font-family: var(--mono); font-size: 12px; letter-spacing: .14em; cursor: pointer; }
+.jump-tonight:hover { background: rgba(255,255,255,.03); }
+.jump-tonight[hidden] { display: none; }
+#grid .time-break { scroll-margin-top: 80px; }
+
 /* ---- picks: the day's best, above the list ---- */
 .picks { border-bottom: 1px solid var(--line); padding: 14px var(--pad, 32px) 16px; }
 .picks[hidden] { display: none; }

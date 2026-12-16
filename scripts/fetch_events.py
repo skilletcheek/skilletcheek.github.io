@@ -134,6 +134,20 @@ def is_dfw_city(city: str, state: str | None = None) -> bool:
         return True
     return c in DFW_CITIES
 DAYS_AHEAD = 30
+
+
+def _now(instant=None):
+    """The current time on a Dallas clock, labelled UTC.
+
+    Everything here that asks "what day is it" means the day in Dallas. On a
+    UTC clock a run after 6 PM CST is already tomorrow, which put /tonight/ on
+    the next day all evening and marked that night's shows "This date has
+    passed" before they started. The UTC label is kept so the callers'
+    arithmetic and their comparisons with `start`/`end` are unchanged; only
+    .date()/strftime() of this value are meaningful. Use it for every "today".
+    """
+    instant = instant or datetime.now(timezone.utc)
+    return instant.astimezone(ZoneInfo("America/Chicago")).replace(tzinfo=timezone.utc)
 UA = "rj-does-dallas-fetcher/1.0 (+https://letsdoitdallas.com)"
 SITE = "https://letsdoitdallas.com"
 
@@ -2757,7 +2771,7 @@ def _collect_city_pages(events):
         if venue and _is_real_venue(venue):
             venues.setdefault(city, set()).add(_venue_slug(venue))
     registry = _load_city_registry()
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
     _CITY_PAGES.clear()
     for city, n in sorted(counts.items()):
         slug = _city_slug(city)
@@ -3895,7 +3909,7 @@ def write_venues(events):
     # until VENUE_GRACE_DAYS past the last show it carried.
     registry = _load_venue_registry()
     pinned = _keep_indexed_venues()
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
     keep = {}
     _VENUE_PAGES.clear()
     _VENUE_META.clear()
@@ -4136,7 +4150,7 @@ def _event_slug(e) -> str:
 
 
 def _collect_event_pages(events):
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
     _EVENT_PAGES.clear()
     for e in events:
         if e.get("date", "") >= today and e.get("name"):
@@ -4457,11 +4471,68 @@ def _load_event_registry() -> dict:
         return {}
 
 
+def _successor_slug(page: str, today: str):
+    """The slug of the current page for the show this orphaned page was about,
+    or None. A source rewording a title ("Stars vs. Rangers" -> "Dallas Stars
+    vs. New York Rangers") or a corrected venue gives the same show a new slug,
+    and the old page would otherwise stay up beside it with a ticket button.
+
+    Read from the page's own Event JSON-LD. A match needs the same date, the
+    same known start minute and _same_event(), or a `venue_mixups` pair with a
+    shared title word; and every date that matches must agree on one slug."""
+    try:
+        mixups = json.loads(FEEDS_FILE.read_text()).get("venue_mixups") or []
+    except (OSError, ValueError):
+        mixups = []
+    found = set()
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+        try:
+            items = json.loads(block).get("itemListElement") or []
+        except (ValueError, AttributeError):
+            continue
+        for it in items:
+            ev = it.get("item") if isinstance(it, dict) else None
+            if not isinstance(ev, dict):
+                continue
+            m = re.match(r"(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)", ev.get("startDate") or "")
+            if ev.get("@type") != "Event" or not m or m.group(1) < today:
+                continue
+            date, mins = m.group(1), int(m.group(2)) * 60 + int(m.group(3))
+            loc = ev.get("location") or {}
+            venue = loc.get("name") or ""
+            city = (loc.get("address") or {}).get("addressLocality") or ""
+            area = ", ".join(dict.fromkeys(x for x in (venue, city) if x))
+            toks, vt = _title_tokens(ev.get("name") or ""), _venue_tokens(area)
+            for slug, rows in _EVENT_PAGES.items():
+                for r in rows:
+                    if r["date"] != date or _time_minutes(r.get("time")) != mins:
+                        continue
+                    rt = _title_tokens(r["name"])
+                    mixed = any(venue.lower().startswith(x["listed_as"].split(",")[0].lower())
+                                and r["area"].lower().startswith(x["really"].lower())
+                                for x in mixups) and toks[0] & rt[0]
+                    if mixed or _same_event(toks, vt, mins, rt, _venue_tokens(r["area"]), mins):
+                        found.add(slug)
+    return found.pop() if len(found) == 1 else None
+
+
+def _moved_html(slug: str, name: str) -> str:
+    url = f"{SITE}/event/{slug}/"
+    n = _html.escape(name)
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/>
+<title>{n} has moved | Lets Do It Dallas</title>
+<link rel="canonical" href="{url}"/>
+<meta http-equiv="refresh" content="0; url=/event/{slug}/"/>
+</head><body><p>This listing has moved: <a href="/event/{slug}/">{n}</a></p></body></html>
+"""
+
+
 def write_events() -> list:
     """Write every /event/<slug>/ page plus the /event/ directory; prune pages
     past EVENT_GRACE_DAYS. Returns the URLs for the sitemap: upcoming events
     and the directory, not the ended ones in their grace period."""
-    today = datetime.now(timezone.utc)
+    today = _now()
     cutoff = (today - timedelta(days=EVENT_GRACE_DAYS)).strftime("%Y-%m-%d")
     registry = _load_event_registry()
     urls = []
@@ -4476,7 +4547,29 @@ def write_events() -> list:
              if s not in _EVENT_PAGES and r.get("last", "") >= cutoff
              and (ROOT / "event" / s / "index.html").exists()}
     today_iso = today.strftime("%Y-%m-%d")
+    try:
+        blocked = [b["title"].lower() for b in
+                   json.loads(FEEDS_FILE.read_text()).get("blocked_listings") or []]
+    except (OSError, ValueError):
+        blocked = []
+    ended = {s: r for s, r in ended.items()
+             if not any(b in (r.get("name") or "").lower() for b in blocked)}
+    moved = 0
     for slug, r in ended.items():
+        if r.get("moved"):
+            continue
+        if r["last"] >= today_iso:
+            path = ROOT / "event" / slug / "index.html"
+            target = _successor_slug(path.read_text(), today_iso)
+            if target:
+                registry[slug] = ended[slug] = {**r, "moved": target}
+                _write_page(f"event/{slug}", _moved_html(target, _EVENT_PAGES[target][0]["name"]))
+                moved += 1
+    if moved:
+        print(f"event pages: {moved} renamed or moved, now redirecting to the current page")
+    for slug, r in ended.items():
+        if r.get("moved"):
+            continue
         if r["last"] < today_iso:
             page = (ROOT / "event" / slug / "index.html").read_text()
             _write_page(f"event/{slug}", _mark_ended(page, r["last"]))
@@ -4502,7 +4595,7 @@ def write_events() -> list:
         if not EVENT_REGISTRY.exists() or EVENT_REGISTRY.read_text() != text:
             EVENT_REGISTRY.write_text(text)
 
-    urls.append(_write_event_index(ended))
+    urls.append(_write_event_index({s: r for s, r in ended.items() if not r.get("moved")}))
     print(f"wrote {len(_EVENT_PAGES)} event pages + /event/"
           + (f"; {len(ended)} ended, kept {EVENT_GRACE_DAYS} days" if ended else "")
           + (f"; pruned {len(stale)}" if stale and len(stale) <= len(keep) else ""))
@@ -4756,6 +4849,9 @@ _ADVERTISE_CSS = """
 .a-form input:focus,.a-form textarea:focus{outline:none;border-color:var(--em-dim)}
 .a-form button{background:rgba(14,58,47,.18);border:1px solid var(--em-dim);color:var(--em);
   padding:15px;font-size:12px;letter-spacing:.14em;cursor:pointer;transition:all .18s}
+.a-alt,.a-status{margin:0;font-size:13px;color:var(--gray)}
+.a-alt a{color:var(--em)}
+.a-status{color:var(--em)}
 .a-form button:hover{background:var(--jade);color:var(--white)}
 .a-foot{padding:34px 0;font-family:var(--mono);font-size:11px;letter-spacing:.1em}
 .p-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
@@ -4929,12 +5025,20 @@ def write_advertise():
     mailto = f"mailto:{email}?subject={subject}&body={body}"
 
     if endpoint:
+        # The endpoint is the same Apps Script as /submit/, which knows only
+        # SUBMIT_FIELDS' names and treats an entry with no `name` as a
+        # newsletter signup. So an inquiry is posted in those fields, with
+        # `name` marking what it is in the Sheet.
         form = f"""<form class="a-form" action="{endpoint}" method="POST">
-<input name="venue" placeholder="Venue or business name" required/>
-<input name="email" type="email" placeholder="Your email" required/>
-<input name="link" placeholder="Website or Instagram"/>
-<textarea name="about" rows="3" placeholder="What would you want to promote?"></textarea>
+<input type="hidden" name="name" value="ADVERTISING INQUIRY"/>
+<input name="venue" placeholder="Venue or business name" aria-label="Venue or business name" required/>
+<input name="contact_name" placeholder="Your name" aria-label="Your name" autocomplete="name" required/>
+<input name="email" type="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required/>
+<textarea name="description" rows="3" placeholder="What would you want to promote? Add your website or Instagram." aria-label="What would you want to promote?"></textarea>
+<input name="{SUBMIT_HONEYPOT}" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"/>
 <button type="submit">{cta_label}</button>
+<p class="a-status" role="status" hidden></p>
+<p class="a-alt">Or email <a href="{mailto}">{email}</a>. How we use this: <a href="/privacy/">privacy</a>.</p>
 </form>"""
     else:
         form = f'<a class="a-cta" href="{mailto}">{cta_label}</a>'
@@ -4999,7 +5103,7 @@ def write_advertise():
       </div>
       <div class="card-mid"><div class="card-txt">
         <h3>Your headline goes right here</h3>
-        <div class="meta">/ FRI 07 AUG · 8:00 PM</div>
+        <div class="meta">/ FRIDAY · 8:00 PM</div>
         <!-- Mirrors the ◎-prefixed .meta.loc line cardHtml() in js/app.js
              renders on a real card (2026-09 UX pass) -- this demo is
              labeled "THE REAL COMPONENT," so it has to actually match one,
@@ -5065,6 +5169,19 @@ def write_advertise():
   <a href="{mailto}">{email}</a>
   {_site_nav("/advertise/")}
 </div></footer>
+<script>
+document.querySelectorAll(".a-form").forEach(function (f) {{
+  f.addEventListener("submit", function (ev) {{
+    ev.preventDefault();
+    var b = f.querySelector("button"), s = f.querySelector(".a-status"), d = new URLSearchParams(new FormData(f));
+    d.set("ajax", "1"); b.disabled = true; s.hidden = false; s.textContent = "Sending…";
+    fetch(f.action, {{ method: "POST", body: d }})
+      .then(function (r) {{ if (!r.ok) throw 0; return r.json(); }})
+      .then(function (j) {{ if (!j.ok) throw 0; f.reset(); s.textContent = "Got it. We'll email you back."; }})
+      .catch(function () {{ b.disabled = false; s.textContent = "That didn't go through. Please email {email} instead."; }});
+  }});
+}});
+</script>
 
 </body></html>"""
 
@@ -5509,6 +5626,9 @@ def write_home_nav():
 
 # RSS carries a rolling week; the calendars carry everything we hold.
 FEED_DAYS = 7
+# A ceiling against a runaway source, not an editorial cut. It was 60, which at
+# ~100 events a day ended the "week ahead" feed at 5 PM on the first day.
+FEED_MAX = 2000
 CAL_DAYS = DAYS_AHEAD
 
 # Where a calendar is offered: only where the filter is DURABLE. A district,
@@ -5673,8 +5793,8 @@ def write_calendar(path: str, name: str, desc: str, events,
     literally in its `git add` allowlist -- and `git add` on a path that does
     not exist is a fatal error that would fail the whole nightly run.
     """
-    horizon = (datetime.now(timezone.utc) + timedelta(days=CAL_DAYS)).strftime("%Y-%m-%d")
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    horizon = (_now() + timedelta(days=CAL_DAYS)).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
     rows = sorted((e for e in events if today <= e["date"] <= horizon),
                   key=lambda e: (e["date"], _time_minutes(e.get("time")) or 0))
     if not rows and not always:
@@ -5750,10 +5870,10 @@ def write_feed(events) -> str:
     No lastBuildDate: it would change every night whether or not the listings
     did, rewriting the file and committing a diff that says nothing.
     """
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    horizon = (datetime.now(timezone.utc) + timedelta(days=FEED_DAYS)).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
+    horizon = (_now() + timedelta(days=FEED_DAYS)).strftime("%Y-%m-%d")
     rows = sorted((e for e in events if today <= e["date"] <= horizon),
-                  key=lambda e: (e["date"], _time_minutes(e.get("time")) or 0))[:60]
+                  key=lambda e: (e["date"], _time_minutes(e.get("time")) or 0))[:FEED_MAX]
 
     items = []
     for e in rows:
@@ -6006,7 +6126,7 @@ def _district_title(slug, label, matches):
 
 
 def write_hubs(events):
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
     _check_city_drift()
     # Before write_venues(): this only decides which cities get a page and
     # writes nothing, but _site_nav(), the venue breadcrumbs and the venue
@@ -6052,7 +6172,7 @@ def write_hubs(events):
     # the more-searched one. A date in a time-window title is the usual lever
     # on click rate: it says the page is about THIS weekend, not an old one.
     # "DFW" stays in, as the second spelling people use.
-    now = datetime.now(timezone.utc)
+    now = _now()
     tonight = [e for e in events if e["date"] == today]
     tn = f"{now.strftime('%a')}, {_short_day(now)}"
     emit("tonight", _fit_title(
@@ -6456,6 +6576,31 @@ def _same_listing(a, b) -> bool:
     return bool(_word_runs(a.get("description")) & _word_runs(b.get("description")))
 
 
+def _same_city_copy(a, b) -> bool:
+    """One show from Ticketmaster and again from What's Up Fort Worth, whose
+    copy has no venue at all, only the city: Robert Earl Keen at "Tannahill's
+    Music Hall & Lounge, Fort Worth" and at "Fort Worth", same night, same
+    minute. _same_listing() can't see it, because the two descriptions share
+    nothing. All required: the same normalized title, the same KNOWN start
+    minute, one row from each of those two hosts, and the aggregator row's
+    whole `area` being a city the other row's `area` contains. City calendars
+    post bare-city rows for different events under one title, so this is not
+    opened to other hosts. Mirrored by _sameCityCopy() in js/sources.js."""
+    if _norm_name(a["name"]) != _norm_name(b["name"]):
+        return False
+    mins = _time_minutes(a.get("time"))
+    if mins is None or mins != _time_minutes(b.get("time")):
+        return False
+    for bare, full in ((a, b), (b, a)):
+        area = str(bare.get("area") or "").strip().lower()
+        parts = [p.strip() for p in str(full.get("area") or "").lower().split(",")]
+        if ("whatsupfortworth.com" in str(bare.get("url") or "")
+                and "ticketmaster.com" in str(full.get("url") or "")
+                and area in DFW_CITIES and len(parts) > 1 and area in parts[1:]):
+            return True
+    return False
+
+
 # Words that end a title after "at" without identifying one building.
 _GENERIC_PLACE = frozenset("library center centre theater theatre church museum".split())
 
@@ -6532,7 +6677,7 @@ def dedupe(rows):
             if _same_named_place(r, p_row):
                 dup = True
                 break
-            if _same_listing(r, p_row):
+            if _same_listing(r, p_row) or _same_city_copy(r, p_row):
                 dup = True
                 # The one exception to first-wins: keep the row that says where.
                 if _venueless(p_row.get("area")) and not _venueless(r.get("area")):
@@ -6772,7 +6917,7 @@ def check_source_health(counts: dict, faults=None, blocked=None) -> list:
                           f"(below {SOURCE_DROP_RATIO:.0%} of its "
                           f"{runs}-run baseline)")
 
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = _now().strftime("%Y-%m-%d")
     # A blocked key's 0 is left out of the history entry's counts so it never
     # enters the baseline; "blocked" is what _blocked_streak() reads.
     entry = {"date": today, "counts": {k: v for k, v in counts.items() if k not in blocked}}
@@ -6942,8 +7087,64 @@ def load_curated(start, end) -> list:
     return out
 
 
+def drop_misfiled(rows):
+    """Drop a marketplace row that names the wrong room, and blocked listings.
+
+    Both are data in feeds.json. `venue_mixups`: a source files some of one
+    club's shows under another club. A row is dropped only when the right club
+    has a row on the same date, at the same minute, sharing a title word --
+    the same minute alone would drop a real show that happens to start with
+    an unrelated one. `blocked_listings`: titles a source keeps publishing
+    after the show is over."""
+    try:
+        cfg = json.loads(FEEDS_FILE.read_text())
+    except (OSError, ValueError):
+        return rows
+    words = lambda r: {t for t in _norm_name(r["name"]).split()
+                       if t not in _STOP and len(t) > 2}
+    key = lambda r: (r["date"], _time_minutes(r.get("time")))
+    blocked = [b["title"].lower() for b in cfg.get("blocked_listings") or []]
+    out = []
+    for r in rows:
+        if any(b in r["name"].lower() for b in blocked):
+            continue
+        area = (r.get("area") or "").lower()
+        twin = None
+        for m in cfg.get("venue_mixups") or []:
+            if (m["host"] in (r.get("url") or "") and area.startswith(m["listed_as"].lower())
+                    and key(r)[1] is not None):
+                twin = next((o for o in rows if o is not r
+                             and (o.get("area") or "").lower().startswith(m["really"].lower())
+                             and key(o) == key(r) and words(o) & words(r)), None)
+                if twin:
+                    print(f"  wrong venue: {r['date']} {r['name'][:50]!r} is at {m['really']}")
+                    break
+        if not twin:
+            out.append(r)
+    print(f"listings: dropped {len(rows) - len(out)} misfiled or blocked rows")
+    return out
+
+
+_SEASON_MONTHS = {"spring": (2, 3, 4, 5, 6), "summer": (5, 6, 7, 8, 9),
+                  "fall": (8, 9, 10, 11), "autumn": (8, 9, 10, 11)}
+
+
+def season_warnings(rows):
+    """Titles whose own description says "this summer" on a date that isn't.
+    Printed for a person to check and add to `blocked_listings`; never dropped
+    automatically, because copy goes stale on events that are still on."""
+    out = {}
+    for r in rows:
+        for m in re.finditer(r"\bthis (spring|summer|fall|autumn)\b",
+                             r.get("description") or "", re.I):
+            season = m.group(1).lower()
+            if int(r["date"][5:7]) not in _SEASON_MONTHS[season]:
+                out.setdefault(r["name"], season)
+    return out
+
+
 def main():
-    now = datetime.now(timezone.utc)
+    now = _now()
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
     end = start + timedelta(days=DAYS_AHEAD)
 
@@ -7004,7 +7205,10 @@ def main():
             print(f"DROPPED malformed date {r.get('date')!r}: {r.get('name')}", file=sys.stderr)
         rows = [r for r in rows if r not in bad]
 
+    rows = drop_misfiled(rows)
     unique = dedupe(rows)
+    for title, season in season_warnings(unique).items():
+        print(f"SEASON CHECK: {title[:70]!r} says 'this {season}' but is listed out of season")
     if _DEDUPE_VENUE_SPLITS:
         print(f"dedupe: {len(_DEDUPE_VENUE_SPLITS)} same-title pair(s) kept apart by venue "
               "(a true duplicate here means a venue alias is missing):")

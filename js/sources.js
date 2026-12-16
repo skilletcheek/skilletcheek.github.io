@@ -375,7 +375,7 @@ async function loadLiveEvents(date) {
     let dup = false;
     for (const k of kept) {
       if (_sameEvent(cand, k.key) || _sameNamedPlace(e, k.event)) { dup = true; break; }
-      if (_sameListing(e, k.event)) {
+      if (_sameListing(e, k.event) || _sameCityCopy(e, k.event)) {
         dup = true;
         // keep the row that says where -- as dedupe() does
         if (_venueless(k.event.area) && !_venueless(e.area)) { k.event = e; k.key = cand; }
@@ -423,6 +423,21 @@ function _sameListing(a, b) {
   if (!_venueless(a.area) && !_venueless(b.area)) return false;
   const runs = _wordRuns(b.desc);
   return [..._wordRuns(a.desc)].some((r) => runs.has(r));
+}
+
+/* One show from Ticketmaster and again, with only a city for a venue, from
+   What's Up Fort Worth. Mirrors _same_city_copy() in scripts/fetch_events.py. */
+function _sameCityCopy(a, b) {
+  if (_dedupeKey(a.name) !== _dedupeKey(b.name)) return false;
+  const mins = _timeMinutes(a.time);
+  if (mins == null || mins !== _timeMinutes(b.time)) return false;
+  return [[a, b], [b, a]].some(([bare, full]) => {
+    const area = String(bare.area || "").trim().toLowerCase();
+    const parts = String(full.area || "").toLowerCase().split(",").map((p) => p.trim());
+    return String(bare.url || "").includes("whatsupfortworth.com")
+      && String(full.url || "").includes("ticketmaster.com")
+      && _venueless(area) && parts.length > 1 && parts.slice(1).includes(area);
+  });
 }
 
 /* Normalized title used for de-duplication. Mirrors _norm_name() in

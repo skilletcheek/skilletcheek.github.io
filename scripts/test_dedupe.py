@@ -306,6 +306,26 @@ def test_not_events():
     print("  ok  parking, suites and closures are not events")
 
 
+def test_city_copy():
+    def r(area, url, name="Robert Earl Keen", time="8:00 PM"):
+        return {"name": name, "area": area, "date": "2026-12-19", "time": time,
+                "url": url, "description": None, "category": "music"}
+    tm = r("Tannahill's Music Hall & Lounge, Fort Worth", "https://www.ticketmaster.com/e")
+    wu = r("Fort Worth", "https://whatsupfortworth.com/event/x/")
+    for label, rows, want in [
+        ("merged", [tm, wu], 1),
+        ("merged whichever comes first", [wu, tm], 1),
+        ("different minute", [tm, {**wu, "time": "5:00 PM"}], 2),
+        ("different city", [tm, {**wu, "area": "Arlington"}], 2),
+        ("a city calendar's row is left alone", [tm, {**wu, "url": "https://www.example.gov/x"}], 2),
+    ]:
+        got = F.dedupe(rows)
+        assert len(got) == want, (label, got)
+        if want == 1:
+            assert got[0]["area"].startswith("Tannahill"), label
+    print("  ok  a bare-city copy of a ticketed show merges, and only that")
+
+
 def test_grown_up_programs():
     def f(name):
         return F.refile_category({"category": "family", "name": name, "area": "Library, Garland"})
@@ -321,7 +341,7 @@ def test_grown_up_programs():
 
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_venueless_listing, test_named_place, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_not_events, test_grown_up_programs, test_districts):
+              test_seasonal_words, test_venueless_listing, test_named_place, test_city_copy, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_not_events, test_grown_up_programs, test_districts):
         t()
         print()
     if FAILURES:

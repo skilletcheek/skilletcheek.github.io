@@ -17,7 +17,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import fetch_events as F                                        # noqa: E402
 
 FAILURES = []
-TODAY = datetime.now(timezone.utc)
+TODAY = F._now()
 
 
 def day(offset):
@@ -133,6 +133,61 @@ def test_location_line_and_photo():
     print("  ok  location line and photo")
 
 
+def test_dallas_today():
+    day = lambda *a: F._now(datetime(*a, tzinfo=timezone.utc)).strftime("%Y-%m-%d")
+    checks = [
+        ("6:45 PM CST Saturday is still Saturday", day(2026, 12, 13, 0, 45), "2026-12-12"),
+        ("11:59 PM CST is still today", day(2026, 12, 16, 5, 59), "2026-12-15"),
+        ("midnight CST is the new day", day(2026, 12, 16, 6, 0), "2026-12-16"),
+        ("8 PM CDT in summer is still today", day(2026, 7, 2, 1, 0), "2026-07-01"),
+    ]
+    for label, got, want in checks:
+        assert got == want, f"{label}: {got} != {want}"
+    src = open(F.__file__).read()
+    assert src.count("datetime.now(timezone.utc)") == 1, "use _now() for today, not the UTC clock"
+
+
+def test_misfiled():
+    def r(name, area, time, url="https://seatgeek.com/x"):
+        return {"name": name, "area": area, "date": "2026-12-20", "time": time, "url": url}
+    H = "Hyena's Comedy Nightclub - Dallas, Dallas"
+    A = "Addison Improv, Addison"
+    tw = "https://www.ticketweb.com/x"
+    keep = lambda *rows: [x["name"] + " @ " + x["area"] for x in F.drop_misfiled(list(rows))]
+    assert keep(r("Fiona Cauley", A, "7:30 PM", tw), r("Fiona Cauley", H, "7:30 PM")) == ["Fiona Cauley @ " + A]
+    assert keep(r("Fresh Faces Fest", A, "7:00 PM", tw), r("Fresh Fest", H, "7:00 PM")) == ["Fresh Faces Fest @ " + A]
+    assert len(keep(r("Coldplay 2", A, "7:00 PM", tw), r("Ehsan Ahmad", H, "7:00 PM"))) == 2, "same minute, different show"
+    assert len(keep(r("Fiona Cauley", A, "7:30 PM", tw), r("Fiona Cauley", H, "9:30 PM"))) == 2, "different time"
+    assert len(keep(r("Steve-O", H, "7:00 PM"))) == 1, "no twin"
+    assert keep(r("Phenomenomaly at Meow Wolf", "Meow Wolf, Grapevine", "8:00 AM")) == []
+    d = lambda date, text: F.season_warnings([{"name": "X", "date": date, "description": text}])
+    assert d("2026-12-18", "This summer, we bring back") == {"X": "summer"}
+    assert d("2026-07-18", "This summer, we bring back") == {}
+    assert d("2026-12-18", "A winter show") == {}
+
+
+def test_successor():
+    saved = dict(F._EVENT_PAGES)
+    def e(name, time="7:00 PM", area="American Airlines Center, Dallas"):
+        return {"name": name, "category": "sports", "area": area, "date": "2099-01-02",
+                "time": time, "cost": None, "description": None,
+                "url": "https://example.com/t", "image": None}
+    page = lambda r: '<script type="application/ld+json">' + F._jsonld([r]) + "</script>"
+    try:
+        F._EVENT_PAGES.clear()
+        F._EVENT_PAGES["new"] = [e("Dallas Stars vs. Chicago Blackhawks")]
+        old = page(e("Stars vs. Blackhawks"))
+        assert F._successor_slug(old, "2099-01-01") == "new", "a reworded title"
+        assert F._successor_slug(old, "2099-01-03") is None, "that date has passed"
+        assert F._successor_slug(page(e("Stars vs. Blackhawks", "8:00 PM")), "2099-01-01") is None
+        assert F._successor_slug(page(e("Pentatonix")), "2099-01-01") is None
+        F._EVENT_PAGES["other"] = [e("Blackhawks Watch Party")]
+        assert F._successor_slug(old, "2099-01-01") is None, "two candidates: don't guess"
+    finally:
+        F._EVENT_PAGES.clear()
+        F._EVENT_PAGES.update(saved)
+
+
 def test_runs():
     lo, hi = "2026-12-15", "2027-01-14"
     def days(rec, text, first, last):
@@ -179,6 +234,9 @@ def test_price_and_directions():
 
 
 def main():
+    test_dallas_today()
+    test_misfiled()
+    test_successor()
     test_runs()
     test_price_and_directions()
     test_descriptions()

@@ -38,9 +38,7 @@ const CONFIG = {
   // Powers BOTH the on-site modal and the /submit/ page. /submit/ reads this at
   // BUILD time, so regenerate it after a change.
   submitEventEndpoint: "https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec",
-  advertiseEndpoint: "",         // Formspree URL for /advertise/ — blank falls back to a
-                                 // pre-filled mailto. Read at build time by
-                                 // scripts/fetch_events.py, so regenerate after changing it.
+  advertiseEndpoint: "https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec",  // same Apps Script as the other two; see write_advertise()
   affiliateTag: "",              // appended to outbound ticket links, if your program uses one
   adsEnabled: false,             // flip true once an ad network (AdSense/Ezoic) is approved
 };
@@ -122,15 +120,9 @@ const SPONSORED = [
    -------------------------------------------------------------------------- */
 const ACTIVITIES = [
   /* Winter hours from galleriaiceskatingcenter.com, read 2026-12-15. Some days
-     have two public sessions, so those are two entries. */
+     have two public sessions, joined with "&" in one entry. */
   { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
-    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [1] } }, time: "10:00 AM – 5:30 PM", cost: 14,
-    hoursOn: { "12-25": null },
-    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
-    url: "https://galleriaiceskatingcenter.com/" },
-
-  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
-    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [1] } }, time: "7:45 PM – 9:30 PM", cost: 14,
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [1] } }, time: "10:00 AM – 5:30 PM & 7:45 PM – 9:30 PM", cost: 14,
     hoursOn: { "12-25": null },
     desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
     url: "https://galleriaiceskatingcenter.com/" },
@@ -142,25 +134,13 @@ const ACTIVITIES = [
     url: "https://galleriaiceskatingcenter.com/" },
 
   { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
-    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [3] } }, time: "10:00 AM – 5:45 PM", cost: 14,
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [3] } }, time: "10:00 AM – 5:45 PM & 7:45 PM – 9:30 PM", cost: 14,
     hoursOn: { "12-25": null },
     desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
     url: "https://galleriaiceskatingcenter.com/" },
 
   { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
-    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [3] } }, time: "7:45 PM – 9:30 PM", cost: 14,
-    hoursOn: { "12-25": null },
-    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
-    url: "https://galleriaiceskatingcenter.com/" },
-
-  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
-    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [4] } }, time: "10:00 AM – 5:00 PM", cost: 14,
-    hoursOn: { "12-25": null },
-    desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
-    url: "https://galleriaiceskatingcenter.com/" },
-
-  { name: "Ice Skating at Galleria Dallas", cat: "sports", area: "Dallas", venue: "Galleria Dallas Ice Skating Center",
-    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [4] } }, time: "8:00 PM – 9:30 PM", cost: 14,
+    recur: { dateRange: { start: "11-23", end: "01-17", weekly: [4] } }, time: "10:00 AM – 5:00 PM & 8:00 PM – 9:30 PM", cost: 14,
     hoursOn: { "12-25": null },
     desc: "Public ice skating on the indoor ice rink inside the Galleria. $14 admission, $5 skate rental. Sessions can change, so check before you go.",
     url: "https://galleriaiceskatingcenter.com/" },

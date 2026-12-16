@@ -20,7 +20,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import fetch_events as F                                        # noqa: E402
 
 FAILURES = []
-TODAY = datetime.now(timezone.utc)
+TODAY = F._now()
 LONG_AGO = (TODAY - timedelta(days=F.VENUE_GRACE_DAYS + 30)).strftime("%Y-%m-%d")
 RECENT = (TODAY - timedelta(days=10)).strftime("%Y-%m-%d")
 SOON = (TODAY + timedelta(days=5)).strftime("%Y-%m-%d")

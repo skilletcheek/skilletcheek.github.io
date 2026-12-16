@@ -311,6 +311,14 @@ function timeRange(t) {
   if (end < start) end += 24 * 60;           // ranges crossing midnight
   return [start, end];
 }
+/* One listing can have two sessions in a day, joined by "&". */
+function sessions(t) { return String(t).split(/\s+&\s+/); }
+/* When the next session starts today, or the first one if all have started. */
+function nextStart(a) {
+  const starts = sessions(a.time).map(parseTimeToMinutes).filter((t) => t < 24 * 60);
+  if (!starts.length) return 24 * 60;
+  return starts.find((t) => t >= nowMins()) ?? starts[0];
+}
 function isToday(d) {
   const n = new Date();
   return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate();
@@ -332,7 +340,8 @@ function timeSortKey(a) {
   if (t >= 24 * 60) return 1800;               // no time listed: after the late shows
   if (isLateStart(a)) return t + 24 * 60;      // a 2 AM set ends the night
   if (!isToday(dateOf(a))) return t;
-  return t >= nowMins() ? t : t + 2000;
+  const next = nextStart(a);
+  return next >= nowMins() ? next : t + 2000;
 }
 
 /* Starts before 5 AM and is over by noon: the end of a night out, not the
@@ -389,9 +398,11 @@ function viewLabel() {
 function isLiveNow(a) {
   if (!isToday(dateOf(a))) return false;
   if (parseTimeToMinutes(a.time) >= 24 * 60) return false;
-  const [s, e] = timeRange(a.time);
   const n = nowMins();
-  return (n >= s && n <= e) || (n + 24 * 60 >= s && n + 24 * 60 <= e);
+  return sessions(a.time).some((part) => {
+    const [s, e] = timeRange(part);
+    return (n >= s && n <= e) || (n + 24 * 60 >= s && n + 24 * 60 <= e);
+  });
 }
 
 /* Before the evening, "12 LIVE NOW" mostly means parks and museums are open —
@@ -514,8 +525,10 @@ function _typoKind(a, b) {
   return short.slice(i) === long.slice(i + 1) ? "slip" : null;
 }
 function searchQuery() {
-  const raw = state.search.trim().toLowerCase();
+  let raw = state.search.trim().toLowerCase();
   if (!raw) return "";
+  // "jazz tonight" is a search for jazz; the day is already picked above
+  raw = raw.replace(/\s+(tonight|today)$/, "").replace(/^(tonight|today)\s+(?=\S)/, "");
   if (_fixed.raw === raw) return _fixed.q;
   if (!_vocab) { loadSearchVocab(); return raw; }
   let unsure = false;
@@ -839,7 +852,19 @@ function wireGridDelegation() {
   });
 }
 
+/* Before evening the day's list opens on morning events and tonight's shows
+   are many screens down. Shown only when TONIGHT is a later group. */
+function updateJumpTonight(on) {
+  const btn = el("jumpTonight");
+  if (!btn) return;
+  const heads = [...el("grid").querySelectorAll(".time-break")];
+  const i = heads.findIndex((h) => h.textContent === "/ TONIGHT");
+  btn.hidden = !(on && i > 0);
+  btn.onclick = () => heads[i].scrollIntoView({ block: "start" });
+}
+
 function render() {
+  if (el("jumpTonight")) el("jumpTonight").hidden = true;
   el("dateDisplay").textContent = viewLabel();
   el("datePicker").value = isoDate(state.date);
   buildFilters();
@@ -947,7 +972,7 @@ function render() {
     // silently replaying MORNING/AFTERNOON a second time under cards that
     // are, confusingly, sorted after TONIGHT.
     const daypart = (a) => {
-      const t = parseTimeToMinutes(a.time);
+      const t = isToday(dateOf(a)) ? nextStart(a) : parseTimeToMinutes(a.time);
       if (t >= 24 * 60) return "/ ALSO ON — SEE LISTINGS FOR TIMES";
       if (isLateStart(a)) return "/ LATE NIGHT";
       if (isToday(dateOf(a)) && t < nowMins()) return "/ EARLIER TODAY";
@@ -994,6 +1019,7 @@ function render() {
     });
     html += padGroup(groupCount);
     grid.innerHTML = html;
+    updateJumpTonight(!q && !state.favesOnly && !state.weekend && isToday(state.date));
     // Look-ups go through a Map instead of list.find() per card: wiring 400
     // cards meant 400 linear scans, each rebuilding uid() strings — ~80k
     // needless string ops. The click handlers themselves are delegated once in

@@ -63,6 +63,15 @@ strategy, or anything else you wouldn't publish at letsdoitdallas.com/<file>.
     calendar.ics            GENERATED nightly; site-wide iCalendar
     <key>.txt               GENERATED; IndexNow ownership proof (public)
 
+## "Today" is the Dallas date
+
+`fetch_events.py` asks what day it is **only through `_now()`** (since
+2026-12-16). On a UTC clock any run after 6 PM CST is already tomorrow, and
+GitHub starts the nightly run at all hours: /tonight/ showed the next day for
+most of an evening, and one Saturday 6:45 PM run marked 120 event pages "This
+date has passed" before their shows began. Never write
+`datetime.now(timezone.utc)` for a date; `test_events.py` checks.
+
 ## Generated files — never hand-edit
 
 `fetch_events.py` regenerates these nightly and pushes to `main`. Hand edits
@@ -364,6 +373,16 @@ venue-token equality-or-subset AND start times within 90 minutes.
   names contain that word ("Apothecary Social at The Statler" / "Statler
   Hotel"). This is not an alias, because the building has several rooms.
   Replayed over the feed that day, it removed 1 row.
+- **A third exception, for a What's Up Fort Worth copy of a Ticketmaster show
+  with only a city for a venue, since 2026-12-16** (`_same_city_copy()` /
+  `_sameCityCopy()`): same title and known start minute, those two hosts, and
+  the bare city appears in the other row's `area`. Not for other hosts.
+- **Before dedupe, `drop_misfiled()` applies two lists from `feeds.json`:**
+  `venue_mixups` (SeatGeek files some Addison Improv shows under Hyena's
+  Dallas; dropped only with a same-minute, shared-title twin at the real club)
+  and `blocked_listings` (a source still publishing a show that is over). The
+  log prints `SEASON CHECK:` for descriptions that say "this summer" out of
+  season; those are for a person to check.
 - Every clause is load-bearing. Dropping the title-token check merged two
   different comedians playing the same room at the same nominal time.
 - **Seasonal words are not a shared title word, since 2026-12-01.**
@@ -838,6 +857,12 @@ as real HTML — ~650 pages, ~5 MB, byte-stable across identical builds.
   - `_mark_ended()` matches `_event_html()`'s markup (tickets button, per-date
     links, "that day" button). **Change that template and check it**:
     `scripts/test_events.py` covers it.
+- **A renamed show's old page becomes a redirect** (`_successor_slug()`, since
+  2026-12-16). When a page leaves the feed with its date still ahead and
+  exactly one current page has the same show (same date, same minute,
+  `_same_event()`), the old page is replaced with a meta-refresh and canonical
+  to it, and marked `moved` in the registry. No confident match, no change.
+  These stubs have no inbound links on purpose: skip them in the orphan audit.
 - **`/event/` is the guaranteed parent.** An event at an unmatched venue in a
   city with no page appears on no hub; the directory links every one.
 - **The homepage's `?e=` deep links point their canonical at the event page**
@@ -875,7 +900,8 @@ Dec 31, i.e. from about Dec 1.
 
 The site parsed ICS from a dozen DFW venues and published none of its own
 until 2026-09-10. `write_feed()` and `write_calendar()` in `fetch_events.py`
-fix that: `/feed.xml` carries the next `FEED_DAYS` (7) of events, and
+fix that: `/feed.xml` carries the next `FEED_DAYS` (7) of events, all of them
+(`FEED_MAX` is a runaway guard; a 60-item cap used to end it on day one), and
 `calendar.ics` files carry the next `CAL_DAYS` (30).
 
 **Calendars are only offered where the filter is durable** — a district, a
@@ -998,6 +1024,8 @@ marks heavy submitters, and emails the Sheet's owner, never the submitter.
 - **A new form field must also be added to `FIELDS` in the script**, or it is
   silently left out of the Sheet. Publishing a script edit takes Deploy >
   Manage deployments > New version; a *new* deployment changes the URL.
+- **/advertise/ posts to the same script** (since 2026-12-16), in the
+  submission fields, with `name` set to `ADVERTISING INQUIRY`.
 - **Post URL-encoded with no custom headers** (`postForm()` in `js/app.js`).
   A JSON body triggers a preflight Apps Script cannot answer. It returns 200
   even for a rejected entry, so check the JSON `ok` (`ajax=1` asks for JSON;
@@ -1327,6 +1355,13 @@ run lands in the window is **missed on purpose**; dispatch by hand if it
 matters. Only an outside trigger (something that calls `workflow_dispatch`
 on time) would make the hour reliable. `morning` and `midday` still work from
 a manual dispatch. To pause posting, comment out the `cron:` lines.
+
+**Missed days and late runs** (since 2026-12-16). `social-watch.yml` runs
+`scripts/social_watch.py` once a day and goes red, which emails the owner, if
+yesterday's post (plus Thursday's `weekend` or Sunday's `week`) is not in
+`posted.json`. `scripts/social_trigger.py` dispatches whatever is due today and
+unposted; it is what a scheduled task on the Mac runs, because a dispatch
+starts at once and a GitHub cron may not start until night.
 
 **Tracking links and the save ask** (since 2026-12-11): Facebook captions'
 links carry `?utm_source=facebook&utm_medium=social&utm_campaign=<slot>`
