@@ -304,33 +304,6 @@ DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
 BEGIN:VEVENT
-UID:chair-yoga|4700-drexel-dr-highland-park|11-30-am-2026-12-16@letsdoitdal
- las.com
-DTSTAMP:20261216T173000Z
-DTSTART:20261216T173000Z
-DTEND:20261216T203000Z
-SUMMARY:Chair Yoga
-LOCATION:4700 Drexel Dr · Highland Park
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=chair-yoga%7C4700-drexel-
- dr-highland-park%7C11-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:senior-veterans-meet-up|bedford|11-30-am-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261216T173000Z
-DTSTART:20261216T173000Z
-DTEND:20261216T203000Z
-SUMMARY:Senior Veterans Meet Up
-LOCATION:Bedford
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=senior-veterans-meet-up%7
- Cbedford%7C11-30-am
-DESCRIPTION:Join fellow veterans at the Senior Center for a relaxed and wel
- coming meet-up designed to connect those who served. This gathering provid
- es an opportunity to share stories\, build friendships\, and enjoy convers
- ation with others who understand the unique experiences of military ser 
- — More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:audatours-dallas-audio-tour-skyscraper-stories-timeless-towers|fountain
  -place-dallas|12-00-pm-2-00-pm-2026-12-16@letsdoitdallas.com
 DTSTAMP:20261216T180000Z
@@ -357,18 +330,6 @@ SUMMARY:Computer Classes for Adults - File Organization
 LOCATION:211 E. Pleasant Run Rd. · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-16&e=computer-classes-for-adul
  ts-file-organization%7C211-e-pleasant-run-rd-desoto%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-16@let
- sdoitdallas.com
-DTSTAMP:20261216T180000Z
-DTSTART:20261216T180000Z
-DTEND:20261216T210000Z
-SUMMARY:Lunch Circuit
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=lunch-circuit%7C310-e-par
- kerville-road-cedar-hill%7C12-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
@@ -547,15 +508,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-16&e=kids-art-studio-k-5th-gra
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|4-30-
- pm-2026-12-16@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|4-30-pm-2026-
+ 12-16@letsdoitdallas.com
 DTSTAMP:20261216T223000Z
 DTSTART:20261216T223000Z
 DTEND:20261217T013000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C4-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C4-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -1491,19 +1452,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=toddler-time-16-months-3-
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00
- -am-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261217T170000Z
-DTSTART:20261217T170000Z
-DTEND:20261217T200000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C11-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
  ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
  20|11-00-am-2026-12-17@letsdoitdallas.com
@@ -1520,6 +1468,19 @@ DESCRIPTION:The primary objective of the National Multicultural Western Her
  historical perspective of the people and activities that built the unique 
  culture of the American West. The work of artists who documented the — M
  ore: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00-am-2026
+ -12-17@letsdoitdallas.com
+DTSTAMP:20261217T170000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T200000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
@@ -1674,15 +1635,15 @@ DESCRIPTION:Come discuss some of your favorite genres of books with other t
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|1-30-
- pm-2026-12-17@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|1-30-pm-2026-
+ 12-17@letsdoitdallas.com
 DTSTAMP:20261217T193000Z
 DTSTART:20261217T193000Z
 DTEND:20261217T223000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C1-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C1-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -1757,6 +1718,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=chat-youth-empowerment-pr
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dallas-the-co
+ lony|4-00-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T220000Z
+DTSTART:20261217T220000Z
+DTEND:20261218T010000Z
+SUMMARY:George Balanchine’s The Nutcracker in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=george-balanchine-s-the-n
+ utcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C4-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
+END:VEVENT
+BEGIN:VEVENT
 UID:history-of-astronomy|101-e-hunt-st-mckinney|04-00-pm-2026-12-17@letsdoi
  tdallas.com
 DTSTAMP:20261217T220000Z
@@ -1767,19 +1741,6 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-17&e=history-of-astronomy%7C10
  1-e-hunt-st-mckinney%7C04-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:matinee-george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dalla
- s-the-colony|4-00-pm-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261217T220000Z
-DTSTART:20261217T220000Z
-DTEND:20261218T010000Z
-SUMMARY:Matinee: George Balanchine’s The Nutcracker in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=matinee-george-balanchine
- -s-the-nutcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C4-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
 END:VEVENT
 BEGIN:VEVENT
 UID:teenz-place-after-school-hour-ages-13-17-|north-garland-library-garland
@@ -2219,15 +2180,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-17&e=teachers-jazz-collective-
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|7-00-pm-2026-12-17@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|7-
+ 00-pm-2026-12-17@letsdoitdallas.com
 DTSTAMP:20261218T010000Z
 DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C7-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -3832,6 +3793,19 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/
 END:VEVENT
 BEGIN:VEVENT
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|8-
+ 00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T020000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C8-00-pm
+DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-lemon-twigs|trees-dallas-dallas|8-00-pm-2026-12-18@letsdoitdallas.c
  om
 DTSTAMP:20261219T020000Z
@@ -3856,19 +3830,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-music-of-johnny-mathi
  s%7Ccasa-manana-fort-worth%7C8-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|8-00-pm-2026-12-18@lets
- doitdallas.com
-DTSTAMP:20261219T020000Z
-DTSTART:20261219T020000Z
-DTEND:20261219T050000Z
-SUMMARY:The Nutcracker
-LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C8-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:toxic-w-primadonna|fat-daddy-s-mansfield-781-west-debbie-lane-mansfield
@@ -5110,15 +5071,15 @@ DESCRIPTION:Runs Dec 16 – Dec 27. Step into the world of PAW Patrol with
   — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-19@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
+ 00-pm-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T200000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C2-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -6056,6 +6017,19 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/
 END:VEVENT
 BEGIN:VEVENT
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|8-
+ 00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261220T020000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
+LOCATION:Bass Performance Hall · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C8-00-pm
+DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-music-of-johnny-mathis|casa-manana-fort-worth|8-00-pm-2026-12-19@le
  tsdoitdallas.com
 DTSTAMP:20261220T020000Z
@@ -6067,19 +6041,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-music-of-johnny-mathi
  s%7Ccasa-manana-fort-worth%7C8-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|8-00-pm-2026-12-19@lets
- doitdallas.com
-DTSTAMP:20261220T020000Z
-DTSTART:20261220T020000Z
-DTEND:20261220T050000Z
-SUMMARY:The Nutcracker
-LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C8-00-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-wooten-brothers|granada-theater-tx-dallas|8-00-pm-2026-12-19@letsdo
@@ -6928,15 +6889,15 @@ DESCRIPTION:Join us in the Children's Department for a family friendly Chri
  tsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-20@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
+ 00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T200000Z
 DTSTART:20261220T200000Z
 DTEND:20261220T230000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C2-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -7843,19 +7804,6 @@ DESCRIPTION:Unleash your creativity at our Junk Journaling Club! Designed f
  e — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00
- -am-2026-12-21@letsdoitdallas.com
-DTSTAMP:20261221T170000Z
-DTSTART:20261221T170000Z
-DTEND:20261221T200000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C11-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|11-00-am-2026-12
  -21@letsdoitdallas.com
 DTSTAMP:20261221T170000Z
@@ -7866,6 +7814,19 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-21&e=secret-lives-of-stars-all
  -ages-%7C101-e-hunt-st-mckinney%7C11-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00-am-2026
+ -12-21@letsdoitdallas.com
+DTSTAMP:20261221T170000Z
+DTSTART:20261221T170000Z
+DTEND:20261221T200000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
@@ -7953,15 +7914,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-21&e=cash-bingo%7C407-e-first-
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|1-30-
- pm-2026-12-21@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|1-30-pm-2026-
+ 12-21@letsdoitdallas.com
 DTSTAMP:20261221T193000Z
 DTSTART:20261221T193000Z
 DTEND:20261221T223000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C1-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C1-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -8012,15 +7973,15 @@ DESCRIPTION:Runs Dec 16 – Dec 27. Step into the world of PAW Patrol with
   — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-21@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
+ 00-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261221T200000Z
 DTSTART:20261221T200000Z
 DTEND:20261221T230000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C2-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -8064,15 +8025,15 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dalla
- s-the-colony|4-00-pm-2026-12-21@letsdoitdallas.com
+UID:george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dallas-the-co
+ lony|4-00-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261221T220000Z
 DTSTART:20261221T220000Z
 DTEND:20261222T010000Z
-SUMMARY:Matinee: George Balanchine’s The Nutcracker in Shared Reality
+SUMMARY:George Balanchine’s The Nutcracker in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=matinee-george-balanchine
- -s-the-nutcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C4-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=george-balanchine-s-the-n
+ utcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C4-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -8327,15 +8288,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-21&e=next-gen-art-lab%7C1700-v
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|7-00-pm-2026-12-21@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|7-
+ 00-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261222T010000Z
 DTSTART:20261222T010000Z
 DTEND:20261222T040000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-21&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C7-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -8657,19 +8618,6 @@ DESCRIPTION:Bring your own fiber arts project or junk journal and enjoy ope
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|10-00
- -am-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T160000Z
-DTSTART:20261222T160000Z
-DTEND:20261222T190000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C10-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:operation-kindness-holiday-adoptions-2026|dallas|10-00-am-2026-12-22@le
  tsdoitdallas.com
 DTSTAMP:20261222T160000Z
@@ -8716,6 +8664,19 @@ DESCRIPTION:Come enjoy a very exciting and intense yoga class led by our in
  structor Marsha! Chairs are provided upon request. December 22\, 2026 10:0
  0 AM - 11:00 AM Bedford\, TX 76021 https://bedfordtx.gov/Calendar.aspx?EID
  =19202/639301677060000000 — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|10-00-am-2026
+ -12-22@letsdoitdallas.com
+DTSTAMP:20261222T160000Z
+DTSTART:20261222T160000Z
+DTEND:20261222T190000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C10-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:storytime-at-the-station|285-uptown-blvd-cedar-hill|10-00-am-2026-12-22
@@ -8947,19 +8908,6 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|12-30
- -pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T183000Z
-DTSTART:20261222T183000Z
-DTEND:20261222T213000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C12-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2026-12
  -22@letsdoitdallas.com
 DTSTAMP:20261222T183000Z
@@ -8970,6 +8918,19 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-22&e=secret-lives-of-stars-all
  -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|12-30-pm-2026
+ -12-22@letsdoitdallas.com
+DTSTAMP:20261222T183000Z
+DTSTART:20261222T183000Z
+DTEND:20261222T213000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C12-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|1-00-pm-2026-12-22@
@@ -9141,15 +9102,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-22&e=little-makers-edible-holi
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|3-00-
- pm-2026-12-22@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|3-00-pm-2026-
+ 12-22@letsdoitdallas.com
 DTSTAMP:20261222T210000Z
 DTSTART:20261222T210000Z
 DTEND:20261223T000000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C3-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C3-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -9943,19 +9904,6 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00
- -am-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T170000Z
-DTSTART:20261223T170000Z
-DTEND:20261223T200000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C11-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
  ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
  20|11-00-am-2026-12-23@letsdoitdallas.com
@@ -9972,6 +9920,19 @@ DESCRIPTION:The primary objective of the National Multicultural Western Her
  historical perspective of the people and activities that built the unique 
  culture of the American West. The work of artists who documented the — M
  ore: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00-am-2026
+ -12-23@letsdoitdallas.com
+DTSTAMP:20261223T170000Z
+DTSTART:20261223T170000Z
+DTEND:20261223T200000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|11-00-am-2026-1
@@ -10448,15 +10409,15 @@ DESCRIPTION:STEVE HELMS | 4th Wednesday Every 4th Wednesday at 9:00PM No co
  iends! — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|7-00-pm-2026-12-23@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|7-
+ 00-pm-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261224T010000Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-23&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C7-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -10886,15 +10847,15 @@ DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
  \, — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dalla
- s-the-colony|1-30-pm-2026-12-24@letsdoitdallas.com
+UID:george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dallas-the-co
+ lony|1-30-pm-2026-12-24@letsdoitdallas.com
 DTSTAMP:20261224T193000Z
 DTSTART:20261224T193000Z
 DTEND:20261224T223000Z
-SUMMARY:Matinee: George Balanchine’s The Nutcracker in Shared Reality
+SUMMARY:George Balanchine’s The Nutcracker in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=matinee-george-balanchine
- -s-the-nutcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C1-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=george-balanchine-s-the-n
+ utcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C1-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -11012,15 +10973,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-24&e=chat-youth-empowerment-pr
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dalla
- s-the-colony|4-00-pm-2026-12-24@letsdoitdallas.com
+UID:george-balanchine-s-the-nutcracker-in-shared-reality|cosm-dallas-the-co
+ lony|4-00-pm-2026-12-24@letsdoitdallas.com
 DTSTAMP:20261224T220000Z
 DTSTART:20261224T220000Z
 DTEND:20261225T010000Z
-SUMMARY:Matinee: George Balanchine’s The Nutcracker in Shared Reality
+SUMMARY:George Balanchine’s The Nutcracker in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=matinee-george-balanchine
- -s-the-nutcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C4-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=george-balanchine-s-the-n
+ utcracker-in-shared-reality%7Ccosm-dallas-the-colony%7C4-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -11951,15 +11912,15 @@ DESCRIPTION:Runs Dec 16 – Dec 27. Step into the world of PAW Patrol with
   — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-nutcracker|bass-performance-hall-fort-worth|2-00-pm-2026-12-26@lets
- doitdallas.com
+UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
+ 00-pm-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T200000Z
 DTSTART:20261226T200000Z
 DTEND:20261226T230000Z
-SUMMARY:The Nutcracker
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=the-nutcracker%7Cbass-per
- formance-hall-fort-worth%7C2-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=texas-ballet-theater-the-
+ nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
 DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
  s.com/
 END:VEVENT
@@ -13190,19 +13151,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-28&e=chair-volleyball%7C310-e-
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00
- -am-2026-12-28@letsdoitdallas.com
-DTSTAMP:20261228T170000Z
-DTSTART:20261228T170000Z
-DTEND:20261228T200000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C11-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|11-00-am-2026-12
  -28@letsdoitdallas.com
 DTSTAMP:20261228T170000Z
@@ -13213,6 +13161,19 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-28&e=secret-lives-of-stars-all
  -ages-%7C101-e-hunt-st-mckinney%7C11-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00-am-2026
+ -12-28@letsdoitdallas.com
+DTSTAMP:20261228T170000Z
+DTSTART:20261228T170000Z
+DTEND:20261228T200000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:audatours-dallas-audio-tour-skyscraper-stories-timeless-towers|fountain
@@ -13269,15 +13230,15 @@ URL:https://letsdoitdallas.com/?date=2026-12-28&e=cash-bingo%7C407-e-first-
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|1-30-
- pm-2026-12-28@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|1-30-pm-2026-
+ 12-28@letsdoitdallas.com
 DTSTAMP:20261228T193000Z
 DTSTART:20261228T193000Z
 DTEND:20261228T223000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C1-30-pm
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C1-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -13583,8 +13544,8 @@ SUMMARY:horsegiirL (18+ Event)
 LOCATION:SILO · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-28&e=horsegiirl-18-event-%7Csi
  lo-dallas%7C9-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/
 END:VEVENT
 BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2026-12-29@letsdoitdallas.
@@ -13990,19 +13951,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-29&e=yogalates%7C310-e-parkerv
 DESCRIPTION:More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|12-30
- -pm-2026-12-29@letsdoitdallas.com
-DTSTAMP:20261229T183000Z
-DTSTART:20261229T183000Z
-DTEND:20261229T213000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C12-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2026-12
  -29@letsdoitdallas.com
 DTSTAMP:20261229T183000Z
@@ -14013,6 +13961,19 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-29&e=secret-lives-of-stars-all
  -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|12-30-pm-2026
+ -12-29@letsdoitdallas.com
+DTSTAMP:20261229T183000Z
+DTSTART:20261229T183000Z
+DTEND:20261229T213000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C12-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:bowling|frisco|01-00-pm-2026-12-29@letsdoitdallas.com
@@ -14055,15 +14016,15 @@ DESCRIPTION:Join the Coppell Arts Center for our Holiday Art Camp for kids!
  More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|3-00-
- pm-2026-12-29@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|3-00-pm-2026-
+ 12-29@letsdoitdallas.com
 DTSTAMP:20261229T210000Z
 DTSTART:20261229T210000Z
 DTEND:20261230T000000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C3-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C3-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -14211,19 +14172,6 @@ DESCRIPTION:Runs Nov 20 – Jan 3. Christmas cheer grows here! The Fort Wor
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|5-30-
- pm-2026-12-29@letsdoitdallas.com
-DTSTAMP:20261229T233000Z
-DTSTART:20261229T233000Z
-DTEND:20261230T023000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C5-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:scene-nights-choose-your-own-adventure-|300-west-grubb-drive-mesquite|0
  5-30-pm-2026-12-29@letsdoitdallas.com
 DTSTAMP:20261229T233000Z
@@ -14238,6 +14186,19 @@ DESCRIPTION:Scene Nights: Your Night\, Your Way\, Your Rules! Teens ages 12
  hat’s next! Share your ideas\, make new friends and help shape the futur
  e of YOUR library! The adventure is all yours\, help us create it! Decembe
  r — More: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|5-30-pm-2026-
+ 12-29@letsdoitdallas.com
+DTSTAMP:20261229T233000Z
+DTSTART:20261229T233000Z
+DTEND:20261230T023000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C5-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:gift-of-lights-at-texas-motor-speedway|fort-worth|6-00-pm-2026-12-29@le
@@ -15161,8 +15122,8 @@ SUMMARY:Josh Baker (18 and Over)
 LOCATION:SILO · Dallas
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=josh-baker-18-and-over-%7
  Csilo-dallas%7C9-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-toadies|billy-bob-s-fort-worth|9-00-pm-2026-12-30@letsdoitdallas.co
@@ -15340,15 +15301,15 @@ DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
  hletes a — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|8-30-
- am-2026-12-31@letsdoitdallas.com
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|8-30-am-2026-
+ 12-31@letsdoitdallas.com
 DTSTAMP:20261231T143000Z
 DTSTART:20261231T143000Z
 DTEND:20261231T173000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
+SUMMARY:Shrek Experience in Shared Reality
 LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C8-30-am
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C8-30-am
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/
 END:VEVENT
@@ -15453,19 +15414,6 @@ DESCRIPTION:Runs Apr 29 – Mar 28. On Assignment: Dallas Times Herald 1963
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:matinee-shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00
- -am-2026-12-31@letsdoitdallas.com
-DTSTAMP:20261231T170000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T200000Z
-SUMMARY:Matinee: Shrek Experience in Shared Reality
-LOCATION:Cosm Dallas · The Colony
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=matinee-shrek-experience-
- in-shared-reality%7Ccosm-dallas-the-colony%7C11-00-am
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/
-END:VEVENT
-BEGIN:VEVENT
 UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
  ral-western-heritage-museum-2201-dottie-lynn-pkwy-suite-115-fort-worth-761
  20|11-00-am-2026-12-31@letsdoitdallas.com
@@ -15482,6 +15430,19 @@ DESCRIPTION:The primary objective of the National Multicultural Western Her
  historical perspective of the people and activities that built the unique 
  culture of the American West. The work of artists who documented the — M
  ore: https://letsdoitdallas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-experience-in-shared-reality|cosm-dallas-the-colony|11-00-am-2026
+ -12-31@letsdoitdallas.com
+DTSTAMP:20261231T170000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+SUMMARY:Shrek Experience in Shared Reality
+LOCATION:Cosm Dallas · The Colony
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=shrek-experience-in-share
+ d-reality%7Ccosm-dallas-the-colony%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/
 END:VEVENT
 BEGIN:VEVENT
 UID:audatours-dallas-audio-tour-skyscraper-stories-timeless-towers|fountain
