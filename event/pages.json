@@ -715,6 +715,7 @@
   },
   "buckin-new-years-eve-2026-cowtown-coliseum": {
    "last": "2026-12-31",
+   "moved": "pbr-buckin-new-years-eve-cowtown-coliseum",
    "name": "Buckin’ New Years Eve 2026"
   },
   "budget-and-audit-committee-meeting-frisco": {
@@ -1255,6 +1256,7 @@
   },
   "culture-club-wednesdays-afterschool-enrichement-pr-desoto": {
    "last": "2026-12-16",
+   "moved": "culture-club-wednesdays-afterschool-enrichment-pro-desoto",
    "name": "Culture Club Wednesdays - Afterschool Enrichement Program"
   },
   "culture-club-wednesdays-afterschool-enrichment-pro-desoto": {
@@ -1815,6 +1817,7 @@
   },
   "fiona-cauley-hyena-s-comedy-nightclub-dalla": {
    "last": "2026-12-16",
+   "moved": "fiona-cauley-addison-improv",
    "name": "Fiona Cauley"
   },
   "first-saturday-dogwood-canyon-audubon-center": {
@@ -1891,6 +1894,7 @@
   },
   "fresh-fest-hyena-s-comedy-nightclub-dalla": {
    "last": "2026-12-23",
+   "moved": "fresh-faces-fest-addison-improv",
    "name": "Fresh Fest"
   },
   "friends-of-uppl-december-giftable-book-sale-university-park-public-library": {
@@ -1903,6 +1907,7 @@
   },
   "frisco-bowl-the-ford-center-at-the-star": {
    "last": "2026-12-23",
+   "moved": "frisco-bowl-liberty-vs-new-mexico-the-ford-center-at-the-star",
    "name": "Frisco Bowl"
   },
   "frisco-football-classic-north-texas-mean-green-vs-the-ford-center-at-the-star": {
@@ -1955,6 +1960,7 @@
   },
   "gabriel-iglesias-hyena-s-comedy-nightclub-dalla": {
    "last": "2026-12-19",
+   "moved": "gabriel-iglesias-addison-improv",
    "name": "Gabriel Iglesias"
   },
   "game-changer-united-by-sports-george-w-bush-presidential-cen": {
@@ -1971,6 +1977,7 @@
   },
   "game-daze-thursdays-afterschool-enrichement-progra-desoto": {
    "last": "2026-12-17",
+   "moved": "game-daze-thursdays-afterschool-enrichment-program-desoto",
    "name": "Game Daze Thursdays - Afterschool Enrichement Program"
   },
   "game-daze-thursdays-afterschool-enrichment-program-desoto": {
@@ -1987,6 +1994,7 @@
   },
   "gary-owen-no-hard-feelings-tour-texas-trust-cu-theatre": {
    "last": "2026-12-31",
+   "moved": "gary-owen-12-and-over-texas-trust-cu-theatre",
    "name": "Gary Owen: No Hard Feelings Tour"
   },
   "gatlin-johnson-magnolia-motor-lounge": {
@@ -2008,6 +2016,10 @@
   "georgia-womens-bb-at-smu-womens-bb-moody-coliseum": {
    "last": "2026-12-02",
    "name": "Georgia Womens BB at SMU Womens BB"
+  },
+  "gift-of-lights-at-texas-motor-speedway-fort-worth": {
+   "last": "2027-01-03",
+   "name": "Gift of Lights at Texas Motor Speedway"
   },
   "gingerbread-house-workshop-highland-park": {
    "last": "2026-12-05",
@@ -2655,6 +2667,7 @@
   },
   "le-cure-thin-white-dukes-tulips-ftw": {
    "last": "2026-12-18",
+   "moved": "le-cure-tulips-ftw",
    "name": "Le Cure + Thin White Dukes"
   },
   "le-cure-tulips-ftw": {
@@ -2839,6 +2852,7 @@
   },
   "lockheed-martin-armed-forces-bowl-amon-g-carter-stadium": {
    "last": "2026-12-23",
+   "moved": "armed-forces-bowl-utsa-vs-air-force-amon-g-carter-stadium",
    "name": "Lockheed Martin Armed Forces Bowl"
   },
   "lone-star-murder-mystery-dinner-show-billy-bob-s": {
@@ -2887,6 +2901,7 @@
   },
   "luis-coronel-kevin-ortiz-nuestra-historia-tour-in-rbc-deep-ellum": {
    "last": "2026-12-19",
+   "moved": "luis-coronel-rbc-deep-ellum",
    "name": "Luis Coronel & Kevin Ortiz: NUESTRA HISTORIA TOUR in Dallas"
   },
   "luis-coronel-rbc-deep-ellum": {
@@ -3051,14 +3066,17 @@
   },
   "mavericks-vs-heat-american-airlines-center": {
    "last": "2026-12-29",
+   "moved": "dallas-mavericks-vs-miami-heat-american-airlines-center",
    "name": "Mavericks vs. Heat"
   },
   "mavericks-vs-suns-american-airlines-center": {
    "last": "2027-01-08",
+   "moved": "dallas-mavericks-vs-phoenix-suns-american-airlines-center",
    "name": "Mavericks vs. Suns"
   },
   "mavericks-vs-trailblazers-american-airlines-center": {
    "last": "2027-01-07",
+   "moved": "dallas-mavericks-vs-portland-trail-blazers-american-airlines-center",
    "name": "Mavericks vs. Trailblazers"
   },
   "max-dean-b2b-luke-dean-18-and-over-silo": {
@@ -3209,6 +3227,10 @@
    "last": "2026-12-17",
    "name": "Music & Movement Storytime"
   },
+  "musical-story-time-adventures-southlake": {
+   "last": "2026-12-16",
+   "name": "Musical Story Time Adventures"
+  },
   "naia-football-national-championship-montana-tech-v-crowley-isd-multipurpose-stadi": {
    "last": "2026-12-19",
    "name": "NAIA Football National Championship - Montana Tech vs Indiana Wesleyan"
@@ -3233,8 +3255,13 @@
    "last": "2026-12-26",
    "name": "Nature Walk Storytime (All Ages)"
   },
+  "ncaa-division-ii-football-championship-ferris-st-v-mckinney-isd-stadium": {
+   "last": "2026-12-19",
+   "name": "NCAA Division II Football Championship (Ferris St vs Harding)"
+  },
   "ncaa-division-ii-football-championship-mckinney-isd-stadium": {
    "last": "2026-12-19",
+   "moved": "ncaa-division-ii-football-championship-ferris-st-v-mckinney-isd-stadium",
    "name": "NCAA Division II Football Championship"
   },
   "ncaa-mens-soccer-quarterfinals-south-carolina-at-s-washburne-soccer-and-track-sta": {
@@ -3307,6 +3334,7 @@
   },
   "new-york-giants-vs-dallas-cowboys-at-t-stadium": {
    "last": "2027-01-03",
+   "moved": "dallas-cowboys-vs-new-york-giants-at-t-stadium",
    "name": "New York Giants vs. Dallas Cowboys"
   },
   "next-gen-art-lab-lancaster": {
@@ -3555,6 +3583,7 @@
   },
   "pbr-stockyards-showcase-1-7-cowtown-coliseum": {
    "last": "2027-01-07",
+   "moved": "pbr-stockyards-showcase-cowtown-coliseum",
    "name": "PBR Stockyards Showcase 1/7"
   },
   "pbr-stockyards-showcase-cowtown-coliseum": {
@@ -3569,6 +3598,10 @@
    "last": "2026-12-13",
    "name": "Penn State Womens BB at TCU Womens BB"
   },
+  "pentatonix-christmas-in-the-city-tour-fort-worth": {
+   "last": "2026-12-16",
+   "name": "Pentatonix: Christmas in the City Tour"
+  },
   "pepe-tovar-club-dada": {
    "last": "2026-12-20",
    "name": "Pepe Tovar"
@@ -3580,10 +3613,6 @@
   "petmobile-pet-hospital-balch-springs": {
    "last": "2026-12-05",
    "name": "Petmobile Pet Hospital"
-  },
-  "phenomenomaly-at-meow-wolf-meow-wolf": {
-   "last": "2027-01-15",
-   "name": "Phenomenomaly at Meow Wolf"
   },
   "pi-erre-bourne-the-echo-lounge-music-hall": {
    "last": "2026-12-04",
@@ -4091,6 +4120,7 @@
   },
   "servpro-first-responders-bowl-gerald-j-ford-stadium": {
    "last": "2027-01-02",
+   "moved": "servpro-first-responder-bowl-memphis-vs-louisiana-gerald-ford-stadium",
    "name": "ServPro First Responders Bowl"
   },
   "shane-smith-and-the-saints-16-and-under-with-paren-the-bomb-factory": {
@@ -4259,18 +4289,22 @@
   },
   "stars-vs-blackhawks-american-airlines-center": {
    "last": "2027-01-02",
+   "moved": "dallas-stars-vs-chicago-blackhawks-american-airlines-center",
    "name": "Stars vs. Blackhawks"
   },
   "stars-vs-rangers-american-airlines-center": {
    "last": "2026-12-31",
+   "moved": "dallas-stars-vs-new-york-rangers-american-airlines-center",
    "name": "Stars vs. Rangers"
   },
   "stars-vs-red-wings-american-airlines-center": {
    "last": "2027-01-04",
+   "moved": "dallas-stars-vs-detroit-red-wings-american-airlines-center",
    "name": "Stars vs. Red Wings"
   },
   "stars-vs-senators-american-airlines-center": {
    "last": "2027-01-12",
+   "moved": "dallas-stars-vs-ottawa-senators-american-airlines-center",
    "name": "Stars vs. Senators"
   },
   "start-up-to-success-the-small-business-workshop-mesquite": {
@@ -4343,14 +4377,17 @@
   },
   "stockyards-championship-rodeo-1-10-matinee-cowtown-coliseum": {
    "last": "2027-01-10",
+   "moved": "stockyards-championship-rodeo-cowtown-coliseum",
    "name": "Stockyards Championship Rodeo 1/10 Matinee"
   },
   "stockyards-championship-rodeo-1-2-matinee-cowtown-coliseum": {
    "last": "2027-01-02",
+   "moved": "stockyards-championship-rodeo-cowtown-coliseum",
    "name": "Stockyards Championship Rodeo 1/2 Matinee"
   },
   "stockyards-championship-rodeo-1-3-matinee-cowtown-coliseum": {
    "last": "2027-01-03",
+   "moved": "stockyards-championship-rodeo-cowtown-coliseum",
    "name": "Stockyards Championship Rodeo 1/3 Matinee"
   },
   "stockyards-championship-rodeo-cowtown-coliseum": {
@@ -4999,6 +5036,7 @@
   },
   "toadies-billy-bob-s": {
    "last": "2026-12-30",
+   "moved": "the-toadies-billy-bob-s",
    "name": "Toadies"
   },
   "toddler-story-time-lancaster-veterans-memorial-li": {
@@ -5055,6 +5093,7 @@
   },
   "true-colors-gilley-s-dallas": {
    "last": "2026-12-31",
+   "moved": "true-colors-clrs-casino-nye-gilley-s-dallas",
    "name": "True Colors"
   },
   "true-crime-book-club-adults-mckinney": {
@@ -5062,7 +5101,7 @@
    "name": "True Crime Book Club (Adults)"
   },
   "turbo-toddlers-storytime-18-months-3-years-desoto": {
-   "last": "2026-12-30",
+   "last": "2026-12-16",
    "name": "Turbo Toddlers Storytime (18 Months - 3 Years)"
   },
   "tutu-chic-fashion-show-luncheon-2026-winspear-opera-house": {
@@ -5075,6 +5114,7 @@
   },
   "twas-the-night-before-christmas-dallas-hyena-s-comedy-nightclub-dalla": {
    "last": "2026-12-22",
+   "moved": "landon-talks-twas-the-night-before-christmas-y-all-addison-improv",
    "name": "Twas The Night Before Christmas - Dallas"
   },
   "tween-time-winter-rock-painting-balch-springs": {

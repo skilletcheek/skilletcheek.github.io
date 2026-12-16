@@ -57,6 +57,9 @@
 .a-form input:focus,.a-form textarea:focus{outline:none;border-color:var(--em-dim)}
 .a-form button{background:rgba(14,58,47,.18);border:1px solid var(--em-dim);color:var(--em);
   padding:15px;font-size:12px;letter-spacing:.14em;cursor:pointer;transition:all .18s}
+.a-alt,.a-status{margin:0;font-size:13px;color:var(--gray)}
+.a-alt a{color:var(--em)}
+.a-status{color:var(--em)}
 .a-form button:hover{background:var(--jade);color:var(--white)}
 .a-foot{padding:34px 0;font-family:var(--mono);font-size:11px;letter-spacing:.1em}
 .p-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
@@ -111,7 +114,17 @@ li span a{display:inline-block;padding:6px 0}
   <div class="a-kicker">/ FOUNDING PARTNERS — 3 SPOTS LEFT</div>
   <h1>Own the top of Dallas for $50 a month.</h1>
   <p class="a-sub">The pinned #1 slot, on the nights you pick, for three DFW venues at the founding rate. We're new, and we'd rather prove this works than talk you into it.</p>
-  <a class="a-cta" href="mailto:hello@letsdoitdallas.com?subject=Founding%20partner%20%E2%80%94%20Lets%20Do%20It%20Dallas&body=Venue%20/%20business%20name%3A%0AWhat%20you%27d%20want%20to%20promote%3A%0AWebsite%20or%20socials%3A%0ABest%20contact%3A%0A">CLAIM A FOUNDING SPOT →</a>
+  <form class="a-form" action="https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec" method="POST">
+<input type="hidden" name="name" value="ADVERTISING INQUIRY"/>
+<input name="venue" placeholder="Venue or business name" aria-label="Venue or business name" required/>
+<input name="contact_name" placeholder="Your name" aria-label="Your name" autocomplete="name" required/>
+<input name="email" type="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required/>
+<textarea name="description" rows="3" placeholder="What would you want to promote? Add your website or Instagram." aria-label="What would you want to promote?"></textarea>
+<input name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"/>
+<button type="submit">CLAIM A FOUNDING SPOT →</button>
+<p class="a-status" role="status" hidden></p>
+<p class="a-alt">Or email <a href="mailto:hello@letsdoitdallas.com?subject=Founding%20partner%20%E2%80%94%20Lets%20Do%20It%20Dallas&body=Venue%20/%20business%20name%3A%0AWhat%20you%27d%20want%20to%20promote%3A%0AWebsite%20or%20socials%3A%0ABest%20contact%3A%0A">hello@letsdoitdallas.com</a>. How we use this: <a href="/privacy/">privacy</a>.</p>
+</form>
 </div></header>
 
 <section class="a-sec"><div class="wrap">
@@ -139,7 +152,7 @@ li span a{display:inline-block;padding:6px 0}
       </div>
       <div class="card-mid"><div class="card-txt">
         <h3>Your headline goes right here</h3>
-        <div class="meta">/ FRI 07 AUG · 8:00 PM</div>
+        <div class="meta">/ FRIDAY · 8:00 PM</div>
         <!-- Mirrors the ◎-prefixed .meta.loc line cardHtml() in js/app.js
              renders on a real card (2026-09 UX pass) -- this demo is
              labeled "THE REAL COMPONENT," so it has to actually match one,
@@ -160,10 +173,10 @@ li span a{display:inline-block;padding:6px 0}
   <p class="a-sub" style="margin-top:12px">These are listings, not audience
   numbers — see below. Recounted from the live feed every night.</p>
   <div class="a-stats">
-    <div><div class="n">1480</div><div class="l">EVENTS LISTED</div></div>
-    <div><div class="n">294</div><div class="l">DFW VENUES</div></div>
-    <div><div class="n">32</div><div class="l">DAYS AHEAD</div></div>
-    <div><div class="n">1518</div><div class="l">SEO LANDING PAGES</div></div>
+    <div><div class="n">1468</div><div class="l">EVENTS LISTED</div></div>
+    <div><div class="n">292</div><div class="l">DFW VENUES</div></div>
+    <div><div class="n">31</div><div class="l">DAYS AHEAD</div></div>
+    <div><div class="n">1521</div><div class="l">SEO LANDING PAGES</div></div>
     <div><div class="n">24h</div><div class="l">REFRESH CYCLE</div></div>
   </div>
 </div></section>
@@ -196,7 +209,17 @@ li span a{display:inline-block;padding:6px 0}
     missed. You know your calendar better than any feed does.</li>
   </ul>
   <p class="a-sub">The spot is <strong>$50 a month, locked for six months</strong> — that's the founding rate, and it doesn't move on you later.</p>
-  <a class="a-cta" href="mailto:hello@letsdoitdallas.com?subject=Founding%20partner%20%E2%80%94%20Lets%20Do%20It%20Dallas&body=Venue%20/%20business%20name%3A%0AWhat%20you%27d%20want%20to%20promote%3A%0AWebsite%20or%20socials%3A%0ABest%20contact%3A%0A">CLAIM A FOUNDING SPOT →</a>
+  <form class="a-form" action="https://script.google.com/macros/s/AKfycbxFwe20hX5JEKrvd53mDIxZ1aGGiu-qftwHC2qtXlAtLUEy5HzZuydXRkq0y-ktkMJ1jA/exec" method="POST">
+<input type="hidden" name="name" value="ADVERTISING INQUIRY"/>
+<input name="venue" placeholder="Venue or business name" aria-label="Venue or business name" required/>
+<input name="contact_name" placeholder="Your name" aria-label="Your name" autocomplete="name" required/>
+<input name="email" type="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required/>
+<textarea name="description" rows="3" placeholder="What would you want to promote? Add your website or Instagram." aria-label="What would you want to promote?"></textarea>
+<input name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"/>
+<button type="submit">CLAIM A FOUNDING SPOT →</button>
+<p class="a-status" role="status" hidden></p>
+<p class="a-alt">Or email <a href="mailto:hello@letsdoitdallas.com?subject=Founding%20partner%20%E2%80%94%20Lets%20Do%20It%20Dallas&body=Venue%20/%20business%20name%3A%0AWhat%20you%27d%20want%20to%20promote%3A%0AWebsite%20or%20socials%3A%0ABest%20contact%3A%0A">hello@letsdoitdallas.com</a>. How we use this: <a href="/privacy/">privacy</a>.</p>
+</form>
 </div></section>
 
 <section class="a-sec"><div class="wrap">
@@ -254,5 +277,18 @@ li span a{display:inline-block;padding:6px 0}
 <a href="https://www.facebook.com/letsdoitdallas" target="_blank" rel="me noopener">Facebook</a></p></nav>
 <script src="/js/share.js" defer></script>
 </div></footer>
+<script>
+document.querySelectorAll(".a-form").forEach(function (f) {
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var b = f.querySelector("button"), s = f.querySelector(".a-status"), d = new URLSearchParams(new FormData(f));
+    d.set("ajax", "1"); b.disabled = true; s.hidden = false; s.textContent = "Sending…";
+    fetch(f.action, { method: "POST", body: d })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { if (!j.ok) throw 0; f.reset(); s.textContent = "Got it. We'll email you back."; })
+      .catch(function () { b.disabled = false; s.textContent = "That didn't go through. Please email hello@letsdoitdallas.com instead."; });
+  });
+});
+</script>
 
 </body></html>

@@ -9,15 +9,15 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:toddler-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-1
- 2-16@letsdoitdallas.com
-DTSTAMP:20261216T160000Z
-DTSTART:20261216T160000Z
-DTEND:20261216T190000Z
-SUMMARY:Toddler Story Time
+UID:musical-story-time-adventures|1400-main-street-suite-130-southlake|10-4
+ 5-am-2026-12-16@letsdoitdallas.com
+DTSTAMP:20261216T164500Z
+DTSTART:20261216T164500Z
+DTEND:20261216T194500Z
+SUMMARY:Musical Story Time Adventures
 LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=toddler-story-time%7C1400
- -main-street-suite-130-southlake%7C10-00-am
+URL:https://letsdoitdallas.com/?date=2026-12-16&e=musical-story-time-advent
+ ures%7C1400-main-street-suite-130-southlake%7C10-45-am
 DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
 END:VEVENT
 BEGIN:VEVENT
