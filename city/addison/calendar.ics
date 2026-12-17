@@ -10,48 +10,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:christmas-movie-festival-at-the-addison|addison-circle-park-addison|2-0
- 0-pm-7-00-pm-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261216T200000Z
-DTSTART:20261216T200000Z
-DTEND:20261216T230000Z
+ 0-pm-7-00-pm-2026-12-17@letsdoitdallas.com
+DTSTAMP:20261217T200000Z
+DTSTART:20261217T200000Z
+DTEND:20261217T230000Z
 SUMMARY:Christmas Movie Festival at The Addison
 LOCATION:Addison Circle Park
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=christmas-movie-festival-
+URL:https://letsdoitdallas.com/?date=2026-12-17&e=christmas-movie-festival-
  at-the-addison%7Caddison-circle-park-addison%7C2-00-pm-7-00-pm
 DESCRIPTION:Runs Dec 15 – Dec 18. Addison is turning up the holiday magic
   this December with the debut of A Merry Month of Everything\, a celebrati
  on that will transform Addison Circle Park and the surrounding district in
  to a holiday destination filled with lights\, entertainment and festive e 
  — More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-16@let
- sdoitdallas.com
-DTSTAMP:20261216T230000Z
-DTSTART:20261216T230000Z
-DTEND:20261217T020000Z
-SUMMARY:Vitruvian Lights
-LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=vitruvian-lights%7Cvitruv
- ian-park-addison%7C5-00-pm-11-00-pm
-DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
- o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
- hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
- 70 trees\, creating a festive experience for visitors to enjoy. Guests are
-  — More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
-UID:fiona-cauley|addison-improv-addison|7-30-pm-2026-12-16@letsdoitdallas.c
- om
-DTSTAMP:20261217T013000Z
-DTSTART:20261217T013000Z
-DTEND:20261217T043000Z
-SUMMARY:Fiona Cauley
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=fiona-cauley%7Caddison-im
- prov-addison%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/city/addison/
 END:VEVENT
 BEGIN:VEVENT
 UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-17@let
@@ -110,6 +81,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=gabriel-iglesias%7Caddiso
  n-improv-addison%7C6-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-jazzy-christmas-cabaret-at-the-addison|addison-circle-park-addison|7-
+ 00-pm-9-00-pm-2026-12-18@letsdoitdallas.com
+DTSTAMP:20261219T010000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:A Jazzy Christmas Cabaret at The Addison
+LOCATION:Addison Circle Park
+URL:https://letsdoitdallas.com/?date=2026-12-18&e=a-jazzy-christmas-cabaret
+ -at-the-addison%7Caddison-circle-park-addison%7C7-00-pm-9-00-pm
+DESCRIPTION:Addison is turning up the holiday magic this December with the 
+ debut of A Merry Month of Everything\, a celebration that will transform A
+ ddison Circle Park and the surrounding district into a holiday destination
+  filled with lights\, entertainment and festive experiences. On Dec. 18 
+ — More: https://letsdoitdallas.com/city/addison/
 END:VEVENT
 BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|9-00-pm-2026-12-18@letsdoitdall
@@ -721,5 +708,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-13&e=brian-bates%7Caddison-imp
  rov-addison%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|7-30-pm-2027-01-14@letsdoitdallas
+ .com
+DTSTAMP:20270115T013000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T043000Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=russell-peters%7Caddison-
+ improv-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|9-45-pm-2027-01-14@letsdoitdallas
+ .com
+DTSTAMP:20270115T034500Z
+DTSTART:20270115T034500Z
+DTEND:20270115T064500Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=russell-peters%7Caddison-
+ improv-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/addison/
 END:VEVENT
 END:VCALENDAR

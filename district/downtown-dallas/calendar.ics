@@ -10,73 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261216T140000Z
-DTSTART:20261216T140000Z
-DTEND:20261216T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:alt-103-7-presents-smith-myers|house-of-blues-dallas-dallas|6-30-pm-202
- 6-12-16@letsdoitdallas.com
-DTSTAMP:20261217T003000Z
-DTSTART:20261217T003000Z
-DTEND:20261217T033000Z
-SUMMARY:ALT 103.7 Presents Smith & Myers
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=alt-103-7-presents-smith-
- myers%7Chouse-of-blues-dallas-dallas%7C6-30-pm
-DESCRIPTION:Folk event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-30-p
- m-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261217T013000Z
-DTSTART:20261217T013000Z
-DTEND:20261217T043000Z
-SUMMARY:The Phantom of the Opera (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=the-phantom-of-the-opera-
- touring-%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:william-beckmann-las-posadas-tour|majestic-theatre-dallas-dallas|7-30-p
- m-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261217T013000Z
-DTSTART:20261217T013000Z
-DTEND:20261217T043000Z
-SUMMARY:William Beckmann - Las Posadas Tour
-LOCATION:Majestic Theatre Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=william-beckmann-las-posa
- das-tour%7Cmajestic-theatre-dallas-dallas%7C7-30-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:grits|poor-david-s-pub-dallas|8-00-pm-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261217T020000Z
-DTSTART:20261217T020000Z
-DTEND:20261217T050000Z
-SUMMARY:Grits
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=grits%7Cpoor-david-s-pub-
- dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:shed-g-friends-ugly-sweater-comedy-show|poor-david-s-pub-dallas|doors-s
  ee-listing-2026-12-17@letsdoitdallas.com
 DTSTAMP:20261217T000000Z
@@ -1322,5 +1255,31 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
  and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
  — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:aaron-chen-technology|house-of-blues-dallas-dallas|6-00-pm-2027-01-15@l
+ etsdoitdallas.com
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T000000Z
+DTEND:20270116T030000Z
+SUMMARY:Aaron Chen - Technology
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=aaron-chen-technology%7Ch
+ ouse-of-blues-dallas-dallas%7C6-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:folktongue-album-release-party|poor-david-s-pub-dallas|doors-see-listin
+ g-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FOLKTONGUE - Album Release Party
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=folktongue-album-release-
+ party%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

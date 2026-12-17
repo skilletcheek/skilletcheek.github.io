@@ -10,45 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kids-art-studio-k-5th-grade-|6861-w-eldorado-parkway-mckinney|04-30-pm-
- 2026-12-16@letsdoitdallas.com
-DTSTAMP:20261216T223000Z
-DTSTART:20261216T223000Z
-DTEND:20261217T013000Z
-SUMMARY:Kids Art Studio (K-5th Grade)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=kids-art-studio-k-5th-gra
- de-%7C6861-w-eldorado-parkway-mckinney%7C04-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2026-12-16@let
- sdoitdallas.com
-DTSTAMP:20261216T230000Z
-DTSTART:20261216T230000Z
-DTEND:20261217T020000Z
-SUMMARY:Night Sky Tour (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=night-sky-tour-all-ages-%
- 7C101-e-hunt-st-mckinney%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-16@letsdoitdallas.com
-DTSTAMP:20261217T010000Z
-DTSTART:20261217T010000Z
-DTEND:20261217T040000Z
-SUMMARY:A Very Stix Christmas
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=a-very-stix-christmas%7Cm
- ckinney%7C7-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
- ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
- th festive events throughout the holiday season. Enjoy Pictures with Santa
- \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
- ight — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
  am-2026-12-17@letsdoitdallas.com
 DTSTAMP:20261217T163000Z
@@ -1246,6 +1207,54 @@ DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
  oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
  king aerial performances\, playful clowns\, comedy\, and festive surprises
  \, — More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:noon-years-eve-all-ages-|6861-w-eldorado-parkway-mckinney|10-00-am-2026
+ -12-31@letsdoitdallas.com
+DTSTAMP:20261231T160000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T190000Z
+SUMMARY:Noon Years Eve (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=noon-years-eve-all-ages-%
+ 7C6861-w-eldorado-parkway-mckinney%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2026-12
+ -31@letsdoitdallas.com
+DTSTAMP:20261231T183000Z
+DTSTART:20261231T183000Z
+DTEND:20261231T213000Z
+SUMMARY:Secret Lives of Stars (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=secret-lives-of-stars-all
+ -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:history-of-astronomy|101-e-hunt-st-mckinney|04-00-pm-2026-12-31@letsdoi
+ tdallas.com
+DTSTAMP:20261231T220000Z
+DTSTART:20261231T220000Z
+DTEND:20270101T010000Z
+SUMMARY:History of Astronomy
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=history-of-astronomy%7C10
+ 1-e-hunt-st-mckinney%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2026-12-31@let
+ sdoitdallas.com
+DTSTAMP:20261231T230000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T020000Z
+SUMMARY:Night Sky Tour (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=night-sky-tour-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2027-01-01@letsdoitdallas.

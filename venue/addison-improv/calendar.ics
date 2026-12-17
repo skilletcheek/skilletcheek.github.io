@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:fiona-cauley|addison-improv-addison|7-30-pm-2026-12-16@letsdoitdallas.c
- om
-DTSTAMP:20261217T013000Z
-DTSTART:20261217T013000Z
-DTEND:20261217T043000Z
-SUMMARY:Fiona Cauley
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=fiona-cauley%7Caddison-im
- prov-addison%7C7-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:addison-s-8x8|addison-improv-addison|7-00-pm-2026-12-17@letsdoitdallas.
  com
 DTSTAMP:20261218T010000Z
@@ -401,5 +388,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-13&e=brian-bates%7Caddison-imp
  rov-addison%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|7-30-pm-2027-01-14@letsdoitdallas
+ .com
+DTSTAMP:20270115T013000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T043000Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=russell-peters%7Caddison-
+ improv-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|9-45-pm-2027-01-14@letsdoitdallas
+ .com
+DTSTAMP:20270115T034500Z
+DTSTART:20270115T034500Z
+DTEND:20270115T064500Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=russell-peters%7Caddison-
+ improv-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
 END:VEVENT
 END:VCALENDAR

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:alt-103-7-presents-smith-myers|house-of-blues-dallas-dallas|6-30-pm-202
- 6-12-16@letsdoitdallas.com
-DTSTAMP:20261217T003000Z
-DTSTART:20261217T003000Z
-DTEND:20261217T033000Z
-SUMMARY:ALT 103.7 Presents Smith & Myers
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-16&e=alt-103-7-presents-smith-
- myers%7Chouse-of-blues-dallas-dallas%7C6-30-pm
-DESCRIPTION:Folk event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/house-of-blues-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:raven-second-to-none-live-18-event|house-of-blues-dallas-dallas|7-00-pm
  -2026-12-17@letsdoitdallas.com
 DTSTAMP:20261218T010000Z
@@ -150,5 +137,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=red-not-chili-peppers%7Ch
  ouse-of-blues-dallas-dallas%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/house-of-blues-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:aaron-chen-technology|house-of-blues-dallas-dallas|6-00-pm-2027-01-15@l
+ etsdoitdallas.com
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T000000Z
+DTEND:20270116T030000Z
+SUMMARY:Aaron Chen - Technology
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=aaron-chen-technology%7Ch
+ ouse-of-blues-dallas-dallas%7C6-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/house-of-blues-dallas/
 END:VEVENT
 END:VCALENDAR
