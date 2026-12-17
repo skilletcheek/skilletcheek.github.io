@@ -10,17 +10,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-holy-cross-crusaders-mens-basketbal
- l|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-19@letsdoitd
- allas.com
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+ l|ed-and-rae-schollmaier-arena-fort-worth|4-00-pm-2026-12-19@letsdoitdalla
+ s.com
+DTSTAMP:20261219T220000Z
+DTSTART:20261219T220000Z
+DTEND:20261220T010000Z
 SUMMARY:TCU Horned Frogs Mens Basketball vs. Holy Cross Crusaders Mens Bask
  etball
 LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-19&e=tcu-horned-frogs-mens-bas
  ketball-vs-holy-cross-crusaders-mens-basketball%7Ced-and-rae-schollmaier-a
- rena-fort-worth%7Csee-details
+ rena-fort-worth%7C4-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT
@@ -39,17 +39,17 @@ DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
 END:VEVENT
 BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-houston-christian-huskies-mens-bask
- etball|ed-and-rae-schollmaier-arena-fort-worth|see-details-2026-12-22@lets
- doitdallas.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+ etball|ed-and-rae-schollmaier-arena-fort-worth|7-00-pm-2026-12-22@letsdoit
+ dallas.com
+DTSTAMP:20261223T010000Z
+DTSTART:20261223T010000Z
+DTEND:20261223T040000Z
 SUMMARY:TCU Horned Frogs Mens Basketball vs. Houston Christian Huskies Mens
   Basketball
 LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-22&e=tcu-horned-frogs-mens-bas
  ketball-vs-houston-christian-huskies-mens-basketball%7Ced-and-rae-schollma
- ier-arena-fort-worth%7Csee-details
+ ier-arena-fort-worth%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT

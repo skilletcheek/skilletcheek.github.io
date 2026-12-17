@@ -49,20 +49,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/bishop-arts/
 END:VEVENT
 BEGIN:VEVENT
-UID:jim-suhler-monkey-beat-with-special-guest-jason-elmore-hoodoo-witch|the
- -kessler-theater-oak-cliff-dallas|doors-see-listing-2026-12-26@letsdoitdal
- las.com
-DTSTAMP:20261226T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Jim Suhler & Monkey Beat with special guest Jason Elmore & Hoodoo W
- itch
+UID:jim-suhler|the-kessler-theater-dallas|8-00-pm-2026-12-26@letsdoitdallas
+ .com
+DTSTAMP:20261227T020000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T050000Z
+SUMMARY:Jim Suhler
 LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=jim-suhler-monkey-beat-wi
- th-special-guest-jason-elmore-hoodoo-witch%7Cthe-kessler-theater-oak-cliff
- -dallas%7Cdoors-see-listing
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/district/bishop-arts/
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=jim-suhler%7Cthe-kessler-
+ theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/bishop-arts/
 END:VEVENT
 BEGIN:VEVENT
 UID:kt-tunstall-live-with-special-guest-noah-vonne|the-kessler-theater-oak-
