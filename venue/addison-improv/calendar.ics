@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:addison-s-8x8|addison-improv-addison|7-00-pm-2026-12-17@letsdoitdallas.
- com
-DTSTAMP:20261218T010000Z
-DTSTART:20261218T010000Z
-DTEND:20261218T040000Z
-SUMMARY:Addison's  8x8
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=addison-s-8x8%7Caddison-i
- mprov-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:gabriel-iglesias|addison-improv-addison|6-00-pm-2026-12-18@letsdoitdall
  as.com
 DTSTAMP:20261219T000000Z
@@ -140,43 +127,53 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/addison-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:paul-varghese|addison-improv-addison|6-00-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T000000Z
-DTEND:20261227T030000Z
-SUMMARY:Paul Varghese
+UID:mark-curry|addison-improv-addison|7-00-pm-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261227T010000Z
+DTSTART:20261227T010000Z
+DTEND:20261227T040000Z
+SUMMARY:Mark Curry
 LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=paul-varghese%7Caddison-i
- mprov-addison%7C6-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=mark-curry%7Caddison-impr
+ ov-addison%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:paul-varghese|addison-improv-addison|8-30-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T023000Z
-DTSTART:20261227T023000Z
-DTEND:20261227T053000Z
-SUMMARY:Paul Varghese
+UID:mark-curry|addison-improv-addison|9-30-pm-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261227T033000Z
+DTSTART:20261227T033000Z
+DTEND:20261227T063000Z
+SUMMARY:Mark Curry
 LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=paul-varghese%7Caddison-i
- mprov-addison%7C8-30-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=mark-curry%7Caddison-impr
+ ov-addison%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:angelia-walker-trial-by-funny|addison-improv-addison|6-00-pm-2026-12-27
+UID:angelia-walker-trial-by-funny|addison-improv-addison|5-00-pm-2026-12-27
  @letsdoitdallas.com
-DTSTAMP:20261228T000000Z
-DTSTART:20261228T000000Z
-DTEND:20261228T030000Z
+DTSTAMP:20261227T230000Z
+DTSTART:20261227T230000Z
+DTEND:20261228T020000Z
 SUMMARY:Angelia Walker Trial By Funny
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=angelia-walker-trial-by-f
- unny%7Caddison-improv-addison%7C6-00-pm
+ unny%7Caddison-improv-addison%7C5-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:mark-curry|addison-improv-addison|7-30-pm-2026-12-27@letsdoitdallas.com
+DTSTAMP:20261228T013000Z
+DTSTART:20261228T013000Z
+DTEND:20261228T043000Z
+SUMMARY:Mark Curry
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=mark-curry%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:marlon-wayans|addison-improv-addison|7-30-pm-2026-12-29@letsdoitdallas.
@@ -257,6 +254,18 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
 END:VEVENT
 BEGIN:VEVENT
+UID:ismo-live-|addison-improv-addison|5-00-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270101T230000Z
+DTSTART:20270101T230000Z
+DTEND:20270102T020000Z
+SUMMARY:Ismo: Live!
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
+ ov-addison%7C5-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
 UID:ismo-live-|addison-improv-addison|7-30-pm-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270102T013000Z
 DTSTART:20270102T013000Z
@@ -265,18 +274,6 @@ SUMMARY:Ismo: Live!
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
  ov-addison%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:ismo-live-|addison-improv-addison|9-45-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270102T034500Z
-DTSTART:20270102T034500Z
-DTEND:20270102T064500Z
-SUMMARY:Ismo: Live!
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
- ov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
 END:VEVENT
@@ -411,6 +408,32 @@ DTEND:20270115T064500Z
 SUMMARY:Russell Peters
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=russell-peters%7Caddison-
+ improv-addison%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|7-30-pm-2027-01-15@letsdoitdallas
+ .com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=russell-peters%7Caddison-
+ improv-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|9-45-pm-2027-01-15@letsdoitdallas
+ .com
+DTSTAMP:20270116T034500Z
+DTSTART:20270116T034500Z
+DTEND:20270116T064500Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=russell-peters%7Caddison-
  improv-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/

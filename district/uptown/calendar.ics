@@ -10,30 +10,16 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:secure-paper-shredding|285-uptown-blvd-cedar-hill|09-00-am-2026-12-19@l
- etsdoitdallas.com
-DTSTAMP:20261219T150000Z
-DTSTART:20261219T150000Z
-DTEND:20261219T180000Z
-SUMMARY:Secure Paper Shredding
-LOCATION:285 Uptown Blvd. · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=secure-paper-shredding%7C
- 285-uptown-blvd-cedar-hill%7C09-00-am
-DESCRIPTION:Secure paper shredding for Cedar Hill residents. December 19\, 
- 2026 09:00 AM - 12:00 PM 285 Uptown Blvd.Cedar Hill\, TX 75104 https://www
- .cedarhilltx.com/Calendar.aspx?EID=17130/638996846010000000 — More: http
- s://letsdoitdallas.com/district/uptown/
-END:VEVENT
-BEGIN:VEVENT
-UID:storytime-at-the-station|285-uptown-blvd-cedar-hill|10-00-am-2026-12-22
- @letsdoitdallas.com
-DTSTAMP:20261222T160000Z
-DTSTART:20261222T160000Z
-DTEND:20261222T190000Z
-SUMMARY:Storytime at the Station
-LOCATION:285 Uptown Blvd. · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=storytime-at-the-station%
- 7C285-uptown-blvd-cedar-hill%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/uptown/
+UID:annie-grand-prairie|uptown-theater-grand-prairie-grand-prairie|2-00-pm-
+ 2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:Annie - Grand Prairie
+LOCATION:Uptown Theater - Grand Prairie
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=annie-grand-prairie%7Cupt
+ own-theater-grand-prairie-grand-prairie%7C2-00-pm
+DESCRIPTION:broadway event via SeatGeek. — More: https://letsdoitdallas.c
+ om/district/uptown/
 END:VEVENT
 END:VCALENDAR

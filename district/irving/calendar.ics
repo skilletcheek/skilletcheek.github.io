@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chloe-radcliffe|punch-line-irving-irving|7-30-pm-2026-12-17@letsdoitdal
- las.com
-DTSTAMP:20261218T013000Z
-DTSTART:20261218T013000Z
-DTEND:20261218T043000Z
-SUMMARY:Chloe Radcliffe
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=chloe-radcliffe%7Cpunch-l
- ine-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-18@letsdoitd
  allas.com
 DTSTAMP:20261219T010000Z
@@ -47,6 +34,23 @@ URL:https://letsdoitdallas.com/?date=2026-12-18&e=comedy-allstars%7Cpunch-l
  ine-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:gingerbread-decorating-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
+ las-las-colinas-irving|11-00-am-5-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T170000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:Gingerbread Decorating at The Ritz-Carlton Las Colinas
+LOCATION:Ritz-Carlton Dallas · Irving
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=gingerbread-decorating-at
+ -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
+ 1-00-am-5-00-pm
+DESCRIPTION:Bring holiday magic to life in the Ritz-Carlton Dallas\, Las Co
+ linas’ family-friendly gingerbread workshop led by our expert Bakery Che
+ f. Each guest receives a pre-assembled gingerbread house to decorate with 
+ candies\, icing\, and festive embellishments. Accompanied by seasonal beve
+  — More: https://letsdoitdallas.com/district/irving/
 END:VEVENT
 BEGIN:VEVENT
 UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-19@letsdoitd
@@ -344,6 +348,32 @@ SUMMARY:Ron Funches
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=ron-funches%7Cpunch-line-
  irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-funches|punch-line-irving-irving|7-00-pm-2027-01-15@letsdoitdallas.
+ com
+DTSTAMP:20270116T010000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Ron Funches
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=ron-funches%7Cpunch-line-
+ irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-funches|punch-line-irving-irving|9-15-pm-2027-01-15@letsdoitdallas.
+ com
+DTSTAMP:20270116T031500Z
+DTSTART:20270116T031500Z
+DTEND:20270116T061500Z
+SUMMARY:Ron Funches
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=ron-funches%7Cpunch-line-
+ irving-irving%7C9-15-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

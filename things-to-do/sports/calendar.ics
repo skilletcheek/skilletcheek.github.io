@@ -10,35 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-17@letsdoitdallas.com
-DTSTAMP:20261217T140000Z
-DTSTART:20261217T140000Z
-DTEND:20261217T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:uil-state-championships-3a-dii-2a-di-3adi|at-t-stadium-arlington|11-00-
- am-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261217T170000Z
-DTSTART:20261217T170000Z
-DTEND:20261217T200000Z
-SUMMARY:UIL State Championships 3A DII\, 2A DI\, 3ADI
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=uil-state-championships-3
- a-dii-2a-di-3adi%7Cat-t-stadium-arlington%7C11-00-am
-DESCRIPTION:football event via SeatGeek. — More: https://letsdoitdallas.c
- om/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:wpra-national-breakaway-finals|will-rogers-center-3401-lancaster-ave-fo
  rt-worth-76107|all-day-2026-12-18@letsdoitdallas.com
 DTSTAMP:20261218T000000Z
@@ -1455,5 +1426,100 @@ URL:https://letsdoitdallas.com/?date=2027-01-15&e=2027-dallas-pulse-full-se
  ason%7Cfifth-third-arena-frisco%7C3-01-am
 DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-ft-wayne-komets|credit-union-of-texas-event-center-a
+ llen|7-00-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T010000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Allen Americans vs Ft Wayne Komets
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=allen-americans-vs-ft-way
+ ne-komets%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmic-hockey|fifth-third-arena-frisco|7-00-pm-2027-01-15@letsdoitdalla
+ s.com
+DTSTAMP:20270116T010000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Cosmic Hockey
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=cosmic-hockey%7Cfifth-thi
+ rd-arena-frisco%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-best-of-the-west-ranch-rodeo|ariat-arena-fort-worth|7-30-pm-2027-
+ 01-15@letsdoitdallas.com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:FWSSR: Best Of The West Ranch Rodeo
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=fwssr-best-of-the-west-ra
+ nch-rodeo%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-15@letsdoitdallas.com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-16@letsdoitdallas.com
+DTSTAMP:20270116T193000Z
+DTSTART:20270116T193000Z
+DTEND:20270116T223000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night|american-airlines-center-dallas|4-00-pm-2027-01-16@lets
+ doitdallas.com
+DTSTAMP:20270116T220000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:UFC Fight Night
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=ufc-fight-night%7Camerica
+ n-airlines-center-dallas%7C4-00-pm
+DESCRIPTION:Martial Arts event via Ticketmaster. — More: https://letsdoit
+ dallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo-1-17|cowtown-coliseum-121-east-exchange-a
+ venue-fort-worth-76164|1-30-pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270117T193000Z
+DTSTART:20270117T193000Z
+DTEND:20270117T223000Z
+SUMMARY:Stockyards Championship Rodeo 1/17
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=stockyards-championship-r
+ odeo-1-17%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C1
+ -30-pm
+DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
+ historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
+ rodeo features timed events such as tie-down roping\, breakaway roping\, t
+ eam roping and barrel racing. We also offer the excitement of rough stock 
+ — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

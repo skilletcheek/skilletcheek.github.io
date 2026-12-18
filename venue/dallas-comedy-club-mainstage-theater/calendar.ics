@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d-j-demers|dallas-comedy-club-mainstage-theater-dallas|7-00-pm-2026-12-
- 17@letsdoitdallas.com
-DTSTAMP:20261218T010000Z
-DTSTART:20261218T010000Z
-DTEND:20261218T040000Z
-SUMMARY:D.J. Demers
-LOCATION:Dallas Comedy Club - Mainstage Theater
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=d-j-demers%7Cdallas-comed
- y-club-mainstage-theater-dallas%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/dallas-comedy-club-mainstage-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:ivan-decker|dallas-comedy-club-mainstage-theater-dallas|7-30-pm-2026-12
  -18@letsdoitdallas.com
 DTSTAMP:20261219T013000Z
@@ -83,6 +70,19 @@ SUMMARY:Leyla Ingalls
 LOCATION:Dallas Comedy Club - Mainstage Theater
 URL:https://letsdoitdallas.com/?date=2026-12-20&e=leyla-ingalls%7Cdallas-co
  medy-club-mainstage-theater-dallas%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/dallas-comedy-club-mainstage-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:prime-time-comedy|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2
+ 026-12-26@letsdoitdallas.com
+DTSTAMP:20261227T023000Z
+DTSTART:20261227T023000Z
+DTEND:20261227T053000Z
+SUMMARY:Prime Time Comedy
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=prime-time-comedy%7Cdalla
+ s-comedy-club-mainstage-theater-dallas%7C8-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/dallas-comedy-club-mainstage-theater/
 END:VEVENT

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chloe-radcliffe|punch-line-irving-irving|7-30-pm-2026-12-17@letsdoitdal
- las.com
-DTSTAMP:20261218T013000Z
-DTSTART:20261218T013000Z
-DTEND:20261218T043000Z
-SUMMARY:Chloe Radcliffe
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=chloe-radcliffe%7Cpunch-l
- ine-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-18@letsdoitd
  allas.com
 DTSTAMP:20261219T010000Z
@@ -343,6 +330,32 @@ SUMMARY:Ron Funches
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=ron-funches%7Cpunch-line-
  irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-funches|punch-line-irving-irving|7-00-pm-2027-01-15@letsdoitdallas.
+ com
+DTSTAMP:20270116T010000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Ron Funches
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=ron-funches%7Cpunch-line-
+ irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-funches|punch-line-irving-irving|9-15-pm-2027-01-15@letsdoitdallas.
+ com
+DTSTAMP:20270116T031500Z
+DTSTART:20270116T031500Z
+DTEND:20270116T061500Z
+SUMMARY:Ron Funches
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=ron-funches%7Cpunch-line-
+ irving-irving%7C9-15-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

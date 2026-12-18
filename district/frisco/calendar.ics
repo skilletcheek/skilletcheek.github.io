@@ -10,30 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:plaza-live-|8802-4th-street-frisco|06-00-pm-2026-12-17@letsdoitdallas.c
- om
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T000000Z
-DTEND:20261218T030000Z
-SUMMARY:Plaza Live!
-LOCATION:8802 4th Street · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=plaza-live-%7C8802-4th-st
- reet-frisco%7C06-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:sidecar-jazz-lounge-winter-2026|8004-n-dallas-parkway-frisco|07-30-pm-2
- 026-12-17@letsdoitdallas.com
-DTSTAMP:20261218T013000Z
-DTSTART:20261218T013000Z
-DTEND:20261218T043000Z
-SUMMARY:Sidecar Jazz Lounge - Winter 2026
-LOCATION:8004 N. Dallas Parkway · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=sidecar-jazz-lounge-winte
- r-2026%7C8004-n-dallas-parkway-frisco%7C07-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-legends-college-classic-friday|fifth-third-arena-frisco|1-00-pm-2
  026-12-18@letsdoitdallas.com
 DTSTAMP:20261218T190000Z
@@ -274,5 +250,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-15&e=2027-dallas-pulse-full-se
  ason%7Cfifth-third-arena-frisco%7C3-01-am
 DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmic-hockey|fifth-third-arena-frisco|7-00-pm-2027-01-15@letsdoitdalla
+ s.com
+DTSTAMP:20270116T010000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Cosmic Hockey
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=cosmic-hockey%7Cfifth-thi
+ rd-arena-frisco%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/frisco/
 END:VEVENT
 END:VCALENDAR

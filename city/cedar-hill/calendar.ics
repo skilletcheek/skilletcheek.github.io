@@ -9,66 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chat-youth-empowerment-program|310-e-parkerville-road-cedar-hill|04-00-
- pm-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261217T220000Z
-DTSTART:20261217T220000Z
-DTEND:20261218T010000Z
-SUMMARY:CHAT Youth Empowerment Program
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=chat-youth-empowerment-pr
- ogram%7C310-e-parkerville-road-cedar-hill%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:lp-dance-ages-8-15-|310-e-parkerville-road-cedar-hill|05-00-pm-2026-12-
- 17@letsdoitdallas.com
-DTSTAMP:20261217T230000Z
-DTSTART:20261217T230000Z
-DTEND:20261218T020000Z
-SUMMARY:LP Dance (Ages 8-15)
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=lp-dance-ages-8-15-%7C310
- -e-parkerville-road-cedar-hill%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:cursive-and-handwriting-workshop|310-e-parkerville-road-cedar-hill|06-0
- 0-pm-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T000000Z
-DTEND:20261218T030000Z
-SUMMARY:Cursive and Handwriting Workshop
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=cursive-and-handwriting-w
- orkshop%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|06-00-p
- m-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T000000Z
-DTEND:20261218T030000Z
-SUMMARY:Step Aerobics/Extreme Hip Hop
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=step-aerobics-extreme-hip
- -hop%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:jay-s-swing-camp|310-e-parkerville-road-cedar-hill|07-00-pm-2026-12-17@
- letsdoitdallas.com
-DTSTAMP:20261218T010000Z
-DTSTART:20261218T010000Z
-DTEND:20261218T040000Z
-SUMMARY:Jay's Swing Camp
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=jay-s-swing-camp%7C310-e-
- parkerville-road-cedar-hill%7C07-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:chair-volleyball|310-e-parkerville-road-cedar-hill|09-30-am-2026-12-18@
  letsdoitdallas.com
 DTSTAMP:20261218T153000Z
@@ -779,6 +719,18 @@ SUMMARY:Jay's Swing Camp
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=jay-s-swing-camp%7C310-e-
  parkerville-road-cedar-hill%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-bird-count-birding-event|cedar-hill|08-00-am-2027-01-01@letsd
+ oitdallas.com
+DTSTAMP:20270101T140000Z
+DTSTART:20270101T140000Z
+DTEND:20270101T170000Z
+SUMMARY:Christmas Bird Count Birding Event
+LOCATION:Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=christmas-bird-count-bird
+ ing-event%7Ccedar-hill%7C08-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

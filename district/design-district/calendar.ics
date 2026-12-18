@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mitis-ages-18-|silo-dallas|9-00-pm-2026-12-17@letsdoitdallas.com
-DTSTAMP:20261218T030000Z
-DTSTART:20261218T030000Z
-DTEND:20261218T060000Z
-SUMMARY:MitiS - Ages 18+
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=mitis-ages-18-%7Csilo-dal
- las%7C9-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:flosstradamus-b2b-4b-ages-18-|silo-dallas|9-00-pm-2026-12-18@letsdoitda
  llas.com
 DTSTAMP:20261219T030000Z
@@ -246,5 +234,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-14&e=dirt-monkey-ages-18-%7Csi
  lo-dallas%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmic-gate-18-and-over-|silo-dallas|9-00-pm-2027-01-15@letsdoitdallas.
+ com
+DTSTAMP:20270116T030000Z
+DTSTART:20270116T030000Z
+DTEND:20270116T060000Z
+SUMMARY:Cosmic Gate (18 and Over)
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=cosmic-gate-18-and-over-%
+ 7Csilo-dallas%7C9-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-rave-18-event|the-echo-lounge-music-hall-dallas|9-00-pm-2027-01-1
+ 5@letsdoitdallas.com
+DTSTAMP:20270116T030000Z
+DTSTART:20270116T030000Z
+DTEND:20270116T060000Z
+SUMMARY:Shrek Rave - 18+ Event
+LOCATION:The Echo Lounge & Music Hall · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=shrek-rave-18-event%7Cthe
+ -echo-lounge-music-hall-dallas%7C9-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/district/design-district/
 END:VEVENT
 END:VCALENDAR

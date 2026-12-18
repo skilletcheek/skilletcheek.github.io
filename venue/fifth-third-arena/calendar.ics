@@ -140,4 +140,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-15&e=2027-dallas-pulse-full-se
 DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/fifth-third-arena/
 END:VEVENT
+BEGIN:VEVENT
+UID:cosmic-hockey|fifth-third-arena-frisco|7-00-pm-2027-01-15@letsdoitdalla
+ s.com
+DTSTAMP:20270116T010000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Cosmic Hockey
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=cosmic-hockey%7Cfifth-thi
+ rd-arena-frisco%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/fifth-third-arena/
+END:VEVENT
 END:VCALENDAR

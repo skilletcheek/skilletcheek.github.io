@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:wade-forster-18-and-over-|billy-bob-s-fort-worth|9-00-pm-2026-12-17@let
- sdoitdallas.com
-DTSTAMP:20261218T030000Z
-DTSTART:20261218T030000Z
-DTEND:20261218T060000Z
-SUMMARY:Wade Forster (18 and Over)
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-17&e=wade-forster-18-and-over-
- %7Cbilly-bob-s-fort-worth%7C9-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
 UID:kaitlin-butts-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2026-12-18@l
  etsdoitdallas.com
 DTSTAMP:20261219T040000Z
@@ -162,5 +149,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=lee-brice%7Cbilly-bob-s-f
  ort-worth%7C10-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:aaron-watson-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-15@le
+ tsdoitdallas.com
+DTSTAMP:20270116T040000Z
+DTSTART:20270116T040000Z
+DTEND:20270116T070000Z
+SUMMARY:Aaron Watson (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=aaron-watson-18-and-over-
+ %7Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/billy-bob-s/
 END:VEVENT
 END:VCALENDAR
