@@ -9,34 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:baby-story-time-0-18mo-|104-s-wisteria-st-mansfield|10-30-am-2026-12-18
- @letsdoitdallas.com
-DTSTAMP:20261218T163000Z
-DTSTART:20261218T163000Z
-DTEND:20261218T193000Z
-SUMMARY:Baby Story Time (0-18mo)
-LOCATION:104 S. Wisteria St. · Mansfield
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=baby-story-time-0-18mo-%7
- C104-s-wisteria-st-mansfield%7C10-30-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
-END:VEVENT
-BEGIN:VEVENT
-UID:family-place-playtime|104-s-wisteria-st-mansfield|11-00-am-2026-12-18@l
- etsdoitdallas.com
-DTSTAMP:20261218T170000Z
-DTSTART:20261218T170000Z
-DTEND:20261218T200000Z
-SUMMARY:Family Place Playtime
-LOCATION:104 S. Wisteria St. · Mansfield
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=family-place-playtime%7C1
- 04-s-wisteria-st-mansfield%7C11-00-am
-DESCRIPTION:Come in for open playtime in our Family Place Library area. Bri
- ng your young children to play with others while building skills through p
- lay. Parents are required to remain with children at all times. No registr
- ation is required. December 18\, 2026 11:00 AM - 12:00 PM 104 S. Wiste —
-  More: https://letsdoitdallas.com/city/mansfield/
-END:VEVENT
-BEGIN:VEVENT
 UID:diy-sun-catchers-5y-12y-|104-s-wisteria-st-mansfield|03-00-pm-2026-12-1
  8@letsdoitdallas.com
 DTSTAMP:20261218T210000Z
@@ -124,5 +96,65 @@ URL:https://letsdoitdallas.com/?date=2026-12-19&e=david-lee-christmas-with-
  field-76063%7C8-30-pm
 DESCRIPTION:$20 Cover Charge — More: https://letsdoitdallas.com/city/mans
  field/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-9-00-am-11-00-am|mansfield|09-00-am-2026-12-22@letsdoitdal
+ las.com
+DTSTAMP:20261222T150000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T180000Z
+SUMMARY:Toddler Time 9:00 am - 11:00 am
+LOCATION:Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=toddler-time-9-00-am-11-0
+ 0-am%7Cmansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-9-00-11-00-am|106-s-wisteria-st-mansfield|09-00-am-2026-12
+ -22@letsdoitdallas.com
+DTSTAMP:20261222T150000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T180000Z
+SUMMARY:Toddler Time 9:00-11:00 AM
+LOCATION:106 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=toddler-time-9-00-11-00-a
+ m%7C106-s-wisteria-st-mansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-9-00-am-11-00-am|mansfield|09-00-am-2026-12-24@letsdoitdal
+ las.com
+DTSTAMP:20261224T150000Z
+DTSTART:20261224T150000Z
+DTEND:20261224T180000Z
+SUMMARY:Toddler Time 9:00 am - 11:00 am
+LOCATION:Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=toddler-time-9-00-am-11-0
+ 0-am%7Cmansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-9-00-am-11-00-am|mansfield|09-00-am-2026-12-29@letsdoitdal
+ las.com
+DTSTAMP:20261229T150000Z
+DTSTART:20261229T150000Z
+DTEND:20261229T180000Z
+SUMMARY:Toddler Time 9:00 am - 11:00 am
+LOCATION:Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=toddler-time-9-00-am-11-0
+ 0-am%7Cmansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-9-00-am-11-00-am|mansfield|09-00-am-2026-12-31@letsdoitdal
+ las.com
+DTSTAMP:20261231T150000Z
+DTSTART:20261231T150000Z
+DTEND:20261231T180000Z
+SUMMARY:Toddler Time 9:00 am - 11:00 am
+LOCATION:Mansfield
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=toddler-time-9-00-am-11-0
+ 0-am%7Cmansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
 END:VEVENT
 END:VCALENDAR
