@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:marvin-on-piano|the-women-s-museum-dallas|9-00-pm-2026-12-18@letsdoitda
- llas.com
-DTSTAMP:20261219T030000Z
-DTSTART:20261219T030000Z
-DTEND:20261219T060000Z
-SUMMARY:Marvin On Piano
-LOCATION:The Women's Museum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=marvin-on-piano%7Cthe-wom
- en-s-museum-dallas%7C9-00-pm
-DESCRIPTION:Miscellaneous Theatre event via Ticketmaster. — More: https:/
- /letsdoitdallas.com/venue/the-women-s-museum/
-END:VEVENT
-BEGIN:VEVENT
 UID:marvin-on-piano|the-women-s-museum-dallas|9-00-pm-2026-12-19@letsdoitda
  llas.com
 DTSTAMP:20261220T030000Z
@@ -82,6 +69,19 @@ DTEND:20270116T060000Z
 SUMMARY:Poets N' Jazz #2 - Feat. C.O.C.O. Brown
 LOCATION:The Women's Museum · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=poets-n-jazz-2-feat-c-o-c
+ -o-brown%7Cthe-women-s-museum-dallas%7C9-00-pm
+DESCRIPTION:Miscellaneous Theatre event via Ticketmaster. — More: https:/
+ /letsdoitdallas.com/venue/the-women-s-museum/
+END:VEVENT
+BEGIN:VEVENT
+UID:poets-n-jazz-2-feat-c-o-c-o-brown|the-women-s-museum-dallas|9-00-pm-202
+ 7-01-16@letsdoitdallas.com
+DTSTAMP:20270117T030000Z
+DTSTART:20270117T030000Z
+DTEND:20270117T060000Z
+SUMMARY:Poets N' Jazz #2 - Feat. C.O.C.O. Brown
+LOCATION:The Women's Museum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=poets-n-jazz-2-feat-c-o-c
  -o-brown%7Cthe-women-s-museum-dallas%7C9-00-pm
 DESCRIPTION:Miscellaneous Theatre event via Ticketmaster. — More: https:/
  /letsdoitdallas.com/venue/the-women-s-museum/

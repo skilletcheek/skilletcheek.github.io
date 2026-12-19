@@ -10,32 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-christmas-carol|wyly-theatre-dallas|7-30-pm-2026-12-18@letsdoitdallas
- .com
-DTSTAMP:20261219T013000Z
-DTSTART:20261219T013000Z
-DTEND:20261219T043000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wyly Theatre · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=a-christmas-carol%7Cwyly-
- theatre-dallas%7C7-30-pm
-DESCRIPTION:Holiday event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-symphony-orchestra|morton-meyerson-symphony-center-dallas|7-30-p
- m-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T013000Z
-DTSTART:20261219T013000Z
-DTEND:20261219T043000Z
-SUMMARY:Dallas Symphony Orchestra
-LOCATION:Morton Meyerson Symphony Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=dallas-symphony-orchestra
- %7Cmorton-meyerson-symphony-center-dallas%7C7-30-pm
-DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
- las.com/district/arts-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-christmas-carol|wyly-theatre-dallas|2-00-pm-2026-12-19@letsdoitdallas
  .com
 DTSTAMP:20261219T200000Z
@@ -488,6 +462,32 @@ SUMMARY:The Notebook (Touring)
 LOCATION:Margot and Bill Winspear Opera House · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-16&e=the-notebook-touring-%7Cm
  argot-and-bill-winspear-opera-house-dallas%7C1-30-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-notebook-touring-|margot-and-bill-winspear-opera-house-dallas|7-30-
+ pm-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270117T013000Z
+DTSTART:20270117T013000Z
+DTEND:20270117T043000Z
+SUMMARY:The Notebook (Touring)
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=the-notebook-touring-%7Cm
+ argot-and-bill-winspear-opera-house-dallas%7C7-30-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/arts-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-notebook-touring-|margot-and-bill-winspear-opera-house-dallas|1-00-
+ pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270117T190000Z
+DTSTART:20270117T190000Z
+DTEND:20270117T220000Z
+SUMMARY:The Notebook (Touring)
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=the-notebook-touring-%7Cm
+ argot-and-bill-winspear-opera-house-dallas%7C1-00-pm
 DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/arts-district/
 END:VEVENT

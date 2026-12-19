@@ -10,32 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-18@letsdoitd
- allas.com
-DTSTAMP:20261219T010000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T040000Z
-SUMMARY:Taylor Williamson
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=taylor-williamson%7Cpunch
- -line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2026-12-18@letsdoitdal
- las.com
-DTSTAMP:20261219T033000Z
-DTSTART:20261219T033000Z
-DTEND:20261219T063000Z
-SUMMARY:Comedy Allstars
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=comedy-allstars%7Cpunch-l
- ine-irving-irving%7C9-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:gingerbread-decorating-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
  las-las-colinas-irving|11-00-am-5-00-pm-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T170000Z
@@ -395,5 +369,31 @@ DESCRIPTION:Another Fabulous Singles Event ♥ For Ages 40-59 @ Glass Half
  tured recently in the WSJ\, NPR and TLC 90 Day Fiance - The Single Life. M
  eet the love of your life at the best and most trusted dating event compa 
  — More: https://letsdoitdallas.com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-funches|punch-line-irving-irving|7-00-pm-2027-01-16@letsdoitdallas.
+ com
+DTSTAMP:20270117T010000Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:Ron Funches
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=ron-funches%7Cpunch-line-
+ irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-funches|punch-line-irving-irving|9-15-pm-2027-01-16@letsdoitdallas.
+ com
+DTSTAMP:20270117T031500Z
+DTSTART:20270117T031500Z
+DTEND:20270117T061500Z
+SUMMARY:Ron Funches
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=ron-funches%7Cpunch-line-
+ irving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
 END:VEVENT
 END:VCALENDAR

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:allen-americans-vs-rapid-city-rush|credit-union-of-texas-event-center-a
- llen|7-00-pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T010000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T040000Z
-SUMMARY:Allen Americans vs Rapid City Rush
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=allen-americans-vs-rapid-
- city-rush%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/city/allen/
-END:VEVENT
-BEGIN:VEVENT
 UID:allen-americans-vs-rapid-city-rush-teddy-toss|credit-union-of-texas-eve
  nt-center-allen|7-00-pm-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261220T010000Z
@@ -149,6 +136,19 @@ DTEND:20270116T040000Z
 SUMMARY:Allen Americans vs Ft Wayne Komets
 LOCATION:Credit Union of Texas Event Center · Allen
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=allen-americans-vs-ft-way
+ ne-komets%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/allen/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-ft-wayne-komets|credit-union-of-texas-event-center-a
+ llen|7-00-pm-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270117T010000Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:Allen Americans vs Ft. Wayne Komets
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=allen-americans-vs-ft-way
  ne-komets%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/city/allen/

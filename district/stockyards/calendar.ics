@@ -10,30 +10,21 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:premier-womens-rodeo|cowtown-coliseum-fort-worth|7-00-pm-2026-12-18@let
- sdoitdallas.com
-DTSTAMP:20261219T010000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T040000Z
-SUMMARY:Premier Womens Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=premier-womens-rodeo%7Cco
- wtown-coliseum-fort-worth%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:kaitlin-butts-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2026-12-18@l
- etsdoitdallas.com
-DTSTAMP:20261219T040000Z
-DTSTART:20261219T040000Z
-DTEND:20261219T070000Z
-SUMMARY:Kaitlin Butts (18 and Over)
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=kaitlin-butts-18-and-over
- -%7Cbilly-bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/stockyards/
+UID:naughty-or-nice-fort-worth-stockyards-2026-crawl|fort-worth-stockyards-
+ fort-worth|12-00-pm-5-00-pm-2026-12-19@letsdoitdallas.com
+DTSTAMP:20261219T180000Z
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
+SUMMARY:Naughty or Nice Fort Worth Stockyards 2026 Crawl
+LOCATION:Fort Worth Stockyards
+URL:https://letsdoitdallas.com/?date=2026-12-19&e=naughty-or-nice-fort-wort
+ h-stockyards-2026-crawl%7Cfort-worth-stockyards-fort-worth%7C12-00-pm-5-00
+ -pm
+DESCRIPTION:The Naughty or Nice Santa Crawl returns to the Fort Worth Stock
+ yards for its third year\, bringing a festive Western twist to the holiday
+  season. Dress in cowboy Santa outfits\, ugly Christmas sweaters\, or full
+  Santa suits and explore 10+ participating venues from 12 to 5 p.m. Enjo 
+ — More: https://letsdoitdallas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-womens-rodeo|cowtown-coliseum-fort-worth|7-00-pm-2026-12-19@let
@@ -454,20 +445,42 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo-1-17|cowtown-coliseum-121-east-exchange-a
- venue-fort-worth-76164|1-30-pm-2027-01-17@letsdoitdallas.com
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-16@letsdoitdallas.com
+DTSTAMP:20270117T013000Z
+DTSTART:20270117T013000Z
+DTEND:20270117T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:ted-nugent-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-16@lets
+ doitdallas.com
+DTSTAMP:20270117T040000Z
+DTSTART:20270117T040000Z
+DTEND:20270117T070000Z
+SUMMARY:Ted Nugent (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=ted-nugent-18-and-over-%7
+ Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-17@letsdoitdallas.com
 DTSTAMP:20270117T193000Z
 DTSTART:20270117T193000Z
 DTEND:20270117T223000Z
-SUMMARY:Stockyards Championship Rodeo 1/17
+SUMMARY:Stockyards Championship Rodeo
 LOCATION:Cowtown Coliseum · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-17&e=stockyards-championship-r
- odeo-1-17%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C1
- -30-pm
-DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
- historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
- rodeo features timed events such as tie-down roping\, breakaway roping\, t
- eam roping and barrel racing. We also offer the excitement of rough stock 
- — More: https://letsdoitdallas.com/district/stockyards/
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
 END:VEVENT
 END:VCALENDAR

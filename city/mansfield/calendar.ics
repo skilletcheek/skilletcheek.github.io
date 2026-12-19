@@ -9,35 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:diy-sun-catchers-5y-12y-|104-s-wisteria-st-mansfield|03-00-pm-2026-12-1
- 8@letsdoitdallas.com
-DTSTAMP:20261218T210000Z
-DTSTART:20261218T210000Z
-DTEND:20261219T000000Z
-SUMMARY:DIY Sun Catchers (5Y-12Y)
-LOCATION:104 S. Wisteria St. · Mansfield
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=diy-sun-catchers-5y-12y-%
- 7C104-s-wisteria-st-mansfield%7C03-00-pm
-DESCRIPTION:Brighten up the winter season with a handmade sun catcher! Crea
- te a wintry design to hang in your window and catch a little sparkle on th
- ose chilly days. All materials will be provided. Registration is required.
-  December 18\, 2026 03:00 PM - 04:00 PM 104 S. Wisteria St.Mansfield\, —
-  More: https://letsdoitdallas.com/city/mansfield/
-END:VEVENT
-BEGIN:VEVENT
-UID:toxic-w-primadonna|fat-daddy-s-mansfield-781-west-debbie-lane-mansfield
- -76063|8-30-pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T023000Z
-DTSTART:20261219T023000Z
-DTEND:20261219T053000Z
-SUMMARY:Toxic w/Primadonna
-LOCATION:Fat Daddy’s Mansfield
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=toxic-w-primadonna%7Cfat-
- daddy-s-mansfield-781-west-debbie-lane-mansfield-76063%7C8-30-pm
-DESCRIPTION:$5 online or with reservation at the bar $7 at the door — Mor
- e: https://letsdoitdallas.com/city/mansfield/
-END:VEVENT
-BEGIN:VEVENT
 UID:online-practice-sat-act-test-13-17-|mansfield|09-00-am-2026-12-19@letsd
  oitdallas.com
 DTSTAMP:20261219T150000Z
@@ -155,6 +126,18 @@ SUMMARY:Toddler Time 9:00 am - 11:00 am
 LOCATION:Mansfield
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=toddler-time-9-00-am-11-0
  0-am%7Cmansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
+END:VEVENT
+BEGIN:VEVENT
+UID:shred-day|616-s-wisteria-st-mansfield|10-00-am-2027-01-02@letsdoitdalla
+ s.com
+DTSTAMP:20270102T160000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T190000Z
+SUMMARY:Shred Day
+LOCATION:616 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=shred-day%7C616-s-wisteri
+ a-st-mansfield%7C10-00-am
 DESCRIPTION:More: https://letsdoitdallas.com/city/mansfield/
 END:VEVENT
 END:VCALENDAR

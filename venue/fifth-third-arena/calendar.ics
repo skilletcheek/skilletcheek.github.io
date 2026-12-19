@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:texas-legends-college-classic-friday|fifth-third-arena-frisco|1-00-pm-2
- 026-12-18@letsdoitdallas.com
-DTSTAMP:20261218T190000Z
-DTSTART:20261218T190000Z
-DTEND:20261218T220000Z
-SUMMARY:Texas Legends College Classic FRIDAY
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
- ssic-friday%7Cfifth-third-arena-frisco%7C1-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/venue/fifth-third-arena/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-legends-college-classic-saturday|fifth-third-arena-frisco|5-00-pm
  -2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T230000Z
@@ -150,6 +137,19 @@ SUMMARY:Cosmic Hockey
 LOCATION:Fifth Third Arena · Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=cosmic-hockey%7Cfifth-thi
  rd-arena-frisco%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/fifth-third-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmic-hockey|fifth-third-arena-frisco|2-00-pm-2027-01-17@letsdoitdalla
+ s.com
+DTSTAMP:20270117T200000Z
+DTSTART:20270117T200000Z
+DTEND:20270117T230000Z
+SUMMARY:Cosmic Hockey
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=cosmic-hockey%7Cfifth-thi
+ rd-arena-frisco%7C2-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/fifth-third-arena/
 END:VEVENT

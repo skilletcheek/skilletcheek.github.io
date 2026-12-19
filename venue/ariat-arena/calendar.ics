@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:matt-rife-stay-golden-world-tour|ariat-arena-fort-worth|8-00-pm-2026-12
- -18@letsdoitdallas.com
-DTSTAMP:20261219T020000Z
-DTSTART:20261219T020000Z
-DTEND:20261219T050000Z
-SUMMARY:Matt Rife: Stay Golden World Tour
-LOCATION:Ariat Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=matt-rife-stay-golden-wor
- ld-tour%7Cariat-arena-fort-worth%7C8-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/ariat-arena/
-END:VEVENT
-BEGIN:VEVENT
-UID:matt-rife-stay-golden-world-tour|ariat-arena-fort-worth|8-00-pm-2026-12
  -19@letsdoitdallas.com
 DTSTAMP:20261220T020000Z
 DTSTART:20261220T020000Z
@@ -43,6 +30,19 @@ DTEND:20270116T043000Z
 SUMMARY:FWSSR: Best Of The West Ranch Rodeo
 LOCATION:Ariat Arena · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=fwssr-best-of-the-west-ra
+ nch-rodeo%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/ariat-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-best-of-the-west-ranch-rodeo|ariat-arena-fort-worth|7-30-pm-2027-
+ 01-16@letsdoitdallas.com
+DTSTAMP:20270117T013000Z
+DTSTART:20270117T013000Z
+DTEND:20270117T043000Z
+SUMMARY:FWSSR: Best Of The West Ranch Rodeo
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=fwssr-best-of-the-west-ra
  nch-rodeo%7Cariat-arena-fort-worth%7C7-30-pm
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/ariat-arena/

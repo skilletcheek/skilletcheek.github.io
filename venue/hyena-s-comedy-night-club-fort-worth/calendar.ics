@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cristina-mariani|hyena-s-comedy-night-club-fort-worth-fort-worth|8-00-p
- m-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T020000Z
-DTSTART:20261219T020000Z
-DTEND:20261219T050000Z
-SUMMARY:Cristina Mariani
-LOCATION:Hyena's Comedy Night Club - Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=cristina-mariani%7Chyena-
- s-comedy-night-club-fort-worth-fort-worth%7C8-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-night-club-fort-worth/
-END:VEVENT
-BEGIN:VEVENT
-UID:cristina-mariani|hyena-s-comedy-night-club-fort-worth-fort-worth|10-00-
- pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T040000Z
-DTSTART:20261219T040000Z
-DTEND:20261219T070000Z
-SUMMARY:Cristina Mariani
-LOCATION:Hyena's Comedy Night Club - Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=cristina-mariani%7Chyena-
- s-comedy-night-club-fort-worth-fort-worth%7C10-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-night-club-fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:cristina-mariani|hyena-s-comedy-night-club-fort-worth-fort-worth|7-00-p
  m-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261220T010000Z
@@ -109,6 +83,19 @@ SUMMARY:Ralph Barbosa
 LOCATION:Hyena's Comedy Night Club - Fort Worth
 URL:https://letsdoitdallas.com/?date=2026-12-27&e=ralph-barbosa%7Chyena-s-c
  omedy-night-club-fort-worth-fort-worth%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-night-club-fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ralph-barbosa|hyena-s-comedy-night-club-fort-worth-fort-worth|9-00-pm-2
+ 026-12-27@letsdoitdallas.com
+DTSTAMP:20261228T030000Z
+DTSTART:20261228T030000Z
+DTEND:20261228T060000Z
+SUMMARY:Ralph Barbosa
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=ralph-barbosa%7Chyena-s-c
+ omedy-night-club-fort-worth-fort-worth%7C9-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/hyena-s-comedy-night-club-fort-worth/
 END:VEVENT

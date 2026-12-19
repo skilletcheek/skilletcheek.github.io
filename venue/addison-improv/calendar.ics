@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:gabriel-iglesias|addison-improv-addison|6-00-pm-2026-12-18@letsdoitdall
- as.com
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T000000Z
-DTEND:20261219T030000Z
-SUMMARY:Gabriel Iglesias
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=gabriel-iglesias%7Caddiso
- n-improv-addison%7C6-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:gabriel-iglesias|addison-improv-addison|9-00-pm-2026-12-18@letsdoitdall
- as.com
-DTSTAMP:20261219T030000Z
-DTSTART:20261219T030000Z
-DTEND:20261219T060000Z
-SUMMARY:Gabriel Iglesias
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=gabriel-iglesias%7Caddiso
- n-improv-addison%7C9-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:stone-cold-and-the-jackal|addison-improv-addison|1-00-pm-2026-12-19@let
  sdoitdallas.com
 DTSTAMP:20261219T190000Z
@@ -437,5 +411,44 @@ URL:https://letsdoitdallas.com/?date=2027-01-15&e=russell-peters%7Caddison-
  improv-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|7-00-pm-2027-01-16@letsdoitdallas
+ .com
+DTSTAMP:20270117T010000Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=russell-peters%7Caddison-
+ improv-addison%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-peters|addison-improv-addison|9-30-pm-2027-01-16@letsdoitdallas
+ .com
+DTSTAMP:20270117T033000Z
+DTSTART:20270117T033000Z
+DTEND:20270117T063000Z
+SUMMARY:Russell Peters
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=russell-peters%7Caddison-
+ improv-addison%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:esperanza-moses-presents-caliente-comedy|addison-improv-addison|6-00-pm
+ -2027-01-17@letsdoitdallas.com
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T000000Z
+DTEND:20270118T030000Z
+SUMMARY:Esperanza Moses Presents Caliente Comedy
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=esperanza-moses-presents-
+ caliente-comedy%7Caddison-improv-addison%7C6-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/addison-improv/
 END:VEVENT
 END:VCALENDAR

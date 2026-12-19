@@ -10,32 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:texas-legends-college-classic-friday|fifth-third-arena-frisco|1-00-pm-2
- 026-12-18@letsdoitdallas.com
-DTSTAMP:20261218T190000Z
-DTSTART:20261218T190000Z
-DTEND:20261218T220000Z
-SUMMARY:Texas Legends College Classic FRIDAY
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
- ssic-friday%7Cfifth-third-arena-frisco%7C1-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-legends-college-classic-friday|fifth-third-arena-frisco-frisco|5-
- 00-pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261218T230000Z
-DTSTART:20261218T230000Z
-DTEND:20261219T020000Z
-SUMMARY:Texas Legends College Classic - Friday
-LOCATION:Fifth Third Arena - Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=texas-legends-college-cla
- ssic-friday%7Cfifth-third-arena-frisco-frisco%7C5-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
  sco|11-00-am-2026-12-19@letsdoitdallas.com
 DTSTAMP:20261219T170000Z
@@ -200,6 +174,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-29&e=bowling%7Cfrisco%7C01-00-
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
+ sco|11-00-am-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270102T170000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
+SUMMARY:Saturday Music Series at Frisco Fresh Market
+LOCATION:9215 John W. Elliott Dr · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=saturday-music-series-at-
+ frisco-fresh-market%7C9215-john-w-elliott-dr-frisco%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:texas-legends-vs-valley-suns|fifth-third-arena-frisco|7-00-pm-2027-01-0
  2@letsdoitdallas.com
 DTSTAMP:20270103T010000Z
@@ -261,6 +247,19 @@ SUMMARY:Cosmic Hockey
 LOCATION:Fifth Third Arena · Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=cosmic-hockey%7Cfifth-thi
  rd-arena-frisco%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmic-hockey|fifth-third-arena-frisco|2-00-pm-2027-01-17@letsdoitdalla
+ s.com
+DTSTAMP:20270117T200000Z
+DTSTART:20270117T200000Z
+DTEND:20270117T230000Z
+SUMMARY:Cosmic Hockey
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=cosmic-hockey%7Cfifth-thi
+ rd-arena-frisco%7C2-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/frisco/
 END:VEVENT

@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|7-30-pm-
- 2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T013000Z
-DTSTART:20261219T013000Z
-DTEND:20261219T043000Z
-SUMMARY:Alfred Robles: Vatos with Gatos Tour
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=alfred-robles-vatos-with-
- gatos-tour%7Carlington-improv-arlington%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|9-45-pm-
- 2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T034500Z
-DTSTART:20261219T034500Z
-DTEND:20261219T064500Z
-SUMMARY:Alfred Robles: Vatos with Gatos Tour
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=alfred-robles-vatos-with-
- gatos-tour%7Carlington-improv-arlington%7C9-45-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|7-00-pm-
  2026-12-19@letsdoitdallas.com
 DTSTAMP:20261220T010000Z
@@ -226,6 +200,58 @@ SUMMARY:Funny Marco
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2027-01-10&e=funny-marco%7Carlington-i
  mprov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:haha-davis|arlington-improv-arlington|7-30-pm-2027-01-15@letsdoitdallas
+ .com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:HaHa Davis
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=haha-davis%7Carlington-im
+ prov-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:haha-davis|arlington-improv-arlington|9-45-pm-2027-01-15@letsdoitdallas
+ .com
+DTSTAMP:20270116T034500Z
+DTSTART:20270116T034500Z
+DTEND:20270116T064500Z
+SUMMARY:HaHa Davis
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=haha-davis%7Carlington-im
+ prov-arlington%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:haha-davis|arlington-improv-arlington|7-00-pm-2027-01-16@letsdoitdallas
+ .com
+DTSTAMP:20270117T010000Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:HaHa Davis
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=haha-davis%7Carlington-im
+ prov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:haha-davis|arlington-improv-arlington|9-30-pm-2027-01-16@letsdoitdallas
+ .com
+DTSTAMP:20270117T033000Z
+DTSTART:20270117T033000Z
+DTEND:20270117T063000Z
+SUMMARY:HaHa Davis
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=haha-davis%7Carlington-im
+ prov-arlington%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT

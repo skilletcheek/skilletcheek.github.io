@@ -9,24 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:big-laughs-down-dirty-comedy-show|big-laugh-comedy-club-fort-worth-604-
- main-st-suite-100-fort-worth-76102|10-00-pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T040000Z
-DTSTART:20261219T040000Z
-DTEND:20261219T070000Z
-SUMMARY:Big Laughs: Down & Dirty Comedy Show
-LOCATION:Big Laugh Comedy Club Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=big-laughs-down-dirty-com
- edy-show%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wor
- th-76102%7C10-00-pm
-DESCRIPTION:If you’re easily offended… this probably isn’t the show f
- or you. But if you love comedy that goes there and then keeps going. Welco
- me to Big Laughs: Down & Dirty\, where the only thing clean is the drink g
- lasses. This Saturday night at 10pm\, we bring you the wildest\, filthiest
- \, mo — More: https://letsdoitdallas.com/venue/big-laugh-comedy-club-for
- t-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
  te-100-fort-worth-76102|8-00-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261222T020000Z
@@ -224,5 +206,23 @@ DESCRIPTION:Stand-up comedian Nick Simmons (@notnicksimmons on Instagram) h
  0 PM. General admission is $20 and VIP is $30. 18+ with valid ID\, 2-drin 
  — More: https://letsdoitdallas.com/venue/big-laugh-comedy-club-fort-wort
  h/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2027-01-18@letsdoitdallas.com
+DTSTAMP:20270119T020000Z
+DTSTART:20270119T020000Z
+DTEND:20270119T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-18&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/venue/big-laugh-comedy-club-fort-wor
+ th/
 END:VEVENT
 END:VCALENDAR

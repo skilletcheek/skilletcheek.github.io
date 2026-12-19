@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:alcorn-state-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit-
- denton|6-30-pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T003000Z
-DTSTART:20261219T003000Z
-DTEND:20261219T033000Z
-SUMMARY:Alcorn State Womens BB at North Texas Womens BB
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=alcorn-state-womens-bb-at
- -north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-m-ramblers|dan-s-silverleaf-denton|3-00-pm-2026-12-19@letsdoitdallas.
  com
 DTSTAMP:20261219T210000Z
@@ -107,6 +94,19 @@ DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
+UID:south-florida-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
+ -denton|6-30-pm-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261231T003000Z
+DTSTART:20261231T003000Z
+DTEND:20261231T033000Z
+SUMMARY:South Florida Womens BB at North Texas Womens BB
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=south-florida-womens-bb-a
+ t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-florida-atlantic-owls-mens-b
  asketball|unt-superpit-denton|see-details-2027-01-06@letsdoitdallas.com
 DTSTAMP:20270106T000000Z
@@ -133,6 +133,21 @@ LOCATION:UNT Superpit · Denton
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=north-texas-mean-green-me
  n-s-basketball-vs-tulane-green-wave-mens-basketball%7Cunt-superpit-denton%
  7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:north-texas-mean-green-men-s-basketball-vs-unc-charlotte-49ers-mens-bas
+ ketball|unt-superpit-denton|see-details-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:North Texas Mean Green Men's Basketball vs. UNC Charlotte 49ers Men
+ s Basketball
+LOCATION:UNT Superpit · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=north-texas-mean-green-me
+ n-s-basketball-vs-unc-charlotte-49ers-mens-basketball%7Cunt-superpit-dento
+ n%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
 END:VEVENT

@@ -9,33 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holiday-movie-night-the-polar-express|1400-academy-way-desoto|07-00-pm-
- 2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T010000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T040000Z
-SUMMARY:Holiday Movie Night: The Polar Express
-LOCATION:1400 Academy Way · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=holiday-movie-night-the-p
- olar-express%7C1400-academy-way-desoto%7C07-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-cultural-arts-department-presents-an-evening-of-elegance-sounds-of-
- the-season-a-chamber-music-concert|211-e-pleasant-run-rd-desoto|07-00-pm-2
- 026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T010000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T040000Z
-SUMMARY:The Cultural Arts Department Presents: An Evening of Elegance\, Sou
- nds of the Season\, A Chamber Music Concert
-LOCATION:211 E Pleasant Run Rd. · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=the-cultural-arts-departm
- ent-presents-an-evening-of-elegance-sounds-of-the-season-a-chamber-music-c
- oncert%7C211-e-pleasant-run-rd-desoto%7C07-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:breakfast-with-santa|1400-academy-way-desoto|08-30-am-2026-12-19@letsdo
  itdallas.com
 DTSTAMP:20261219T143000Z
@@ -105,6 +78,18 @@ SUMMARY:Local Author Event – Keidra McGriff
 LOCATION:211 E. Pleasant Run Rd. · DeSoto
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=local-author-event-keidra
  -mcgriff%7C211-e-pleasant-run-rd-desoto%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:cuentos-stories-bilingual-storytime|desoto|01-00-pm-2027-01-02@letsdoit
+ dallas.com
+DTSTAMP:20270102T190000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T220000Z
+SUMMARY:Cuentos & Stories - Bilingual Storytime
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=cuentos-stories-bilingual
+ -storytime%7Cdesoto%7C01-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 END:VCALENDAR

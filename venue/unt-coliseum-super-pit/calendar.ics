@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:alcorn-state-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit-
- denton|6-30-pm-2026-12-18@letsdoitdallas.com
-DTSTAMP:20261219T003000Z
-DTSTART:20261219T003000Z
-DTEND:20261219T033000Z
-SUMMARY:Alcorn State Womens BB at North Texas Womens BB
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-18&e=alcorn-state-womens-bb-at
- -north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/venue/unt-coliseum-super-pit/
-END:VEVENT
-BEGIN:VEVENT
 UID:bethune-cookman-at-north-texas|unt-coliseum-super-pit-denton|3-00-pm-20
  26-12-20@letsdoitdallas.com
 DTSTAMP:20261220T210000Z
@@ -49,5 +36,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-22&e=university-of-the-southwe
  -pit-denton%7C1-00-pm
 DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/venue/unt-coliseum-super-pit/
+END:VEVENT
+BEGIN:VEVENT
+UID:south-florida-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
+ -denton|6-30-pm-2026-12-30@letsdoitdallas.com
+DTSTAMP:20261231T003000Z
+DTSTART:20261231T003000Z
+DTEND:20261231T033000Z
+SUMMARY:South Florida Womens BB at North Texas Womens BB
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=south-florida-womens-bb-a
+ t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/unt-coliseum-super-pit/
 END:VEVENT
 END:VCALENDAR
