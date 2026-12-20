@@ -39,19 +39,6 @@ DESCRIPTION:Runs Dec 19 – Dec 21. Sundance Square’s Winter Wonderland W
  om/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:dallas-symphony-orchestra|morton-meyerson-symphony-center-dallas|2-00-p
- m-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T200000Z
-DTSTART:20261220T200000Z
-DTEND:20261220T230000Z
-SUMMARY:Dallas Symphony Orchestra
-LOCATION:Morton Meyerson Symphony Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=dallas-symphony-orchestra
- %7Cmorton-meyerson-symphony-center-dallas%7C2-00-pm
-DESCRIPTION:Classical event via Ticketmaster. — More: https://letsdoitdal
- las.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:holiday-show|arlington-music-hall-arlington|6-00-pm-2026-12-20@letsdoit
  dallas.com
 DTSTAMP:20261221T000000Z
@@ -861,19 +848,6 @@ DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:the-cure-tribute-le-cure|granada-theater-lower-greenville-dallas|doors-
- see-listing-2027-01-02@letsdoitdallas.com
-DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:THE CURE TRIBUTE - Le Cure
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-02&e=the-cure-tribute-le-cure%
- 7Cgranada-theater-lower-greenville-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
- hings-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:intxs-with-mad-world|house-of-blues-dallas-dallas|7-00-pm-2027-01-02@le
  tsdoitdallas.com
 DTSTAMP:20270103T010000Z
@@ -901,6 +875,70 @@ DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
  od from eight chef-inspired global kitchens as well as specialty crafted c
  ocktails and performances by some of the best local artists and bands — 
  More: https://letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:zz-tex-zz-top-tribute|arlington-music-hall-arlington|7-30-pm-2027-01-02
+ @letsdoitdallas.com
+DTSTAMP:20270103T013000Z
+DTSTART:20270103T013000Z
+DTEND:20270103T043000Z
+SUMMARY:ZZ Tex - ZZ Top Tribute
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=zz-tex-zz-top-tribute%7Ca
+ rlington-music-hall-arlington%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:le-cure-the-cure-tribute-14-event-|granada-theater-dallas-dallas|8-00-p
+ m-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T020000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T050000Z
+SUMMARY:Le Cure - The Cure Tribute (14+ Event)
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=le-cure-the-cure-tribute-
+ 14-event-%7Cgranada-theater-dallas-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:magoo|deep-ellum-art-co-dallas|8-00-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T020000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T050000Z
+SUMMARY:Magoo
+LOCATION:Deep Ellum Art Co. · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=magoo%7Cdeep-ellum-art-co
+ -dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:walt-wilkins|the-post-at-river-east-fort-worth|8-00-pm-2027-01-02@letsd
+ oitdallas.com
+DTSTAMP:20270103T020000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T050000Z
+SUMMARY:Walt Wilkins
+LOCATION:The Post at River East · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=walt-wilkins%7Cthe-post-a
+ t-river-east-fort-worth%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:jason-boland-the-stragglers|hoots-burleson|8-30-pm-2027-01-02@letsdoitd
+ allas.com
+DTSTAMP:20270103T023000Z
+DTSTART:20270103T023000Z
+DTEND:20270103T053000Z
+SUMMARY:Jason Boland & The Stragglers
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=jason-boland-the-straggle
+ rs%7Choots-burleson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:meduza-ages-18-|silo-dallas|9-00-pm-2027-01-02@letsdoitdallas.com

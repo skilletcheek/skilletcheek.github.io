@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYTEX Sports Centre — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at NYTEX Sports Centre.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:el-paso-rhinos-at-lone-star-brahmas|nytex-sports-centre-north-richland-
+ hills|7-30-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T013000Z
+DTSTART:20270103T013000Z
+DTEND:20270103T043000Z
+SUMMARY:El Paso Rhinos at Lone Star Brahmas
+LOCATION:NYTEX Sports Centre · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=el-paso-rhinos-at-lone-st
+ ar-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
+DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
+ oitdallas.com/venue/nytex-sports-centre/
+END:VEVENT
+END:VCALENDAR

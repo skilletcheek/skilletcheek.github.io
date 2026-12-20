@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Granville Arts Center — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Granville Arts Center.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:garland-wino-fest|granville-arts-center-300-n-fifth-st-garland|12-00-pm
+ -7-00-pm-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T180000Z
+DTSTART:20270116T180000Z
+DTEND:20270116T210000Z
+SUMMARY:Garland Wino Fest
+LOCATION:Granville Arts Center · Garland
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=garland-wino-fest%7Cgranv
+ ille-arts-center-300-n-fifth-st-garland%7C12-00-pm-7-00-pm
+DESCRIPTION:An indoor tasting of 40+ Texas wines\, with live music\, food v
+ endors and a souvenir glass\; attendance is capped to keep it small. Arriv
+ e any time up to an hour before close. Tickets are $40\, on sale for $20 a
+ t the time of listing. — More: https://letsdoitdallas.com/venue/granvill
+ e-arts-center/
+END:VEVENT
+END:VCALENDAR
