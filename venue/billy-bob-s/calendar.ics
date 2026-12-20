@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:randy-rogers-band|billy-bob-s-texas-fort-worth|7-00-pm-2026-12-19@letsd
- oitdallas.com
-DTSTAMP:20261220T010000Z
-DTSTART:20261220T010000Z
-DTEND:20261220T040000Z
-SUMMARY:Randy Rogers Band
-LOCATION:Billy Bob's Texas · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=randy-rogers-band%7Cbilly
- -bob-s-texas-fort-worth%7C7-00-pm
-DESCRIPTION:Randy Rogers Band live at Billy Bob's Texas. — More: https://
- letsdoitdallas.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
-UID:randy-rogers-band|billy-bob-s-fort-worth|10-00-pm-2026-12-19@letsdoitda
- llas.com
-DTSTAMP:20261220T040000Z
-DTSTART:20261220T040000Z
-DTEND:20261220T070000Z
-SUMMARY:Randy Rogers Band
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=randy-rogers-band%7Cbilly
- -bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
 UID:eli-young-band|billy-bob-s-fort-worth|10-00-pm-2026-12-26@letsdoitdalla
  s.com
 DTSTAMP:20261227T040000Z
@@ -162,5 +136,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-16&e=ted-nugent-18-and-over-%7
  Cbilly-bob-s-fort-worth%7C10-00-pm
 DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-damn-quails-18-and-over-|billy-bob-s-fort-worth|8-00-pm-2027-01-17@
+ letsdoitdallas.com
+DTSTAMP:20270118T020000Z
+DTSTART:20270118T020000Z
+DTEND:20270118T050000Z
+SUMMARY:The Damn Quails (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=the-damn-quails-18-and-ov
+ er-%7Cbilly-bob-s-fort-worth%7C8-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/billy-bob-s/
 END:VEVENT
 END:VCALENDAR

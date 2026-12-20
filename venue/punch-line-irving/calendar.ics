@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-19@letsdoitd
- allas.com
-DTSTAMP:20261220T010000Z
-DTSTART:20261220T010000Z
-DTEND:20261220T040000Z
-SUMMARY:Taylor Williamson
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=taylor-williamson%7Cpunch
- -line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:taylor-williamson|punch-line-irving-irving|9-15-pm-2026-12-19@letsdoitd
- allas.com
-DTSTAMP:20261220T031500Z
-DTSTART:20261220T031500Z
-DTEND:20261220T061500Z
-SUMMARY:Taylor Williamson
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=taylor-williamson%7Cpunch
- -line-irving-irving%7C9-15-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:cynthia-lee-fontaine-presents-drag-brunch-at-the-punch|punch-line-irvin
  g-irving|12-00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T180000Z
@@ -356,6 +330,19 @@ SUMMARY:Ron Funches
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-16&e=ron-funches%7Cpunch-line-
  irving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:annie-teicher-friends|punch-line-irving-irving|7-00-pm-2027-01-17@letsd
+ oitdallas.com
+DTSTAMP:20270118T010000Z
+DTSTART:20270118T010000Z
+DTEND:20270118T040000Z
+SUMMARY:Annie Teicher & Friends
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=annie-teicher-friends%7Cp
+ unch-line-irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

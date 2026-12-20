@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mad-mexicans-la-santa-chinga|three-links-deep-ellum-dallas|8-00-pm-2026
- -12-19@letsdoitdallas.com
-DTSTAMP:20261220T020000Z
-DTSTART:20261220T020000Z
-DTEND:20261220T050000Z
-SUMMARY:Mad Mexicans \, La Santa Chinga
-LOCATION:Three Links Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=mad-mexicans-la-santa-chi
- nga%7Cthree-links-deep-ellum-dallas%7C8-00-pm
-DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
- allas.com/venue/three-links-deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-scandals-captain-calavera-casual-relapse-no-fun|three-links-deep-el
  lum-dallas|8-00-pm-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261227T020000Z
@@ -59,5 +46,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-14&e=wes-hoffman-casper-flip-a
  tomic-youth-tomorrow-fades-away%7Cthree-links-deep-ellum-dallas%7C7-00-pm
 DESCRIPTION:Metal event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/three-links-deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:koffin-kats-the-last-gang-starving-wolves|three-links-deep-ellum-dallas
+ |8-00-pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270118T020000Z
+DTSTART:20270118T020000Z
+DTEND:20270118T050000Z
+SUMMARY:Koffin Kats\, The Last Gang\, Starving Wolves
+LOCATION:Three Links Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=koffin-kats-the-last-gang
+ -starving-wolves%7Cthree-links-deep-ellum-dallas%7C8-00-pm
+DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/three-links-deep-ellum/
 END:VEVENT
 END:VCALENDAR

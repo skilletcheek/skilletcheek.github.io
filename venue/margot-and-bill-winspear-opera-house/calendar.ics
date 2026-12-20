@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:alonzo-king-lines-ballet-dallas|margot-and-bill-winspear-opera-house-da
- llas|7-30-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261220T013000Z
-DTSTART:20261220T013000Z
-DTEND:20261220T043000Z
-SUMMARY:Alonzo King LINES Ballet - Dallas
-LOCATION:Margot and Bill Winspear Opera House · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=alonzo-king-lines-ballet-
- dallas%7Cmargot-and-bill-winspear-opera-house-dallas%7C7-30-pm
-DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
- venue/margot-and-bill-winspear-opera-house/
-END:VEVENT
-BEGIN:VEVENT
 UID:a-drag-queen-christmas|margot-and-bill-winspear-opera-house-dallas|7-30
  -pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261221T013000Z
@@ -214,6 +201,19 @@ SUMMARY:The Notebook (Touring)
 LOCATION:Margot and Bill Winspear Opera House · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-17&e=the-notebook-touring-%7Cm
  argot-and-bill-winspear-opera-house-dallas%7C1-00-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/margot-and-bill-winspear-opera-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-notebook-touring-|margot-and-bill-winspear-opera-house-dallas|7-00-
+ pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270118T010000Z
+DTSTART:20270118T010000Z
+DTEND:20270118T040000Z
+SUMMARY:The Notebook (Touring)
+LOCATION:Margot and Bill Winspear Opera House · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=the-notebook-touring-%7Cm
+ argot-and-bill-winspear-opera-house-dallas%7C7-00-pm
 DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
  s.com/venue/margot-and-bill-winspear-opera-house/
 END:VEVENT

@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-wooten-brothers|granada-theater-tx-dallas|8-00-pm-2026-12-19@letsdo
- itdallas.com
-DTSTAMP:20261220T020000Z
-DTSTART:20261220T020000Z
-DTEND:20261220T050000Z
-SUMMARY:The Wooten Brothers
-LOCATION:Granada Theater - TX · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=the-wooten-brothers%7Cgra
- nada-theater-tx-dallas%7C8-00-pm
-DESCRIPTION:Jazz event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/lower-greenville/
-END:VEVENT
-BEGIN:VEVENT
 UID:who-tribute-who-s-best-with-neil-young-tribute-psycho-pony|granada-thea
  ter-lower-greenville-dallas|doors-see-listing-2026-12-26@letsdoitdallas.co
  m
@@ -51,19 +38,17 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/lower-greenville/
 END:VEVENT
 BEGIN:VEVENT
-UID:bob-schneider-w-special-guest-j-isaiah-evans-the-boss-tweed|granada-the
- ater-lower-greenville-dallas|doors-see-listing-2026-12-31@letsdoitdallas.c
- om
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Bob Schneider w / special guest J Isaiah Evans & The Boss Tweed
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=bob-schneider-w-special-g
- uest-j-isaiah-evans-the-boss-tweed%7Cgranada-theater-lower-greenville-dall
- as%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/d
- istrict/lower-greenville/
+UID:bob-schneider|granada-theater-dallas-dallas|9-00-pm-2026-12-31@letsdoit
+ dallas.com
+DTSTAMP:20270101T030000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T060000Z
+SUMMARY:Bob Schneider
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=bob-schneider%7Cgranada-t
+ heater-dallas-dallas%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/lower-greenville/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-cure-tribute-le-cure|granada-theater-lower-greenville-dallas|doors-

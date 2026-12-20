@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tcu-horned-frogs-mens-basketball-vs-holy-cross-crusaders-mens-basketbal
- l|ed-and-rae-schollmaier-arena-fort-worth|4-00-pm-2026-12-19@letsdoitdalla
- s.com
-DTSTAMP:20261219T220000Z
-DTSTART:20261219T220000Z
-DTEND:20261220T010000Z
-SUMMARY:TCU Horned Frogs Mens Basketball vs. Holy Cross Crusaders Mens Bask
- etball
-LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=tcu-horned-frogs-mens-bas
- ketball-vs-holy-cross-crusaders-mens-basketball%7Ced-and-rae-schollmaier-a
- rena-fort-worth%7C4-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/venue/ed-rae-schollmaier-arena/
-END:VEVENT
-BEGIN:VEVENT
 UID:cincinnati-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-wor
  th|2-00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T200000Z
@@ -68,6 +52,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-29&e=tcu-horned-frogs-mens-bas
  aier-arena-fort-worth%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/ed-rae-schollmaier-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-tech-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-wor
+ th|6-00-pm-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T000000Z
+DTEND:20270103T030000Z
+SUMMARY:Texas Tech Womens BB at TCU Womens BB
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=texas-tech-womens-bb-at-t
+ cu-womens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C6-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/ed-rae-schollmaier-arena/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-arizona-state-sun-devils-mens-baske

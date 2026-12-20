@@ -10,67 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
- 1-30-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T193000Z
-DTSTART:20261219T193000Z
-DTEND:20261219T223000Z
-SUMMARY:Holiday Elevated Tasting
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=holiday-elevated-tasting%
- 7Clost-oak-winery-8101-county-road-802-burleson%7C1-30-pm
-DESCRIPTION:Saturdays | 1:30 PM & 3:00 PM Elevate your weekend with an excl
- usive\, guided journey through four premium Texas wine & food pairings. Di
- scover the perfect harmony between iconic seasonal flavors and our award-w
- inning wines in a beautiful winery setting. Perfect for wine enthusias —
-  More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:country-christmas-with-texas-high-road|lost-oak-winery-8101-county-road
- -802-burleson|2-00-pm-5-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T200000Z
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-SUMMARY:Country Christmas with Texas High Road
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=country-christmas-with-te
- xas-high-road%7Clost-oak-winery-8101-county-road-802-burleson%7C2-00-pm-5-
- 00-pm
-DESCRIPTION:Lost Oak Winery's annual Texas-style Christmas afternoon: live 
- country music from the Texas High Road trio\, BBQ from Calhoun's Country S
- moke\, sweets from Cowtown Charcuterie and western hats from Lazy-D Hat Co
- . Free to attend\, all ages\; food and drinks available to buy. — More: 
- https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:candlelight-christmas-tour|lost-oak-winery-8101-county-road-802-burleso
- n|5-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T230000Z
-DTSTART:20261219T230000Z
-DTEND:20261220T020000Z
-SUMMARY:Candlelight Christmas Tour
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=candlelight-christmas-tou
- r%7Clost-oak-winery-8101-county-road-802-burleson%7C5-00-pm
-DESCRIPTION:Experience the magic of the season with a festive candlelight w
- alking tour of Lost Oak Winery! Your journey will begin with a complimenta
- ry glass of wine of your choice before setting off through our vineyards t
- o discover Christmas traditions from around the world. Follow the war — 
- More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:scotty-alexander|hoots-burleson|8-30-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261220T023000Z
-DTSTART:20261220T023000Z
-DTEND:20261220T053000Z
-SUMMARY:Scotty Alexander
-LOCATION:Hoots · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=scotty-alexander%7Choots-
- burleson%7C8-30-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
  3-00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T210000Z
 DTSTART:20261220T210000Z
@@ -261,6 +200,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-01&e=new-year-s-day%7Clost-oak
 DESCRIPTION:Lost Oak Winery is closed on New Year’s Day. We wish everyone
   a happy & prosperous 2027! — More: https://letsdoitdallas.com/city/burl
  eson/
+END:VEVENT
+BEGIN:VEVENT
+UID:josh-weathers|hoots-burleson|8-30-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T023000Z
+DTSTART:20270102T023000Z
+DTEND:20270102T053000Z
+SUMMARY:Josh Weathers
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=josh-weathers%7Choots-bur
+ leson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-your-resolution|lost-oak-winery-8101-county-road-802-burleson|8-30

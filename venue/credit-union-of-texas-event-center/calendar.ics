@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:allen-americans-vs-rapid-city-rush-teddy-toss|credit-union-of-texas-eve
- nt-center-allen|7-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261220T010000Z
-DTSTART:20261220T010000Z
-DTEND:20261220T040000Z
-SUMMARY:Allen Americans vs Rapid City Rush - Teddy Toss
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=allen-americans-vs-rapid-
- city-rush-teddy-toss%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/credit-union-of-texas-event-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:allen-americans-vs-tulsa-oilers|credit-union-of-texas-event-center-alle
  n|5-00-pm-2026-12-27@letsdoitdallas.com
 DTSTAMP:20261227T230000Z
@@ -46,6 +33,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=allen-americans-vs-savann
  ah-ghost-pirates-nye%7Ccredit-union-of-texas-event-center-allen%7C3-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/credit-union-of-texas-event-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-ghost-pirates-at-allen-americans|credit-union-of-texas-event-c
+ enter-allen|6-20-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T002000Z
+DTSTART:20270101T002000Z
+DTEND:20270101T032000Z
+SUMMARY:Savannah Ghost Pirates at Allen Americans
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=savannah-ghost-pirates-at
+ -allen-americans%7Ccredit-union-of-texas-event-center-allen%7C6-20-pm
+DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
+ oitdallas.com/venue/credit-union-of-texas-event-center/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c

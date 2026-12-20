@@ -9,58 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sparkz-cheerleading|310-e-parkerville-road-cedar-hill|12-00-pm-2026-12-
- 19@letsdoitdallas.com
-DTSTAMP:20261219T180000Z
-DTSTART:20261219T180000Z
-DTEND:20261219T210000Z
-SUMMARY:Sparkz Cheerleading
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=sparkz-cheerleading%7C310
- -e-parkerville-road-cedar-hill%7C12-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-bird-count-listen-and-learn|cedar-hill|01-00-pm-2026-12-19@le
- tsdoitdallas.com
-DTSTAMP:20261219T190000Z
-DTSTART:20261219T190000Z
-DTEND:20261219T220000Z
-SUMMARY:Christmas Bird Count Listen and Learn
-LOCATION:Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=christmas-bird-count-list
- en-and-learn%7Ccedar-hill%7C01-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:envision-dance-class|310-e-parkerville-road-cedar-hill|01-30-pm-2026-12
- -19@letsdoitdallas.com
-DTSTAMP:20261219T193000Z
-DTSTART:20261219T193000Z
-DTEND:20261219T223000Z
-SUMMARY:Envision Dance Class
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=envision-dance-class%7C31
- 0-e-parkerville-road-cedar-hill%7C01-30-pm
-DESCRIPTION:This Adult Movement Class blends modern\, ballet\, and social d
- ancing to build strength\, confidence\, and expressive movement! Perfect f
- or beginners and returning dancers! December 19\, 2026 01:30 PM - 02:45 PM
-  310 E. Parkerville RoadCedar Hill\, TX 75104 https://www.cedarhilltx.com/
- C — More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|03-00-pm-2026-12
- -19@letsdoitdallas.com
-DTSTAMP:20261219T210000Z
-DTSTART:20261219T210000Z
-DTEND:20261220T000000Z
-SUMMARY:Volleyball: Open Play
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=volleyball-open-play%7C31
- 0-e-parkerville-road-cedar-hill%7C03-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:mahjong-open-play|310-e-parkerville-road-cedar-hill|01-00-pm-2026-12-20
  @letsdoitdallas.com
 DTSTAMP:20261220T190000Z
@@ -606,5 +554,21 @@ LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=volleyball-open-play%7C31
  0-e-parkerville-road-cedar-hill%7C03-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:mahjong-open-play|310-e-parkerville-road-cedar-hill|01-00-pm-2027-01-03
+ @letsdoitdallas.com
+DTSTAMP:20270103T190000Z
+DTSTART:20270103T190000Z
+DTEND:20270103T220000Z
+SUMMARY:Mahjong: Open Play
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=mahjong-open-play%7C310-e
+ -parkerville-road-cedar-hill%7C01-00-pm
+DESCRIPTION:Join us every Sunday afternoon for an open play Mahjong program
+  at the Alan E. Sims Recreation Center! January 3\, 2027 01:00 PM - 05:00 
+ PM 310 E. Parkerville RoadCedar Hill\, TX 75104 https://www.cedarhilltx.co
+ m/Calendar.aspx?EID=19107/639148837140000000 — More: https://letsdoitdal
+ las.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

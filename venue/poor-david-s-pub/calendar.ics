@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cameron-matthew-ray-birthday-bash-|poor-david-s-pub-dallas|doors-see-li
- sting-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Cameron Matthew Ray Birthday Bash!
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=cameron-matthew-ray-birth
- day-bash-%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- venue/poor-david-s-pub/
-END:VEVENT
-BEGIN:VEVENT
-UID:popup-gallery-holiday-market|poor-david-s-pub-dallas|doors-see-listing-
- 2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:PopUp Gallery Holiday Market
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=popup-gallery-holiday-mar
- ket%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- venue/poor-david-s-pub/
-END:VEVENT
-BEGIN:VEVENT
 UID:kenny-hunter-s-annual-christmas-baggage|poor-david-s-pub-dallas|doors-s
  ee-listing-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T000000Z
@@ -149,6 +123,19 @@ SUMMARY:FOLKTONGUE - Album Release Party
 LOCATION:Poor David's Pub · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-16&e=folktongue-album-release-
  party%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ venue/poor-david-s-pub/
+END:VEVENT
+BEGIN:VEVENT
+UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
+ ee-listing-2027-01-19@letsdoitdallas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Two Step Tuesdays with Raised Right Men
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-19&e=two-step-tuesdays-with-ra
+ ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:valentino-khan-18-and-over-|silo-dallas|9-00-pm-2026-12-19@letsdoitdall
- as.com
-DTSTAMP:20261220T030000Z
-DTSTART:20261220T030000Z
-DTEND:20261220T060000Z
-SUMMARY:Valentino Khan (18 and Over)
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=valentino-khan-18-and-ove
- r-%7Csilo-dallas%7C9-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/venue/silo/
-END:VEVENT
-BEGIN:VEVENT
 UID:supertask-x-mr-bill-ages-18-|silo-dallas|6-00-pm-2026-12-20@letsdoitdal
  las.com
 DTSTAMP:20261221T000000Z
@@ -207,5 +194,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-16&e=kayzo-x-hhunter-18-and-ov
  er-%7Csilo-dallas%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/silo/
+END:VEVENT
+BEGIN:VEVENT
+UID:richard-finger-ages-18-|silo-dallas|7-00-pm-2027-01-17@letsdoitdallas.c
+ om
+DTSTAMP:20270118T010000Z
+DTSTART:20270118T010000Z
+DTEND:20270118T040000Z
+SUMMARY:Richard Finger - Ages 18+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=richard-finger-ages-18-%7
+ Csilo-dallas%7C7-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/venue/silo/
 END:VEVENT
 END:VCALENDAR

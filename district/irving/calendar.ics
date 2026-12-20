@@ -10,49 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:gingerbread-decorating-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|11-00-am-5-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T170000Z
-DTSTART:20261219T170000Z
-DTEND:20261219T200000Z
-SUMMARY:Gingerbread Decorating at The Ritz-Carlton Las Colinas
-LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=gingerbread-decorating-at
- -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
- 1-00-am-5-00-pm
-DESCRIPTION:Bring holiday magic to life in the Ritz-Carlton Dallas\, Las Co
- linas’ family-friendly gingerbread workshop led by our expert Bakery Che
- f. Each guest receives a pre-assembled gingerbread house to decorate with 
- candies\, icing\, and festive embellishments. Accompanied by seasonal beve
-  — More: https://letsdoitdallas.com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:taylor-williamson|punch-line-irving-irving|7-00-pm-2026-12-19@letsdoitd
- allas.com
-DTSTAMP:20261220T010000Z
-DTSTART:20261220T010000Z
-DTEND:20261220T040000Z
-SUMMARY:Taylor Williamson
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=taylor-williamson%7Cpunch
- -line-irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:taylor-williamson|punch-line-irving-irving|9-15-pm-2026-12-19@letsdoitd
- allas.com
-DTSTAMP:20261220T031500Z
-DTSTART:20261220T031500Z
-DTEND:20261220T061500Z
-SUMMARY:Taylor Williamson
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=taylor-williamson%7Cpunch
- -line-irving-irving%7C9-15-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:cynthia-lee-fontaine-presents-drag-brunch-at-the-punch|punch-line-irvin
  g-irving|12-00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T180000Z
@@ -64,6 +21,23 @@ URL:https://letsdoitdallas.com/?date=2026-12-20&e=cynthia-lee-fontaine-pres
  ents-drag-brunch-at-the-punch%7Cpunch-line-irving-irving%7C12-00-pm
 DESCRIPTION:Performance Art event via Ticketmaster. — More: https://letsd
  oitdallas.com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
+ las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T180000Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
+LOCATION:Ritz-Carlton Dallas · Irving
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=holiday-tea-with-santa-at
+ -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
+ 2-00-pm-3-00-pm
+DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
+ oliday Tea with Santa at The Ritz-Carlton Dallas\, Las Colinas. Enjoy a fe
+ stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
+ perience for all ages. Throughout the experience\, children will enjoy vis
+ its — More: https://letsdoitdallas.com/district/irving/
 END:VEVENT
 BEGIN:VEVENT
 UID:antoine-scott-friends|punch-line-irving-irving|7-00-pm-2026-12-20@letsd
@@ -393,6 +367,19 @@ SUMMARY:Ron Funches
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-16&e=ron-funches%7Cpunch-line-
  irving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:annie-teicher-friends|punch-line-irving-irving|7-00-pm-2027-01-17@letsd
+ oitdallas.com
+DTSTAMP:20270118T010000Z
+DTSTART:20270118T010000Z
+DTEND:20270118T040000Z
+SUMMARY:Annie Teicher & Friends
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=annie-teicher-friends%7Cp
+ unch-line-irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:showtime-saturdays-at-galleria-dallas|galleria-dallas-dallas|11-30-am-1
- 2-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T173000Z
-DTSTART:20261219T173000Z
-DTEND:20261219T203000Z
-SUMMARY:Showtime Saturdays at Galleria Dallas
-LOCATION:Galleria Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=showtime-saturdays-at-gal
- leria-dallas%7Cgalleria-dallas-dallas%7C11-30-am-12-00-pm
-DESCRIPTION:Runs Dec 5 – Dec 26. Galleria Dallas is a go-to place for DFW
-  families\, offering free performances and a fun indoor play place all yea
- r round. This fall and winter\, the beloved Showtime Saturdays series will
-  bring a lineup of professional musicians\, magicians and kid-friendly com
-  — More: https://letsdoitdallas.com/venue/galleria-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:santa-paws-at-galleria-dallas|galleria-dallas-dallas|6-00-pm-9-00-pm-20
  26-12-23@letsdoitdallas.com
 DTSTAMP:20261224T000000Z
@@ -39,21 +23,5 @@ DESCRIPTION:Runs Nov 18 – Dec 23. Ever wanted to have your precious fur b
  our cat or dog that is under 100 pounds to our special event on Wednesdays
  \, Nov. 18-Dec. 23 from 6 p.m. to close. Each day during the holiday sea 
  — More: https://letsdoitdallas.com/venue/galleria-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:showtime-saturdays-at-galleria-dallas|galleria-dallas-dallas|11-30-am-1
- 2-00-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T173000Z
-DTSTART:20261226T173000Z
-DTEND:20261226T203000Z
-SUMMARY:Showtime Saturdays at Galleria Dallas
-LOCATION:Galleria Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=showtime-saturdays-at-gal
- leria-dallas%7Cgalleria-dallas-dallas%7C11-30-am-12-00-pm
-DESCRIPTION:Runs Dec 5 – Dec 26. Galleria Dallas is a go-to place for DFW
-  families\, offering free performances and a fun indoor play place all yea
- r round. This fall and winter\, the beloved Showtime Saturdays series will
-  bring a lineup of professional musicians\, magicians and kid-friendly com
-  — More: https://letsdoitdallas.com/venue/galleria-dallas/
 END:VEVENT
 END:VCALENDAR

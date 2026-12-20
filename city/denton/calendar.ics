@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-m-ramblers|dan-s-silverleaf-denton|3-00-pm-2026-12-19@letsdoitdallas.
- com
-DTSTAMP:20261219T210000Z
-DTSTART:20261219T210000Z
-DTEND:20261220T000000Z
-SUMMARY:A.M. Ramblers
-LOCATION:Dan's Silverleaf · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=a-m-ramblers%7Cdan-s-silv
- erleaf-denton%7C3-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:xfest-saturday-pass-|rubber-gloves-denton|6-00-pm-2026-12-19@letsdoitda
- llas.com
-DTSTAMP:20261220T000000Z
-DTSTART:20261220T000000Z
-DTEND:20261220T030000Z
-SUMMARY:XFest (Saturday Pass)
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=xfest-saturday-pass-%7Cru
- bber-gloves-denton%7C6-00-pm
-DESCRIPTION:music festival event via SeatGeek. — More: https://letsdoitda
- llas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:bethune-cookman-at-north-texas|unt-coliseum-super-pit-denton|3-00-pm-20
  26-12-20@letsdoitdallas.com
 DTSTAMP:20261220T210000Z
@@ -105,6 +79,32 @@ URL:https://letsdoitdallas.com/?date=2026-12-30&e=south-florida-womens-bb-a
  t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
 DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
  tsdoitdallas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:petty-theft-tom-petty-tribute-band-new-year-s-eve-matinee|dan-s-silverl
+ eaf-denton|5-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20261231T230000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T020000Z
+SUMMARY:Petty Theft - Tom Petty Tribute Band - New Year's Eve Matinee
+LOCATION:Dan's Silverleaf · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=petty-theft-tom-petty-tri
+ bute-band-new-year-s-eve-matinee%7Cdan-s-silverleaf-denton%7C5-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:200-stab-wounds|rubber-gloves-denton|7-00-pm-2026-12-31@letsdoitdallas.
+ com
+DTSTAMP:20270101T010000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T040000Z
+SUMMARY:200 Stab Wounds
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=200-stab-wounds%7Crubber-
+ gloves-denton%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-florida-atlantic-owls-mens-b

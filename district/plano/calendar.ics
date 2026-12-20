@@ -11,36 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:paw-patrol-rescue-pups-an-immersive-experience|paw-patrol-rescue-pups-a
- n-immersive-experience-plano|2-00-pm-8-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T200000Z
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-SUMMARY:Paw Patrol Rescue Pups: An Immersive Experience
-LOCATION:Paw Patrol Rescue Pups: An Immersive Experience · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=paw-patrol-rescue-pups-an
- -immersive-experience%7Cpaw-patrol-rescue-pups-an-immersive-experience-pla
- no%7C2-00-pm-8-00-pm
-DESCRIPTION:Runs Dec 16 – Dec 27. Step into the world of PAW Patrol with 
- an immersive\, family-friendly adventure featuring interactive rescue miss
- ions\, hands-on challenges\, and iconic locations from Adventure Bay broug
- ht to life with special effects and scenic designs. Young fans can test th
-  — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:parker-ryan|love-war-in-texas-plano|8-00-pm-2026-12-19@letsdoitdallas.c
- om
-DTSTAMP:20261220T020000Z
-DTSTART:20261220T020000Z
-DTEND:20261220T050000Z
-SUMMARY:Parker Ryan
-LOCATION:Love & War in Texas · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=parker-ryan%7Clove-war-in
- -texas-plano%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:paw-patrol-rescue-pups-an-immersive-experience|paw-patrol-rescue-pups-a
  n-immersive-experience-plano|2-00-pm-8-00-pm-2026-12-20@letsdoitdallas.com
 DTSTAMP:20261220T200000Z
 DTSTART:20261220T200000Z
@@ -183,5 +153,95 @@ URL:https://letsdoitdallas.com/?date=2026-12-29&e=paul-varghese-ages-21-%7C
  mic-drop-comedy-plano-plano%7C7-30-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2026-12-31@letsdoitdal
+ las.com
+DTSTAMP:20270101T010000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T040000Z
+SUMMARY:Jesse Peyton
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=jesse-peyton%7Cmic-drop-c
+ omedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:mj-live-plano|legacy-hall-plano|8-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:MJ Live - Plano
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=mj-live-plano%7Clegacy-ha
+ ll-plano%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton|mic-drop-comedy-plano-plano|10-00-pm-2026-12-31@letsdoitda
+ llas.com
+DTSTAMP:20270101T040000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T070000Z
+SUMMARY:Jesse Peyton
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=jesse-peyton%7Cmic-drop-c
+ omedy-plano-plano%7C10-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2027-01-01@letsdoitdal
+ las.com
+DTSTAMP:20270102T010000Z
+DTSTART:20270102T010000Z
+DTEND:20270102T040000Z
+SUMMARY:Jesse Peyton
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=jesse-peyton%7Cmic-drop-c
+ omedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:austin-meade|love-war-in-texas-plano|8-00-pm-2027-01-01@letsdoitdallas.
+ com
+DTSTAMP:20270102T020000Z
+DTSTART:20270102T020000Z
+DTEND:20270102T050000Z
+SUMMARY:Austin Meade
+LOCATION:Love & War in Texas · Plano
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=austin-meade%7Clove-war-i
+ n-texas-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton|mic-drop-comedy-plano-plano|9-30-pm-2027-01-01@letsdoitdal
+ las.com
+DTSTAMP:20270102T033000Z
+DTSTART:20270102T033000Z
+DTEND:20270102T063000Z
+SUMMARY:Jesse Peyton
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=jesse-peyton%7Cmic-drop-c
+ omedy-plano-plano%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2027-01-02@letsdoitdal
+ las.com
+DTSTAMP:20270103T010000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
+SUMMARY:Jesse Peyton
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=jesse-peyton%7Cmic-drop-c
+ omedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
 END:VEVENT
 END:VCALENDAR

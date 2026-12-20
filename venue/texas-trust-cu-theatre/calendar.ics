@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:whiplash|texas-trust-cu-theatre-grand-prairie|7-30-pm-2026-12-19@letsdo
- itdallas.com
-DTSTAMP:20261220T013000Z
-DTSTART:20261220T013000Z
-DTEND:20261220T043000Z
-SUMMARY:Whiplash
-LOCATION:Texas Trust CU Theatre · Grand Prairie
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=whiplash%7Ctexas-trust-cu
- -theatre-grand-prairie%7C7-30-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/venue/texas-trust-cu-theatre/
-END:VEVENT
-BEGIN:VEVENT
 UID:mannheim-steamroller-christmas|texas-trust-cu-theatre-grand-prairie|7-3
  0-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261222T013000Z
@@ -87,17 +74,16 @@ DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
  m/venue/texas-trust-cu-theatre/
 END:VEVENT
 BEGIN:VEVENT
-UID:mlk-comedy-2027|texas-trust-cu-theatre-1001-texas-trust-way-grand-prair
- ie-75050|8-00-pm-2027-01-17@letsdoitdallas.com
+UID:mlk-comedy-2027|texas-trust-cu-theatre-grand-prairie|8-00-pm-2027-01-17
+ @letsdoitdallas.com
 DTSTAMP:20270118T020000Z
 DTSTART:20270118T020000Z
 DTEND:20270118T050000Z
 SUMMARY:MLK Comedy 2027
 LOCATION:Texas Trust CU Theatre · Grand Prairie
 URL:https://letsdoitdallas.com/?date=2027-01-17&e=mlk-comedy-2027%7Ctexas-t
- rust-cu-theatre-1001-texas-trust-way-grand-prairie-75050%7C8-00-pm
-DESCRIPTION:Headliners: MLK Comedy 2027 Supporting: Nephew Tommy\, Bruce Br
- uce\, Donnell Rawlings\, TK Kirkland\, Dominique\, Brandi Denise — More:
-  https://letsdoitdallas.com/venue/texas-trust-cu-theatre/
+ rust-cu-theatre-grand-prairie%7C8-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/venue/texas-trust-cu-theatre/
 END:VEVENT
 END:VCALENDAR

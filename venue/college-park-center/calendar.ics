@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:florida-gulf-coast-womens-bb-at-ut-arlington-womens-bb|college-park-cen
- ter-arlington|2-00-pm-2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T200000Z
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-SUMMARY:Florida Gulf Coast Womens BB at UT Arlington Womens BB
-LOCATION:College Park Center · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=florida-gulf-coast-womens
- -bb-at-ut-arlington-womens-bb%7Ccollege-park-center-arlington%7C2-00-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/venue/college-park-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:north-florida-at-ut-arlington|college-park-center-arlington|5-00-pm-202
- 6-12-19@letsdoitdallas.com
-DTSTAMP:20261219T230000Z
-DTSTART:20261219T230000Z
-DTEND:20261220T020000Z
-SUMMARY:North Florida at UT Arlington
-LOCATION:College Park Center · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=north-florida-at-ut-arlin
- gton%7Ccollege-park-center-arlington%7C5-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/venue/college-park-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:arlington-baptist-patriots-at-ut-arlington-mavericks-mens-basketball|co
  llege-park-center-arlington|12-00-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261221T180000Z
@@ -46,6 +20,19 @@ LOCATION:College Park Center · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-21&e=arlington-baptist-patriot
  s-at-ut-arlington-mavericks-mens-basketball%7Ccollege-park-center-arlingto
  n%7C12-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/venue/college-park-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:jacksonville-at-ut-arlington|college-park-center-arlington|2-00-pm-2026
+ -12-31@letsdoitdallas.com
+DTSTAMP:20261231T200000Z
+DTSTART:20261231T200000Z
+DTEND:20261231T230000Z
+SUMMARY:Jacksonville at UT Arlington
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=jacksonville-at-ut-arling
+ ton%7Ccollege-park-center-arlington%7C2-00-pm
 DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/venue/college-park-center/
 END:VEVENT

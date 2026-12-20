@@ -10,30 +10,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-military-appreciation-bowl|ford-center-frisco|2-00-pm-2026-12-19@l
- etsdoitdallas.com
-DTSTAMP:20261219T200000Z
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-SUMMARY:2026 Military Appreciation Bowl
-LOCATION:Ford Center · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=2026-military-appreciatio
- n-bowl%7Cford-center-frisco%7C2-00-pm
-DESCRIPTION:high school football event via SeatGeek. — More: https://lets
- doitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-legends-college-classic-saturday|fifth-third-arena-frisco|5-00-pm
- -2026-12-19@letsdoitdallas.com
-DTSTAMP:20261219T230000Z
-DTSTART:20261219T230000Z
-DTEND:20261220T020000Z
-SUMMARY:Texas Legends College Classic SATURDAY
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-19&e=texas-legends-college-cla
- ssic-saturday%7Cfifth-third-arena-frisco%7C5-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/district/frisco/
+UID:game-day-specials-at-cantina-laredo|cantina-laredo-frisco|11-00-am-6-00
+ -pm-2026-12-20@letsdoitdallas.com
+DTSTAMP:20261220T170000Z
+DTSTART:20261220T170000Z
+DTEND:20261220T200000Z
+SUMMARY:Game Day Specials at Cantina Laredo
+LOCATION:Cantina Laredo · Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-20&e=game-day-specials-at-cant
+ ina-laredo%7Ccantina-laredo-frisco%7C11-00-am-6-00-pm
+DESCRIPTION:Runs Aug 22 – Jan 10. The 2026 NFL preseason is underway\, an
+ d Cantina Laredo has everything you need to fuel your game day watch parti
+ es. Fans can score the Family Fajitas to-go for $78\, featuring grilled ch
+ icken breast and skirt steak served over caramelized onions and bell pepp 
+ — More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-college-classic-sunday|fifth-third-arena-frisco|5-00-pm-2
@@ -250,5 +240,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=cosmic-hockey%7Cfifth-thi
  rd-arena-frisco%7C2-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-vs-oklahoma-city-blue|fifth-third-arena-frisco|3-00-pm-20
+ 27-01-18@letsdoitdallas.com
+DTSTAMP:20270118T210000Z
+DTSTART:20270118T210000Z
+DTEND:20270119T000000Z
+SUMMARY:Texas Legends vs. Oklahoma City Blue
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-18&e=texas-legends-vs-oklahoma
+ -city-blue%7Cfifth-third-arena-frisco%7C3-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/frisco/
 END:VEVENT
 END:VCALENDAR
