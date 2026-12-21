@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holiday-show|arlington-music-hall-arlington|6-00-pm-2026-12-20@letsdoit
- dallas.com
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T000000Z
-DTEND:20261221T030000Z
-SUMMARY:Holiday Show
-LOCATION:Arlington Music Hall
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=holiday-show%7Carlington-
- music-hall-arlington%7C6-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/arlington-music-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:zz-tex-zz-top-tribute|arlington-music-hall-arlington|7-30-pm-2027-01-02
  @letsdoitdallas.com
 DTSTAMP:20270103T013000Z

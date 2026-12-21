@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:alfred-robles-vatos-with-gatos-tour|arlington-improv-arlington|7-00-pm-
- 2026-12-20@letsdoitdallas.com
-DTSTAMP:20261221T010000Z
-DTSTART:20261221T010000Z
-DTEND:20261221T040000Z
-SUMMARY:Alfred Robles: Vatos with Gatos Tour
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=alfred-robles-vatos-with-
- gatos-tour%7Carlington-improv-arlington%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-23@letsdoitdal
  las.com
 DTSTAMP:20261224T003000Z
@@ -163,6 +150,32 @@ URL:https://letsdoitdallas.com/?date=2027-01-02&e=ron-taylor%7Cimprov-comed
  y-club-arlington-arlington%7C7-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:ron-taylor|improv-comedy-club-arlington-arlington|9-30-pm-2027-01-02@le
+ tsdoitdallas.com
+DTSTAMP:20270103T033000Z
+DTSTART:20270103T033000Z
+DTEND:20270103T063000Z
+SUMMARY:Ron Taylor
+LOCATION:Improv Comedy Club - Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=ron-taylor%7Cimprov-comed
+ y-club-arlington-arlington%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:arlington-s-8-x-8|arlington-improv-arlington|7-00-pm-2027-01-03@letsdoi
+ tdallas.com
+DTSTAMP:20270104T010000Z
+DTSTART:20270104T010000Z
+DTEND:20270104T040000Z
+SUMMARY:Arlington's 8 X 8
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=arlington-s-8-x-8%7Carlin
+ gton-improv-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:funny-marco|arlington-improv-arlington|7-30-pm-2027-01-08@letsdoitdalla

@@ -11,23 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:paw-patrol-rescue-pups-an-immersive-experience|paw-patrol-rescue-pups-a
- n-immersive-experience-plano|2-00-pm-8-00-pm-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T200000Z
-DTSTART:20261220T200000Z
-DTEND:20261220T230000Z
-SUMMARY:Paw Patrol Rescue Pups: An Immersive Experience
-LOCATION:Paw Patrol Rescue Pups: An Immersive Experience · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=paw-patrol-rescue-pups-an
- -immersive-experience%7Cpaw-patrol-rescue-pups-an-immersive-experience-pla
- no%7C2-00-pm-8-00-pm
-DESCRIPTION:Runs Dec 16 – Dec 27. Step into the world of PAW Patrol with 
- an immersive\, family-friendly adventure featuring interactive rescue miss
- ions\, hands-on challenges\, and iconic locations from Adventure Bay broug
- ht to life with special effects and scenic designs. Young fans can test th
-  — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:paw-patrol-rescue-pups-an-immersive-experience|paw-patrol-rescue-pups-a
  n-immersive-experience-plano|2-00-pm-8-00-pm-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261221T200000Z
 DTSTART:20261221T200000Z
@@ -241,6 +224,19 @@ SUMMARY:Jesse Peyton
 LOCATION:Mic Drop Comedy - Plano
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=jesse-peyton%7Cmic-drop-c
  omedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton|mic-drop-comedy-plano-plano|9-30-pm-2027-01-02@letsdoitdal
+ las.com
+DTSTAMP:20270103T033000Z
+DTSTART:20270103T033000Z
+DTEND:20270103T063000Z
+SUMMARY:Jesse Peyton
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=jesse-peyton%7Cmic-drop-c
+ omedy-plano-plano%7C9-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/plano/
 END:VEVENT

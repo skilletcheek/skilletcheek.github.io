@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:steve-o|hyena-s-comedy-night-club-fort-worth-fort-worth|6-00-pm-2026-12
- -20@letsdoitdallas.com
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T000000Z
-DTEND:20261221T030000Z
-SUMMARY:Steve-O
-LOCATION:Hyena's Comedy Night Club - Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=steve-o%7Chyena-s-comedy-
- night-club-fort-worth-fort-worth%7C6-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-night-club-fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:ralph-barbosa|hyena-s-comedy-night-club-fort-worth-fort-worth|7-00-pm-2
  026-12-26@letsdoitdallas.com
 DTSTAMP:20261227T010000Z
@@ -148,6 +135,19 @@ SUMMARY:Sam Salem
 LOCATION:Hyena's Comedy Night Club - Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-02&e=sam-salem%7Chyena-s-comed
  y-night-club-fort-worth-fort-worth%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-night-club-fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:sam-salem|hyena-s-comedy-night-club-fort-worth-fort-worth|9-30-pm-2027-
+ 01-02@letsdoitdallas.com
+DTSTAMP:20270103T033000Z
+DTSTART:20270103T033000Z
+DTEND:20270103T063000Z
+SUMMARY:Sam Salem
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=sam-salem%7Chyena-s-comed
+ y-night-club-fort-worth-fort-worth%7C9-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/hyena-s-comedy-night-club-fort-worth/
 END:VEVENT

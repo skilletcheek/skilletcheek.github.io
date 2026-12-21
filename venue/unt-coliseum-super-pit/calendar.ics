@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bethune-cookman-at-north-texas|unt-coliseum-super-pit-denton|3-00-pm-20
- 26-12-20@letsdoitdallas.com
-DTSTAMP:20261220T210000Z
-DTSTART:20261220T210000Z
-DTEND:20261221T000000Z
-SUMMARY:Bethune-Cookman at North Texas
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=bethune-cookman-at-north-
- texas%7Cunt-coliseum-super-pit-denton%7C3-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/venue/unt-coliseum-super-pit/
-END:VEVENT
-BEGIN:VEVENT
 UID:university-of-the-southwest-mustangs-at-north-texas-mean-green-mens-bas
  ketball|unt-coliseum-super-pit-denton|1-00-pm-2026-12-22@letsdoitdallas.co
  m
@@ -47,6 +34,19 @@ SUMMARY:South Florida Womens BB at North Texas Womens BB
 LOCATION:UNT Coliseum (Super Pit) · Denton
 URL:https://letsdoitdallas.com/?date=2026-12-30&e=south-florida-womens-bb-a
  t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/unt-coliseum-super-pit/
+END:VEVENT
+BEGIN:VEVENT
+UID:florida-atlantic-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-
+ pit-denton|2-00-pm-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T200000Z
+DTSTART:20270103T200000Z
+DTEND:20270103T230000Z
+SUMMARY:Florida Atlantic Womens BB at North Texas Womens BB
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=florida-atlantic-womens-b
+ b-at-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C2-00-pm
 DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
  tsdoitdallas.com/venue/unt-coliseum-super-pit/
 END:VEVENT

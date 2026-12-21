@@ -10,74 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kenny-hunter-s-annual-christmas-baggage|poor-david-s-pub-dallas|doors-s
- ee-listing-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Kenny & Hunter's Annual Christmas Baggage
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=kenny-hunter-s-annual-chr
- istmas-baggage%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T140000Z
-DTSTART:20261220T140000Z
-DTEND:20261220T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|1-00-p
- m-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T190000Z
-DTSTART:20261220T190000Z
-DTEND:20261220T220000Z
-SUMMARY:The Phantom of the Opera (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=the-phantom-of-the-opera-
- touring-%7Cmusic-hall-at-fair-park-dallas%7C1-00-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:denny-love-show-love-tour|house-of-blues-dallas-dallas|6-00-pm-2026-12-
- 20@letsdoitdallas.com
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T000000Z
-DTEND:20261221T030000Z
-SUMMARY:DENNY LOVE: SHOW LOVE TOUR
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=denny-love-show-love-tour
- %7Chouse-of-blues-dallas-dallas%7C6-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-00-p
- m-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261221T010000Z
-DTSTART:20261221T010000Z
-DTEND:20261221T040000Z
-SUMMARY:The Phantom of the Opera (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=the-phantom-of-the-opera-
- touring-%7Cmusic-hall-at-fair-park-dallas%7C7-00-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-21@letsdoitdallas.com
 DTSTAMP:20261221T140000Z
@@ -1102,16 +1034,17 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-thunder|american-airlines-center-2500-victory-ave-dallas-7
- 5219|7-00-pm-2027-01-18@letsdoitdallas.com
+UID:dallas-mavericks-vs-oklahoma-city-thunder|american-airlines-center-dall
+ as|7-00-pm-2027-01-18@letsdoitdallas.com
 DTSTAMP:20270119T010000Z
 DTSTART:20270119T010000Z
 DTEND:20270119T040000Z
-SUMMARY:Mavericks vs. Thunder
+SUMMARY:Dallas Mavericks vs. Oklahoma City Thunder
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-18&e=mavericks-vs-thunder%7Cam
- erican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+URL:https://letsdoitdallas.com/?date=2027-01-18&e=dallas-mavericks-vs-oklah
+ oma-city-thunder%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
@@ -1153,5 +1086,21 @@ LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-19&e=mavericks-vs-hornets%7Cam
  erican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-20@letsdoitdallas.com
+DTSTAMP:20270120T140000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

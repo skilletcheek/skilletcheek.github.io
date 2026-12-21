@@ -9,34 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bethune-cookman-at-north-texas|unt-coliseum-super-pit-denton|3-00-pm-20
- 26-12-20@letsdoitdallas.com
-DTSTAMP:20261220T210000Z
-DTSTART:20261220T210000Z
-DTEND:20261221T000000Z
-SUMMARY:Bethune-Cookman at North Texas
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=bethune-cookman-at-north-
- texas%7Cunt-coliseum-super-pit-denton%7C3-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
-UID:north-texas-mean-green-men-s-basketball-vs-bethune-cookman-wildcats-men
- s-basketball|unt-superpit-denton|3-00-pm-2026-12-20@letsdoitdallas.com
-DTSTAMP:20261220T210000Z
-DTSTART:20261220T210000Z
-DTEND:20261221T000000Z
-SUMMARY:North Texas Mean Green Men's Basketball vs. Bethune-Cookman Wildcat
- s Mens Basketball
-LOCATION:UNT Superpit · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-20&e=north-texas-mean-green-me
- n-s-basketball-vs-bethune-cookman-wildcats-mens-basketball%7Cunt-superpit-
- denton%7C3-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-southwest-new-mexico-mustang
  s-men-basketball|unt-superpit-denton|1-00-pm-2026-12-22@letsdoitdallas.com
 DTSTAMP:20261222T190000Z
@@ -105,6 +77,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=200-stab-wounds%7Crubber-
  gloves-denton%7C7-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:florida-atlantic-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-
+ pit-denton|2-00-pm-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T200000Z
+DTSTART:20270103T200000Z
+DTEND:20270103T230000Z
+SUMMARY:Florida Atlantic Womens BB at North Texas Womens BB
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=florida-atlantic-womens-b
+ b-at-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C2-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-florida-atlantic-owls-mens-b
