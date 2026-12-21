@@ -1,19 +1,19 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "ticketmaster": 309,
+  "ticketmaster": 305,
   "seatgeek": 299,
-  "tribe_rest": 251,
+  "tribe_rest": 257,
   "ics_feeds": 26,
-  "civicplus": 317,
+  "civicplus": 311,
   "prekindle": 26,
   "singles_pages": 2,
   "club_pages": 12,
   "do214": 0,
-  "dallasites101": 20,
+  "dallasites101": 25,
   "seated": 0,
   "tribe_rest (whatsupfortworth.com)": 233,
-  "tribe_rest (lostoakwinery.com)": 18,
+  "tribe_rest (lostoakwinery.com)": 24,
   "ics_feeds (whatsupfortworth.com)": 26,
   "ics_feeds (calendar.unt.edu)": 0,
   "prekindle (Granada Theater)": 12,
@@ -25,34 +25,6 @@
  },
  "alarms": [],
  "history": [
-  {
-   "date": "2026-12-16",
-   "counts": {
-    "ticketmaster": 344,
-    "seatgeek": 299,
-    "tribe_rest": 210,
-    "ics_feeds": 187,
-    "civicplus": 370,
-    "prekindle": 35,
-    "singles_pages": 0,
-    "club_pages": 14,
-    "do214": 0,
-    "dallasites101": 22,
-    "seated": 1,
-    "tribe_rest (lostoakwinery.com)": 23,
-    "ics_feeds (calendar.unt.edu)": 0,
-    "prekindle (Granada Theater)": 13,
-    "prekindle (The Kessler Theater)": 7,
-    "prekindle (Poor David's Pub)": 13,
-    "prekindle (Trees)": 2,
-    "club_pages (CTRL Room)": 11,
-    "club_pages (Candleroom)": 3
-   },
-   "blocked": [
-    "ics_feeds (whatsupfortworth.com)",
-    "tribe_rest (whatsupfortworth.com)"
-   ]
-  },
   {
    "date": "2026-12-16",
    "counts": {
@@ -391,6 +363,32 @@
     "seated": 0,
     "tribe_rest (whatsupfortworth.com)": 233,
     "tribe_rest (lostoakwinery.com)": 18,
+    "ics_feeds (whatsupfortworth.com)": 26,
+    "ics_feeds (calendar.unt.edu)": 0,
+    "prekindle (Granada Theater)": 12,
+    "prekindle (The Kessler Theater)": 3,
+    "prekindle (Poor David's Pub)": 9,
+    "prekindle (Trees)": 2,
+    "club_pages (CTRL Room)": 10,
+    "club_pages (Candleroom)": 2
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "counts": {
+    "ticketmaster": 305,
+    "seatgeek": 299,
+    "tribe_rest": 257,
+    "ics_feeds": 26,
+    "civicplus": 311,
+    "prekindle": 26,
+    "singles_pages": 2,
+    "club_pages": 12,
+    "do214": 0,
+    "dallasites101": 25,
+    "seated": 0,
+    "tribe_rest (whatsupfortworth.com)": 233,
+    "tribe_rest (lostoakwinery.com)": 24,
     "ics_feeds (whatsupfortworth.com)": 26,
     "ics_feeds (calendar.unt.edu)": 0,
     "prekindle (Granada Theater)": 12,

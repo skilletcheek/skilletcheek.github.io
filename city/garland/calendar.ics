@@ -9,6 +9,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:the-dance-co-s-company-showcase-presented-by-rockwall-dance-academy|521
+ -w-state-street-garland|09-15-am-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270102T151500Z
+DTSTART:20270102T151500Z
+DTEND:20270102T181500Z
+SUMMARY:The Dance Co.’s Company Showcase presented by Rockwall Dance Acad
+ emy
+LOCATION:521 W State Street · Garland
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=the-dance-co-s-company-sh
+ owcase-presented-by-rockwall-dance-academy%7C521-w-state-street-garland%7C
+ 09-15-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/garland/
+END:VEVENT
+BEGIN:VEVENT
 UID:brand-lab-create-a-logo-in-canva-ages-18-|central-library-garland|06-30
  -pm-2027-01-04@letsdoitdallas.com
 DTSTAMP:20270105T003000Z

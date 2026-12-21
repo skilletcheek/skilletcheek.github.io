@@ -209,7 +209,7 @@
    "district": "stockyards",
    "last": "2027-01-17",
    "name": "Cowtown Coliseum",
-   "street": null
+   "street": "121 East Exchange Avenue"
   },
   "credit-union-of-texas-event-center": {
    "city": "Allen",
@@ -237,6 +237,13 @@
    "district": null,
    "last": "2026-12-26",
    "name": "Dallas Comedy Club - Mainstage Theater",
+   "street": null
+  },
+  "dallas-zoo": {
+   "city": "Dallas",
+   "district": null,
+   "last": "2027-01-03",
+   "name": "Dallas Zoo",
    "street": null
   },
   "deep-ellum-art-co": {
@@ -617,6 +624,13 @@
    "name": "Restaurant DeGolyer at the Dallas Arboretum",
    "street": "8525 Garland Rd"
   },
+  "riders-field": {
+   "city": "Frisco",
+   "district": "frisco",
+   "last": "2027-01-03",
+   "name": "Riders Field",
+   "street": null
+  },
   "rodeo-west-dallas": {
    "city": "Dallas",
    "district": null,
@@ -673,6 +687,13 @@
    "name": "Stage West",
    "street": "821 West Vickery Boulevard"
   },
+  "statler-hotel": {
+   "city": "Dallas",
+   "district": null,
+   "last": "2027-01-19",
+   "name": "Statler Hotel",
+   "street": null
+  },
   "sundown-at-granada": {
    "city": "Dallas",
    "district": "lower-greenville",
@@ -693,6 +714,20 @@
    "last": "2027-01-20",
    "name": "Tea Around Town",
    "street": "646 Main Street"
+  },
+  "texas-ballet-theatre": {
+   "city": "Richardson",
+   "district": null,
+   "last": "2026-12-27",
+   "name": "Texas Ballet Theatre",
+   "street": null
+  },
+  "texas-christkindl-market": {
+   "city": "Arlington",
+   "district": "arlington",
+   "last": "2026-12-27",
+   "name": "Texas Christkindl Market",
+   "street": null
   },
   "texas-health-mansfield-stadium": {
    "city": "Mansfield",

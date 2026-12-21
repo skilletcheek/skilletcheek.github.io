@@ -172,20 +172,6 @@ DESCRIPTION:Ring in 2027 with style at Lost Oak Winery’s NYE Celebration
  mi — More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-year-s-day|lost-oak-winery-8101-county-road-802-burleson|all-day-20
- 27-01-01@letsdoitdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:New Year’s Day
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=new-year-s-day%7Clost-oak
- -winery-8101-county-road-802-burleson%7Call-day
-DESCRIPTION:Lost Oak Winery is closed on New Year’s Day. We wish everyone
-  a happy & prosperous 2027! — More: https://letsdoitdallas.com/venue/los
- t-oak-winery/
-END:VEVENT
-BEGIN:VEVENT
 UID:rock-your-resolution|lost-oak-winery-8101-county-road-802-burleson|8-30
  -am-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270102T143000Z
@@ -235,19 +221,51 @@ DESCRIPTION:Experience the magic of the season with a festive candlelight w
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
- 3-00-pm-2027-01-03@letsdoitdallas.com
-DTSTAMP:20270103T210000Z
-DTSTART:20270103T210000Z
-DTEND:20270104T000000Z
+ 3-30-pm-2027-01-03@letsdoitdallas.com
+DTSTAMP:20270103T213000Z
+DTSTART:20270103T213000Z
+DTEND:20270104T003000Z
 SUMMARY:Holiday Elevated Tasting
 LOCATION:Lost Oak Winery · Burleson
 URL:https://letsdoitdallas.com/?date=2027-01-03&e=holiday-elevated-tasting%
- 7Clost-oak-winery-8101-county-road-802-burleson%7C3-00-pm
-DESCRIPTION:Sundays | 3:00 PM & 4:30 PM Elevate your weekend with an exclus
- ive\, guided journey through four premium Texas wine & food pairings. Disc
- over the perfect harmony between iconic seasonal flavors and our award-win
- ning wines in a beautiful winery setting. Perfect for wine enthusiasts —
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
   More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-30-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T213000Z
+DTSTART:20270109T213000Z
+DTEND:20270110T003000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
+  More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wine-jazz|lost-oak-winery-8101-county-road-802-burleson|5-00-pm-
+ 2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T230000Z
+DTSTART:20270109T230000Z
+DTEND:20270110T020000Z
+SUMMARY:Winter Wine & Jazz
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=winter-wine-jazz%7Clost-o
+ ak-winery-8101-county-road-802-burleson%7C5-00-pm
+DESCRIPTION:Fire pits\, Texas wine\, and live jazz. Your Saturday night jus
+ t got cozier. Beat the winter chill with an evening of free live jazz on t
+ he patio at Lost Oak Winery . Saturdays in January\, from 5:00 to 8:00 PM 
+ \, come cozy up with a glass of Texas wine and let the music set the mood 
+ — More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 BEGIN:VEVENT
 UID:loteria-game-night|lost-oak-winery-8101-county-road-802-burleson|2-00-p
@@ -266,6 +284,38 @@ DESCRIPTION:Meet the Fun: The Lotería Lady We are thrilled to welcome back
  seri — More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-30-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T213000Z
+DTSTART:20270110T213000Z
+DTEND:20270111T003000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
+  More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:wine-club-social-sip-savor-solve|lost-oak-winery-8101-county-road-802-b
+ urleson|6-00-pm-2027-01-13@letsdoitdallas.com
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T000000Z
+DTEND:20270114T030000Z
+SUMMARY:Wine Club Social: Sip\, Savor\, & Solve
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-13&e=wine-club-social-sip-savo
+ r-solve%7Clost-oak-winery-8101-county-road-802-burleson%7C6-00-pm
+DESCRIPTION:Think you’ve got a world-class palate? Trust your taste buds!
+  Wine Club members \, join us on Wednesday\, January 13\, from 6:00 to 9:0
+ 0 PM at Lost Oak Winery for a complimentary evening of charcuterie\, wine\
+ , and friendly competition . Put your palate to the test with a blind tast
+ in — More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
 UID:dueling-pianos|lost-oak-winery-8101-county-road-802-burleson|7-00-pm-20
  27-01-15@letsdoitdallas.com
 DTSTAMP:20270116T010000Z
@@ -279,6 +329,38 @@ DESCRIPTION:Get ready for a night of high-energy\, laugh-out-loud entertain
  ment as The Venue at Lost Oak Winery hosts the incredible Cece & the Piano
   Divas for Dueling Pianos on Friday\, January 15\, 2027 ! Doors open at 6:
  00 PM\, and the show runs from 7:00 PM to 10:00 PM. About Dueling Pianos 
+ — More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-30-pm-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T213000Z
+DTSTART:20270116T213000Z
+DTEND:20270117T003000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
+  More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-wine-jazz|lost-oak-winery-8101-county-road-802-burleson|5-00-pm-
+ 2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T230000Z
+DTSTART:20270116T230000Z
+DTEND:20270117T020000Z
+SUMMARY:Winter Wine & Jazz
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=winter-wine-jazz%7Clost-o
+ ak-winery-8101-county-road-802-burleson%7C5-00-pm
+DESCRIPTION:Fire pits\, Texas wine\, and live jazz. Your Saturday night jus
+ t got cozier. Beat the winter chill with an evening of free live jazz on t
+ he patio at Lost Oak Winery . Saturdays in January\, from 5:00 to 8:00 PM 
+ \, come cozy up with a glass of Texas wine and let the music set the mood 
  — More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 BEGIN:VEVENT
@@ -296,5 +378,21 @@ DESCRIPTION:Get ready for the ultimate Sunday Funday in Burleson! We’re t
  , prepare for an unmissable afternoon of award-winning\, authentic Maine l
  obster right here in Texas. We are pulling out all the stops for a seriou 
  — More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-30-pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270117T213000Z
+DTSTART:20270117T213000Z
+DTEND:20270118T003000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
+  More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 END:VCALENDAR
