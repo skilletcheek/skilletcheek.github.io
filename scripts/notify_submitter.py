@@ -48,6 +48,8 @@ import subprocess
 import sys
 import urllib.parse
 from collections import OrderedDict
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 EVENTS_FILE = ROOT / "events.json"
@@ -77,8 +79,21 @@ def deep_link(row: dict) -> str:
     return f"{SITE}/?date={row['date']}&e={e}"
 
 
-def load_groups() -> "OrderedDict[str, list]":
+def today_dallas() -> str:
+    """Today's date in Dallas, ISO. Not the UTC date: after 6 PM CST that is
+    already tomorrow, and an event on tonight's date would read as past."""
+    return datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+
+
+def load_groups(include_past: bool = False) -> "OrderedDict[str, list]":
+    """Rows grouped by link (or name). Past rows are left out unless asked for:
+    a submitter is emailed about an event that is coming up, and a new listing
+    that reuses an old one's title ("Dallas Wino Fest" in December and again in
+    January) would otherwise match both and make --match refuse to pick."""
     rows = json.loads(EVENTS_FILE.read_text())
+    if not include_past:
+        today = today_dallas()
+        rows = [r for r in rows if r["date"] >= today]
     groups: "OrderedDict[str, list]" = OrderedDict()
     for r in sorted(rows, key=lambda x: x["date"]):
         groups.setdefault(r.get("url") or r["name"], []).append(r)
@@ -91,7 +106,8 @@ def pick(groups, needle: str):
     hits = [(k, v) for k, v in groups.items()
             if needle in k.lower() or any(needle in r["name"].lower() for r in v)]
     if not hits:
-        sys.exit(f"No curated event matches {needle!r}. Try --list.")
+        sys.exit(f"No upcoming curated event matches {needle!r}. "
+                 f"Try --list, or --all for past events.")
     if len(hits) > 1:
         names = ", ".join(sorted({v[0]["name"] for _, v in hits}))
         sys.exit(f"{needle!r} matches more than one event ({names}). Be more specific.")
@@ -143,14 +159,16 @@ def main() -> None:
     ap.add_argument("--match", help="substring of the event title or its link")
     ap.add_argument("--to", help="submitter's email (used once, never stored)")
     ap.add_argument("--name", default="", help="submitter's first name, for the greeting")
+    ap.add_argument("--all", action="store_true",
+                    help="include events whose date has passed (skipped by default)")
     ap.add_argument("--open", action="store_true",
                     help="hand the draft to your mail client instead of printing it")
     args = ap.parse_args()
 
-    groups = load_groups()
+    groups = load_groups(include_past=args.all)
 
     if args.list or not args.match:
-        print(f"{len(groups)} curated event(s) in events.json:\n")
+        print(f"{len(groups)} {'curated' if args.all else 'upcoming'} event(s) in events.json:\n")
         for rows in groups.values():
             dates = ", ".join(r["date"] for rows_ in [rows] for r in rows_)
             print(f"  {rows[0]['name']}\n    {len(rows)} row(s): {dates}\n")
