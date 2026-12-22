@@ -579,14 +579,9 @@ function _subsetOrEqual(a, b) {
 }
 
 function _sameEvent(a, b) {
-  if (![...a.tokens].some((t) => b.tokens.has(t))) {
-    // Only a seasonal word in common: same room AND same known minute, or
-    // apart. Mirrors the second branch of _same_event() in fetch_events.py.
-    if (![...a.every].some((t) => b.every.has(t))) return false;  // unrelated titles
-    return a.venue.size > 0 && a.venue.size === b.venue.size
-      && [...a.venue].every((t) => b.venue.has(t))
-      && a.mins != null && a.mins === b.mins;
-  }
+  // Titles sharing only a seasonal word never match (2026-12-22): two rooms
+  // that report one venue merged on it. Mirrors _same_event() in fetch_events.py.
+  if (![...a.tokens].some((t) => b.tokens.has(t))) return false;
   if (!a.venue.size || !b.venue.size) return false;               // unknown venue: don't guess
   if (!_subsetOrEqual(a.venue, b.venue)) return false;
   if (a.mins == null || b.mins == null) return true;              // unknown time can't prove separation

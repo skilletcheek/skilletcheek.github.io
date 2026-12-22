@@ -6762,23 +6762,20 @@ def _same_event(tokens, venue, mins, p_tokens, p_venue, p_mins) -> bool:
     Fabulous into Cipha Sounds at one comedy club, and Ultimate Bullfighters
     into the Stockyards Championship Rodeo.
 
-    Titles that share ONLY a _SEASONAL word are a weaker signal, and get a
-    stricter rule: identical venue tokens (not a subset) and the same known
-    start minute. Two sources listing one show under different wording still
-    agree on the room and the clock; two different things at one winery need
-    not -- the Lost Oak pairs were 30 and 60 minutes apart. A duplicate that
-    differs by a few minutes AND shares only a seasonal word is listed twice,
-    which is visible and fixable; a wrong merge silently deletes an event,
-    which the orphan audit cannot see. An unknown time never satisfies it: that is how an all-day "Lost
-    Oak Holiday Village" swallowed every tasting that day."""
+    Titles that share ONLY a _SEASONAL word do not match at all (since
+    2026-12-22; from 2026-12-01 they merged on identical venue tokens and the
+    same start minute). That exception first fired on real data on 2026-12-22
+    and was wrong: "CTRL Room NYE" and "Tree Haus NYE" are two rooms that the
+    club reports as one venue, both starting at 9:00 PM. A duplicate that
+    shares only a seasonal word is listed twice, which is visible and fixable;
+    a wrong merge silently deletes an event, which the orphan audit cannot
+    see. `every` is still returned by _title_tokens() but no longer read here."""
     (core, every), (p_core, p_every) = tokens, p_tokens
-    if core & p_core:
-        if not _venues_compatible(venue, p_venue):
-            return False
-        return _times_compatible(mins, p_mins)
-    if not (every & p_every):              # unrelated titles => different events
+    if not (core & p_core):                # unrelated, or only a seasonal word shared
         return False
-    return bool(venue) and venue == p_venue and mins is not None and mins == p_mins
+    if not _venues_compatible(venue, p_venue):
+        return False
+    return _times_compatible(mins, p_mins)
 
 
 # How many words in a row two descriptions must share for _same_listing().

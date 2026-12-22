@@ -111,11 +111,14 @@ def test_seasonal_words():
           len(kept(ev("Holiday Elevated Tasting", lo, "1:30 PM"),
                    ev("Elevated Tasting", lo, "2:00 PM"))), 1)
 
-    print("  seasonal-only overlap merges only on the same room at the same minute")
-    check("same venue, same time, only 'christmas' shared -> one",
+    print("  seasonal-only overlap never merges (the exact-minute exception was removed 2026-12-22)")
+    check("same venue, same time, only 'christmas' shared -> two",
           len(kept(ev("Christmas Spectacular", "Meyerson Symphony Center, Dallas", "7:30 PM"),
                    ev("A Dallas Symphony Christmas", "Meyerson Symphony Center, Dallas",
-                      "7:30 PM"))), 1)
+                      "7:30 PM"))), 2)
+    check("two rooms reported as one venue, same minute, only 'nye' shared -> two",
+          len(kept(ev("CTRL Room NYE 12.31.26", "CTRL Room, Dallas", "9:00 PM", "2026-12-31"),
+                   ev("Tree Haus NYE 2027", "CTRL Room, Dallas", "9:00 PM", "2026-12-31"))), 2)
     check("same venue, 15 minutes apart -> two",
           len(kept(ev("Christmas Spectacular", "Meyerson Symphony Center, Dallas", "7:30 PM"),
                    ev("A Dallas Symphony Christmas", "Meyerson Symphony Center, Dallas",

@@ -453,18 +453,22 @@ venue-token equality-or-subset AND start times within 90 minutes.
   nye, merry, santa) is removed from the title tokens by `_title_tokens()`,
   title side only — `_venue_tokens()` is untouched. A single-venue source
   always passes the venue clause, so "holiday" alone merged two different
-  Lost Oak events 30 and 60 minutes apart. Two cases are deliberate:
+  Lost Oak events 30 and 60 minutes apart. One case is deliberate:
   a title made **only** of seasonal words ("Christmas Eve") keeps them, or
   identical all-seasonal titles could never merge in `js/sources.js`, which
-  has no identical-title pass; and titles sharing **only** a seasonal word
-  still merge when the venue tokens are **equal** (not a subset) and both
-  start times are known and **the same minute**. That is the narrow case
-  where two sources word one show differently. Near misses are listed twice,
-  which is visible; a wrong merge loses an event, which the orphan audit
-  cannot see. Over 2,518 rows on 2026-12-01 (curated + live feed + every
-  keyless source) the change kept exactly the two Lost Oak rows and nothing
-  else, the exact-minute branch fired 0 times, and Python and the
-  `sources.js` loop (run in Chromium) kept the same 1,497 rows. Mirrored as
+  has no identical-title pass. Titles sharing **only** a seasonal word do not
+  merge at all. From 2026-12-01 to 2026-12-22 they still did when the venue
+  tokens were equal and both start times were the same known minute (the case
+  of two sources wording one show differently); that branch never fired on
+  the Dec 1 data and its first real firing was wrong: "CTRL Room NYE" and
+  "Tree Haus NYE", two rooms the club reports as one venue, both at 9:00 PM,
+  so Tree Haus NYE was dropped. It was removed in both layers. Near misses
+  are listed twice, which is visible; a wrong merge loses an event, which the
+  orphan audit cannot see. Over 2,518 rows on 2026-12-01 the change kept
+  exactly the two Lost Oak rows, and Python and the `sources.js` loop (run in
+  Chromium) kept the same 1,497; on 2026-12-22, over 1,819 rows, removing the
+  branch changed exactly one row in each layer (Tree Haus NYE), 0 orphans.
+  Mirrored as
   `_SEASONAL` / `_titleTokens()` / `_sameEvent()` in `js/sources.js`.
 - **A date written into a title is not a title word, since 2026-12-22.**
   `_norm_name()` (and `_dedupeKey()` in `js/sources.js`) drop `12.26.26`,
@@ -476,9 +480,8 @@ venue-token equality-or-subset AND start times within 90 minutes.
   while its calendar listed them. Only date-shaped runs are removed ("Studio
   54", "Super Bowl 60", "7.5" stay). Over 1,818 rows (curated + feed + every
   keyless source) the only row that changed in either layer was the restored
-  Dec 26 show, with 0 orphans. `test_dedupe.py` pins it. Not fixed by this:
-  "CTRL Room NYE" and "Tree Haus NYE" still merge through the seasonal
-  exact-minute rule above, because both rooms report one venue at 9:00 PM.
+  Dec 26 show, with 0 orphans. `test_dedupe.py` pins it. The Dec 31 NYE pair had a separate cause, see
+  the seasonal bullet above.
 - The 90-minute window deliberately keeps a 2 PM matinee separate from the
   8 PM show. Don't collapse it back to a name+date key — that silently ate
   14% of events when `sources.js` did exactly that.
