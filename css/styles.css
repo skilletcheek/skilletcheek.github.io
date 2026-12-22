@@ -468,6 +468,8 @@ body.ads .ad-leader { display: block; }
 }
 .card:hover::after { outline-color: var(--em-dim); }
 
+/* paid pins, in their own block above the picks */
+#pinned[hidden] { display: none; }
 /* sponsored pin runs the full row as a billboard — no orphaned cells beside it */
 .card.sponsored { grid-column: 1 / -1; min-height: 0; }
 @media (min-width: 661px) {

@@ -193,7 +193,10 @@ It was the shared name-ordered list, which put morning storytimes up top.
 
 The homepage shows **picks** above the list (`renderPicks()`, since
 2026-12-15): up to four of the day's events scored as a night out, only on an
-unfiltered single day. **Search** forgives one typo and knows a few nicknames
+unfiltered single day. **Paid pins render in
+`#pinned`, above the picks** (since 2026-12-22): `/advertise/` sells the first
+thing on the page. On the weekend view a pin shows only on its own day's tab.
+**Search** forgives one typo and knows a few nicknames
 (`searchQuery()`, `SEARCH_ALIASES`), and when the day has no matches the other
 dates' matches are the results.
 
@@ -305,6 +308,11 @@ that legitimately carries a city in its name ("Arlington Music Hall",
 "Addison Improv") still passes. It was added 2026-09-11 when
 `fetch_civicplus` — whose `area` is a bare city — would otherwise have built
 `/venue/garland/` from 46 library programs and `/venue/cedar-hill/` from 94.
+
+The **$25 one-event boost** (since 2026-12-22) is `boost_rate` in
+`partners.json`, shown on both pages and in `notify_submitter.py --boost`; the
+submit modal in `index.html` repeats the price by hand. The template for adding
+a paid one is above `SPONSORED` in `js/data.js`.
 
 `/advertise/` and `/submit/` read `CONFIG` values from `js/data.js` at **build
 time** — after changing an endpoint there, regenerate the page.

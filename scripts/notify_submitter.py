@@ -37,6 +37,8 @@ USAGE
     python3 scripts/notify_submitter.py --list
     python3 scripts/notify_submitter.py --match armeniafest \
         --to someone@example.com --name Celine
+    python3 scripts/notify_submitter.py --match expo --to ... --boost
+        (adds the paid one-event boost offer; price from partners.json)
     python3 scripts/notify_submitter.py --match escher --to ... --open
 """
 
@@ -120,7 +122,22 @@ def fmt_date(iso: str) -> str:
     return date(y, m, d).strftime("%a %b %-d")
 
 
-def compose(rows, contact_name: str) -> "tuple[str, str]":
+def boost_offer(rows) -> str:
+    """The paid-pin paragraph for --boost. The price has one definition, in
+    partners.json, so the email can't quote a different one from /advertise/."""
+    rate = (json.loads((ROOT / "partners.json").read_text()).get("boost_rate") or "").strip()
+    if not rate:
+        sys.exit("--boost needs boost_rate in partners.json.")
+    price = f"{rate} for each date you want pinned" if len(rows) > 1 else f"{rate}, one time"
+    return (f"If you'd like more attention on it, I can pin it to the top of the "
+            f"homepage for its date, marked as sponsored. It's {price}. The site is still "
+            f"new, so I can't promise you a number of views. Reply if you want it and "
+            f"I'll check the date is open and send a payment link. Your listing stays "
+            f"up for free either way.\n\n"
+            f"How it works: {SITE}/advertise/#boost\n\n")
+
+
+def compose(rows, contact_name: str, boost: bool = False) -> "tuple[str, str]":
     site_name = _config_value("siteName", "Lets Do It Dallas")
     title = rows[0]["name"].split(":")[0].split(" —")[0].strip()
     # Not "<title> is live on <site>" -- a title containing "Live"
@@ -147,6 +164,7 @@ def compose(rows, contact_name: str) -> "tuple[str, str]":
         f"{listing}\n\n"
         f"{detail}\n\n"
         f"{share} If anything looks wrong, just reply and I'll fix it.\n\n"
+        f"{boost_offer(rows) if boost else ''}"
         f"— {site_name}\n"
     )
     return subject, body
@@ -161,6 +179,8 @@ def main() -> None:
     ap.add_argument("--name", default="", help="submitter's first name, for the greeting")
     ap.add_argument("--all", action="store_true",
                     help="include events whose date has passed (skipped by default)")
+    ap.add_argument("--boost", action="store_true",
+                    help="add the paid one-event boost offer")
     ap.add_argument("--open", action="store_true",
                     help="hand the draft to your mail client instead of printing it")
     args = ap.parse_args()
@@ -177,7 +197,7 @@ def main() -> None:
         return
 
     rows = pick(groups, args.match)
-    subject, body = compose(rows, args.name.strip())
+    subject, body = compose(rows, args.name.strip(), args.boost)
 
     if args.open:
         if not args.to:

@@ -410,8 +410,9 @@ function viewList() {
   return _viewCache.list;
 }
 function viewSponsored() {
-  const days = viewDates();
-  if (days.length < 2) return sponsoredForDate(state.date);
+  // One weekend day is on screen at a time, and a pin belongs to its own date.
+  const days = weekendTabbed(searchQuery()) ? [viewDates()[weekendDay]] : viewDates();
+  if (viewDates().length < 2) return sponsoredForDate(state.date);
   const seen = new Set();
   return days.flatMap((d) => sponsoredForDate(d).map((a) => ({ ...a, _day: isoDate(d) })))
     .filter((a) => !seen.has(uid(a)) && seen.add(uid(a)));
@@ -918,6 +919,7 @@ let gridIndex = new Map();
 function wireGridDelegation() {
   const grid = el("grid");
   if (!grid) return;
+  el("pinned")?.addEventListener("click", onCardClick);
   grid.addEventListener("input", (e) => {
     if (e.target.closest("[data-signup]")) inlineEmail = e.target.value;
   });
@@ -936,17 +938,20 @@ function wireGridDelegation() {
       el("grid").querySelector(`[data-fold="${k}"]`)?.focus({ preventScroll: true });
       return;
     }
-    const cardEl = e.target.closest(".card");
-    if (!cardEl) return;
-    const item = gridIndex.get(cardEl.dataset.id);
-    if (!item) return;
-    const act = e.target.closest("[data-act]");
-    if (act && act.dataset.act === "fav") { e.stopPropagation(); toggleFav(item); return; }
-    // The ticket chip is a real link (new tab) -- let the browser handle the
-    // navigation, just don't also pop the drawer open behind it.
-    if (act && act.dataset.act === "ticket") { e.stopPropagation(); return; }
-    openDrawer(item);
+    onCardClick(e);
   });
+}
+function onCardClick(e) {
+  const cardEl = e.target.closest(".card");
+  if (!cardEl) return;
+  const item = gridIndex.get(cardEl.dataset.id);
+  if (!item) return;
+  const act = e.target.closest("[data-act]");
+  if (act && act.dataset.act === "fav") { e.stopPropagation(); toggleFav(item); return; }
+  // The ticket chip is a real link (new tab) -- let the browser handle the
+  // navigation, just don't also pop the drawer open behind it.
+  if (act && act.dataset.act === "ticket") { e.stopPropagation(); return; }
+  openDrawer(item);
 }
 
 /* Before evening the day's list opens on morning events and tonight's shows
@@ -1002,10 +1007,12 @@ function render() {
     return true;
   });
   const base = applyFilters(viewList());
-  const sponsoredIds = new Set(sponsored.map(uid));
-  const organic = base.filter((b) => !sponsoredIds.has(uid(b)));
+  // cardKey, not uid: a Saturday pin must not hide the same show's Sunday row
+  const sponsoredIds = new Set(sponsored.map(cardKey));
+  const organic = base.filter((b) => !sponsoredIds.has(cardKey(b)));
 
-  // A paying sponsor bought position 1 — that is the product, so it pins.
+  // A paying sponsor bought position 1 — that is the product, so it pins
+  // in #pinned, above the photo picks (since 2026-12-22; it sat below them).
   // The house ad has not; it used to take the same slot, which meant the first
   // thing every visitor met was a full-width pulsing advert for advert space
   // (an entire screen of it on a phone) before a single real event.
@@ -1013,7 +1020,13 @@ function render() {
   const house = sponsored.filter((s) => s.house);
   const { shown, folded } = weekendSplit(organic, q);
   const { main, folds } = splitFolds(shown, q);
-  const list = [...paid, ...main];
+  // No #pinned means a cached older index.html: the pins go in the list instead.
+  const pinBox = el("pinned");
+  const list = pinBox ? [...main] : [...paid, ...main];
+  if (pinBox) {
+    pinBox.innerHTML = paid.map((a, i) => cardHtml(a, i)).join("");
+    pinBox.hidden = !paid.length;
+  }
   const total = paid.length + shown.length;  // the ad is not an event; don't count it
   // and don't run it at all on a day with nothing to advertise against
   if (house.length && total) list.splice(Math.min(HOUSE_AD_SLOT, list.length), 0, ...house);
@@ -1114,7 +1127,7 @@ function render() {
           lastPart = part; groupCount = 0;
         }
       }
-      html += cardHtml(a, i);
+      html += cardHtml(a, i + (pinBox ? paid.length : 0));
       if (!isPinned) groupCount++;
       if (i === INLINE_SIGNUP_AFTER - 1 && list.length > INLINE_SIGNUP_AFTER && !hasSubscribed()) {
         html += padGroup(groupCount) + inlineSignupHtml();
@@ -1130,7 +1143,7 @@ function render() {
     // needless string ops. The click handlers themselves are delegated once in
     // wireControls() rather than re-bound on every render.
     // Both weekend days, so a shared link to a Sunday event still opens.
-    gridIndex = new Map([...list, ...organic].map((a) => [cardKey(a), a]));
+    gridIndex = new Map([...paid, ...list, ...organic].map((a) => [cardKey(a), a]));
   }
 
   const typed = _searchable(state.search.trim());

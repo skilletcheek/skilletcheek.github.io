@@ -252,6 +252,8 @@
   <div class="past-note" id="pastNote" hidden><span></span><button type="button" class="btn">SEE TONIGHT →</button></div>
   <div class="past-note far-note" id="farNote" hidden><span></span></div>
   <div class="day-tabs" id="dayTabs" hidden></div>
+  <!-- Paid pins, above the picks: position 1 is what a sponsor buys. render() in app.js. -->
+  <div class="grid" id="pinned" hidden></div>
   <!-- A few of the day's best, above the time-ordered list. renderPicks() in app.js. -->
   <section class="picks" id="picks" aria-labelledby="picksLabel" hidden>
     <h2 class="picks-head" id="picksLabel"></h2>
@@ -556,7 +558,7 @@
         <label for="company_website">Leave this empty</label>
         <input id="company_website" name="company_website" tabindex="-1" autocomplete="off" />
       </div>
-      <div class="upsell">★ <strong>WANT THE SPOTLIGHT?</strong> Featured placements pin your event to the top of the radar with emerald edge-light. Ask about promoted listings after you submit.</div>
+      <div class="upsell">★ <strong>WANT IT PINNED?</strong> For $25, one time, we'll pin your event above everything else for its date, marked SPONSORED. Put the word BOOST in the description and we'll email you a payment link once it's approved. The listing is free either way. <a href="/advertise/#boost">How it works ↗</a></div>
       <div class="modal-actions">
         <button class="btn primary" type="submit">SUBMIT EVENT</button>
       </div>

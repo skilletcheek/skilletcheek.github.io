@@ -5107,6 +5107,45 @@ def _load_partners():
             (d.get("founding_rate_lock") or "a year").strip())
 
 
+def _boost_rate():
+    """The one-time price of pinning a single event, from partners.json.
+    Empty (or an unreadable file) means the offer is not shown."""
+    try:
+        d = json.loads((ROOT / "partners.json").read_text())
+    except (ValueError, OSError):
+        return ""
+    return _html.escape((d.get("boost_rate") or "").strip())
+
+
+def _boost_section():
+    """The single-event offer on /advertise/. The founding spot is monthly and
+    written for venues; most submitters are promoting one dated event."""
+    rate = _boost_rate()
+    if not rate:
+        return ""
+    return f"""
+<section class="a-sec" id="boost"><div class="wrap">
+  <div class="a-lead">/ JUST ONE EVENT?</div>
+  <h2>Boost it for {rate}. One time, no subscription.</h2>
+  <p class="a-sub">For a festival, an expo, a one-night show. We pin your event
+  at the top of the homepage's events for its date, above our own picks, with
+  the gold SPONSORED badge and your ticket link.</p>
+  <ul class="a-ask">
+    <li>It's pinned on the event's own date, from the day we set it up through the
+    end of that date. Anyone who looks at that date ahead of time sees it there too.</li>
+    <li>One boost per date, and none on a night a founding partner has booked.
+    If your date is taken, we'll tell you before you pay.</li>
+    <li>If your event runs more than one day, it's {rate} for each day you want pinned.</li>
+    <li>The regular listing is free either way. Paying doesn't decide whether
+    we list you.</li>
+  </ul>
+  <p class="a-sub">To get one, <a href="/submit/">submit your event</a> and put
+  the word BOOST in the description. Once it's approved, we'll email you a
+  payment link. Nothing is pinned or charged before that.</p>
+</div></section>
+"""
+
+
 def _partners_section(seats, partners):
     """The founding-partner wall.
 
@@ -5377,7 +5416,7 @@ def write_advertise():
   <p class="a-sub">{after_copy}</p>
   {form}
 </div></section>
-{_partners_section(seats, partners)}
+{_boost_section()}{_partners_section(seats, partners)}
 
 <footer class="a-foot"><div class="wrap">
   <a href="/">← BACK TO THE RADAR</a> &nbsp;·&nbsp;
@@ -5638,6 +5677,14 @@ def write_submit(events):
                 f'&body={mail_body}">EMAIL US YOUR EVENT →</a>'
                 f'<p class="s-msg">Free. We reply to every one.</p>')
 
+    boost_rate = _boost_rate()
+    boost = (f"""
+  <p class="a-note"><strong>Want it pinned?</strong> For {boost_rate}, one time, we'll pin
+  your event above everything else on the homepage for its date, marked SPONSORED. Put the
+  word BOOST in the description and we'll email you a payment link once it's
+  approved. The listing is free either way.
+  <a href="/advertise/#boost">How a boost works</a>.</p>""" if boost_rate else "")
+
     title = "Submit an Event — Lets Do It Dallas"
     desc = ("List your DFW event free on Lets Do It Dallas. Music, food, markets, "
             "family and outdoors — send it over and we'll get it on the radar.")
@@ -5678,7 +5725,7 @@ def write_submit(events):
   <h2>Tell us what's happening</h2>
   <p class="a-sub">Takes about a minute. Skip anything marked optional —
   send what you have and we'll chase the rest if we need it.</p>
-  {form}
+  {form}{boost}
 </div></section>
 
 <section class="a-sec"><div class="wrap">
@@ -5706,7 +5753,8 @@ def write_submit(events):
   <p class="a-note"><strong>Straight talk:</strong> we're a young site and we're not
   going to quote you a traffic number we can't back up. Listing is free precisely
   because we'd rather earn the relationship than sell you on numbers.
-  If you want the pinned top spot instead, that's <a href="/advertise/">on the advertise page</a>.</p>
+  If you run a venue and want the pinned spot by the month, that's
+  <a href="/advertise/">on the advertise page</a>.</p>
 </div></section>
 
 <section class="a-sec"><div class="wrap">

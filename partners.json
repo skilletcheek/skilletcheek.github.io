@@ -4,5 +4,7 @@
   "founding_rate": "$50",
   "founding_rate_lock": "six months",
   "founding_rate_note": "Per month from the first day (the free 90 days were dropped on 2026-12-05), locked for the period in founding_rate_lock. Leaving founding_rate empty makes the page say 'Email us for the founding rate.' instead of a price.",
+  "boost_rate": "$25",
+  "boost_rate_note": "One-time price to pin one event on its own date. Shown on /advertise/ and /submit/ and in notify_submitter.py --boost. The submit form in index.html is hand-written, so change the price there too. Empty hides the offer on the generated pages.",
   "partners": []
 }

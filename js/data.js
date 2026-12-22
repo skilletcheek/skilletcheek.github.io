@@ -75,6 +75,12 @@ const CATEGORIES = {
  *      desc: "60+ vendors, live DJs and skyline views across the bridge.",
  *      url: "https://trinitygroves.com" },
  *
+ *  ONE-EVENT BOOST (boost_rate in partners.json) — copy name, area and time
+ *  EXACTLY from the event's own listing, or it shows twice that day:
+ *    { name: "...", cat: "festival", area: "...", time: "...",
+ *      recur: { daily: true }, startsOn: "2027-01-23", endsOn: "2027-01-23",
+ *      cost: 40, sponsor: "Organizer name", desc: "...", url: "https://..." },
+ *
  *  The entry below is a "house ad": it fills the sponsored slot while you have
  *  no paying advertiser, turning empty inventory into a sales pitch. Delete it
  *  the moment a real sponsor takes the spot.
