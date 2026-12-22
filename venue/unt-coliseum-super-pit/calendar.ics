@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:university-of-the-southwest-mustangs-at-north-texas-mean-green-mens-bas
- ketball|unt-coliseum-super-pit-denton|1-00-pm-2026-12-22@letsdoitdallas.co
- m
-DTSTAMP:20261222T190000Z
-DTSTART:20261222T190000Z
-DTEND:20261222T220000Z
-SUMMARY:University of the Southwest Mustangs at North Texas Mean Green Mens
-  Basketball
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=university-of-the-southwe
- st-mustangs-at-north-texas-mean-green-mens-basketball%7Cunt-coliseum-super
- -pit-denton%7C1-00-pm
-DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
- allas.com/venue/unt-coliseum-super-pit/
-END:VEVENT
-BEGIN:VEVENT
 UID:south-florida-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
  -denton|6-30-pm-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261231T003000Z
@@ -49,5 +33,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-03&e=florida-atlantic-womens-b
  b-at-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C2-00-pm
 DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
  tsdoitdallas.com/venue/unt-coliseum-super-pit/
+END:VEVENT
+BEGIN:VEVENT
+UID:florida-atlantic-at-north-texas|unt-coliseum-super-pit-denton|7-00-pm-2
+ 027-01-06@letsdoitdallas.com
+DTSTAMP:20270107T010000Z
+DTSTART:20270107T010000Z
+DTEND:20270107T040000Z
+SUMMARY:Florida Atlantic at North Texas
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-06&e=florida-atlantic-at-north
+ -texas%7Cunt-coliseum-super-pit-denton%7C7-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/venue/unt-coliseum-super-pit/
 END:VEVENT
 END:VCALENDAR

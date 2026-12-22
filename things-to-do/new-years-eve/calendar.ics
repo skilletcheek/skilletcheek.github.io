@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chefsville-new-year-s-party-eats|grapevine-public-library-1201-municipa
- l-way-grapevine|02-00-pm-2026-12-28@letsdoitdallas.com
-DTSTAMP:20261228T200000Z
-DTSTART:20261228T200000Z
-DTEND:20261228T230000Z
-SUMMARY:Chefsville: New Year's Party Eats
-LOCATION:Grapevine Public Library
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=chefsville-new-year-s-par
- ty-eats%7Cgrapevine-public-library-1201-municipal-way-grapevine%7C02-00-pm
-DESCRIPTION:Chef Scott will share simple recipes for party snacks! December
-  28\, 2026 02:00 PM - 03:00 PM Grapevine Public Library 1201 Municipal Way
- Grapevine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=1804
- 7/639317124180000000 — More: https://letsdoitdallas.com/things-to-do/new
- -years-eve/
-END:VEVENT
-BEGIN:VEVENT
 UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
  rving|7-30-pm-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261231T013000Z
@@ -618,6 +602,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=topgolf-ft-worth-new-year
 DESCRIPTION:New year. Same crew. Better plans. Swing into 2027 with 4 hours
   of Topgolf game play\, a chef-curated buffet\, a live DJ & more! — More
  : https://letsdoitdallas.com/things-to-do/new-years-eve/
+END:VEVENT
+BEGIN:VEVENT
+UID:tree-haus-nye-2027|ctrl-room-dallas|9-00-pm-2026-12-31@letsdoitdallas.c
+ om
+DTSTAMP:20270101T030000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T060000Z
+SUMMARY:Tree Haus NYE 2027
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=tree-haus-nye-2027%7Cctrl
+ -room-dallas%7C9-00-pm
+DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/things-to-do/new
+ -years-eve/
 END:VEVENT
 BEGIN:VEVENT
 UID:true-colors-clrs-casino-nye|gilley-s-dallas-dallas|9-00-pm-2026-12-31@l

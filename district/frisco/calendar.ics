@@ -10,17 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bowling|frisco|01-00-pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T190000Z
-DTSTART:20261222T190000Z
-DTEND:20261222T220000Z
-SUMMARY:Bowling
-LOCATION:Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=bowling%7Cfrisco%7C01-00-
- pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-22@letsd
  oitdallas.com
 DTSTAMP:20261222T233000Z
@@ -149,17 +138,6 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
-UID:bowling|frisco|01-00-pm-2026-12-29@letsdoitdallas.com
-DTSTAMP:20261229T190000Z
-DTSTART:20261229T190000Z
-DTEND:20261229T220000Z
-SUMMARY:Bowling
-LOCATION:Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=bowling%7Cfrisco%7C01-00-
- pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-29@letsd
  oitdallas.com
 DTSTAMP:20261229T233000Z
@@ -284,17 +262,6 @@ SUMMARY:Seedball Shindig with the Frisco Garden Club
 LOCATION:6455 Page Street · Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-04&e=seedball-shindig-with-the
  -frisco-garden-club%7C6455-page-street-frisco%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:bowling|frisco|01-00-pm-2027-01-05@letsdoitdallas.com
-DTSTAMP:20270105T190000Z
-DTSTART:20270105T190000Z
-DTEND:20270105T220000Z
-SUMMARY:Bowling
-LOCATION:Frisco
-URL:https://letsdoitdallas.com/?date=2027-01-05&e=bowling%7Cfrisco%7C01-00-
- pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT

@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:12-days-till-christmas|1700-veterans-memorial-parkway-lancaster|see-det
- ails-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:12 Days Till Christmas
-LOCATION:1700 Veterans Memorial Parkway · Lancaster
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=12-days-till-christmas%7C
- 1700-veterans-memorial-parkway-lancaster%7Csee-details
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
  details-2026-12-22@letsdoitdallas.com
 DTSTAMP:20261222T000000Z
@@ -68,35 +56,6 @@ DESCRIPTION:Runs Nov 27 – Dec 30. Operation Kindness Humane Society is re
  hoping to help a record 300 pets find loving homes! From November 27 throu
  gh December 30\, shoppers can meet adoptable cats and dogs at the Level 1 
  — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:pop-up-holiday-gift-wrapping-station|1201-municipal-way-grapevine|10-30
- -am-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T163000Z
-DTSTART:20261222T163000Z
-DTEND:20261222T193000Z
-SUMMARY:Pop-up Holiday Gift Wrapping Station
-LOCATION:1201 Municipal Way · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=pop-up-holiday-gift-wrapp
- ing-station%7C1201-municipal-way-grapevine%7C10-30-am
-DESCRIPTION:Runs Dec 21 – Dec 22. Join us for some last minute holiday gi
- ft wrapping! A self-serve holiday gift wrapping station will be available 
- in the library while supplies last. Children must be accompanied by an adu
- lt. December 21\, 2026 - December 22\, 2026 10:30 AM - 07:30 PM 1201 Muni 
- — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|11-00-am-2026-12-22
- @letsdoitdallas.com
-DTSTAMP:20261222T170000Z
-DTSTART:20261222T170000Z
-DTEND:20261222T200000Z
-SUMMARY:A Christmas Carol - Fort Worth
-LOCATION:Casa Manana · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=a-christmas-carol-fort-wo
- rth%7Ccasa-manana-fort-worth%7C11-00-am
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
@@ -149,19 +108,6 @@ DESCRIPTION:Runs Dec 5 – Dec 27. Come Tea Us and Champions Social Club ar
  f — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
- 00-pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T200000Z
-DTSTART:20261222T200000Z
-DTEND:20261222T230000Z
-SUMMARY:Texas Ballet Theater: The Nutcracker
-LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=texas-ballet-theater-the-
- nutcracker%7Cbass-performance-hall-fort-worth%7C2-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
  22@letsdoitdallas.com
 DTSTAMP:20261222T200000Z
@@ -176,31 +122,6 @@ DESCRIPTION:Runs Dec 11 – Dec 27. Presented by Texas Ballet Theater\, thi
   from her family’s festive home to the shimmering Kingdom of Sweets. Wit
  h spectacular sets\, iconic choreography\, and moments of pure wonder\, Th
  e N — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|3-00-pm-2026-12-22@
- letsdoitdallas.com
-DTSTAMP:20261222T210000Z
-DTSTART:20261222T210000Z
-DTEND:20261223T000000Z
-SUMMARY:A Christmas Carol - Fort Worth
-LOCATION:Casa Manana · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=a-christmas-carol-fort-wo
- rth%7Ccasa-manana-fort-worth%7C3-00-pm
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:little-makers-edible-holiday-trees-|12450-elam-rd-balch-springs|03-00-p
- m-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T210000Z
-DTSTART:20261222T210000Z
-DTEND:20261223T000000Z
-SUMMARY:Little Makers (Edible Holiday Trees)
-LOCATION:12450 Elam Rd · Balch Springs
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=little-makers-edible-holi
- day-trees-%7C12450-elam-rd-balch-springs%7C03-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:highland-park-christmas-carriage-tours-by-sacred-spur|central-commons-c
@@ -353,18 +274,6 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:12-days-till-christmas|1700-veterans-memorial-parkway-lancaster|see-det
- ails-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:12 Days Till Christmas
-LOCATION:1700 Veterans Memorial Parkway · Lancaster
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=12-days-till-christmas%7C
- 1700-veterans-memorial-parkway-lancaster%7Csee-details
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
  details-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T000000Z
@@ -379,22 +288,6 @@ DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
  where\, follow the walking map for stops and hours\, and vote for the disp
  lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
  c — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:pop-up-holiday-gift-wrapping-station|1201-municipal-way-grapevine|10-30
- -am-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T163000Z
-DTSTART:20261223T163000Z
-DTEND:20261223T193000Z
-SUMMARY:Pop-up Holiday Gift Wrapping Station
-LOCATION:1201 Municipal Way · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=pop-up-holiday-gift-wrapp
- ing-station%7C1201-municipal-way-grapevine%7C10-30-am
-DESCRIPTION:Join us for some last minute holiday gift wrapping! A self-serv
- e holiday gift wrapping station will be available in the library while sup
- plies last. Children must be accompanied by an adult. December 23\, 2026 1
- 0:30 AM - 04:30 PM 1201 Municipal WayGrapevine\, TX 76051 https://www.g 
- — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-christmas-carol-fort-worth|casa-manana-fort-worth|11-00-am-2026-12-23
@@ -438,23 +331,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-23&e=collin-county-ballet-thea
  ichardson%7C1-30-pm
 DESCRIPTION:dance event via SeatGeek. — More: https://letsdoitdallas.com/
  things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:chefsville-holiday-sweet-treats-5-|grapevine-public-library-1201-munici
- pal-way-grapevine|02-00-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T200000Z
-DTSTART:20261223T200000Z
-DTEND:20261223T230000Z
-SUMMARY:Chefsville: Holiday Sweet Treats (5+)
-LOCATION:Grapevine Public Library
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=chefsville-holiday-sweet-
- treats-5-%7Cgrapevine-public-library-1201-municipal-way-grapevine%7C02-00-
- pm
-DESCRIPTION:Chef Scott will teach us some simple recipes for the holidays. 
- All ages welcome. December 23\, 2026 02:00 PM - 03:00 PM Grapevine Public 
- Library 1201 Municipal WayGrapevine\, TX 76051 https://www.grapevinetexas.
- gov/Calendar.aspx?EID=18046/639317135300000000 — More: https://letsdoitd
- allas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
@@ -646,18 +522,6 @@ URL:https://letsdoitdallas.com/?date=2026-12-23&e=santa-perrea-reggaeton-we
  dnesdays-at-ctrl-room%7Cctrl-room-dallas%7C10-00-pm
 DESCRIPTION:Ages 18+. — More: https://letsdoitdallas.com/things-to-do/chr
  istmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:12-days-till-christmas|1700-veterans-memorial-parkway-lancaster|see-det
- ails-2026-12-24@letsdoitdallas.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:12 Days Till Christmas
-LOCATION:1700 Veterans Memorial Parkway · Lancaster
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=12-days-till-christmas%7C
- 1700-veterans-memorial-parkway-lancaster%7Csee-details
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
@@ -904,19 +768,6 @@ DESCRIPTION:A Christmas-night house music party on the Ruby Room\, Green Li
  as.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2026-12-26@le
- tsdoitdallas.com
-DTSTAMP:20261226T140000Z
-DTSTART:20261226T140000Z
-DTEND:20261226T170000Z
-SUMMARY:Christmas Tree Recycling
-LOCATION:1454 E. First St. · Prosper
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=christmas-tree-recycling%
- 7C1454-e-first-st-prosper%7C08-00-am
-DESCRIPTION:Runs Dec 26 – Jan 12. — More: https://letsdoitdallas.com/th
- ings-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-tree-recycling-tree-drop-off|7701-smithfield-road-north-richl
  and-hills|08-00-am-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T140000Z
@@ -1154,19 +1005,6 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2026-12-27@le
- tsdoitdallas.com
-DTSTAMP:20261227T140000Z
-DTSTART:20261227T140000Z
-DTEND:20261227T170000Z
-SUMMARY:Christmas Tree Recycling
-LOCATION:1454 E. First St. · Prosper
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=christmas-tree-recycling%
- 7C1454-e-first-st-prosper%7C08-00-am
-DESCRIPTION:Runs Dec 26 – Jan 12. — More: https://letsdoitdallas.com/th
- ings-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-tree-recycling-tree-drop-off|7701-smithfield-road-north-richl
  and-hills|08-00-am-2026-12-27@letsdoitdallas.com
 DTSTAMP:20261227T140000Z
@@ -1181,22 +1019,6 @@ DESCRIPTION:Runs Dec 26 – Jan 3. The City of North Richland Hills and Rep
  ts starting Dec. 26. December 26\, 2026 - January 3\, 2027 08:00 AM - 12:0
  0 PM 7701 Smithfield RoadNorth Richland Hills\, TX 76182 https://www.nrhtx
   — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:super-smash-bros-holiday-tournament|grapevine|01-00-pm-2026-12-27@letsd
- oitdallas.com
-DTSTAMP:20261227T190000Z
-DTSTART:20261227T190000Z
-DTEND:20261227T220000Z
-SUMMARY:Super Smash Bros Holiday Tournament
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=super-smash-bros-holiday-
- tournament%7Cgrapevine%7C01-00-pm
-DESCRIPTION:This Sunday\, join us at the Esports Academy for our monthly Su
- per Smash Bros tournament! Test your skills against local players for a ch
- ance to win prizes and earn bragging rights. Participants will be grouped 
- into age divisions based on the number of entries and their ages\, ensu 
- — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-christmas-carol|wyly-theatre-dallas|2-00-pm-2026-12-27@letsdoitdallas
@@ -1340,19 +1162,6 @@ DESCRIPTION:Runs Nov 27 – Dec 27. Embark on a magical Christmas Eve adven
   More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2026-12-28@le
- tsdoitdallas.com
-DTSTAMP:20261228T140000Z
-DTSTART:20261228T140000Z
-DTEND:20261228T170000Z
-SUMMARY:Christmas Tree Recycling
-LOCATION:1454 E. First St. · Prosper
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=christmas-tree-recycling%
- 7C1454-e-first-st-prosper%7C08-00-am
-DESCRIPTION:Runs Dec 26 – Jan 12. — More: https://letsdoitdallas.com/th
- ings-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-tree-recycling-tree-drop-off|7701-smithfield-road-north-richl
  and-hills|08-00-am-2026-12-28@letsdoitdallas.com
 DTSTAMP:20261228T140000Z
@@ -1418,19 +1227,6 @@ DESCRIPTION:Runs Dec 16 – Jan 3. In Fort Worth\, Texas\, the Gift of Ligh
  onder. Cruise the two-mile course past 3 million twinkling lights\, glowin
  g tunnels\, and festive displays under the Texas stars. Roll down the wind
  ows — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2026-12-29@le
- tsdoitdallas.com
-DTSTAMP:20261229T140000Z
-DTSTART:20261229T140000Z
-DTEND:20261229T170000Z
-SUMMARY:Christmas Tree Recycling
-LOCATION:1454 E. First St. · Prosper
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=christmas-tree-recycling%
- 7C1454-e-first-st-prosper%7C08-00-am
-DESCRIPTION:Runs Dec 26 – Jan 12. — More: https://letsdoitdallas.com/th
- ings-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-tree-recycling-tree-drop-off|7701-smithfield-road-north-richl
@@ -1500,19 +1296,6 @@ DESCRIPTION:Runs Dec 16 – Jan 3. In Fort Worth\, Texas\, the Gift of Ligh
  ows — More: https://letsdoitdallas.com/things-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2026-12-30@le
- tsdoitdallas.com
-DTSTAMP:20261230T140000Z
-DTSTART:20261230T140000Z
-DTEND:20261230T170000Z
-SUMMARY:Christmas Tree Recycling
-LOCATION:1454 E. First St. · Prosper
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=christmas-tree-recycling%
- 7C1454-e-first-st-prosper%7C08-00-am
-DESCRIPTION:Runs Dec 26 – Jan 12. — More: https://letsdoitdallas.com/th
- ings-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-tree-recycling-tree-drop-off|7701-smithfield-road-north-richl
  and-hills|08-00-am-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261230T140000Z
@@ -1578,19 +1361,6 @@ DESCRIPTION:Runs Dec 16 – Jan 3. In Fort Worth\, Texas\, the Gift of Ligh
  onder. Cruise the two-mile course past 3 million twinkling lights\, glowin
  g tunnels\, and festive displays under the Texas stars. Roll down the wind
  ows — More: https://letsdoitdallas.com/things-to-do/christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2026-12-31@le
- tsdoitdallas.com
-DTSTAMP:20261231T140000Z
-DTSTART:20261231T140000Z
-DTEND:20261231T170000Z
-SUMMARY:Christmas Tree Recycling
-LOCATION:1454 E. First St. · Prosper
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=christmas-tree-recycling%
- 7C1454-e-first-st-prosper%7C08-00-am
-DESCRIPTION:Runs Dec 26 – Jan 12. — More: https://letsdoitdallas.com/th
- ings-to-do/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-tree-recycling-tree-drop-off|7701-smithfield-road-north-richl

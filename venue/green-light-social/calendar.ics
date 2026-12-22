@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Green Light Social — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Green Light Social.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:deck-the-halls-with-house-5th-annual-holiday-party|green-light-social-2
+ 625-floyd-st-dallas|10-00-pm-2-00-am-2026-12-25@letsdoitdallas.com
+DTSTAMP:20261226T040000Z
+DTSTART:20261226T040000Z
+DTEND:20261226T070000Z
+SUMMARY:Deck the Halls With House — 5th Annual Holiday Party
+LOCATION:Green Light Social · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-25&e=deck-the-halls-with-house
+ -5th-annual-holiday-party%7Cgreen-light-social-2625-floyd-st-dallas%7C10-0
+ 0-pm-2-00-am
+DESCRIPTION:A Christmas-night house music party on the Ruby Room\, Green Li
+ ght Social's rooftop lounge\, with sets from JOHNBOY\, 2COOKEDCREW\, MALA 
+ FAMA and WHAT'S LEFT. Free with RSVP\; 21+. — More: https://letsdoitdall
+ as.com/venue/green-light-social/
+END:VEVENT
+BEGIN:VEVENT
+UID:sunset-sessions-peace-control|green-light-social-2625-floyd-st-dallas|4
+ -00-pm-2-00-am-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270117T220000Z
+DTSTART:20270117T220000Z
+DTEND:20270118T010000Z
+SUMMARY:Sunset Sessions: Peace Control
+LOCATION:Green Light Social · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=sunset-sessions-peace-con
+ trol%7Cgreen-light-social-2625-floyd-st-dallas%7C4-00-pm-2-00-am
+DESCRIPTION:Next Level presents Sunset Sessions in the Ruby Room\, Green Li
+ ght Social's rooftop lounge\, 4 PM to 2 AM. Peace Control with Habeeb\, Dr
+ ako B2B Cian\, Castlenova\, Siki\, Lips and Paul. Free with RSVP\, 21+. Fo
+ od and drinks available. — More: https://letsdoitdallas.com/venue/green-
+ light-social/
+END:VEVENT
+BEGIN:VEVENT
+UID:sunset-sessions-mlk-monday-pop-up-no-mads-takeover|green-light-social-2
+ 625-floyd-st-dallas|10-00-pm-2-00-am-2027-01-18@letsdoitdallas.com
+DTSTAMP:20270119T040000Z
+DTSTART:20270119T040000Z
+DTEND:20270119T070000Z
+SUMMARY:Sunset Sessions: MLK Monday Pop-Up — No Mads Takeover
+LOCATION:Green Light Social · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-18&e=sunset-sessions-mlk-monda
+ y-pop-up-no-mads-takeover%7Cgreen-light-social-2625-floyd-st-dallas%7C10-0
+ 0-pm-2-00-am
+DESCRIPTION:Next Level presents an MLK Monday pop-up of Sunset Sessions in 
+ the Ruby Room\, Green Light Social's rooftop lounge\, 10 PM to 2 AM. The N
+ o Mads Takeover features SOAR\, Hector Rios and Patrick Andrews. Free with
+  RSVP\, 21+. — More: https://letsdoitdallas.com/venue/green-light-social
+ /
+END:VEVENT
+END:VCALENDAR

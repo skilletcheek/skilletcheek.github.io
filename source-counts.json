@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "ticketmaster": 305,
+  "ticketmaster": 300,
   "seatgeek": 299,
   "tribe_rest": 258,
   "ics_feeds": 26,
-  "civicplus": 337,
+  "civicplus": 114,
   "prekindle": 27,
   "singles_pages": 2,
   "club_pages": 12,
@@ -23,34 +23,11 @@
   "club_pages (CTRL Room)": 10,
   "club_pages (Candleroom)": 2
  },
- "alarms": [],
+ "alarms": [
+  "civicplus: 12 of 19 city feeds did not parse (12 fetch) \u2014 the cities' sites did not answer (twice) -- check whether CivicPlus is down before changing code",
+  "civicplus: 350 -> 114 (below 50% of its 14-run baseline)"
+ ],
  "history": [
-  {
-   "date": "2026-12-16",
-   "counts": {
-    "ticketmaster": 344,
-    "seatgeek": 299,
-    "tribe_rest": 301,
-    "ics_feeds": 26,
-    "civicplus": 365,
-    "prekindle": 35,
-    "singles_pages": 0,
-    "club_pages": 14,
-    "do214": 0,
-    "dallasites101": 22,
-    "seated": 1,
-    "tribe_rest (whatsupfortworth.com)": 278,
-    "tribe_rest (lostoakwinery.com)": 23,
-    "ics_feeds (whatsupfortworth.com)": 26,
-    "ics_feeds (calendar.unt.edu)": 0,
-    "prekindle (Granada Theater)": 13,
-    "prekindle (The Kessler Theater)": 7,
-    "prekindle (Poor David's Pub)": 13,
-    "prekindle (Trees)": 2,
-    "club_pages (CTRL Room)": 11,
-    "club_pages (Candleroom)": 3
-   }
-  },
   {
    "date": "2026-12-16",
    "counts": {
@@ -379,6 +356,32 @@
     "tribe_rest": 258,
     "ics_feeds": 26,
     "civicplus": 337,
+    "prekindle": 27,
+    "singles_pages": 2,
+    "club_pages": 12,
+    "do214": 0,
+    "dallasites101": 25,
+    "seated": 0,
+    "tribe_rest (whatsupfortworth.com)": 233,
+    "tribe_rest (lostoakwinery.com)": 25,
+    "ics_feeds (whatsupfortworth.com)": 26,
+    "ics_feeds (calendar.unt.edu)": 0,
+    "prekindle (Granada Theater)": 13,
+    "prekindle (The Kessler Theater)": 3,
+    "prekindle (Poor David's Pub)": 9,
+    "prekindle (Trees)": 2,
+    "club_pages (CTRL Room)": 10,
+    "club_pages (Candleroom)": 2
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "counts": {
+    "ticketmaster": 300,
+    "seatgeek": 299,
+    "tribe_rest": 258,
+    "ics_feeds": 26,
+    "civicplus": 114,
     "prekindle": 27,
     "singles_pages": 2,
     "club_pages": 12,
