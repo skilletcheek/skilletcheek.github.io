@@ -134,6 +134,26 @@ def test_seasonal_words():
                    ev("New Years Eve!", "Trees, Dallas", "10:00 PM"))), 1)
 
 
+def test_dates_in_titles():
+    print("a date written into a title is not a shared word (2026-12-22)")
+    ctrl = "CTRL Room, Dallas"
+    check("12.26.26 and 1.15.27 are dropped from the key",
+          (F._norm_name("Zillamatic at CTRL Room 12.26.26"), F._norm_name("CFCF & Doss at Tree Haus 1.15.27")),
+          ("zillamatic at ctrl room", "cfcf and doss at tree haus"))
+    check("slash dates too, with or without a year",
+          (F._norm_name("Comedy Night 12/26"), F._norm_name("Comedy Night 12/26/2026")),
+          ("comedy night", "comedy night"))
+    check("numbers that are not dates stay",
+          (F._norm_name("Super Bowl 60"), F._norm_name("Version 7.5 Launch"), F._norm_name("Studio 54 Night")),
+          ("super bowl 60", "version 7 5 launch", "studio 54 night"))
+    check("two different shows named for the same date, one reported venue -> two",
+          len(F.dedupe([ev("Habibi House at Tree Haus 12.26.26", ctrl, "10:00 PM", "2026-12-26"),
+                        ev("Zillamatic at CTRL Room 12.26.26", ctrl, "10:00 PM", "2026-12-26")])), 2)
+    check("the same show worded with and without the date -> one",
+          len(F.dedupe([ev("Zillamatic at CTRL Room 12.26.26", ctrl, "10:00 PM", "2026-12-26"),
+                        ev("Zillamatic at CTRL Room", ctrl, "10:00 PM", "2026-12-26")])), 1)
+
+
 def test_venueless_listing():
     print("a venue-less copy of a listing (2026-12-15)")
     about = ("The Sounds of the Season concert has become a beloved Southlake family "
@@ -341,7 +361,7 @@ def test_grown_up_programs():
 
 def main():
     for t in (test_identical_title_pass, test_times_and_dates, test_fuzzy_pass_unchanged,
-              test_seasonal_words, test_venueless_listing, test_named_place, test_city_copy, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_not_events, test_grown_up_programs, test_districts):
+              test_seasonal_words, test_dates_in_titles, test_venueless_listing, test_named_place, test_city_copy, test_mojibake, test_refile_category, test_district_city, test_says_free, test_place_from_description, test_season_listing, test_not_events, test_grown_up_programs, test_districts):
         t()
         print()
     if FAILURES:

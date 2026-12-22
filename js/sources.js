@@ -447,6 +447,9 @@ function _sameCityCopy(a, b) {
 function _dedupeKey(name) {
   return (name || "").toLowerCase()
     .replace(/\(.*?\)/g, " ")            // drop parentheticals like (18+)
+    // a date written into the title is the date column again, not a word about
+    // the show -- see _norm_name() in scripts/fetch_events.py
+    .replace(/\b\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b|\b\d{1,2}\/\d{1,2}\b/g, " ")
     .replace(/&/g, " and ")
     .replace(/\b(tickets?|tour|live|concert|presents?|featuring|feat|with special guests?)\b/g, " ")
     .replace(/[^a-z0-9]+/g, " ").trim()

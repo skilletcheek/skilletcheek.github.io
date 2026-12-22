@@ -466,6 +466,19 @@ venue-token equality-or-subset AND start times within 90 minutes.
   else, the exact-minute branch fired 0 times, and Python and the
   `sources.js` loop (run in Chromium) kept the same 1,497 rows. Mirrored as
   `_SEASONAL` / `_titleTokens()` / `_sameEvent()` in `js/sources.js`.
+- **A date written into a title is not a title word, since 2026-12-22.**
+  `_norm_name()` (and `_dedupeKey()` in `js/sources.js`) drop `12.26.26`,
+  `1-15-27` and `12/26` forms before the punctuation is stripped. CTRL Room
+  titles its shows "Zillamatic at CTRL Room 12.26.26", so two different shows
+  the same night shared "12" and "26", and because the club reports one venue
+  name for both rooms (CTRL Room / Tree Haus) that was the whole match: the
+  club's Dec 26 and Jan 15 Zillamatic nights were dropped by dedupe for weeks
+  while its calendar listed them. Only date-shaped runs are removed ("Studio
+  54", "Super Bowl 60", "7.5" stay). Over 1,818 rows (curated + feed + every
+  keyless source) the only row that changed in either layer was the restored
+  Dec 26 show, with 0 orphans. `test_dedupe.py` pins it. Not fixed by this:
+  "CTRL Room NYE" and "Tree Haus NYE" still merge through the seasonal
+  exact-minute rule above, because both rooms report one venue at 9:00 PM.
 - The 90-minute window deliberately keeps a 2 PM matinee separate from the
   8 PM show. Don't collapse it back to a name+date key — that silently ate
   14% of events when `sources.js` did exactly that.

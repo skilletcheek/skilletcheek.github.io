@@ -6523,6 +6523,11 @@ def _norm_name(name: str) -> str:
     js/sources.js so both layers collapse the same near-duplicates."""
     n = (name or "").lower()
     n = re.sub(r"\(.*?\)", " ", n)              # drop parentheticals like (18+)
+    # A date written into the title ("Zillamatic at CTRL Room 12.26.26") is the
+    # date column again, not a word about the show: two different shows named
+    # with the same date shared "12" and "26", and at a venue that reports one
+    # name for two rooms (CTRL Room / Tree Haus) that was enough to drop one.
+    n = re.sub(r"\b\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b|\b\d{1,2}/\d{1,2}\b", " ", n)
     n = n.replace("&", " and ")
     # strip generic show words so "X Tour" and "X" collapse together
     n = re.sub(r"\b(tickets?|tour|live|concert|presents?|featuring|feat|"
