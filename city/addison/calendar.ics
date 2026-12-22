@@ -9,22 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-21@let
- sdoitdallas.com
-DTSTAMP:20261221T230000Z
-DTSTART:20261221T230000Z
-DTEND:20261222T020000Z
-SUMMARY:Vitruvian Lights
-LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=vitruvian-lights%7Cvitruv
- ian-park-addison%7C5-00-pm-11-00-pm
-DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
- o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
- hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
- 70 trees\, creating a festive experience for visitors to enjoy. Guests are
-  — More: https://letsdoitdallas.com/city/addison/
-END:VEVENT
-BEGIN:VEVENT
 UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-22@let
  sdoitdallas.com
 DTSTAMP:20261222T230000Z
@@ -646,6 +630,19 @@ SUMMARY:Esperanza Moses Presents Caliente Comedy
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-17&e=esperanza-moses-presents-
  caliente-comedy%7Caddison-improv-addison%7C6-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/city/addison/
+END:VEVENT
+BEGIN:VEVENT
+UID:yurie-collins|addison-improv-addison|7-30-pm-2027-01-19@letsdoitdallas.
+ com
+DTSTAMP:20270120T013000Z
+DTSTART:20270120T013000Z
+DTEND:20270120T043000Z
+SUMMARY:Yurie Collins
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-19&e=yurie-collins%7Caddison-i
+ mprov-addison%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/city/addison/
 END:VEVENT

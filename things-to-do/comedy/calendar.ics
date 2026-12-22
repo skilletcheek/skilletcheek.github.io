@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
- te-100-fort-worth-76102|8-00-pm-2026-12-21@letsdoitdallas.com
-DTSTAMP:20261222T020000Z
-DTSTART:20261222T020000Z
-DTEND:20261222T050000Z
-SUMMARY:The Big Laugh Open Mic
-LOCATION:Big Laugh Comedy Club – Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=the-big-laugh-open-mic%7C
- big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
- 8-00-pm
-DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
- o get a good laugh?” Look no further because we have the spot for you. T
- he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
- ugh and have a good time. So grab your grandma or your side piece and head
-  — More: https://letsdoitdallas.com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:jasmine-ellis|mic-drop-comedy-plano-plano|7-30-pm-2026-12-22@letsdoitda
  llas.com
 DTSTAMP:20261223T013000Z
@@ -1672,6 +1655,19 @@ DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
   — More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:yurie-collins|addison-improv-addison|7-30-pm-2027-01-19@letsdoitdallas.
+ com
+DTSTAMP:20270120T013000Z
+DTSTART:20270120T013000Z
+DTEND:20270120T043000Z
+SUMMARY:Yurie Collins
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-19&e=yurie-collins%7Caddison-i
+ mprov-addison%7C7-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
  ain-st-suite-100-fort-worth-76102|9-30-pm-2027-01-20@letsdoitdallas.com
 DTSTAMP:20270121T033000Z
@@ -1687,5 +1683,21 @@ DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
  t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
   absolutely addictive\, your new Wednesday night ritual. Expect lightning-
  qu — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:natan-badalov-community-service|dallas-comedy-club-3036-elm-st-dallas|7
+ -00-pm-2027-01-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:Natan Badalov: Community Service
+LOCATION:Dallas Comedy Club
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=natan-badalov-community-s
+ ervice%7Cdallas-comedy-club-3036-elm-st-dallas%7C7-00-pm
+DESCRIPTION:New York comedian Natan Badalov (Adult Swim) brings his stand-u
+ p show Community Service to Dallas Comedy Club's Mainstage Theater: person
+ al stand-up about growing up Bukharian\, Jewish identity and life between 
+ cultures. Doors 6:45 PM. — More: https://letsdoitdallas.com/things-to-do
+ /comedy/
 END:VEVENT
 END:VCALENDAR

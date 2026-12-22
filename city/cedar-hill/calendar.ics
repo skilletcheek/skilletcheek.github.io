@@ -9,30 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|06-00-p
- m-2026-12-21@letsdoitdallas.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261222T000000Z
-DTEND:20261222T030000Z
-SUMMARY:Step Aerobics/Extreme Hip Hop
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=step-aerobics-extreme-hip
- -hop%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:lp-dance-ages-3-7-|310-e-parkerville-road-cedar-hill|07-15-pm-2026-12-2
- 1@letsdoitdallas.com
-DTSTAMP:20261222T011500Z
-DTSTART:20261222T011500Z
-DTEND:20261222T041500Z
-SUMMARY:LP Dance (Ages 3-7)
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=lp-dance-ages-3-7-%7C310-
- e-parkerville-road-cedar-hill%7C07-15-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:storytime-at-the-station|285-uptown-blvd-cedar-hill|10-00-am-2026-12-22
  @letsdoitdallas.com
 DTSTAMP:20261222T160000Z
@@ -529,6 +505,18 @@ SUMMARY:Gentle Toning
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2027-01-04&e=gentle-toning%7C310-e-par
  kerville-road-cedar-hill%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:inferno-volleyball-youth-volleyball-program|310-e-parkerville-road-ceda
+ r-hill|06-00-pm-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T000000Z
+DTEND:20270106T030000Z
+SUMMARY:Inferno Volleyball: Youth Volleyball Program
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=inferno-volleyball-youth-
+ volleyball-program%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

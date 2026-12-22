@@ -10,38 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
- 6011|11-00-am-2026-12-21@letsdoitdallas.com
-DTSTAMP:20261221T170000Z
-DTSTART:20261221T170000Z
-DTEND:20261221T200000Z
-SUMMARY:Texas Christkindl Market
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=texas-christkindl-market%
- 7Cglobe-life-field-734-stadium-drive-arlington-76011%7C11-00-am
-DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026 
- Experience the magic of the holidays at the Texas Christkindl Market! Expe
- rience the magic of the holiday season at the Texas Christkindl Market\, r
- eturning to the North Plaza at Globe Life Field in Arlington\, Texas! Insp
- ire — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|texas-christkindl-market-arlington|7-00-pm-202
- 6-12-21@letsdoitdallas.com
-DTSTAMP:20261222T010000Z
-DTSTART:20261222T010000Z
-DTEND:20261222T040000Z
-SUMMARY:TEXAS CHRISTKINDL MARKET
-LOCATION:Texas Christkindl Market · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=texas-christkindl-market%
- 7Ctexas-christkindl-market-arlington%7C7-00-pm
-DESCRIPTION:Runs Nov 27 – Dec 27. They welcome you to visit the 2026 Texa
- s Christkindl Market. Our market is expanding presenting new vendors\, mor
- e entertainment and FUN! The over 75-year relationship between Arlington a
- nd Sister City\, Bad Königshofen\, inspired the Texas Christkindl Market 
- t — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-cowboys-youth-holiday-camps|at-t-stadium-1-at-t-way-arlington-76
  011|9-00-am-2026-12-22@letsdoitdallas.com
 DTSTAMP:20261222T150000Z
@@ -1083,6 +1051,32 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-owner-s-experience-tour|at-t-stadium-arlington|10-00-am-20
+ 27-01-06@letsdoitdallas.com
+DTSTAMP:20270106T160000Z
+DTSTART:20270106T160000Z
+DTEND:20270106T190000Z
+SUMMARY:AT&T Stadium Owner's Experience Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-06&e=at-t-stadium-owner-s-expe
+ rience-tour%7Cat-t-stadium-arlington%7C10-00-am
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-owner-s-experience-tour|at-t-stadium-arlington|12-00-pm-20
+ 27-01-06@letsdoitdallas.com
+DTSTAMP:20270106T180000Z
+DTSTART:20270106T180000Z
+DTEND:20270106T210000Z
+SUMMARY:AT&T Stadium Owner's Experience Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-06&e=at-t-stadium-owner-s-expe
+ rience-tour%7Cat-t-stadium-arlington%7C12-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-06@let
  sdoitdallas.com
 DTSTAMP:20270106T230000Z
@@ -1354,5 +1348,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=haha-davis%7Carlington-im
  prov-arlington%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-20@let
+ sdoitdallas.com
+DTSTAMP:20270120T230000Z
+DTSTART:20270120T230000Z
+DTEND:20270121T020000Z
+SUMMARY:Arcade Game Key
+LOCATION:Black Dog Retro Arcade · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=arcade-game-key%7Cblack-d
+ og-retro-arcade-arlington%7C5-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/arlington/
 END:VEVENT
 END:VCALENDAR

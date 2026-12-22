@@ -10,37 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|2-00-pm-3-00-pm-2026-12-21@letsdoitdalla
- s.com
-DTSTAMP:20261221T200000Z
-DTSTART:20261221T200000Z
-DTEND:20261221T230000Z
-SUMMARY:"A Very Merry Circus"
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=-a-very-merry-circus-%7Cm
- ckinney%7C2-00-pm-3-00-pm
-DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
- agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
- oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
- king aerial performances\, playful clowns\, comedy\, and festive surprises
- \, — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-21@letsdoitdallas.com
-DTSTAMP:20261222T010000Z
-DTSTART:20261222T010000Z
-DTEND:20261222T040000Z
-SUMMARY:A Very Stix Christmas
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-21&e=a-very-stix-christmas%7Cm
- ckinney%7C7-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
- ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
- th festive events throughout the holiday season. Enjoy Pictures with Santa
- \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
- ight — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:wobblers-walkers-10-20-months-|6861-w-eldorado-parkway-mckinney|10-30-a
  m-2026-12-22@letsdoitdallas.com
 DTSTAMP:20261222T163000Z
@@ -141,20 +110,19 @@ URL:https://letsdoitdallas.com/?date=2026-12-22&e=night-sky-tour-all-ages-%
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|6-00-pm-7-00-pm-2026-12-22@letsdoitdalla
- s.com
-DTSTAMP:20261223T000000Z
-DTSTART:20261223T000000Z
-DTEND:20261223T030000Z
-SUMMARY:"A Very Merry Circus"
+UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-22@letsdoitdallas.com
+DTSTAMP:20261223T010000Z
+DTSTART:20261223T010000Z
+DTEND:20261223T040000Z
+SUMMARY:A Very Stix Christmas
 LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=-a-very-merry-circus-%7Cm
- ckinney%7C6-00-pm-7-00-pm
-DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
- agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
- oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
- king aerial performances\, playful clowns\, comedy\, and festive surprises
- \, — More: https://letsdoitdallas.com/district/mckinney/
+URL:https://letsdoitdallas.com/?date=2026-12-22&e=a-very-stix-christmas%7Cm
+ ckinney%7C7-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
+ ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
+ th festive events throughout the holiday season. Enjoy Pictures with Santa
+ \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
+ ight — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2026-12-23@letsdoitdallas.
@@ -1036,6 +1004,90 @@ SUMMARY:Psychedelic Mixtape (Teens and Adults)
 LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-04&e=psychedelic-mixtape-teens
  -and-adults-%7C101-e-hunt-st-mckinney%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-16-months-3-years-|101-e-hunt-st-mckinney|10-30-am-2027-01
+ -05@letsdoitdallas.com
+DTSTAMP:20270105T163000Z
+DTSTART:20270105T163000Z
+DTEND:20270105T193000Z
+SUMMARY:Toddler Time (16 Months-3 Years)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=toddler-time-16-months-3-
+ years-%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:wobblers-walkers-10-20-months-|6861-w-eldorado-parkway-mckinney|10-30-a
+ m-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270105T163000Z
+DTSTART:20270105T163000Z
+DTEND:20270105T193000Z
+SUMMARY:Wobblers & Walkers (10-20 Months)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=wobblers-walkers-10-20-mo
+ nths-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:music-movement-storytime-3-5-years-|6861-w-eldorado-pkwy-mckinney|11-30
+ -am-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270105T173000Z
+DTSTART:20270105T173000Z
+DTEND:20270105T203000Z
+SUMMARY:Music & Movement Storytime (3-5 Years)
+LOCATION:6861 W. Eldorado Pkwy. · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=music-movement-storytime-
+ 3-5-years-%7C6861-w-eldorado-pkwy-mckinney%7C11-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01
+ -05@letsdoitdallas.com
+DTSTAMP:20270105T183000Z
+DTSTART:20270105T183000Z
+DTEND:20270105T213000Z
+SUMMARY:Secret Lives of Stars (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=secret-lives-of-stars-all
+ -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:history-of-astronomy|101-e-hunt-st-mckinney|04-00-pm-2027-01-05@letsdoi
+ tdallas.com
+DTSTAMP:20270105T220000Z
+DTSTART:20270105T220000Z
+DTEND:20270106T010000Z
+SUMMARY:History of Astronomy
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=history-of-astronomy%7C10
+ 1-e-hunt-st-mckinney%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:mad-science-k-5th-grade-|6861-w-eldorado-pkwy-mckinney|04-30-pm-2027-01
+ -05@letsdoitdallas.com
+DTSTAMP:20270105T223000Z
+DTSTART:20270105T223000Z
+DTEND:20270106T013000Z
+SUMMARY:Mad Science (K-5th Grade)
+LOCATION:6861 W. Eldorado Pkwy. · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=mad-science-k-5th-grade-%
+ 7C6861-w-eldorado-pkwy-mckinney%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:skill-stack-6th-12th-grade-|101-e-hunt-st-mckinney|04-30-pm-2027-01-05@
+ letsdoitdallas.com
+DTSTAMP:20270105T223000Z
+DTSTART:20270105T223000Z
+DTEND:20270106T013000Z
+SUMMARY:Skill Stack (6th-12th Grade)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=skill-stack-6th-12th-grad
+ e-%7C101-e-hunt-st-mckinney%7C04-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 END:VCALENDAR
