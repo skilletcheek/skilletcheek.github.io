@@ -522,6 +522,13 @@ def test_club_pages():
     check("ignore_age: the markup's 18+ default is not published",
           [bool(r.get("description")) for r in rows], [False, False])
     reset()
+    rows = _with_feeds({"club_pages": [{"url": "https://club.test/", "venue": "Club",
+                                        "ignore_age": True, "age": 21,
+                                        "age_skip_titles": ["friends 1"]}]},
+                       {"https://club.test/": _club_page(2)}, F.fetch_club_pages)
+    check("age: the hand-set age is published, except for age_skip_titles",
+          [r.get("description") or None for r in rows], ["Ages 21+.", None])
+    reset()
     rows = _club(_club_page(6, when="2026-10-10 22:00"))
     check("a start the parser cannot read is a fault and alarms",
           (len(rows), len(F._SOURCE_FAULTS)), (0, 1))

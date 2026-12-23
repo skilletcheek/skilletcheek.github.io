@@ -1526,6 +1526,12 @@ def fetch_club_pages(start, end):
                 r"(\d+)-$", _club_attr(block, "typicalAgeRange") or "")
             if age:
                 desc = f"{desc} Ages {age.group(1)}+." if desc else f"Ages {age.group(1)}+."
+            elif p.get("age") and not any(
+                    t.lower() in _html.unescape(nm.group(1)).lower()
+                    for t in p.get("age_skip_titles", [])):
+                # `age` is a hand-checked policy for the whole club; shows
+                # whose ticket page states no age are listed in age_skip_titles.
+                desc = f"{desc} Ages {p['age']}+." if desc else f"Ages {p['age']}+."
             org = block.split('itemprop="organizer"', 1)
             organizer = None
             if len(org) == 2:
