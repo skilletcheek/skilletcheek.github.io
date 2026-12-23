@@ -10,50 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-bach-society-presents-handel-s-messiah|dallas-symphony-orchestra
- -at-meyerson-symphony-center-dallas|7-00-pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261223T010000Z
-DTSTART:20261223T010000Z
-DTEND:20261223T040000Z
-SUMMARY:Dallas Bach Society presents  Handel's Messiah
-LOCATION:Dallas Symphony Orchestra at Meyerson Symphony Center
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=dallas-bach-society-prese
- nts-handel-s-messiah%7Cdallas-symphony-orchestra-at-meyerson-symphony-cent
- er-dallas%7C7-00-pm
-DESCRIPTION:Their annual performance in the Meyerson Symphony Center\, with
-  the Dallas Bach Orchestra and Chorus\, under the direction of Artistic Di
- rector James Richman\, with soloists Taylor Fenner\, Soprano\, Dann Coakwe
- ll\, Tenor\, David Grogan\, Bass\, and introducing Megan Esther Grey\, mez
- zo-so — More: https://letsdoitdallas.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
-UID:hunxho-2night-only-tour|house-of-blues-dallas-dallas|7-00-pm-2026-12-22
- @letsdoitdallas.com
-DTSTAMP:20261223T010000Z
-DTSTART:20261223T010000Z
-DTEND:20261223T040000Z
-SUMMARY:Hunxho - 2Night Only Tour
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=hunxho-2night-only-tour%7
- Chouse-of-blues-dallas-dallas%7C7-00-pm
-DESCRIPTION:Hip-Hop/Rap event via Ticketmaster. — More: https://letsdoitd
- allas.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
-UID:-2-dollar-tuesdays-live-at-tulips-ftw|tulips-ftw-112-saint-louis-avenue
- -fort-worth-76104|8-00-pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261223T020000Z
-DTSTART:20261223T020000Z
-DTEND:20261223T050000Z
-SUMMARY:$2 Dollar Tuesdays Live at Tulips FTW
-LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=-2-dollar-tuesdays-live-a
- t-tulips-ftw%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C8-00-p
- m
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/things-to-do
- /live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:steve-helms-|-4th-wednesday|magnolia-motor-lounge-3803-southwest-blvd-f
  ort-worth-76116|7-00-pm-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261224T010000Z
@@ -1631,5 +1587,44 @@ URL:https://letsdoitdallas.com/?date=2027-01-21&e=fox-n-vead-playing-the-ga
 DESCRIPTION:Fox N’ Vead: Playing The Game Tour Support: Logan JahnkeDoors
  : 8pmShow: 9pm EVENT DETAILSWe offer se — More: https://letsdoitdallas.c
  om/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:jonny-burke-returns|poor-david-s-pub-dallas|doors-see-listing-2027-01-2
+ 2@letsdoitdallas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Jonny Burke Returns
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=jonny-burke-returns%7Cpoo
+ r-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:monte-montgomery-and-eric-tessmer|granada-theater-lower-greenville-dall
+ as|doors-see-listing-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Monte Montgomery and Eric Tessmer
+LOCATION:Granada Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=monte-montgomery-and-eric
+ -tessmer%7Cgranada-theater-lower-greenville-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
+ hings-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:road-to-grimefest-ft-riot-ten-b2b-phaseone-|-dallas|trees-dallas|doors-
+ see-listing-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:ROAD TO GRIMEFEST Ft. Riot Ten B2B PhaseOne | Dallas
+LOCATION:Trees · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=road-to-grimefest-ft-riot
+ -ten-b2b-phaseone-%7C-dallas%7Ctrees-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/things-to-d
+ o/live-music/
 END:VEVENT
 END:VCALENDAR

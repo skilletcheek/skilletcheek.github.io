@@ -11,22 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
- details-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Winter WTF Land: Deep Ellum Holiday Lights Stroll
-LOCATION:Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=winter-wtf-land-deep-ellu
- m-holiday-lights-stroll%7Cdeep-ellum-dallas%7Csee-details
-DESCRIPTION:What the festive?! Nineteen Deep Ellum businesses are decking t
- heir storefronts for a free\, self-guided holiday lights stroll. Start any
- where\, follow the walking map for stops and hours\, and vote for the disp
- lay that makes you do a double take. Runs Dec 10 – 24\; voting closes De
- c — More: https://letsdoitdallas.com/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
-UID:winter-wtf-land-deep-ellum-holiday-lights-stroll|deep-ellum-dallas|see-
  details-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
@@ -185,5 +169,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=koffin-kats-the-last-gang
  -starving-wolves%7Cthree-links-deep-ellum-dallas%7C8-00-pm
 DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:road-to-grimefest-ft-riot-ten-b2b-phaseone-|-dallas|trees-dallas|doors-
+ see-listing-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:ROAD TO GRIMEFEST Ft. Riot Ten B2B PhaseOne | Dallas
+LOCATION:Trees · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=road-to-grimefest-ft-riot
+ -ten-b2b-phaseone-%7C-dallas%7Ctrees-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
+ ep-ellum/
 END:VEVENT
 END:VCALENDAR

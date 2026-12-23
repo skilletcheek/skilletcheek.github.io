@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-22@letsd
- oitdallas.com
-DTSTAMP:20261222T233000Z
-DTSTART:20261222T233000Z
-DTEND:20261223T023000Z
-SUMMARY:The Light Park Frisco 2026
-LOCATION:Riders Field · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=the-light-park-frisco-202
- 6%7Criders-field-frisco%7C5-30-pm
-DESCRIPTION:Runs Nov 6 – Jan 3. Experience dazzling lights synced to the 
- rhythm of holiday tunes all from the comfort of your vehicle. Enjoy option
- al tasty treats and beverages\, and get ready to be in awe with the whole 
- family! — More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-23@letsd
  oitdallas.com
 DTSTAMP:20261223T233000Z
@@ -136,6 +121,17 @@ URL:https://letsdoitdallas.com/?date=2026-12-28&e=texas-legends-vs-stockton
  -kings%7Cfifth-third-arena-frisco%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:bowling|frisco|01-00-pm-2026-12-29@letsdoitdallas.com
+DTSTAMP:20261229T190000Z
+DTSTART:20261229T190000Z
+DTEND:20261229T220000Z
+SUMMARY:Bowling
+LOCATION:Frisco
+URL:https://letsdoitdallas.com/?date=2026-12-29&e=bowling%7Cfrisco%7C01-00-
+ pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-29@letsd
@@ -265,6 +261,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-04&e=seedball-shindig-with-the
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:bowling|frisco|01-00-pm-2027-01-05@letsdoitdallas.com
+DTSTAMP:20270105T190000Z
+DTSTART:20270105T190000Z
+DTEND:20270105T220000Z
+SUMMARY:Bowling
+LOCATION:Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=bowling%7Cfrisco%7C01-00-
+ pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-pulse-volleyball-vs-atlanta-vibe|fifth-third-arena-frisco|7-00-p
  m-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T010000Z
@@ -341,5 +348,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-18&e=texas-legends-vs-oklahoma
  -city-blue%7Cfifth-third-arena-frisco%7C3-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-city-storm-vs-des-moines-buccaneers|comerica-center-frisco|7-05-pm-
+ 2027-01-20@letsdoitdallas.com
+DTSTAMP:20270121T010500Z
+DTSTART:20270121T010500Z
+DTEND:20270121T040500Z
+SUMMARY:Tri-City Storm vs. Des Moines Buccaneers
+LOCATION:Comerica Center · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=tri-city-storm-vs-des-moi
+ nes-buccaneers%7Ccomerica-center-frisco%7C7-05-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/frisco/
 END:VEVENT
 END:VCALENDAR

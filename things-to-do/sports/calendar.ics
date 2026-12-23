@@ -11,81 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T140000Z
-DTSTART:20261222T140000Z
-DTEND:20261222T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:legacy-of-the-longhorn-12-22|cowtown-coliseum-121-east-exchange-avenue-
- fort-worth-76164|12-30-pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261222T183000Z
-DTSTART:20261222T183000Z
-DTEND:20261222T213000Z
-SUMMARY:Legacy of the Longhorn 12/22
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=legacy-of-the-longhorn-12
- -22%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C12-30-p
- m
-DESCRIPTION:Event Details “ Where the World Meets the West\, Cowtown Coli
- seum welcomes its newest show\, Legacy of the Longhorn\, beginning at 12:3
- 0 PM\, Monday – Thursday. In partnership with the Fort Worth Herd\, this
-  exciting new production celebrates the grit\, tradition\, and spirit of t
- he Ame — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-stars-vs-calgary-flames|american-airlines-center-dallas|7-00-pm-
- 2026-12-22@letsdoitdallas.com
-DTSTAMP:20261223T010000Z
-DTSTART:20261223T010000Z
-DTEND:20261223T040000Z
-SUMMARY:Dallas Stars vs. Calgary Flames
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=dallas-stars-vs-calgary-f
- lames%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:tcu-horned-frogs-mens-basketball-vs-houston-christian-huskies-mens-bask
- etball|ed-and-rae-schollmaier-arena-fort-worth|7-00-pm-2026-12-22@letsdoit
- dallas.com
-DTSTAMP:20261223T010000Z
-DTSTART:20261223T010000Z
-DTEND:20261223T040000Z
-SUMMARY:TCU Horned Frogs Mens Basketball vs. Houston Christian Huskies Mens
-  Basketball
-LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=tcu-horned-frogs-mens-bas
- ketball-vs-houston-christian-huskies-mens-basketball%7Ced-and-rae-schollma
- ier-arena-fort-worth%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:smu-mustangs-mens-basketball-vs-oklahoma-sooners-mens-basketball|moody-
- coliseum-dallas|7-30-pm-2026-12-22@letsdoitdallas.com
-DTSTAMP:20261223T013000Z
-DTSTART:20261223T013000Z
-DTEND:20261223T043000Z
-SUMMARY:SMU Mustangs Mens Basketball vs. Oklahoma Sooners Mens Basketball
-LOCATION:Moody Coliseum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-22&e=smu-mustangs-mens-basketb
- all-vs-oklahoma-sooners-mens-basketball%7Cmoody-coliseum-dallas%7C7-30-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
  -2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T140000Z
 DTSTART:20261223T140000Z
@@ -291,6 +216,22 @@ DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
  the city. With pickup games\, tournaments\, training sessions\, events\, a
  nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
  hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:super-smash-bros-holiday-tournament|grapevine|01-00-pm-2026-12-27@letsd
+ oitdallas.com
+DTSTAMP:20261227T190000Z
+DTSTART:20261227T190000Z
+DTEND:20261227T220000Z
+SUMMARY:Super Smash Bros Holiday Tournament
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2026-12-27&e=super-smash-bros-holiday-
+ tournament%7Cgrapevine%7C01-00-pm
+DESCRIPTION:This Sunday\, join us at the Esports Academy for our monthly Su
+ per Smash Bros tournament! Test your skills against local players for a ch
+ ance to win prizes and earn bragging rights. Participants will be grouped 
+ into age divisions based on the number of entries and their ages\, ensu 
+ — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
@@ -1334,6 +1275,32 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:tri-city-storm-vs-des-moines-buccaneers|comerica-center-frisco|7-05-pm-
+ 2027-01-20@letsdoitdallas.com
+DTSTAMP:20270121T010500Z
+DTSTART:20270121T010500Z
+DTEND:20270121T040500Z
+SUMMARY:Tri-City Storm vs. Des Moines Buccaneers
+LOCATION:Comerica Center · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=tri-city-storm-vs-des-moi
+ nes-buccaneers%7Ccomerica-center-frisco%7C7-05-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-bulls-night-out|ariat-arena-fort-worth|7-30-pm-2027-01-20@letsdoi
+ tdallas.com
+DTSTAMP:20270121T013000Z
+DTSTART:20270121T013000Z
+DTEND:20270121T043000Z
+SUMMARY:FWSSR: Bulls Night Out
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=fwssr-bulls-night-out%7Ca
+ riat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:pbr-stockyards-showcase-1-21|cowtown-coliseum-121-east-exchange-avenue-
  fort-worth-76164|7-30-pm-2027-01-21@letsdoitdallas.com
 DTSTAMP:20270122T013000Z
@@ -1348,5 +1315,17 @@ DESCRIPTION:Event Details Year- round event every THURSDAY night! PBR STOCK
   of the fastest-growing sports in America into a worldwide phenomenon. Cap
  italizing on the popularity of bull riding around the world\, and the — 
  More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-avalanche|american-airlines-center-2500-victory-ave-dallas-752
+ 19|7-00-pm-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Stars vs. Avalanche
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=stars-vs-avalanche%7Camer
+ ican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR
