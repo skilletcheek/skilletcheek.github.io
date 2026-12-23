@@ -1518,7 +1518,12 @@ def fetch_club_pages(start, end):
             desc = _club_attr(block, "description")
             if desc and desc.strip().lower() == "party event":
                 desc = None
-            age = re.match(r"(\d+)-$", _club_attr(block, "typicalAgeRange") or "")
+            # ignore_age: CTRL Room's template writes typicalAgeRange 18- on
+            # every show (18 of 18 on 2026-12-23) while its ticket pages say
+            # "Must be 21+" (16 of 18 state an age, all 21+), so the markup age
+            # is a default, not a policy. Say nothing rather than 18+.
+            age = None if p.get("ignore_age") else re.match(
+                r"(\d+)-$", _club_attr(block, "typicalAgeRange") or "")
             if age:
                 desc = f"{desc} Ages {age.group(1)}+." if desc else f"Ages {age.group(1)}+."
             org = block.split('itemprop="organizer"', 1)
