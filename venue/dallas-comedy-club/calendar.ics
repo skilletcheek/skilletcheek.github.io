@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dallas Comedy Club — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Dallas Comedy Club.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:peng-dang|dallas-comedy-club-3036-elm-st-dallas|6-00-pm-2026-12-26@lets
+ doitdallas.com
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T000000Z
+DTEND:20261227T030000Z
+SUMMARY:Peng Dang
+LOCATION:Dallas Comedy Club
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=peng-dang%7Cdallas-comedy
+ -club-3036-elm-st-dallas%7C6-00-pm
+DESCRIPTION:Peng Dang headlines Dallas Comedy Club in Deep Ellum on Saturda
+ y\, December 26. Two shows\, 6:00 PM and 8:00 PM\; this is the 6:00 PM sho
+ w. Arun Rama features on both shows. Tickets from $25\; promo code HOLIDAY
+  takes $10 off\, $15 before fees. — More: https://letsdoitdallas.com/ven
+ ue/dallas-comedy-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:peng-dang|dallas-comedy-club-3036-elm-st-dallas|8-00-pm-2026-12-26@lets
+ doitdallas.com
+DTSTAMP:20261227T020000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T050000Z
+SUMMARY:Peng Dang
+LOCATION:Dallas Comedy Club
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=peng-dang%7Cdallas-comedy
+ -club-3036-elm-st-dallas%7C8-00-pm
+DESCRIPTION:Peng Dang headlines Dallas Comedy Club in Deep Ellum on Saturda
+ y\, December 26. Two shows\, 6:00 PM and 8:00 PM\; this is the 8:00 PM sho
+ w. Arun Rama features on both shows. Tickets from $25\; promo code HOLIDAY
+  takes $10 off\, $15 before fees. — More: https://letsdoitdallas.com/ven
+ ue/dallas-comedy-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:natan-badalov-community-service|dallas-comedy-club-3036-elm-st-dallas|7
+ -00-pm-2027-01-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:Natan Badalov: Community Service
+LOCATION:Dallas Comedy Club
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=natan-badalov-community-s
+ ervice%7Cdallas-comedy-club-3036-elm-st-dallas%7C7-00-pm
+DESCRIPTION:New York comedian Natan Badalov (Adult Swim) brings his stand-u
+ p show Community Service to Dallas Comedy Club's Mainstage Theater: person
+ al stand-up about growing up Bukharian\, Jewish identity and life between 
+ cultures. Doors 6:45 PM. — More: https://letsdoitdallas.com/venue/dallas
+ -comedy-club/
+END:VEVENT
+END:VCALENDAR

@@ -63,20 +63,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/granada-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:cumbia-at-granada-w-quimikoz-del-son-los-gran-reyes-cayuga-allstars-smo
- key-mirror|granada-theater-lower-greenville-dallas|doors-see-listing-2027-
- 01-07@letsdoitdallas.com
-DTSTAMP:20270107T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Cumbia at Granada w / Quimikoz Del Son\, Los Gran Reyes\, Cayuga Al
- lstars\, Smokey Mirror
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-07&e=cumbia-at-granada-w-quimi
- koz-del-son-los-gran-reyes-cayuga-allstars-smokey-mirror%7Cgranada-theater
- -lower-greenville-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/v
- enue/granada-theater/
+UID:smoky-mirror|granada-theater-dallas-dallas|7-00-pm-2027-01-07@letsdoitd
+ allas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Smoky Mirror
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=smoky-mirror%7Cgranada-th
+ eater-dallas-dallas%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/granada-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:david-bowie-tribute-thin-white-dukes|granada-theater-lower-greenville-d

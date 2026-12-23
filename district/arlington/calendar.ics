@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|11-00-am-2026-12-23
- @letsdoitdallas.com
-DTSTAMP:20261223T170000Z
-DTSTART:20261223T170000Z
-DTEND:20261223T200000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C11-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-christkindl-market|globe-life-field-734-stadium-drive-arlington-7
  6011|11-00-am-2026-12-23@letsdoitdallas.com
 DTSTAMP:20261223T170000Z
@@ -39,28 +26,15 @@ DESCRIPTION:Friday\, November 20\, 2026 – Wednesday\, December 23\, 2026
  ire — More: https://letsdoitdallas.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|1-00-pm-2026-12-23@
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2026-12-23@
  letsdoitdallas.com
-DTSTAMP:20261223T190000Z
-DTSTART:20261223T190000Z
-DTEND:20261223T220000Z
+DTSTAMP:20261223T220000Z
+DTSTART:20261223T220000Z
+DTEND:20261224T010000Z
 SUMMARY:AT&T Stadium VIP Guided Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-23&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C1-00-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|3-00-pm-2026-12-23@
- letsdoitdallas.com
-DTSTAMP:20261223T210000Z
-DTSTART:20261223T210000Z
-DTEND:20261224T000000Z
-SUMMARY:AT&T Stadium VIP Guided Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=at-t-stadium-vip-guided-t
- our%7Cat-t-stadium-arlington%7C3-00-pm
+ our%7Cat-t-stadium-arlington%7C4-00-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
@@ -1069,6 +1043,19 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2027-01-07@
+ letsdoitdallas.com
+DTSTAMP:20270107T220000Z
+DTSTART:20270107T220000Z
+DTEND:20270108T010000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C4-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-07@let
  sdoitdallas.com
 DTSTAMP:20270107T230000Z
@@ -1327,6 +1314,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=haha-davis%7Carlington-im
  prov-arlington%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:conjunto-primavera-mexican-concert-w-regios-360|rio-bravo-arlington-arl
+ ington|10-00-pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270118T040000Z
+DTSTART:20270118T040000Z
+DTEND:20270118T070000Z
+SUMMARY:Conjunto Primavera Mexican Concert w/ Regios 360
+LOCATION:Rio Bravo Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=conjunto-primavera-mexica
+ n-concert-w-regios-360%7Crio-bravo-arlington-arlington%7C10-00-pm
+DESCRIPTION:Fairs & Festivals event via Ticketmaster. — More: https://let
+ sdoitdallas.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-20@let

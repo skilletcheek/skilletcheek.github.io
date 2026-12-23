@@ -825,22 +825,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:cumbia-at-granada-w-quimikoz-del-son-los-gran-reyes-cayuga-allstars-smo
- key-mirror|granada-theater-lower-greenville-dallas|doors-see-listing-2027-
- 01-07@letsdoitdallas.com
-DTSTAMP:20270107T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Cumbia at Granada w / Quimikoz Del Son\, Los Gran Reyes\, Cayuga Al
- lstars\, Smokey Mirror
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-07&e=cumbia-at-granada-w-quimi
- koz-del-son-los-gran-reyes-cayuga-allstars-smokey-mirror%7Cgranada-theater
- -lower-greenville-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
- hings-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:folk-marry-kill|poor-david-s-pub-dallas|doors-see-listing-2027-01-07@le
  tsdoitdallas.com
 DTSTAMP:20270107T000000Z
@@ -854,6 +838,31 @@ DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:candlelight-coldplay-imagine-dragons|irving-arts-center-irving|6-30-pm-
+ 2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T003000Z
+DTSTART:20270108T003000Z
+DTEND:20270108T033000Z
+SUMMARY:Candlelight: Coldplay & Imagine Dragons
+LOCATION:Irving Arts Center
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=candlelight-coldplay-imag
+ ine-dragons%7Cirving-arts-center-irving%7C6-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:tribal-gaze|rubber-gloves-denton|6-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T003000Z
+DTSTART:20270108T003000Z
+DTEND:20270108T033000Z
+SUMMARY:Tribal Gaze
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=tribal-gaze%7Crubber-glov
+ es-denton%7C6-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:big-d-the-kids-table-omnigone|three-links-deep-ellum-dallas|7-00-pm-202
  7-01-07@letsdoitdallas.com
 DTSTAMP:20270108T010000Z
@@ -865,6 +874,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=big-d-the-kids-table-omni
  gone%7Cthree-links-deep-ellum-dallas%7C7-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:smoky-mirror|granada-theater-dallas-dallas|7-00-pm-2027-01-07@letsdoitd
+ allas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Smoky Mirror
+LOCATION:Granada Theater - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=smoky-mirror%7Cgranada-th
+ eater-dallas-dallas%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:perry-wayne-ages-18-|silo-dallas|8-00-pm-2027-01-07@letsdoitdallas.com
@@ -1051,6 +1073,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=red-not-chili-peppers%7Ch
  ouse-of-blues-dallas-dallas%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-trips-by-the-good-night|three-links-deep-ellum-dallas|7-00-pm-2027-
+ 01-09@letsdoitdallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:The Trips\, By The Good Night
+LOCATION:Three Links Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=the-trips-by-the-good-nig
+ ht%7Cthree-links-deep-ellum-dallas%7C7-00-pm
+DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
+ allas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-symphony-orchestra-presents-oops-i-sang-it-again-pop-queens-of-t
@@ -1534,6 +1569,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=club-90s-presents-the-bod
  y-ball-18-event%7Cthe-echo-lounge-music-hall-dallas%7C8-30-pm
 DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:conjunto-primavera-mexican-concert-w-regios-360|rio-bravo-arlington-arl
+ ington|10-00-pm-2027-01-17@letsdoitdallas.com
+DTSTAMP:20270118T040000Z
+DTSTART:20270118T040000Z
+DTEND:20270118T070000Z
+SUMMARY:Conjunto Primavera Mexican Concert w/ Regios 360
+LOCATION:Rio Bravo Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=conjunto-primavera-mexica
+ n-concert-w-regios-360%7Crio-bravo-arlington-arlington%7C10-00-pm
+DESCRIPTION:Fairs & Festivals event via Ticketmaster. — More: https://let
+ sdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
