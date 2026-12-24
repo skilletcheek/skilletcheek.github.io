@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lp-dance-ages-3-7-|310-e-parkerville-road-cedar-hill|07-15-pm-2026-12-2
- 3@letsdoitdallas.com
-DTSTAMP:20261224T011500Z
-DTSTART:20261224T011500Z
-DTEND:20261224T041500Z
-SUMMARY:LP Dance (Ages 3-7)
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=lp-dance-ages-3-7-%7C310-
- e-parkerville-road-cedar-hill%7C07-15-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:chat-youth-empowerment-program|310-e-parkerville-road-cedar-hill|04-00-
  pm-2026-12-24@letsdoitdallas.com
 DTSTAMP:20261224T220000Z
@@ -445,6 +433,30 @@ SUMMARY:Lunch Circuit
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2027-01-06&e=lunch-circuit%7C310-e-par
  kerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:cursive-and-handwriting-workshop|310-e-parkerville-road-cedar-hill|06-0
+ 0-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+SUMMARY:Cursive and Handwriting Workshop
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=cursive-and-handwriting-w
+ orkshop%7C310-e-parkerville-road-cedar-hill%7C06-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:canva-for-kids|310-e-parkerville-road-cedar-hill|07-00-pm-2027-01-07@le
+ tsdoitdallas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Canva for Kids
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=canva-for-kids%7C310-e-pa
+ rkerville-road-cedar-hill%7C07-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

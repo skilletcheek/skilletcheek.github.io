@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:will-holiday-s-grand-ol-christmas-show|house-of-blues-dallas-dallas|5-0
- 0-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T230000Z
-DTSTART:20261223T230000Z
-DTEND:20261224T020000Z
-SUMMARY:Will Holiday's Grand Ol' Christmas Show
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=will-holiday-s-grand-ol-c
- hristmas-show%7Chouse-of-blues-dallas-dallas%7C5-00-pm
-DESCRIPTION:Variety event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/house-of-blues-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:r-b-only-live-dallas-tx|house-of-blues-dallas-dallas|8-00-pm-2027-01-01
  @letsdoitdallas.com
 DTSTAMP:20270102T020000Z
@@ -85,5 +72,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-16&e=who-s-bad%7Chouse-of-blue
  s-dallas-dallas%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/house-of-blues-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:wonho-2027-world-tour-noche|house-of-blues-dallas-dallas|7-00-pm-2027-0
+ 1-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:WONHO 2027 WORLD TOUR : NOCHE
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=wonho-2027-world-tour-noc
+ he%7Chouse-of-blues-dallas-dallas%7C7-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/house-of-blues-dallas/
 END:VEVENT
 END:VCALENDAR

@@ -10,56 +10,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|see-showtimes-2026-12-23@letsdoitdallas.
- com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:"A Very Merry Circus"
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=-a-very-merry-circus-%7Cm
- ckinney%7Csee-showtimes
-DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
- agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
- oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
- king aerial performances\, playful clowns\, comedy\, and festive surprises
- \, — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|04-00-pm-2026-12
- -23@letsdoitdallas.com
-DTSTAMP:20261223T220000Z
-DTSTART:20261223T220000Z
-DTEND:20261224T010000Z
-SUMMARY:Secret Lives of Stars (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=secret-lives-of-stars-all
- -ages-%7C101-e-hunt-st-mckinney%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:kids-art-studio-k-5th-grade-|6861-w-eldorado-parkway-mckinney|04-30-pm-
- 2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T223000Z
-DTSTART:20261223T223000Z
-DTEND:20261224T013000Z
-SUMMARY:Kids Art Studio (K-5th Grade)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=kids-art-studio-k-5th-gra
- de-%7C6861-w-eldorado-parkway-mckinney%7C04-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2026-12-23@let
- sdoitdallas.com
-DTSTAMP:20261223T230000Z
-DTSTART:20261223T230000Z
-DTEND:20261224T020000Z
-SUMMARY:Night Sky Tour (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=night-sky-tour-all-ages-%
- 7C101-e-hunt-st-mckinney%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+UID:christmas-eve-brunch-and-all-day-happy-hour|the-stix-icehouse-mckinney|
+ 11-00-am-2-00-pm-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T170000Z
+DTSTART:20261224T170000Z
+DTEND:20261224T200000Z
+SUMMARY:Christmas Eve Brunch and All-Day Happy Hour
+LOCATION:The Stix Icehouse · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=christmas-eve-brunch-and-
+ all-day-happy-hour%7Cthe-stix-icehouse-mckinney%7C11-00-am-2-00-pm
+DESCRIPTION:Celebrate Christmas Eve at The Stix Icehouse with a festive bru
+ nch from 11 a.m. to 2 p.m. and all-day happy hour. Make time for a relaxed
+  holiday gathering with seasonal food\, drinks\, and the vintage Christmas
+  atmosphere of Tinseltown Tavern! — More: https://letsdoitdallas.com/dis
+ trict/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|1-00-pm-2-00-pm-2026-12-24@letsdoitdalla
@@ -503,6 +467,40 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=night-sky-tour-all-ages-%
  7C101-e-hunt-st-mckinney%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-s-laughing-eve-countdown-to-2027-with-peng-dang|the-comedy-are
+ na-305-e-virginia-st-mckinney|8-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:New Year's Laughing Eve: Countdown to 2027 with Peng Dang
+LOCATION:The Comedy Arena · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-laughing-eve-c
+ ountdown-to-2027-with-peng-dang%7Cthe-comedy-arena-305-e-virginia-st-mckin
+ ney%7C8-00-pm
+DESCRIPTION:The 8:00 PM early celebration of New Year's Laughing Eve at The
+  Comedy Arena: stand-up from Peng Dang\, musical improv from Daniel Shimek
+ \, a champagne toast and an after party. Arun Rama features. There is a 2 
+ item (food or beverage) minimum per person. A 10:30 PM midnight countdo 
+ — More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-s-laughing-eve-countdown-to-2027-with-peng-dang|the-comedy-are
+ na-305-e-virginia-st-mckinney|10-30-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:New Year's Laughing Eve: Countdown to 2027 with Peng Dang
+LOCATION:The Comedy Arena · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-laughing-eve-c
+ ountdown-to-2027-with-peng-dang%7Cthe-comedy-arena-305-e-virginia-st-mckin
+ ney%7C10-30-pm
+DESCRIPTION:The 10:30 PM Midnight Countdown at The Comedy Arena: late-night
+  stand-up from Peng Dang\, followed by a live countdown to midnight\, with
+  a champagne toast and an after party. Arun Rama features. There is a 2 it
+ em (food or beverage) minimum per person. An 8:00 PM early show is also 
+ — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2027-01-01@letsdoitdallas.
@@ -960,6 +958,90 @@ DTEND:20270107T020000Z
 SUMMARY:Night Sky Tour (All Ages)
 LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-06&e=night-sky-tour-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
+ am-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T163000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T193000Z
+SUMMARY:Toddler Time (16 Months-3 Years)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=toddler-time-16-months-3-
+ years-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-explorers-3-5-years-|6861-w-eldorado-parkway-mckinney|11-30-am-2
+ 027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T173000Z
+DTSTART:20270107T173000Z
+DTEND:20270107T203000Z
+SUMMARY:Little Explorers (3-5 Years)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=little-explorers-3-5-year
+ s-%7C6861-w-eldorado-parkway-mckinney%7C11-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01
+ -07@letsdoitdallas.com
+DTSTAMP:20270107T183000Z
+DTSTART:20270107T183000Z
+DTEND:20270107T213000Z
+SUMMARY:Secret Lives of Stars (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=secret-lives-of-stars-all
+ -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:american-mahjong-hour-adults-|6861-w-eldorado-parkway-mckinney|01-00-pm
+ -2027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T190000Z
+DTSTART:20270107T190000Z
+DTEND:20270107T220000Z
+SUMMARY:American Mahjong Hour (Adults)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=american-mahjong-hour-adu
+ lts-%7C6861-w-eldorado-parkway-mckinney%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-challenge-6th-12th-grade-|6861-w-eldorado-parkway-mckinney|04-30-pm
+ -2027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T223000Z
+DTSTART:20270107T223000Z
+DTEND:20270108T013000Z
+SUMMARY:Art Challenge (6th-12th Grade)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=art-challenge-6th-12th-gr
+ ade-%7C6861-w-eldorado-parkway-mckinney%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-bricks-more-k-5th-grade-|101-e-hunt-st-mckinney|04-30-pm-2027-01-0
+ 7@letsdoitdallas.com
+DTSTAMP:20270107T223000Z
+DTSTART:20270107T223000Z
+DTEND:20270108T013000Z
+SUMMARY:LEGO Bricks & More (K-5th Grade)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=lego-bricks-more-k-5th-gr
+ ade-%7C101-e-hunt-st-mckinney%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2027-01-07@let
+ sdoitdallas.com
+DTSTAMP:20270107T230000Z
+DTSTART:20270107T230000Z
+DTEND:20270108T020000Z
+SUMMARY:Night Sky Tour (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=night-sky-tour-all-ages-%
  7C101-e-hunt-st-mckinney%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT

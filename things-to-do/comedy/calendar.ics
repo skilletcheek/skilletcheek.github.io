@@ -10,75 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-23@letsdoitdal
- las.com
-DTSTAMP:20261224T003000Z
-DTSTART:20261224T003000Z
-DTEND:20261224T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:fresh-faces-fest|addison-improv-addison|7-00-pm-2026-12-23@letsdoitdall
- as.com
-DTSTAMP:20261224T010000Z
-DTSTART:20261224T010000Z
-DTEND:20261224T040000Z
-SUMMARY:Fresh Faces Fest
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=fresh-faces-fest%7Caddiso
- n-improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:we-funny-wednesdays|punch-line-irving-irving|7-30-pm-2026-12-23@letsdoi
- tdallas.com
-DTSTAMP:20261224T013000Z
-DTSTART:20261224T013000Z
-DTEND:20261224T043000Z
-SUMMARY:We Funny Wednesdays
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=we-funny-wednesdays%7Cpun
- ch-line-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:improv-jam|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2026-12-
- 23@letsdoitdallas.com
-DTSTAMP:20261224T023000Z
-DTSTART:20261224T023000Z
-DTEND:20261224T053000Z
-SUMMARY:Improv Jam
-LOCATION:Dallas Comedy Club - Mainstage Theater
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=improv-jam%7Cdallas-comed
- y-club-mainstage-theater-dallas%7C8-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
- ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261224T033000Z
-DTSTART:20261224T033000Z
-DTEND:20261224T063000Z
-SUMMARY:Wizop Wednesday’s Open Mic Night
-LOCATION:Big Laugh Comedy Club – Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=wizop-wednesday-s-open-mi
- c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
- h-76102%7C9-30-pm
-DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
-  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
- t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
-  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
- qu — More: https://letsdoitdallas.com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:peng-dang|dallas-comedy-club-3036-elm-st-dallas|6-00-pm-2026-12-26@lets
  doitdallas.com
 DTSTAMP:20261227T000000Z
@@ -589,6 +520,23 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:new-year-s-laughing-eve-countdown-to-2027-with-peng-dang|the-comedy-are
+ na-305-e-virginia-st-mckinney|8-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:New Year's Laughing Eve: Countdown to 2027 with Peng Dang
+LOCATION:The Comedy Arena · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-laughing-eve-c
+ ountdown-to-2027-with-peng-dang%7Cthe-comedy-arena-305-e-virginia-st-mckin
+ ney%7C8-00-pm
+DESCRIPTION:The 8:00 PM early celebration of New Year's Laughing Eve at The
+  Comedy Arena: stand-up from Peng Dang\, musical improv from Daniel Shimek
+ \, a champagne toast and an after party. Arun Rama features. There is a 2 
+ item (food or beverage) minimum per person. A 10:30 PM midnight countdo 
+ — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:kenny-lee-friends|punch-line-irving-irving|9-00-pm-2026-12-31@letsdoitd
  allas.com
 DTSTAMP:20270101T030000Z
@@ -652,6 +600,23 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=marlon-wayans%7Caddison-i
  mprov-addison%7C10-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-s-laughing-eve-countdown-to-2027-with-peng-dang|the-comedy-are
+ na-305-e-virginia-st-mckinney|10-30-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T043000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T073000Z
+SUMMARY:New Year's Laughing Eve: Countdown to 2027 with Peng Dang
+LOCATION:The Comedy Arena · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-laughing-eve-c
+ ountdown-to-2027-with-peng-dang%7Cthe-comedy-arena-305-e-virginia-st-mckin
+ ney%7C10-30-pm
+DESCRIPTION:The 10:30 PM Midnight Countdown at The Comedy Arena: late-night
+  stand-up from Peng Dang\, followed by a live countdown to midnight\, with
+  a champagne toast and an after party. Arun Rama features. There is a 2 it
+ em (food or beverage) minimum per person. An 8:00 PM early show is also 
+ — More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:ron-taylor|arlington-improv-arlington|10-30-pm-2026-12-31@letsdoitdalla
@@ -1083,6 +1048,32 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=joselito-dapuppet%7Cpunch
  -line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:mason-james|hyena-s-comedy-nightclub-dallas-dallas|8-00-pm-2027-01-07@l
+ etsdoitdallas.com
+DTSTAMP:20270108T020000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
+SUMMARY:Mason James
+LOCATION:Hyena's Comedy Nightclub - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=mason-james%7Chyena-s-com
+ edy-nightclub-dallas-dallas%7C8-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:janet-mcnamara|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2027
+ -01-07@letsdoitdallas.com
+DTSTAMP:20270108T023000Z
+DTSTART:20270108T023000Z
+DTEND:20270108T053000Z
+SUMMARY:Janet McNamara
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=janet-mcnamara%7Cdallas-c
+ omedy-club-mainstage-theater-dallas%7C8-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:steve-rannazzisi|punch-line-irving-irving|7-00-pm-2027-01-08@letsdoitda
@@ -1742,5 +1733,31 @@ DESCRIPTION:New York comedian Natan Badalov (Adult Swim) brings his stand-u
  al stand-up about growing up Bukharian\, Jewish identity and life between 
  cultures. Doors 6:45 PM. — More: https://letsdoitdallas.com/things-to-do
  /comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:will-burkart|addison-improv-addison|7-30-pm-2027-01-21@letsdoitdallas.c
+ om
+DTSTAMP:20270122T013000Z
+DTSTART:20270122T013000Z
+DTEND:20270122T043000Z
+SUMMARY:Will Burkart
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=will-burkart%7Caddison-im
+ prov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:stand-up-sing|punch-line-irving-irving|8-00-pm-2027-01-21@letsdoitdalla
+ s.com
+DTSTAMP:20270122T020000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T050000Z
+SUMMARY:Stand-up & Sing
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=stand-up-sing%7Cpunch-lin
+ e-irving-irving%7C8-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
 END:VEVENT
 END:VCALENDAR

@@ -11,48 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T140000Z
-DTSTART:20261223T140000Z
-DTEND:20261223T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:will-holiday-s-grand-ol-christmas-show|house-of-blues-dallas-dallas|5-0
- 0-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T230000Z
-DTSTART:20261223T230000Z
-DTEND:20261224T020000Z
-SUMMARY:Will Holiday's Grand Ol' Christmas Show
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=will-holiday-s-grand-ol-c
- hristmas-show%7Chouse-of-blues-dallas-dallas%7C5-00-pm
-DESCRIPTION:Variety event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-30-p
- m-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261224T013000Z
-DTSTART:20261224T013000Z
-DTEND:20261224T043000Z
-SUMMARY:The Phantom of the Opera (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=the-phantom-of-the-opera-
- touring-%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-24@letsdoitdallas.com
 DTSTAMP:20261224T140000Z
 DTSTART:20261224T140000Z
@@ -556,15 +514,15 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
- ee-listing-2027-01-05@letsdoitdallas.com
+UID:honky-tonk-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors
+ -see-listing-2027-01-05@letsdoitdallas.com
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Two Step Tuesdays with Raised Right Men
+SUMMARY:Honky Tonk Tuesdays with Raised Right Men
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-05&e=two-step-tuesdays-with-ra
- ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=honky-tonk-tuesdays-with-
+ raised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  district/downtown-dallas/
 END:VEVENT
@@ -641,6 +599,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=dallas-mavericks-vs-portl
  and-trail-blazers%7Camerican-airlines-center-dallas%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:susan-gibson|poor-david-s-pub-dallas|8-00-pm-2027-01-07@letsdoitdallas.
+ com
+DTSTAMP:20270108T020000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
+SUMMARY:Susan Gibson
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=susan-gibson%7Cpoor-david
+ -s-pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:gunnar-latham-at-poor-david-s|poor-david-s-pub-dallas|doors-see-listing
@@ -963,15 +934,15 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
- ee-listing-2027-01-19@letsdoitdallas.com
+UID:honky-tonk-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors
+ -see-listing-2027-01-19@letsdoitdallas.com
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Two Step Tuesdays with Raised Right Men
+SUMMARY:Honky Tonk Tuesdays with Raised Right Men
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-19&e=two-step-tuesdays-with-ra
- ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2027-01-19&e=honky-tonk-tuesdays-with-
+ raised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  district/downtown-dallas/
 END:VEVENT
@@ -1037,6 +1008,47 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-onewe-6th-live-concert-o-new-e-volution-vi-in-usa-live-in-dallas-t
+ x-|gilley-s-dallas-dallas|7-00-pm-2027-01-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in D
+ allas\, TX!
+LOCATION:Gilley's Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=2027-onewe-6th-live-conce
+ rt-o-new-e-volution-vi-in-usa-live-in-dallas-tx-%7Cgilley-s-dallas-dallas%
+ 7C7-00-pm
+DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:wonho-2027-world-tour-noche|house-of-blues-dallas-dallas|7-00-pm-2027-0
+ 1-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:WONHO 2027 WORLD TOUR : NOCHE
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=wonho-2027-world-tour-noc
+ he%7Chouse-of-blues-dallas-dallas%7C7-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:cortex|the-cambridge-room-at-house-of-blues-dallas|7-00-pm-2027-01-21@l
+ etsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:cortex
+LOCATION:The Cambridge Room at House Of Blues · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=cortex%7Cthe-cambridge-ro
+ om-at-house-of-blues-dallas%7C7-00-pm
+DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:jonny-burke-returns|poor-david-s-pub-dallas|doors-see-listing-2027-01-2
  2@letsdoitdallas.com
 DTSTAMP:20270122T000000Z
@@ -1075,6 +1087,34 @@ SUMMARY:Stars vs. Avalanche
 LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-22&e=stars-vs-avalanche%7Camer
  ican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270123T140000Z
+DTSTART:20270123T140000Z
+DTEND:20270123T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-cavaliers|american-airlines-center-2500-victory-ave-dallas
+ -75219|7-00-pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270124T010000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:Mavericks vs. Cavaliers
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=mavericks-vs-cavaliers%7C
+ american-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

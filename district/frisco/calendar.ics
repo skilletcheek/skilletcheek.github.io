@@ -10,34 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-23@letsd
- oitdallas.com
-DTSTAMP:20261223T233000Z
-DTSTART:20261223T233000Z
-DTEND:20261224T023000Z
-SUMMARY:The Light Park Frisco 2026
-LOCATION:Riders Field · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=the-light-park-frisco-202
- 6%7Criders-field-frisco%7C5-30-pm
-DESCRIPTION:Runs Nov 6 – Jan 3. Experience dazzling lights synced to the 
- rhythm of holiday tunes all from the comfort of your vehicle. Enjoy option
- al tasty treats and beverages\, and get ready to be in awe with the whole 
- family! — More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:frisco-bowl-liberty-vs-new-mexico|the-ford-center-at-the-star-frisco|8-
- 00-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261224T020000Z
-DTSTART:20261224T020000Z
-DTEND:20261224T050000Z
-SUMMARY:Frisco Bowl: Liberty vs New Mexico
-LOCATION:The Ford Center at the Star · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=frisco-bowl-liberty-vs-ne
- w-mexico%7Cthe-ford-center-at-the-star-frisco%7C8-00-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-24@letsd
  oitdallas.com
 DTSTAMP:20261224T233000Z
@@ -269,6 +241,18 @@ SUMMARY:Bowling
 LOCATION:Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-05&e=bowling%7Cfrisco%7C01-00-
  pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:plaza-live-|8802-4th-street-frisco|06-00-pm-2027-01-07@letsdoitdallas.c
+ om
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+SUMMARY:Plaza Live!
+LOCATION:8802 4th Street · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=plaza-live-%7C8802-4th-st
+ reet-frisco%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:we-funny-wednesdays|punch-line-irving-irving|7-30-pm-2026-12-23@letsdoi
- tdallas.com
-DTSTAMP:20261224T013000Z
-DTSTART:20261224T013000Z
-DTEND:20261224T043000Z
-SUMMARY:We Funny Wednesdays
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=we-funny-wednesdays%7Cpun
- ch-line-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:lemaire-lee|punch-line-irving-irving|7-00-pm-2026-12-26@letsdoitdallas.
  com
 DTSTAMP:20261227T010000Z
@@ -317,6 +304,19 @@ SUMMARY:Annie Teicher & Friends
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-17&e=annie-teicher-friends%7Cp
  unch-line-irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:stand-up-sing|punch-line-irving-irving|8-00-pm-2027-01-21@letsdoitdalla
+ s.com
+DTSTAMP:20270122T020000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T050000Z
+SUMMARY:Stand-up & Sing
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=stand-up-sing%7Cpunch-lin
+ e-irving-irving%7C8-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

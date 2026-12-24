@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:improv-jam|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2026-12-
- 23@letsdoitdallas.com
-DTSTAMP:20261224T023000Z
-DTSTART:20261224T023000Z
-DTEND:20261224T053000Z
-SUMMARY:Improv Jam
-LOCATION:Dallas Comedy Club - Mainstage Theater
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=improv-jam%7Cdallas-comed
- y-club-mainstage-theater-dallas%7C8-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/dallas-comedy-club-mainstage-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:prime-time-comedy|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2
  026-12-26@letsdoitdallas.com
 DTSTAMP:20261227T023000Z
@@ -44,6 +31,19 @@ SUMMARY:Vincent Bryant
 LOCATION:Dallas Comedy Club - Mainstage Theater
 URL:https://letsdoitdallas.com/?date=2027-01-07&e=vincent-bryant%7Cdallas-c
  omedy-club-mainstage-theater-dallas%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/dallas-comedy-club-mainstage-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:janet-mcnamara|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2027
+ -01-07@letsdoitdallas.com
+DTSTAMP:20270108T023000Z
+DTSTART:20270108T023000Z
+DTEND:20270108T053000Z
+SUMMARY:Janet McNamara
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=janet-mcnamara%7Cdallas-c
+ omedy-club-mainstage-theater-dallas%7C8-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/dallas-comedy-club-mainstage-theater/
 END:VEVENT

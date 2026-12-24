@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:steve-helms-|-4th-wednesday|magnolia-motor-lounge-3803-southwest-blvd-f
- ort-worth-76116|7-00-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261224T010000Z
-DTSTART:20261224T010000Z
-DTEND:20261224T040000Z
-SUMMARY:STEVE HELMS | 4th Wednesday
-LOCATION:Magnolia Motor Lounge · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=steve-helms-%7C-4th-wedne
- sday%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C7-00-p
- m
-DESCRIPTION:STEVE HELMS | 4th Wednesday Every 4th Wednesday at 9:00PM No co
- ver / No Ticket Needed Ages 21+ @outhousetickets Share it and tag a few fr
- iends! — More: https://letsdoitdallas.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:lincoln-jesser|it-ll-do-club-dallas|9-00-pm-2026-12-25@letsdoitdallas.c
  om
 DTSTAMP:20261226T030000Z
@@ -800,15 +785,15 @@ DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s
  ttps://letsdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
- ee-listing-2027-01-05@letsdoitdallas.com
+UID:honky-tonk-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors
+ -see-listing-2027-01-05@letsdoitdallas.com
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Two Step Tuesdays with Raised Right Men
+SUMMARY:Honky Tonk Tuesdays with Raised Right Men
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-05&e=two-step-tuesdays-with-ra
- ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=honky-tonk-tuesdays-with-
+ raised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  things-to-do/live-music/
 END:VEVENT
@@ -889,6 +874,19 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:mike-dawes|custer-road-united-methodist-church-plano|8-00-pm-2027-01-07
+ @letsdoitdallas.com
+DTSTAMP:20270108T020000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
+SUMMARY:Mike Dawes
+LOCATION:Custer Road United Methodist Church · Plano
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=mike-dawes%7Ccuster-road-
+ united-methodist-church-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:perry-wayne-ages-18-|silo-dallas|8-00-pm-2027-01-07@letsdoitdallas.com
 DTSTAMP:20270108T020000Z
 DTSTART:20270108T020000Z
@@ -899,6 +897,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=perry-wayne-ages-18-%7Csi
  lo-dallas%7C8-00-pm
 DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
  doitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:susan-gibson|poor-david-s-pub-dallas|8-00-pm-2027-01-07@letsdoitdallas.
+ com
+DTSTAMP:20270108T020000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
+SUMMARY:Susan Gibson
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=susan-gibson%7Cpoor-david
+ -s-pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:david-bowie-tribute-thin-white-dukes|granada-theater-lower-greenville-d
@@ -939,6 +950,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=kt-tunstall-live-with-spe
  isting
 DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
  om/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:smile-empty-soul|the-rail-club-fort-worth|3-30-am-2027-01-08@letsdoitda
+ llas.com
+DTSTAMP:20270108T093000Z
+DTSTART:20270108T093000Z
+DTEND:20270108T123000Z
+SUMMARY:Smile Empty Soul
+LOCATION:The Rail Club · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=smile-empty-soul%7Cthe-ra
+ il-club-fort-worth%7C3-30-am
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-symphony-orchestra-presents-oops-i-sang-it-again-pop-queens-of-t
@@ -1584,15 +1608,15 @@ DESCRIPTION:Fairs & Festivals event via Ticketmaster. — More: https://let
  sdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
- ee-listing-2027-01-19@letsdoitdallas.com
+UID:honky-tonk-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors
+ -see-listing-2027-01-19@letsdoitdallas.com
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Two Step Tuesdays with Raised Right Men
+SUMMARY:Honky Tonk Tuesdays with Raised Right Men
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-19&e=two-step-tuesdays-with-ra
- ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2027-01-19&e=honky-tonk-tuesdays-with-
+ raised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  things-to-do/live-music/
 END:VEVENT
@@ -1621,6 +1645,60 @@ URL:https://letsdoitdallas.com/?date=2027-01-21&e=railroad-earth%7Cgranada-
  theater-lower-greenville-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
  hings-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-onewe-6th-live-concert-o-new-e-volution-vi-in-usa-live-in-dallas-t
+ x-|gilley-s-dallas-dallas|7-00-pm-2027-01-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in D
+ allas\, TX!
+LOCATION:Gilley's Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=2027-onewe-6th-live-conce
+ rt-o-new-e-volution-vi-in-usa-live-in-dallas-tx-%7Cgilley-s-dallas-dallas%
+ 7C7-00-pm
+DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:wonho-2027-world-tour-noche|house-of-blues-dallas-dallas|7-00-pm-2027-0
+ 1-21@letsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:WONHO 2027 WORLD TOUR : NOCHE
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=wonho-2027-world-tour-noc
+ he%7Chouse-of-blues-dallas-dallas%7C7-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:cortex|the-cambridge-room-at-house-of-blues-dallas|7-00-pm-2027-01-21@l
+ etsdoitdallas.com
+DTSTAMP:20270122T010000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T040000Z
+SUMMARY:cortex
+LOCATION:The Cambridge Room at House Of Blues · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=cortex%7Cthe-cambridge-ro
+ om-at-house-of-blues-dallas%7C7-00-pm
+DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:fox-n-vead-featuring-logan-jahnke|tannahill-s-music-hall-lounge-fort-wo
+ rth|9-00-pm-2027-01-21@letsdoitdallas.com
+DTSTAMP:20270122T030000Z
+DTSTART:20270122T030000Z
+DTEND:20270122T060000Z
+SUMMARY:Fox N' Vead featuring Logan Jahnke
+LOCATION:Tannahill's Music Hall & Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=fox-n-vead-featuring-loga
+ n-jahnke%7Ctannahill-s-music-hall-lounge-fort-worth%7C9-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:fox-n-vead-playing-the-game-tour|fort-worth|9-00-pm-2027-01-21@letsdoit
@@ -1674,5 +1752,89 @@ URL:https://letsdoitdallas.com/?date=2027-01-22&e=road-to-grimefest-ft-riot
  -ten-b2b-phaseone-%7C-dallas%7Ctrees-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/things-to-d
  o/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:cg5-presents-the-gamer-tour|the-kessler-theater-oak-cliff-dallas|doors-
+ see-listing-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:CG5 Presents: The GAMER Tour
+LOCATION:The Kessler Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=cg5-presents-the-gamer-to
+ ur%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
+ om/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:elton-john-tribute-the-elton-johns|granada-theater-lower-greenville-dal
+ las|doors-see-listing-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Elton John Tribute - The Elton Johns
+LOCATION:Granada Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=elton-john-tribute-the-el
+ ton-johns%7Cgranada-theater-lower-greenville-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
+ hings-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:randy-rogers-band|longhorn-ballroom-dallas|7-00-pm-2027-01-23@letsdoitd
+ allas.com
+DTSTAMP:20270124T010000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:Randy Rogers Band
+LOCATION:Longhorn Ballroom · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=randy-rogers-band%7Clongh
+ orn-ballroom-dallas%7C7-00-pm
+DESCRIPTION:Randy Rogers Band live at Longhorn Ballroom. — More: https://
+ letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
+ -pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270124T013000Z
+DTSTART:20270124T013000Z
+DTEND:20270124T043000Z
+SUMMARY:Grapevine Main LIVE!
+LOCATION:Peace Plaza · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=grapevine-main-live-%7Cpe
+ ace-plaza-801-s-main-street-grapevine-76051%7C7-30-pm
+DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
+ k Spring Music Series sure to hit all the right notes! Guests can enjoy fo
+ od from eight chef-inspired global kitchens as well as specialty crafted c
+ ocktails and performances by some of the best local artists and bands — 
+ More: https://letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:labels|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-00-pm-2027-
+ 01-23@letsdoitdallas.com
+DTSTAMP:20270124T020000Z
+DTSTART:20270124T020000Z
+DTEND:20270124T050000Z
+SUMMARY:LABELS
+LOCATION:Tulips FTW · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=labels%7Ctulips-ftw-112-s
+ aint-louis-avenue-fort-worth-76104%7C8-00-pm
+DESCRIPTION:Event Details — More: https://letsdoitdallas.com/things-to-do
+ /live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:grady-spencer-the-vagabonds|magnolia-motor-lounge-3803-southwest-blvd-f
+ ort-worth-76116|9-00-pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270124T030000Z
+DTSTART:20270124T030000Z
+DTEND:20270124T060000Z
+SUMMARY:Grady Spencer & The Vagabonds
+LOCATION:Magnolia Motor Lounge · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=grady-spencer-the-vagabon
+ ds%7Cmagnolia-motor-lounge-3803-southwest-blvd-fort-worth-76116%7C9-00-pm
+DESCRIPTION:GRADY SPENCER & THE VAGABONDS Doors at 7:00 PM / Music at 10:00
+  PM $20 – Advanced GA ($25 at the door) – 21+ ONLY $160 – Table of 4
+  – 21+ ONLY $240 – Table of 6 – 21+ ONLY $320 – Table of 8 – 21+
+  ONLY Ages 21+ @outhousetickets Share it and tag a few friends! — More: 
+ https://letsdoitdallas.com/things-to-do/live-music/
 END:VEVENT
 END:VCALENDAR

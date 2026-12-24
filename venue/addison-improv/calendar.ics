@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:fresh-faces-fest|addison-improv-addison|7-00-pm-2026-12-23@letsdoitdall
- as.com
-DTSTAMP:20261224T010000Z
-DTSTART:20261224T010000Z
-DTEND:20261224T040000Z
-SUMMARY:Fresh Faces Fest
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=fresh-faces-fest%7Caddiso
- n-improv-addison%7C7-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:mark-curry|addison-improv-addison|7-00-pm-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261227T010000Z
 DTSTART:20261227T010000Z
@@ -422,5 +409,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-19&e=yurie-collins%7Caddison-i
  mprov-addison%7C7-30-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:will-burkart|addison-improv-addison|7-30-pm-2027-01-21@letsdoitdallas.c
+ om
+DTSTAMP:20270122T013000Z
+DTSTART:20270122T013000Z
+DTEND:20270122T043000Z
+SUMMARY:Will Burkart
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=will-burkart%7Caddison-im
+ prov-addison%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/addison-improv/
 END:VEVENT
 END:VCALENDAR

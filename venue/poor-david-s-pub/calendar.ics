@@ -35,15 +35,15 @@ DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
-UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
- ee-listing-2027-01-05@letsdoitdallas.com
+UID:honky-tonk-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors
+ -see-listing-2027-01-05@letsdoitdallas.com
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Two Step Tuesdays with Raised Right Men
+SUMMARY:Honky Tonk Tuesdays with Raised Right Men
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-05&e=two-step-tuesdays-with-ra
- ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2027-01-05&e=honky-tonk-tuesdays-with-
+ raised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT
@@ -59,6 +59,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=folk-marry-kill%7Cpoor-da
  vid-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
+END:VEVENT
+BEGIN:VEVENT
+UID:susan-gibson|poor-david-s-pub-dallas|8-00-pm-2027-01-07@letsdoitdallas.
+ com
+DTSTAMP:20270108T020000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
+SUMMARY:Susan Gibson
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=susan-gibson%7Cpoor-david
+ -s-pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
 UID:gunnar-latham-at-poor-david-s|poor-david-s-pub-dallas|doors-see-listing
@@ -114,15 +127,15 @@ DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
-UID:two-step-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors-s
- ee-listing-2027-01-19@letsdoitdallas.com
+UID:honky-tonk-tuesdays-with-raised-right-men|poor-david-s-pub-dallas|doors
+ -see-listing-2027-01-19@letsdoitdallas.com
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Two Step Tuesdays with Raised Right Men
+SUMMARY:Honky Tonk Tuesdays with Raised Right Men
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-19&e=two-step-tuesdays-with-ra
- ised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+URL:https://letsdoitdallas.com/?date=2027-01-19&e=honky-tonk-tuesdays-with-
+ raised-right-men%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT

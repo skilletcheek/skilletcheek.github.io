@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T180000Z
-DTSTART:20261223T180000Z
-DTEND:20261223T210000Z
+ las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-24@letsdoitdallas.com
+DTSTAMP:20261224T180000Z
+DTSTART:20261224T180000Z
+DTEND:20261224T210000Z
 SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
 LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=holiday-tea-with-santa-at
+URL:https://letsdoitdallas.com/?date=2026-12-24&e=holiday-tea-with-santa-at
  -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
  2-00-pm-3-00-pm
 DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
@@ -25,87 +25,6 @@ DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
  stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
  perience for all ages. Throughout the experience\, children will enjoy vis
  its — More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
-UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|04-00-pm-2026-12
- -23@letsdoitdallas.com
-DTSTAMP:20261223T220000Z
-DTSTART:20261223T220000Z
-DTEND:20261224T010000Z
-SUMMARY:Secret Lives of Stars (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=secret-lives-of-stars-all
- -ages-%7C101-e-hunt-st-mckinney%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
-UID:kids-art-studio-k-5th-grade-|6861-w-eldorado-parkway-mckinney|04-30-pm-
- 2026-12-23@letsdoitdallas.com
-DTSTAMP:20261223T223000Z
-DTSTART:20261223T223000Z
-DTEND:20261224T013000Z
-SUMMARY:Kids Art Studio (K-5th Grade)
-LOCATION:6861 W Eldorado Parkway · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=kids-art-studio-k-5th-gra
- de-%7C6861-w-eldorado-parkway-mckinney%7C04-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
-UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2026-12-23@let
- sdoitdallas.com
-DTSTAMP:20261223T230000Z
-DTSTART:20261223T230000Z
-DTEND:20261224T020000Z
-SUMMARY:Night Sky Tour (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=night-sky-tour-all-ages-%
- 7C101-e-hunt-st-mckinney%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
-UID:santa-paws-at-galleria-dallas|galleria-dallas-dallas|6-00-pm-9-00-pm-20
- 26-12-23@letsdoitdallas.com
-DTSTAMP:20261224T000000Z
-DTSTART:20261224T000000Z
-DTEND:20261224T030000Z
-SUMMARY:Santa Paws at Galleria Dallas
-LOCATION:Galleria Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=santa-paws-at-galleria-da
- llas%7Cgalleria-dallas-dallas%7C6-00-pm-9-00-pm
-DESCRIPTION:Runs Nov 18 – Dec 23. Ever wanted to have your precious fur b
- aby take a photo with Santa? This year you can at Galleria Dallas! Bring y
- our cat or dog that is under 100 pounds to our special event on Wednesdays
- \, Nov. 18-Dec. 23 from 6 p.m. to close. Each day during the holiday sea 
- — More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
-UID:santa-perrea-reggaeton-wednesdays-at-ctrl-room|ctrl-room-dallas|10-00-p
- m-2026-12-23@letsdoitdallas.com
-DTSTAMP:20261224T040000Z
-DTSTART:20261224T040000Z
-DTEND:20261224T070000Z
-SUMMARY:Santa Perrea: Reggaeton Wednesdays at CTRL Room
-LOCATION:CTRL Room · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-23&e=santa-perrea-reggaeton-we
- dnesdays-at-ctrl-room%7Cctrl-room-dallas%7C10-00-pm
-DESCRIPTION:Ages 21+. — More: https://letsdoitdallas.com/things-to-do/kid
- s/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-zoo-lights-2026|dallas-zoo-dallas|see-details-2026-12-24@letsdoi
- tdallas.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Dallas Zoo Lights 2026
-LOCATION:Dallas Zoo
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=dallas-zoo-lights-2026%7C
- dallas-zoo-dallas%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Celebrate the magic of the holidays at t
- he Dallas Zoo — where it’s merry\, wild\, and bright! Wander through a
-  glowing wonderland filled with dazzling lights\, larger-than-life themed 
- areas\, and festive surprises around every corner. Experience the magic of
-  the — More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-zoo-lights-2026|dallas-zoo-dallas|see-details-2026-12-26@letsdoi
@@ -1388,6 +1307,230 @@ URL:https://letsdoitdallas.com/?date=2027-01-06&e=night-sky-tour-all-ages-%
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
+UID:toddler-time-9-00-am-11-00-am|mansfield|09-00-am-2027-01-07@letsdoitdal
+ las.com
+DTSTAMP:20270107T150000Z
+DTSTART:20270107T150000Z
+DTEND:20270107T180000Z
+SUMMARY:Toddler Time 9:00 am - 11:00 am
+LOCATION:Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=toddler-time-9-00-am-11-0
+ 0-am%7Cmansfield%7C09-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-bounce|highland-park-library-highland-park|10-00-am-2027-01-07@let
+ sdoitdallas.com
+DTSTAMP:20270107T160000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T190000Z
+SUMMARY:Baby Bounce
+LOCATION:Highland Park Library
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=baby-bounce%7Chighland-pa
+ rk-library-highland-park%7C10-00-am
+DESCRIPTION:Join Miss Victoria for Story Time at the Highland Park Library\
+ , 2nd Floor Town Hall. This Story Time is designed for ages 0-2. Read stor
+ ies\, sing\, and follow along with Miss Victoria. Tickets will be required
+  for entry to Story Time. Tickets are free and will be handed out each T 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:preschool-discovery-3-5-years-|central-library-garland|10-00-am-2027-01
+ -07@letsdoitdallas.com
+DTSTAMP:20270107T160000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T190000Z
+SUMMARY:Preschool Discovery (3-5 Years)
+LOCATION:Central Library · Garland
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=preschool-discovery-3-5-y
+ ears-%7Ccentral-library-garland%7C10-00-am
+DESCRIPTION:10:00 a.m.\; Preschool Discovery is designed for ages 3 to 5-ye
+ ar-olds and their caregivers. Enjoy books\, songs\, exploring colors\, let
+ ters\, numbers\, and much more that will help develop your preschooler's e
+ arly literacy skills. January 7\, 2027 10:00 AM - 11:00 AM 625 Austin St.G
+ ar — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:storytime-wednesdays-thursdays-at-10-00-a-m-11-00-a-m-|3900-main-street
+ -rowlett|10-00-am-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T160000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T190000Z
+SUMMARY:Storytime – Wednesdays & Thursdays at 10:00 a.m. & 11:00 a.m.
+LOCATION:3900 Main Street · Rowlett
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=storytime-wednesdays-thur
+ sdays-at-10-00-a-m-11-00-a-m-%7C3900-main-street-rowlett%7C10-00-am
+DESCRIPTION:For toddlers and preschoolers (ages 0 to 4) who can actively en
+ gage and listen for 30 minutes. Due to limited space\, tickets are require
+ d for entry and can be collected at the reference desk the day of the prog
+ ram. January 7\, 2027 10:00 AM - 12:00 PM 3900 Main StreetRowlett\, TX 7 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-playdate|2600-oates-drive-mesquite|10-30-am-2027-01-07@letsdoit
+ dallas.com
+DTSTAMP:20270107T163000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T193000Z
+SUMMARY:Library Playdate
+LOCATION:2600 Oates Drive · Mesquite
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=library-playdate%7C2600-o
+ ates-drive-mesquite%7C10-30-am
+DESCRIPTION:Children will be able to play\, socialize\, and learn with fun 
+ active play activities. January 7\, 2027 10:30 AM - 11:30 AM 2600 Oates Dr
+ iveMesquite\, TX 75150 https://www.cityofmesquite.com/Calendar.aspx?EID=12
+ 123/639323287900000000 — More: https://letsdoitdallas.com/things-to-do/k
+ ids/
+END:VEVENT
+BEGIN:VEVENT
+UID:preschool-power-hour-ages-3-5-years-|desoto|10-30-am-2027-01-07@letsdoi
+ tdallas.com
+DTSTAMP:20270107T163000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T193000Z
+SUMMARY:Preschool Power Hour (Ages 3-5 Years)
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=preschool-power-hour-ages
+ -3-5-years-%7Cdesoto%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:story-time-for-tots-18mo-3y-|104-s-wisteria-st-mansfield|10-30-am-2027-
+ 01-07@letsdoitdallas.com
+DTSTAMP:20270107T163000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T193000Z
+SUMMARY:Story Time for Tots (18mo-3Y)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=story-time-for-tots-18mo-
+ 3y-%7C104-s-wisteria-st-mansfield%7C10-30-am
+DESCRIPTION:Come enjoy books\, songs\, finger-plays and rhymes. Story Time 
+ for Tots introduces toddlers and parents to developmentally appropriate li
+ terature and related activities. It introduces group listening skills and 
+ provides interaction with others. January 7\, 2027 10:30 AM - 11:00 AM 1 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
+ am-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T163000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T193000Z
+SUMMARY:Toddler Time (16 Months-3 Years)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=toddler-time-16-months-3-
+ years-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-explorers-3-5-years-|6861-w-eldorado-parkway-mckinney|11-30-am-2
+ 027-01-07@letsdoitdallas.com
+DTSTAMP:20270107T173000Z
+DTSTART:20270107T173000Z
+DTEND:20270107T203000Z
+SUMMARY:Little Explorers (3-5 Years)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=little-explorers-3-5-year
+ s-%7C6861-w-eldorado-parkway-mckinney%7C11-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01
+ -07@letsdoitdallas.com
+DTSTAMP:20270107T183000Z
+DTSTART:20270107T183000Z
+DTEND:20270107T213000Z
+SUMMARY:Secret Lives of Stars (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=secret-lives-of-stars-all
+ -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:homeschool-art-club-5-17y-|104-s-wisteria-st-mansfield|01-00-pm-2027-01
+ -07@letsdoitdallas.com
+DTSTAMP:20270107T190000Z
+DTSTART:20270107T190000Z
+DTEND:20270107T220000Z
+SUMMARY:Homeschool Art Club (5-17Y)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=homeschool-art-club-5-17y
+ -%7C104-s-wisteria-st-mansfield%7C01-00-pm
+DESCRIPTION:Come learn about an artist and their techniques\, and participa
+ te in a hands-on art project on the first Thursday of each month at 1 P.M.
+  All supplies provided. Program is free and registration is required. Janu
+ ary 7\, 2027 01:00 PM - 02:00 PM 104 S. Wisteria St.Mansfield\, TX 76063 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:kids-crochet-club-ages-7-12-|grapevine|04-30-pm-2027-01-07@letsdoitdall
+ as.com
+DTSTAMP:20270107T223000Z
+DTSTART:20270107T223000Z
+DTEND:20270108T013000Z
+SUMMARY:Kids Crochet Club (ages 7-12)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=kids-crochet-club-ages-7-
+ 12-%7Cgrapevine%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-bricks-more-k-5th-grade-|101-e-hunt-st-mckinney|04-30-pm-2027-01-0
+ 7@letsdoitdallas.com
+DTSTAMP:20270107T223000Z
+DTSTART:20270107T223000Z
+DTEND:20270108T013000Z
+SUMMARY:LEGO Bricks & More (K-5th Grade)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=lego-bricks-more-k-5th-gr
+ ade-%7C101-e-hunt-st-mckinney%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2027-01-07@let
+ sdoitdallas.com
+DTSTAMP:20270107T230000Z
+DTSTART:20270107T230000Z
+DTEND:20270108T020000Z
+SUMMARY:Night Sky Tour (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=night-sky-tour-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-all-ages-|104-s-wisteria-st-mansfield|06-00-pm-2027-01-07@le
+ tsdoitdallas.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+SUMMARY:Chess Club (All Ages)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=chess-club-all-ages-%7C10
+ 4-s-wisteria-st-mansfield%7C06-00-pm
+DESCRIPTION:Learn how to play chess or just brush up on your skills. All ag
+ es and levels welcome. This program is free with no registration required.
+  January 7\, 2027 06:00 PM - 07:30 PM 104 S. Wisteria St.Mansfield\, TX 76
+ 063 https://www.mansfieldtexas.gov/Calendar.aspx?EID=9311/6393259325300 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-robotics-thursdays-at-6-00-p-m-|3900-main-street-rowlett|06-00-pm-
+ 2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+SUMMARY:LEGO® Robotics – Thursdays at 6:00 p.m.
+LOCATION:3900 Main Street · Rowlett
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=lego-robotics-thursdays-a
+ t-6-00-p-m-%7C3900-main-street-rowlett%7C06-00-pm
+DESCRIPTION:Put your problem-solving skills to the test while using awesome
+  SPIKE™ tech. Participants will bring custom creations to life through c
+ oding and hands-on engineering. Build awesome robots\, master the code\, a
+ nd level up your engineering skills as you tackle epic hands-on missions. 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
 UID:big-d-the-kids-table-omnigone|three-links-deep-ellum-dallas|7-00-pm-202
  7-01-07@letsdoitdallas.com
 DTSTAMP:20270108T010000Z
@@ -1399,6 +1542,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=big-d-the-kids-table-omni
  gone%7Cthree-links-deep-ellum-dallas%7C7-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:canva-for-kids|310-e-parkerville-road-cedar-hill|07-00-pm-2027-01-07@le
+ tsdoitdallas.com
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:Canva for Kids
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=canva-for-kids%7C310-e-pa
+ rkerville-road-cedar-hill%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-vs-santa-cruz-warriors|fifth-third-arena-frisco|7-00-pm-2
