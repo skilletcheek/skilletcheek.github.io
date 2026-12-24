@@ -450,6 +450,10 @@ venue-token equality-or-subset AND start times within 90 minutes.
   `title_aliases` in `feeds.json` (Bass Hall's Nutcracker came under two names,
   Cosm's afternoon showings as "Matinee: ..."). A new event page slug follows
   from the title, and the old page becomes a redirect by itself.
+- **`rename_split_shows()` also drops a row's own date from the end of its
+  title** (`_undated_title()`, since 2026-12-24): "Legacy of the Longhorn
+  12/21" and "12/22" were a page per night. `_undated_slug()` forwards pages
+  already published that way, ended ones included.
 - **Before dedupe, `drop_misfiled()` applies two lists from `feeds.json`:**
   `venue_mixups` (SeatGeek files some Addison Improv shows under Hyena's
   Dallas; dropped only with a same-minute, shared-title twin at the real club)

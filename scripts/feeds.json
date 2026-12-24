@@ -142,6 +142,7 @@
  ],
  "_venue_redirects_note": "venue_redirects: retired venue-page slug -> the slug of the SAME place's current page (see _write_venue_redirects() in fetch_events.py). For an old spelling whose page was deleted and that Search Console still lists as a 404. Never point one at a different venue, and add the alias to venue-aliases.json too, or the old slug can earn a page of its own.",
  "venue_redirects": {
+  "hyenas-comedy-night-club-dallas": "hyena-s-comedy-nightclub-dallas",
   "wyly-theatre": "wyly-theatre-at-t-performing-arts-center",
   "the-bomb-factory-dallas": "the-bomb-factory",
   "punch-line-dallas-irvine": "punch-line-irving"

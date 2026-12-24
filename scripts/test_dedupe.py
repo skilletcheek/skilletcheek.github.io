@@ -55,6 +55,12 @@ def test_identical_title_pass():
     check("an unknown venue never merges",
           len(kept(ev("Trivia", ""), ev("Trivia", ""))), 2)
 
+    check("Hyena's Dallas under two spellings -> one",
+          len(kept(ev("Erik Griffin", "Hyena's Comedy Nightclub - Dallas, Dallas"),
+                   ev("Erik Griffin", "Hyenas Comedy Night Club - Dallas, Dallas"))), 1)
+    check("Hyena's Dallas and Hyena's Fort Worth stay two",
+          len(kept(ev("Erik Griffin", "Hyenas Comedy Night Club - Dallas, Dallas"),
+                   ev("Erik Griffin", "Hyena's Comedy Night Club - Fort Worth, Fort Worth"))), 2)
     print("  the true duplicates pass 1 used to hide need an alias, not a looser rule")
     check("one venue under two spellings -> one, via venue-aliases.json",
           len(kept(ev("Shawn James", "Tannahill's Music Hall & Lounge, Fort Worth"),

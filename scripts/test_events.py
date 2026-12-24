@@ -199,6 +199,23 @@ def test_split_titles():
         r("Matinee: Cabaret", "Theatre Three, Dallas")])]
     assert out == ["Texas Ballet Theater: The Nutcracker", "Texas Ballet Theater: The Nutcracker",
                    "The Nutcracker", "Shrek Experience in Shared Reality", "Matinee: Cabaret"], out
+    u = F._undated_title
+    assert u("Legacy of the Longhorn 12/23", "2026-12-23") == "Legacy of the Longhorn"
+    assert u("Stockyards Championship Rodeo 1/2 Matinee", "2027-01-02") == "Stockyards Championship Rodeo"
+    assert u("Legacy of the Longhorn 12/23", "2026-12-24") == "Legacy of the Longhorn 12/23", "not its date"
+    assert u("Studio 54", "2026-05-04") == "Studio 54"
+    assert u("12/23", "2026-12-23") == "12/23"
+    saved = dict(F._EVENT_PAGES)
+    try:
+        F._EVENT_PAGES.clear()
+        F._EVENT_PAGES["legacy-hall"] = [r("Legacy", "Hall, Dallas")]
+        old = {"name": "Legacy 12/21", "last": "2026-12-21"}
+        assert F._undated_slug("legacy-12-21-hall", old) == "legacy-hall"
+        assert F._undated_slug("legacy-12-21-barn", old) is None, "another venue"
+        assert F._undated_slug("legacy-hall-2", {"name": "Legacy", "last": "2026-12-21"}) is None
+    finally:
+        F._EVENT_PAGES.clear()
+        F._EVENT_PAGES.update(saved)
     print("  split show titles")
 
 

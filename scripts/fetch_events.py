@@ -4751,6 +4751,19 @@ def _successor_slug(page: str, today: str):
     return found.pop() if len(found) == 1 else None
 
 
+def _undated_slug(slug: str, r: dict):
+    """The current page of the show a dated page ("... 12/21") was one night
+    of: the same slug without the date, at the same venue. None if there isn't
+    one."""
+    name = r.get("name") or ""
+    undated = _undated_title(name, r.get("last"))
+    old, new = (_venue_slug(n)[:50].strip("-") for n in (name, undated))
+    if undated == name or not slug.startswith(old + "-"):
+        return None
+    target = new + slug[len(old):]
+    return target if target in _EVENT_PAGES else None
+
+
 def _moved_html(slug: str, name: str, section: str = "event") -> str:
     url = f"{SITE}/{section}/{slug}/"
     n = _html.escape(name)
@@ -4793,13 +4806,15 @@ def write_events() -> list:
     for slug, r in ended.items():
         if r.get("moved"):
             continue
-        if r["last"] >= today_iso:
+        # Past or not: a page for one night of a show that has its own page.
+        target = _undated_slug(slug, r)
+        if not target and r["last"] >= today_iso:
             path = ROOT / "event" / slug / "index.html"
             target = _successor_slug(path.read_text(), today_iso)
-            if target:
-                registry[slug] = ended[slug] = {**r, "moved": target}
-                _write_page(f"event/{slug}", _moved_html(target, _EVENT_PAGES[target][0]["name"]))
-                moved += 1
+        if target:
+            registry[slug] = ended[slug] = {**r, "moved": target}
+            _write_page(f"event/{slug}", _moved_html(target, _EVENT_PAGES[target][0]["name"]))
+            moved += 1
     if moved:
         print(f"event pages: {moved} renamed or moved, now redirecting to the current page")
     for slug, r in ended.items():
@@ -7412,16 +7427,33 @@ def load_curated(start, end) -> list:
     return out
 
 
+_OWN_DATE = re.compile(r"\s+(\d{1,2})/(\d{1,2})(?:/\d{2,4})?(?:\s+matinee)?$", re.I)
+
+
+def _undated_title(name: str, date: str) -> str:
+    """`name` without a trailing "12/21" (or "1/10 Matinee") that repeats
+    `date`. Any other number at the end is part of the title and stays."""
+    m = _OWN_DATE.search(name or "")
+    if m and (date or "")[5:] == f"{int(m.group(1)):02d}-{int(m.group(2)):02d}":
+        return name[:m.start()].rstrip(" -–:") or name
+    return name
+
+
 def rename_split_shows(rows):
     """Give one show one title. `title_aliases` in feeds.json: Ticketmaster
     lists Bass Hall's Nutcracker under two names, half the performances each,
-    and Cosm prefixes its afternoon showings "Matinee:". Runs before dedupe."""
+    and Cosm prefixes its afternoon showings "Matinee:". A row's own date is
+    dropped from the end of its title too: "Legacy of the Longhorn 12/21" got
+    a page per performance. Runs before dedupe."""
     try:
         aliases = json.loads(FEEDS_FILE.read_text()).get("title_aliases") or []
     except (OSError, ValueError):
-        return rows
+        aliases = []
     n = 0
     for r in rows:
+        undated = _undated_title(r["name"], r.get("date"))
+        n += undated != r["name"]
+        r["name"] = undated
         area = (r.get("area") or "").lower()
         for a in aliases:
             if a["area"].lower() not in area:
