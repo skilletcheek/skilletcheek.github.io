@@ -35,18 +35,6 @@
   "area": "Wyly Theatre, Dallas",
   "city": "Dallas",
   "date": "2026-12-24",
-  "time": "12:00 PM",
-  "cost": null,
-  "description": "Holiday event via Ticketmaster.",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvkvS",
-  "image": "https://s1.ticketm.net/dam/a/ad0/9e298f24-e4c3-4bdf-9cd1-b2cf1058dad0_1364211_RETINA_LANDSCAPE_16_9.jpg"
- },
- {
-  "name": "A Christmas Carol",
-  "category": "arts",
-  "area": "Wyly Theatre, Dallas",
-  "city": "Dallas",
-  "date": "2026-12-24",
   "time": "4:00 PM",
   "cost": null,
   "description": "Holiday event via Ticketmaster.",
@@ -91,45 +79,6 @@
   "place": "The Stix Icehouse"
  },
  {
-  "name": "AT&T Stadium VIP Guided Tour",
-  "category": "sports",
-  "area": "AT&T Stadium, Arlington",
-  "city": "Arlington",
-  "date": "2026-12-24",
-  "time": "10:00 AM",
-  "cost": null,
-  "description": "stadium tours event via SeatGeek.",
-  "url": "https://seatgeek.com/at-t-stadium-vip-guided-tour-tickets/stadium-tours/2026-12-24-10-am/18665435",
-  "image": null,
-  "checkHours": true
- },
- {
-  "name": "AT&T Stadium VIP Guided Tour",
-  "category": "sports",
-  "area": "AT&T Stadium, Arlington",
-  "city": "Arlington",
-  "date": "2026-12-24",
-  "time": "12:00 PM",
-  "cost": null,
-  "description": "stadium tours event via SeatGeek.",
-  "url": "https://seatgeek.com/at-t-stadium-vip-guided-tour-tickets/stadium-tours/2026-12-24-12-pm/18665437",
-  "image": null,
-  "checkHours": true
- },
- {
-  "name": "AT&T Stadium VIP Guided Tour",
-  "category": "sports",
-  "area": "AT&T Stadium, Arlington",
-  "city": "Arlington",
-  "date": "2026-12-24",
-  "time": "2:00 PM",
-  "cost": null,
-  "description": "stadium tours event via SeatGeek.",
-  "url": "https://seatgeek.com/at-t-stadium-vip-guided-tour-tickets/stadium-tours/2026-12-24-2-pm/18665439",
-  "image": null,
-  "checkHours": true
- },
- {
   "name": "AudaTours Dallas Audio Tour: Skyscraper Stories & Timeless Towers",
   "category": "festival",
   "area": "Fountain Place, Dallas",
@@ -156,22 +105,6 @@
   "organizer": {
    "name": "City of Cedar Hill",
    "url": "https://cedarhilltx.com/"
-  }
- },
- {
-  "name": "Canasta",
-  "category": "family",
-  "area": "407 E. First St., Prosper",
-  "city": "Prosper",
-  "date": "2026-12-24",
-  "time": "12:00 PM",
-  "cost": null,
-  "description": "",
-  "url": "https://www.prospertx.gov/Calendar.aspx?EID=6740",
-  "image": null,
-  "organizer": {
-   "name": "Town of Prosper",
-   "url": "https://prospertx.gov/"
   }
  },
  {
@@ -248,18 +181,6 @@
   "url": "https://www.dallasites101.com/event/game-changer%3a-united-by-sports/13078/",
   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/dallasites101/48405D88_FBAE_4994_8A9A_9A0AEC4D4E8F_1__ea0f3a70-0bb1-4bdc-97d5-a30c8b87cd2d_EC830DB3-FF5C-F5B0-17E1ECD7200BA9CC_ec840d2f-eb64-9651-c8e9110123838a94.jpg",
   "checkHours": true
- },
- {
-  "name": "George Balanchine’s The Nutcracker in Shared Reality",
-  "category": "arts",
-  "area": "Cosm Dallas, The Colony",
-  "city": "The Colony",
-  "date": "2026-12-24",
-  "time": "1:30 PM",
-  "cost": null,
-  "description": "Live event via Ticketmaster.",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOxZ",
-  "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_TABLET_LANDSCAPE_16_9.jpg"
  },
  {
   "name": "George Balanchine’s The Nutcracker in Shared Reality",
@@ -437,18 +358,6 @@
   "url": "https://whatsupfortworth.com/event/tea-around-town-dallas/2026-12-24/",
   "image": "https://whatsupfortworth.com/wp-content/uploads/2026/10/tea-around-town-scaled.webp",
   "checkHours": true
- },
- {
-  "name": "Texas Ballet Theater: The Nutcracker",
-  "category": "arts",
-  "area": "Bass Performance Hall, Fort Worth",
-  "city": "Fort Worth",
-  "date": "2026-12-24",
-  "time": "2:00 PM",
-  "cost": null,
-  "description": "Live event via Ticketmaster.",
-  "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pyf6",
-  "image": "https://s1.ticketm.net/dam/c/2a8/2e8badd2-d540-49e6-9273-09e813c412a8_105741_RETINA_PORTRAIT_16_9.jpg"
  },
  {
   "name": "The Light Park Frisco 2026",
@@ -10766,6 +10675,18 @@
   "image": null
  },
  {
+  "name": "AT&T Stadium VIP Guided Tour",
+  "category": "sports",
+  "area": "AT&T Stadium, Arlington",
+  "city": "Arlington",
+  "date": "2027-01-08",
+  "time": "4:00 PM",
+  "cost": null,
+  "description": "stadium tours event via SeatGeek.",
+  "url": "https://seatgeek.com/at-t-stadium-vip-guided-tour-tickets/stadium-tours/2027-01-08-4-pm/18861122",
+  "image": null
+ },
+ {
   "name": "Allen Americans vs Idaho Steelheads",
   "category": "sports",
   "area": "Credit Union of Texas Event Center, Allen",
@@ -10828,6 +10749,22 @@
   "description": "Comedy event via Ticketmaster.",
   "url": "https://www.ticketmaster.com/comedy-allstars-irving-texas-01-08-2027/event/0C006576A69B3367",
   "image": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_RETINA_PORTRAIT_16_9.jpg"
+ },
+ {
+  "name": "Corpus Christi IceRays at Lone Star Brahmas",
+  "category": "sports",
+  "area": "NYTEX Sports Centre, North Richland Hills",
+  "city": "North Richland Hills",
+  "date": "2027-01-08",
+  "time": "7:30 PM",
+  "cost": null,
+  "description": "minor league hockey event via SeatGeek.",
+  "url": "https://seatgeek.com/lone-star-brahmas-tickets/minor-league-hockey/2027-01-08-7-30-pm/18582508",
+  "image": null,
+  "organizer": {
+   "name": "Lone Star Brahmas",
+   "url": "https://www.lonestarbrahmas.com"
+  }
  },
  {
   "name": "DAVID BOWIE TRIBUTE - Thin White Dukes",
@@ -11000,6 +10937,18 @@
   "description": "Country event via Ticketmaster.",
   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7U4I",
   "image": "https://s1.ticketm.net/dam/a/682/10881415-93c6-41c0-a684-d10058e17682_1077391_RETINA_PORTRAIT_16_9.jpg"
+ },
+ {
+  "name": "My Cousin Tiera",
+  "category": "comedy",
+  "area": "Mic Drop Comedy - Plano, Plano",
+  "city": "Plano",
+  "date": "2027-01-08",
+  "time": "7:00 PM",
+  "cost": null,
+  "description": "comedy event via SeatGeek.",
+  "url": "https://seatgeek.com/my-cousin-tiera-tickets/comedy/2027-01-08-7-pm/18831206",
+  "image": null
  },
  {
   "name": "National Multi Cultural Western Heritage Museum",
@@ -12442,6 +12391,18 @@
   "image": "https://s1.ticketm.net/dam/a/7a8/21272f0b-ea09-480c-a207-aa59f4bac7a8_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-15",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-15-2027/event/0C006596A0403C38",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
   "name": "Forces at Play",
   "category": "arts",
   "area": "Fort Worth Museum of Science and History, 1600 Gendy Street, Fort Worth, 76107",
@@ -12780,6 +12741,18 @@
   "description": "Rodeo event via Ticketmaster.",
   "url": "https://www.ticketmaster.com/fwssr-best-of-the-west-ranch-fort-worth-texas-01-16-2027/event/0C006513DFDBBBBF",
   "image": "https://s1.ticketm.net/dam/a/7a8/21272f0b-ea09-480c-a207-aa59f4bac7a8_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-16",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-16-2027/event/0C006596A0453C3F",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
   "name": "Family Magic & Comedy For All Ages",
@@ -13292,6 +13265,18 @@
   "image": "https://s1.ticketm.net/dam/a/7a8/21272f0b-ea09-480c-a207-aa59f4bac7a8_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-17",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-17-2027/event/0C006596A04B3C48",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
   "name": "HaHa Davis",
   "category": "comedy",
   "area": "Arlington Improv, Arlington",
@@ -13524,6 +13509,18 @@
   "image": "https://s1.ticketm.net/dam/a/7a8/21272f0b-ea09-480c-a207-aa59f4bac7a8_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-18",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-18-2027/event/0C006596A0503C52",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
   "name": "Puzzling Adventures Scavenger Hunt",
   "category": "festival",
   "area": "Puzzling Adventures Start & Finish Location, 400 Jones St, Fort Worth, 76102",
@@ -13598,6 +13595,18 @@
   "description": "Rodeo event via Ticketmaster.",
   "url": "https://www.ticketmaster.com/fwssr-bulls-night-out-ariat-day-fort-worth-texas-01-19-2027/event/0C0065149A856AFC",
   "image": "https://s1.ticketm.net/dam/a/7a8/21272f0b-ea09-480c-a207-aa59f4bac7a8_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-19",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-19-2027/event/0C006596A0553C57",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
   "name": "Forces at Play",
@@ -13750,6 +13759,18 @@
   "image": "https://s1.ticketm.net/dam/a/7a8/21272f0b-ea09-480c-a207-aa59f4bac7a8_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-20",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-20-2027/event/0C006596A05A3C5D",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
   "name": "Forces at Play",
   "category": "arts",
   "area": "Fort Worth Museum of Science and History, 1600 Gendy Street, Fort Worth, 76107",
@@ -13892,6 +13913,18 @@
   "description": "Miscellaneous Theatre event via Ticketmaster.",
   "url": "https://www.ticketmaster.com/dress-performance-theatre-series-brothers-monologues-dallas-texas-01-21-2027/event/0C00653DB69AA092",
   "image": "https://s1.ticketm.net/dam/a/c94/51653144-df22-4fad-82b9-696d923a3c94_RETINA_LANDSCAPE_16_9.jpg"
+ },
+ {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-21",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-21-2027/event/0C006596A05F3C71",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
   "name": "FWSSR: PRORODEO Rookie Rally - Texas A&M Day",
@@ -14132,6 +14165,18 @@
   "description": "Live event via Ticketmaster.",
   "url": "https://www.ticketweb.com/event/arcade-game-key-black-dog-retro-arcade-tickets/15134443",
   "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_TABLET_LANDSCAPE_16_9.jpg"
+ },
+ {
+  "name": "FWSSR: Grounds Admission",
+  "category": "sports",
+  "area": "FWSSR Stock Show Grounds, Fort Worth",
+  "city": "Fort Worth",
+  "date": "2027-01-22",
+  "time": "8:00 AM",
+  "cost": null,
+  "description": "Rodeo event via Ticketmaster.",
+  "url": "https://www.ticketmaster.com/fwssr-grounds-admission-fort-worth-texas-01-22-2027/event/0C006596A0643C76",
+  "image": "https://s1.ticketm.net/dam/a/c3a/5c55f087-b2f0-46ef-ba57-ee113aa06c3a_RETINA_LANDSCAPE_16_9.jpg"
  },
  {
   "name": "Forces at Play",
