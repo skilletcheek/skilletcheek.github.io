@@ -154,6 +154,11 @@ address, directions link and one line about the room on a venue page, for
 pages that rank while empty. Its `aka` puts the name people search ("Bass
 Hall") at the front of the title. Read `_venue_facts_note` before adding one.
 
+**`venue_redirects` in `feeds.json`** (since 2026-12-24) forwards a retired
+venue slug to the same place's current page, for old spellings Search Console
+still lists as 404s. The stubs have no inbound links on purpose: skip them in
+the orphan audit, as for renamed event pages.
+
 After the grace period `write_venues()` **deletes** the directory
 (`_prune_stale_venues()`). Without it a venue that went
 quiet kept serving a 200 while dropping out of the sitemap and every listing —

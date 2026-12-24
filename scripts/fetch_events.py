@@ -4162,9 +4162,33 @@ def write_venues(events):
     if unknown:
         print(f"WARNING: venue_keep_indexed names no published venue page: "
               f"{', '.join(unknown)}", file=sys.stderr)
-    if _prune_stale_venues(keep):
+    if _prune_stale_venues(keep, _write_venue_redirects(keep)):
         _save_venue_registry(keep)
     return urls
+
+
+def _write_venue_redirects(keep) -> set:
+    """Write a redirect at each retired slug in feeds.json's `venue_redirects`
+    and return those slugs, so the prune leaves them alone.
+
+    Only while the target has a page and the old slug has none of its own; an
+    entry that fails either test is skipped, and the prune then removes its
+    stub. The stubs are not in the sitemap, the registry or /venue/."""
+    try:
+        raw = json.loads(FEEDS_FILE.read_text()).get("venue_redirects", {})
+    except Exception:  # noqa: BLE001
+        return set()
+    done = set()
+    for old, new in (raw.items() if isinstance(raw, dict) else ()):
+        # the slug becomes a path, so it has to be one
+        if old != _venue_slug(old) or not isinstance(new, str) \
+                or new not in keep or old in keep:
+            print(f"WARNING: venue_redirects skipped {old!r} -> {new!r}: needs a "
+                  f"published target and an unused slug", file=sys.stderr)
+            continue
+        _write_page(f"venue/{old}", _moved_html(new, keep[new]["name"], "venue"))
+        done.add(old)
+    return done
 
 
 def _load_venue_registry() -> dict:
@@ -4197,7 +4221,7 @@ def _save_venue_registry(keep):
         VENUE_REGISTRY.write_text(text)
 
 
-def _prune_stale_venues(keep):
+def _prune_stale_venues(keep, redirects=frozenset()):
     """Delete venue pages that write_venues() no longer keeps: no upcoming
     event and more than VENUE_GRACE_DAYS past the last one. Returns False when
     it refuses to prune (a broken feed), True otherwise.
@@ -4213,7 +4237,8 @@ def _prune_stale_venues(keep):
     d = ROOT / "venue"
     if not d.exists():
         return True
-    stale = [p for p in d.iterdir() if p.is_dir() and p.name not in keep]
+    stale = [p for p in d.iterdir()
+             if p.is_dir() and p.name not in keep and p.name not in redirects]
     # A run that would delete more pages than it kept is a broken feed, not a
     # quiet month. Same reasoning as COLLAPSE_GUARD_RATIO in main().
     if stale and len(stale) > len(keep):
@@ -4726,15 +4751,15 @@ def _successor_slug(page: str, today: str):
     return found.pop() if len(found) == 1 else None
 
 
-def _moved_html(slug: str, name: str) -> str:
-    url = f"{SITE}/event/{slug}/"
+def _moved_html(slug: str, name: str, section: str = "event") -> str:
+    url = f"{SITE}/{section}/{slug}/"
     n = _html.escape(name)
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"/>
 <title>{n} has moved | Lets Do It Dallas</title>
 <link rel="canonical" href="{url}"/>
-<meta http-equiv="refresh" content="0; url=/event/{slug}/"/>
-</head><body><p>This listing has moved: <a href="/event/{slug}/">{n}</a></p></body></html>
+<meta http-equiv="refresh" content="0; url=/{section}/{slug}/"/>
+</head><body><p>This listing has moved: <a href="/{section}/{slug}/">{n}</a></p></body></html>
 """
 
 

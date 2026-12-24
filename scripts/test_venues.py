@@ -38,16 +38,21 @@ def reg(name, last):
     return {"name": name, "city": "Dallas", "street": None, "district": None, "last": last}
 
 
-def run(registry, pinned, events=()):
+def run(registry, pinned, events=(), redirects=None):
     """Run write_venues() against a temp root; return (urls, root, log)."""
     root = pathlib.Path(tempfile.mkdtemp())
     (root / "venue").mkdir()
     feeds = root / "feeds.json"
-    feeds.write_text(json.dumps({"venue_keep_indexed": pinned}))
+    feeds.write_text(json.dumps({"venue_keep_indexed": pinned,
+                                 "venue_redirects": redirects or {}}))
     (root / "venue" / "pages.json").write_text(json.dumps({"venues": registry}))
     saved = (F.ROOT, F.FEEDS_FILE, F.VENUE_REGISTRY)
     F.ROOT, F.FEEDS_FILE, F.VENUE_REGISTRY = root, feeds, root / "venue" / "pages.json"
     F._PAGE_CHANGED.clear()
+    for slug in redirects or {}:        # a stub left by an earlier run
+        if re.fullmatch(r"[a-z0-9-]+", slug):
+            (root / "venue" / slug).mkdir(exist_ok=True)
+            (root / "venue" / slug / "index.html").write_text("old")
     try:
         urls = F.write_venues(list(events))
     finally:
@@ -151,10 +156,30 @@ def test_keep_indexed():
         check(f"{bad[:36]!r} -> empty set", got, set())
 
 
+def test_redirects():
+    print("\nvenue_redirects: a retired slug forwards to the current page")
+    registry = {"new-hall": reg("New Hall", RECENT), "own-hall": reg("Own Hall", RECENT)}
+    urls, root = run(registry, [], redirects={
+        "old-hall": "new-hall", "lost-hall": "no-such-hall",
+        "own-hall": "new-hall", "../escape": "new-hall"})
+    h = head(root, "old-hall") or ""
+    check("refreshes and canonicals to the target",
+          ('url=/venue/new-hall/"' in h, f'canonical" href="{F.SITE}/venue/new-hall/"' in h),
+          (True, True))
+    check("not in the sitemap", any("old-hall" in u for u in urls), False)
+    check("not in the registry",
+          "old-hall" in json.loads((root / "venue" / "pages.json").read_text())["venues"], False)
+    check("a target with no page: the stub is removed", head(root, "lost-hall"), None)
+    check("a venue with its own page is never overwritten",
+          "Own Hall" in (head(root, "own-hall") or ""), True)
+    check("a slug that is not a slug writes nothing", (root / "escape").exists(), False)
+
+
 def main():
     test_venue_facts()
     test_venue_aka()
     test_keep_indexed()
+    test_redirects()
     if FAILURES:
         print(f"\n{len(FAILURES)} FAILED: {FAILURES}")
         return 1
