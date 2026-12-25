@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-24@letsd
- oitdallas.com
-DTSTAMP:20261224T233000Z
-DTSTART:20261224T233000Z
-DTEND:20261225T023000Z
-SUMMARY:The Light Park Frisco 2026
-LOCATION:Riders Field · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=the-light-park-frisco-202
- 6%7Criders-field-frisco%7C5-30-pm
-DESCRIPTION:Runs Nov 6 – Jan 3. Experience dazzling lights synced to the 
- rhythm of holiday tunes all from the comfort of your vehicle. Enjoy option
- al tasty treats and beverages\, and get ready to be in awe with the whole 
- family! — More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:saturday-music-series-at-frisco-fresh-market|9215-john-w-elliott-dr-fri
  sco|11-00-am-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T170000Z
@@ -256,6 +241,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-07&e=plaza-live-%7C8802-4th-st
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:coffee-with-the-mayor|14901-donnie-mayfield-way-frisco|08-00-am-2027-01
+ -08@letsdoitdallas.com
+DTSTAMP:20270108T140000Z
+DTSTART:20270108T140000Z
+DTEND:20270108T170000Z
+SUMMARY:Coffee with the Mayor
+LOCATION:14901 Donnie Mayfield Way · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=coffee-with-the-mayor%7C1
+ 4901-donnie-mayfield-way-frisco%7C08-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-pulse-volleyball-vs-atlanta-vibe|fifth-third-arena-frisco|7-00-p
  m-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T010000Z
@@ -345,5 +342,30 @@ URL:https://letsdoitdallas.com/?date=2027-01-20&e=tri-city-storm-vs-des-moi
  nes-buccaneers%7Ccomerica-center-frisco%7C7-05-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-pulse-volleyball-vs-omaha-supernovas|fifth-third-arena-frisco|7-
+ 00-pm-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Dallas PULSE Volleyball vs. Omaha Supernovas
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=dallas-pulse-volleyball-v
+ s-omaha-supernovas%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:pfc-56|fifth-third-arena-frisco|5-00-pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270123T230000Z
+DTSTART:20270123T230000Z
+DTEND:20270124T020000Z
+SUMMARY:PFC 56
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=pfc-56%7Cfifth-third-aren
+ a-frisco%7C5-00-pm
+DESCRIPTION:Martial Arts event via Ticketmaster. — More: https://letsdoit
+ dallas.com/district/frisco/
 END:VEVENT
 END:VCALENDAR

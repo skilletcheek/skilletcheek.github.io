@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chat-youth-empowerment-program|310-e-parkerville-road-cedar-hill|04-00-
- pm-2026-12-24@letsdoitdallas.com
-DTSTAMP:20261224T220000Z
-DTSTART:20261224T220000Z
-DTEND:20261225T010000Z
-SUMMARY:CHAT Youth Empowerment Program
-LOCATION:310 E. Parkerville Road · Cedar Hill
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=chat-youth-empowerment-pr
- ogram%7C310-e-parkerville-road-cedar-hill%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:step-aerobics-extreme-hip-hop|310-e-parkerville-road-cedar-hill|08-45-a
  m-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T144500Z
@@ -457,6 +445,44 @@ SUMMARY:Canva for Kids
 LOCATION:310 E. Parkerville Road · Cedar Hill
 URL:https://letsdoitdallas.com/?date=2027-01-07&e=canva-for-kids%7C310-e-pa
  rkerville-road-cedar-hill%7C07-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-circuit|310-e-parkerville-road-cedar-hill|12-00-pm-2027-01-08@let
+ sdoitdallas.com
+DTSTAMP:20270108T180000Z
+DTSTART:20270108T180000Z
+DTEND:20270108T210000Z
+SUMMARY:Lunch Circuit
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=lunch-circuit%7C310-e-par
+ kerville-road-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:days-at-dogwood-canyon-podcast|cedar-hill|05-00-pm-2027-01-08@letsdoitd
+ allas.com
+DTSTAMP:20270108T230000Z
+DTSTART:20270108T230000Z
+DTEND:20270109T020000Z
+SUMMARY:Days at Dogwood Canyon Podcast
+LOCATION:Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=days-at-dogwood-canyon-po
+ dcast%7Ccedar-hill%7C05-00-pm
+DESCRIPTION:Days at Dogwood Canyon Podcast January 8\, 2027 05:00 PM - 11:5
+ 9 PM Cedar Hill\, TX 75104 https://dcacu.podbean.com//639337004160000000 
+ — More: https://letsdoitdallas.com/city/cedar-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:volleyball-open-play|310-e-parkerville-road-cedar-hill|06-00-pm-2027-01
+ -08@letsdoitdallas.com
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T000000Z
+DTEND:20270109T030000Z
+SUMMARY:Volleyball: Open Play
+LOCATION:310 E. Parkerville Road · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=volleyball-open-play%7C31
+ 0-e-parkerville-road-cedar-hill%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
 END:VEVENT
 END:VCALENDAR

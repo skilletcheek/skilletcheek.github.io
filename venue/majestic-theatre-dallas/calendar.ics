@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Majestic Theatre Dallas — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Majestic Theatre Dallas.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:twilight-in-concert|majestic-theatre-dallas-dallas|7-30-pm-2027-01-22@l
+ etsdoitdallas.com
+DTSTAMP:20270123T013000Z
+DTSTART:20270123T013000Z
+DTEND:20270123T043000Z
+SUMMARY:Twilight in Concert
+LOCATION:Majestic Theatre Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=twilight-in-concert%7Cmaj
+ estic-theatre-dallas-dallas%7C7-30-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/majestic-theatre-dallas/
+END:VEVENT
+END:VCALENDAR

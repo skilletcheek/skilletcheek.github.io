@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holiday-tea-with-santa-at-the-ritz-carlton-las-colinas|ritz-carlton-dal
- las-las-colinas-irving|12-00-pm-3-00-pm-2026-12-24@letsdoitdallas.com
-DTSTAMP:20261224T180000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T210000Z
-SUMMARY:Holiday Tea with Santa at The Ritz-Carlton Las Colinas
-LOCATION:Ritz-Carlton Dallas · Irving
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=holiday-tea-with-santa-at
- -the-ritz-carlton-las-colinas%7Critz-carlton-dallas-las-colinas-irving%7C1
- 2-00-pm-3-00-pm
-DESCRIPTION:Runs Dec 6 – Dec 24. A treasured family tradition awaits at H
- oliday Tea with Santa at The Ritz-Carlton Dallas\, Las Colinas. Enjoy a fe
- stive tea service featuring seasonal savories\, sweets\, bubbles – an ex
- perience for all ages. Throughout the experience\, children will enjoy vis
- its — More: https://letsdoitdallas.com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:lemaire-lee|punch-line-irving-irving|7-00-pm-2026-12-26@letsdoitdallas.
  com
 DTSTAMP:20261227T010000Z
@@ -367,6 +350,45 @@ SUMMARY:Stand-up & Sing
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-21&e=stand-up-sing%7Cpunch-lin
  e-irving-irving%7C8-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:alan-walker-legend-of-atlantis-tour|the-pavilion-at-toyota-music-factor
+ y-irving|7-00-pm-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Alan Walker: Legend of Atlantis Tour
+LOCATION:The Pavilion at Toyota Music Factory · Irving
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=alan-walker-legend-of-atl
+ antis-tour%7Cthe-pavilion-at-toyota-music-factory-irving%7C7-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:andrea-jin|punch-line-irving-irving|7-00-pm-2027-01-22@letsdoitdallas.c
+ om
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Andrea Jin
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=andrea-jin%7Cpunch-line-i
+ rving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2027-01-22@letsdoitdal
+ las.com
+DTSTAMP:20270123T033000Z
+DTSTART:20270123T033000Z
+DTEND:20270123T063000Z
+SUMMARY:Comedy Allstars
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=comedy-allstars%7Cpunch-l
+ ine-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

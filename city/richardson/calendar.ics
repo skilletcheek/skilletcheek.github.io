@@ -10,22 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
- 24@letsdoitdallas.com
-DTSTAMP:20261224T200000Z
-DTSTART:20261224T200000Z
-DTEND:20261224T230000Z
-SUMMARY:The Nutcracker
-LOCATION:Texas Ballet Theatre · Richardson
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=the-nutcracker%7Ctexas-ba
- llet-theatre-richardson%7C2-00-pm-8-00-pm
-DESCRIPTION:Runs Dec 11 – Dec 27. Presented by Texas Ballet Theater\, thi
- s timeless holiday classic follows young Clara through a dreamlike journey
-  from her family’s festive home to the shimmering Kingdom of Sweets. Wit
- h spectacular sets\, iconic choreography\, and moments of pure wonder\, Th
- e N — More: https://letsdoitdallas.com/city/richardson/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nutcracker|texas-ballet-theatre-richardson|2-00-pm-8-00-pm-2026-12-
  26@letsdoitdallas.com
 DTSTAMP:20261226T200000Z
 DTSTART:20261226T200000Z
@@ -55,5 +39,18 @@ DESCRIPTION:Runs Dec 11 – Dec 27. Presented by Texas Ballet Theater\, thi
   from her family’s festive home to the shimmering Kingdom of Sweets. Wit
  h spectacular sets\, iconic choreography\, and moments of pure wonder\, Th
  e N — More: https://letsdoitdallas.com/city/richardson/
+END:VEVENT
+BEGIN:VEVENT
+UID:shen-yun|eisemann-center-richardson|2-00-pm-2027-01-23@letsdoitdallas.c
+ om
+DTSTAMP:20270123T200000Z
+DTSTART:20270123T200000Z
+DTEND:20270123T230000Z
+SUMMARY:Shen Yun
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=shen-yun%7Ceisemann-cente
+ r-richardson%7C2-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/city/richardson/
 END:VEVENT
 END:VCALENDAR

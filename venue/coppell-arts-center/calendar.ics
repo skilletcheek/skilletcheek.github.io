@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coppell Arts Center — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Coppell Arts Center.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:swan-lake-symphony-of-lights-coppell|coppell-arts-center-coppell|7-00-p
+ m-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T010000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Swan Lake: Symphony of Lights - Coppell
+LOCATION:Coppell Arts Center
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=swan-lake-symphony-of-lig
+ hts-coppell%7Ccoppell-arts-center-coppell%7C7-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/coppell-arts-center/
+END:VEVENT
+END:VCALENDAR

@@ -9,38 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-merry-little-sangria|lost-oak-winery-8101-county-road-802-burleson|2-
- 00-pm-2026-12-24@letsdoitdallas.com
-DTSTAMP:20261224T200000Z
-DTSTART:20261224T200000Z
-DTEND:20261224T230000Z
-SUMMARY:A Merry Little Sangria
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=a-merry-little-sangria%7C
- lost-oak-winery-8101-county-road-802-burleson%7C2-00-pm
-DESCRIPTION:Unwind with holiday sangria and fire pits every Thursday in Dec
- ember! Make Thursdays your holiday reset. Every Thursday in December\, unw
- ind at Lost Oak Winery with a glass of our Holiday Sangria paired with dar
- k chocolate wafers \; a simple\, cozy treat to sip and savor. Grab a sea 
- — More: https://letsdoitdallas.com/venue/lost-oak-winery/
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-eve|lost-oak-winery-8101-county-road-802-burleson|2-00-pm-202
- 6-12-24@letsdoitdallas.com
-DTSTAMP:20261224T200000Z
-DTSTART:20261224T200000Z
-DTEND:20261224T230000Z
-SUMMARY:Christmas Eve
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=christmas-eve%7Clost-oak-
- winery-8101-county-road-802-burleson%7C2-00-pm
-DESCRIPTION:Closing Early on Christmas Eve To allow our wonderful team time
-  to celebrate with their families\, we will be closing early on Christmas 
- Eve\, Thursday\, December 24\, 2026 \, at 5:00 PM . If you’re planning t
- o pick up last-minute gifts or wines for your Christmas dinner\, please pl
- an — More: https://letsdoitdallas.com/venue/lost-oak-winery/
-END:VEVENT
-BEGIN:VEVENT
 UID:camp-gladiator-community-workout|lost-oak-winery-8101-county-road-802-b
  urleson|8-00-am-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T140000Z
@@ -396,6 +364,25 @@ DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
   More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 BEGIN:VEVENT
+UID:library-wine-sale-rare-past-vintages-wine-club-member-access-only-|lost
+ -oak-winery-8101-county-road-802-burleson|all-day-2027-01-21@letsdoitdalla
+ s.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Library Wine Sale: Rare Past Vintages (Wine Club member access only
+ )
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-21&e=library-wine-sale-rare-pa
+ st-vintages-wine-club-member-access-only-%7Clost-oak-winery-8101-county-ro
+ ad-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Wine Club M
+ embers — More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
 UID:uncorked-booked-new-lost-oak-monthly-book-club-|lost-oak-winery-8101-co
  unty-road-802-burleson|6-30-pm-2027-01-21@letsdoitdallas.com
 DTSTAMP:20270122T003000Z
@@ -443,5 +430,21 @@ DESCRIPTION:Fire pits\, Texas wine\, and live jazz. Your Saturday night jus
  he patio at Lost Oak Winery . Saturdays in January\, from 5:00 to 8:00 PM 
  \, come cozy up with a glass of Texas wine and let the music set the mood 
  — More: https://letsdoitdallas.com/venue/lost-oak-winery/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-30-pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T213000Z
+DTSTART:20270124T213000Z
+DTEND:20270125T003000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
+  More: https://letsdoitdallas.com/venue/lost-oak-winery/
 END:VEVENT
 END:VCALENDAR

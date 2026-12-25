@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Pavilion at Toyota Music Factory — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at The Pavilion at Toyota Music Factory.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:alan-walker-legend-of-atlantis-tour|the-pavilion-at-toyota-music-factor
+ y-irving|7-00-pm-2027-01-22@letsdoitdallas.com
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Alan Walker: Legend of Atlantis Tour
+LOCATION:The Pavilion at Toyota Music Factory · Irving
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=alan-walker-legend-of-atl
+ antis-tour%7Cthe-pavilion-at-toyota-music-factory-irving%7C7-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/venue/the-pavilion-at-toyota-music-factory/
+END:VEVENT
+END:VCALENDAR

@@ -11,22 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-24@letsdoitdallas.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
-LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-24&e=ice-featuring-harry-potte
- r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
- t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
- rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
-  breathtaking frozen displays\, two-story ice slides\, and interactive hol
-  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
  -details-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
@@ -820,6 +804,51 @@ DESCRIPTION:Learn to weave with Marcia. A six-week beginner class for adult
  — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
+UID:maker-arts-18-|grapevine|10-00-am-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270108T160000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T190000Z
+SUMMARY:Maker Arts (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=maker-arts-18-%7Cgrapevin
+ e%7C10-00-am
+DESCRIPTION:Bring your own fiber arts project or junk journal and enjoy ope
+ n studio time working alongside others. This open session gives you access
+  to sewing machines\, fiber arts equipment and journal supplies. Open to a
+ dults 18+\, library card in good standing required. January 8\, 2027 10: 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:mahjong-open-play|grapevine|12-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270108T183000Z
+DTSTART:20270108T183000Z
+DTEND:20270108T213000Z
+SUMMARY:Mahjong: Open Play
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=mahjong-open-play%7Cgrape
+ vine%7C12-30-pm
+DESCRIPTION:Open Play Fridays 12:30-4:30. Tables available on a first come 
+ first serve basis\, Space is Limited. Players\, please bring your own card
+ s and bags. Ages 18 and up. January 8\, 2027 12:30 PM - 04:30 PM Grapevine
+ \, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=18238/639330 
+ — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:kidzart-|grapevine|05-15-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270108T231500Z
+DTSTART:20270108T231500Z
+DTEND:20270109T021500Z
+SUMMARY:KidzArt!
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=kidzart-%7Cgrapevine%7C05
+ -15-pm
+DESCRIPTION:Volunteers from our area high schools will be bringing their cr
+ eativity to the library. Join us for this fun afterschool craft time. Janu
+ ary 8\, 2027 05:15 PM - 05:45 PM Grapevine\, TX 76051 https://www.grapevin
+ etexas.gov/Calendar.aspx?EID=17877/639284448890000000 — More: https://le
+ tsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
 UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30
  -pm-2027-01-09@letsdoitdallas.com
 DTSTAMP:20270110T013000Z
@@ -900,5 +929,22 @@ DESCRIPTION:Grapevine Main LIVE! is back and bigger than ever with an 8-wee
  od from eight chef-inspired global kitchens as well as specialty crafted c
  ocktails and performances by some of the best local artists and bands — 
  More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:agatha-christie-s-murder-on-the-orient-express|runway-theatre-215-n-doo
+ ley-street-grapevine-76051|3-00-pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T210000Z
+DTSTART:20270124T210000Z
+DTEND:20270125T000000Z
+SUMMARY:Agatha Christie’s Murder on the Orient Express
+LOCATION:Runway Theatre · Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=agatha-christie-s-murder-
+ on-the-orient-express%7Crunway-theatre-215-n-dooley-street-grapevine-76051
+ %7C3-00-pm
+DESCRIPTION:Suspense that holds everyone close. All aboard for Dame Agatha 
+ Christie’s most glamorous\, twisty mystery. A snowbound train. A shockin
+ g crime. And Hercule Poirot\, the world’s greatest detective\, piecing t
+ ogether a truth that hits closer to home than anyone expects. With Ken Lud
+ wi — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 END:VCALENDAR

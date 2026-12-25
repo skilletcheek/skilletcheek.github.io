@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Casa Manana — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Casa Manana.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:shrek-the-musical|casa-manana-fort-worth|7-00-pm-2027-01-22@letsdoitdal
+ las.com
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Shrek - The Musical
+LOCATION:Casa Manana · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=shrek-the-musical%7Ccasa-
+ manana-fort-worth%7C7-00-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/casa-manana/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-the-musical|casa-manana-fort-worth|1-00-pm-2027-01-23@letsdoitdal
+ las.com
+DTSTAMP:20270123T190000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
+SUMMARY:Shrek - The Musical
+LOCATION:Casa Manana · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=shrek-the-musical%7Ccasa-
+ manana-fort-worth%7C1-00-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/casa-manana/
+END:VEVENT
+BEGIN:VEVENT
+UID:shrek-the-musical|casa-manana-fort-worth|5-00-pm-2027-01-23@letsdoitdal
+ las.com
+DTSTAMP:20270123T230000Z
+DTSTART:20270123T230000Z
+DTEND:20270124T020000Z
+SUMMARY:Shrek - The Musical
+LOCATION:Casa Manana · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=shrek-the-musical%7Ccasa-
+ manana-fort-worth%7C5-00-pm
+DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/casa-manana/
+END:VEVENT
+END:VCALENDAR

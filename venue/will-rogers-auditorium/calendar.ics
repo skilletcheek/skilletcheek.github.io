@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Will Rogers Auditorium — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Will Rogers Auditorium.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:indiana-jones-and-the-raiders-of-the-lost-ark-live-in-concert|will-roge
+ rs-auditorium-fort-worth|3-00-pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270123T210000Z
+DTSTART:20270123T210000Z
+DTEND:20270124T000000Z
+SUMMARY:Indiana Jones And The Raiders Of The Lost Ark - Live In Concert
+LOCATION:Will Rogers Auditorium · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=indiana-jones-and-the-rai
+ ders-of-the-lost-ark-live-in-concert%7Cwill-rogers-auditorium-fort-worth%7
+ C3-00-pm
+DESCRIPTION:Action/Adventure event via Ticketmaster. — More: https://lets
+ doitdallas.com/venue/will-rogers-auditorium/
+END:VEVENT
+END:VCALENDAR

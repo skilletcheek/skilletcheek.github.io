@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eisemann Center — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Eisemann Center.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:shen-yun|eisemann-center-richardson|2-00-pm-2027-01-23@letsdoitdallas.c
+ om
+DTSTAMP:20270123T200000Z
+DTSTART:20270123T200000Z
+DTEND:20270123T230000Z
+SUMMARY:Shen Yun
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=shen-yun%7Ceisemann-cente
+ r-richardson%7C2-00-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/venue/eisemann-center/
+END:VEVENT
+END:VCALENDAR
