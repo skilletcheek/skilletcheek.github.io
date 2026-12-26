@@ -22,18 +22,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
-UID:kt-tunstall-live-with-special-guest-noah-vonne|the-kessler-theater-oak-
- cliff-dallas|doors-see-listing-2027-01-08@letsdoitdallas.com
-DTSTAMP:20270108T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:KT Tunstall Live with special guest Noah Vonne
+UID:kt-tunstall|the-kessler-theater-dallas|8-00-pm-2027-01-08@letsdoitdalla
+ s.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:KT Tunstall
 LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-08&e=kt-tunstall-live-with-spe
- cial-guest-noah-vonne%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-l
- isting
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/venue/the-kessler-theater/
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=kt-tunstall%7Cthe-kessler
+ -theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-kessler-theater/
 END:VEVENT
 BEGIN:VEVENT
 UID:homage-nation-a-tribute-to-elton-john|the-kessler-theater-oak-cliff-dal

@@ -569,19 +569,6 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:gunnar-latham-at-poor-david-s|poor-david-s-pub-dallas|doors-see-listing
- -2027-01-08@letsdoitdallas.com
-DTSTAMP:20270108T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Gunnar Latham at Poor David's
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-08&e=gunnar-latham-at-poor-dav
- id-s%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270108T140000Z
@@ -596,6 +583,19 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
  and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
  — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:gunnar-latham|poor-david-s-pub-dallas|8-00-pm-2027-01-08@letsdoitdallas
+ .com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Gunnar Latham
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=gunnar-latham%7Cpoor-davi
+ d-s-pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-mavericks-vs-phoenix-suns|american-airlines-center-dallas|8-30-p
@@ -639,6 +639,19 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
  and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
  — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:monster-truck-wars|music-hall-at-fair-park-dallas|12-00-pm-2027-01-09@l
+ etsdoitdallas.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T210000Z
+SUMMARY:Monster Truck Wars
+LOCATION:Music Hall at Fair Park · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=monster-truck-wars%7Cmusi
+ c-hall-at-fair-park-dallas%7C12-00-pm
+DESCRIPTION:monster truck event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:red-not-chili-peppers|house-of-blues-dallas-dallas|7-00-pm-2027-01-09@l

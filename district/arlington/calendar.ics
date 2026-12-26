@@ -10,68 +10,41 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour-dallas-cowboys-locker-room|at-t-
- stadium-arlington|9-20-am-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T152000Z
-DTSTART:20261226T152000Z
-DTEND:20261226T182000Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Dallas Cowboys Locker Room
+UID:at-t-stadium-self-guided-rally-day-tour|at-t-stadium-arlington|10-00-am
+ -2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T160000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T190000Z
+SUMMARY:AT&T Stadium Self-Guided Rally Day Tour
 LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour-dallas-cowboys-locker-room%7Cat-t-stadium-arlington%7C9-20-a
- m
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-self-guided-
+ rally-day-tour%7Cat-t-stadium-arlington%7C10-00-am
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|11-00-am-
- 2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T170000Z
-DTSTART:20261226T170000Z
-DTEND:20261226T200000Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C11-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|12-45-pm-
- 2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T184500Z
-DTSTART:20261226T184500Z
-DTEND:20261226T214500Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C12-45-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour-jerry-jones-experience|at-t-stad
- ium-arlington|2-20-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T202000Z
-DTSTART:20261226T202000Z
-DTEND:20261226T232000Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Jerry Jones Experience
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour-jerry-jones-experience%7Cat-t-stadium-arlington%7C2-20-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|4-00-pm-2
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|2-30-pm-2
  026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T220000Z
-DTSTART:20261226T220000Z
-DTEND:20261227T010000Z
+DTSTAMP:20261226T203000Z
+DTSTART:20261226T203000Z
+DTEND:20261226T233000Z
 SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C4-00-pm
+ ally-day-tour%7Cat-t-stadium-arlington%7C2-30-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|4-15-pm-2
+ 026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T221500Z
+DTSTART:20261226T221500Z
+DTEND:20261227T011500Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
+ ally-day-tour%7Cat-t-stadium-arlington%7C4-15-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
@@ -617,6 +590,19 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:ron-taylor|improv-comedy-club-arlington-arlington|7-00-pm-2027-01-02@le
+ tsdoitdallas.com
+DTSTAMP:20270103T010000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
+SUMMARY:Ron Taylor
+LOCATION:Improv Comedy Club - Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=ron-taylor%7Cimprov-comed
+ y-club-arlington-arlington%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:zz-tex-zz-top-tribute|arlington-music-hall-arlington|7-30-pm-2027-01-02
  @letsdoitdallas.com
 DTSTAMP:20270103T013000Z
@@ -1034,6 +1020,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2027-01-09
+ @letsdoitdallas.com
+DTSTAMP:20270109T160000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T190000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C10-00-am
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-09@le
  tsdoitdallas.com
 DTSTAMP:20270109T170000Z
@@ -1045,6 +1044,45 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=arcade-game-key%7Cblack-d
  og-retro-arcade-arlington%7C11-00-am
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|12-00-pm-2027-01-09
+ @letsdoitdallas.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T210000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C12-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2027-01-09@
+ letsdoitdallas.com
+DTSTAMP:20270109T200000Z
+DTSTART:20270109T200000Z
+DTEND:20270109T230000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C2-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:central-arkansas-at-ut-arlington|college-park-center-arlington|2-00-pm-
+ 2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T200000Z
+DTSTART:20270109T200000Z
+DTEND:20270109T230000Z
+SUMMARY:Central Arkansas at UT Arlington
+LOCATION:College Park Center · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=central-arkansas-at-ut-ar
+ lington%7Ccollege-park-center-arlington%7C2-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:funny-marco|arlington-improv-arlington|7-00-pm-2027-01-09@letsdoitdalla

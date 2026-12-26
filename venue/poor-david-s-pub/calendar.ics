@@ -74,17 +74,17 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
-UID:gunnar-latham-at-poor-david-s|poor-david-s-pub-dallas|doors-see-listing
- -2027-01-08@letsdoitdallas.com
-DTSTAMP:20270108T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Gunnar Latham at Poor David's
+UID:gunnar-latham|poor-david-s-pub-dallas|8-00-pm-2027-01-08@letsdoitdallas
+ .com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Gunnar Latham
 LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-08&e=gunnar-latham-at-poor-dav
- id-s%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- venue/poor-david-s-pub/
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=gunnar-latham%7Cpoor-davi
+ d-s-pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/poor-david-s-pub/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-meets-dallas-the-chili-dawgs-willy-the-wildcards|poor-david-s-pu

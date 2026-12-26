@@ -884,33 +884,6 @@ DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
  hings-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:gunnar-latham-at-poor-david-s|poor-david-s-pub-dallas|doors-see-listing
- -2027-01-08@letsdoitdallas.com
-DTSTAMP:20270108T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Gunnar Latham at Poor David's
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-08&e=gunnar-latham-at-poor-dav
- id-s%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
-UID:kt-tunstall-live-with-special-guest-noah-vonne|the-kessler-theater-oak-
- cliff-dallas|doors-see-listing-2027-01-08@letsdoitdallas.com
-DTSTAMP:20270108T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:KT Tunstall Live with special guest Noah Vonne
-LOCATION:The Kessler Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-08&e=kt-tunstall-live-with-spe
- cial-guest-noah-vonne%7Cthe-kessler-theater-oak-cliff-dallas%7Cdoors-see-l
- isting
-DESCRIPTION:Live at The Kessler Theater. — More: https://letsdoitdallas.c
- om/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:smile-empty-soul|the-rail-club-fort-worth|3-30-am-2027-01-08@letsdoitda
  llas.com
 DTSTAMP:20270108T093000Z
@@ -966,6 +939,19 @@ DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:count-basie-orchestra|eisemann-center-richardson|8-00-pm-2027-01-08@let
+ sdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Count Basie Orchestra
+LOCATION:Eisemann Center · Richardson
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=count-basie-orchestra%7Ce
+ isemann-center-richardson%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:electric-tongues|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-0
  0-pm-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T020000Z
@@ -979,6 +965,80 @@ DESCRIPTION:Event Details — More: https://letsdoitdallas.com/things-to-do
  /live-music/
 END:VEVENT
 BEGIN:VEVENT
+UID:gunnar-latham|poor-david-s-pub-dallas|8-00-pm-2027-01-08@letsdoitdallas
+ .com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Gunnar Latham
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=gunnar-latham%7Cpoor-davi
+ d-s-pub-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:guns-4-roses|legacy-hall-plano|8-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Guns 4 Roses
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=guns-4-roses%7Clegacy-hal
+ l-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:kt-tunstall|the-kessler-theater-dallas|8-00-pm-2027-01-08@letsdoitdalla
+ s.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:KT Tunstall
+LOCATION:The Kessler Theater · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=kt-tunstall%7Cthe-kessler
+ -theater-dallas%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:that-1-guy|rubber-gloves-denton|8-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:That 1 Guy
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=that-1-guy%7Crubber-glove
+ s-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:rick-trevino|hoots-burleson|8-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T023000Z
+DTSTART:20270109T023000Z
+DTEND:20270109T053000Z
+SUMMARY:Rick Trevino
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=rick-trevino%7Choots-burl
+ eson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:heyz|deep-ellum-art-co-dallas|9-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T030000Z
+DTSTART:20270109T030000Z
+DTEND:20270109T060000Z
+SUMMARY:Heyz
+LOCATION:Deep Ellum Art Co. · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=heyz%7Cdeep-ellum-art-co-
+ dallas%7C9-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-molly-ringwalds|tannahill-s-music-hall-lounge-fort-worth|9-00-pm-20
  27-01-08@letsdoitdallas.com
 DTSTAMP:20270109T030000Z
@@ -990,6 +1050,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=the-molly-ringwalds%7Ctan
  nahill-s-music-hall-lounge-fort-worth%7C9-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:haven|krave-haven-dallas|10-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T040000Z
+DTSTART:20270109T040000Z
+DTEND:20270109T070000Z
+SUMMARY:Haven
+LOCATION:Krave Haven · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=haven%7Ckrave-haven-dalla
+ s%7C10-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:mark-chesnutt-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-08@l

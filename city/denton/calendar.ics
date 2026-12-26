@@ -101,6 +101,18 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/denton/
 END:VEVENT
 BEGIN:VEVENT
+UID:that-1-guy|rubber-gloves-denton|8-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:That 1 Guy
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=that-1-guy%7Crubber-glove
+ s-denton%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-tulane-green-wave-mens-baske
  tball|unt-superpit-denton|see-details-2027-01-14@letsdoitdallas.com
 DTSTAMP:20270114T000000Z

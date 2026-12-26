@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hoots — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Hoots.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:josh-weathers|hoots-burleson|8-30-pm-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T023000Z
+DTSTART:20270102T023000Z
+DTEND:20270102T053000Z
+SUMMARY:Josh Weathers
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=josh-weathers%7Choots-bur
+ leson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/hoots/
+END:VEVENT
+BEGIN:VEVENT
+UID:jason-boland-the-stragglers|hoots-burleson|8-30-pm-2027-01-02@letsdoitd
+ allas.com
+DTSTAMP:20270103T023000Z
+DTSTART:20270103T023000Z
+DTEND:20270103T053000Z
+SUMMARY:Jason Boland & The Stragglers
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=jason-boland-the-straggle
+ rs%7Choots-burleson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/hoots/
+END:VEVENT
+BEGIN:VEVENT
+UID:rick-trevino|hoots-burleson|8-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T023000Z
+DTSTART:20270109T023000Z
+DTEND:20270109T053000Z
+SUMMARY:Rick Trevino
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=rick-trevino%7Choots-burl
+ eson%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/hoots/
+END:VEVENT
+END:VCALENDAR
