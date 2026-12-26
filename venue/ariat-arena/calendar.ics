@@ -112,4 +112,30 @@ URL:https://letsdoitdallas.com/?date=2027-01-22&e=fwssr-prorodeo-tournament
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/ariat-arena/
 END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-1-round-2|ariat-arena-fort-worth|7-30
+ -pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270124T013000Z
+DTSTART:20270124T013000Z
+DTEND:20270124T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 1\, Round 2
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=fwssr-prorodeo-tournament
+ -bracket-1-round-2%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/ariat-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-2-round-1|ariat-arena-fort-worth|2-00
+ -pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T200000Z
+DTSTART:20270124T200000Z
+DTEND:20270124T230000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 2\, Round 1
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=fwssr-prorodeo-tournament
+ -bracket-2-round-1%7Cariat-arena-fort-worth%7C2-00-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/ariat-arena/
+END:VEVENT
 END:VCALENDAR

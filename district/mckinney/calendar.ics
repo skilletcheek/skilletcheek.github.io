@@ -10,35 +10,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|4-00-pm-5-00-pm-2026-12-25@letsdoitdalla
- s.com
-DTSTAMP:20261225T220000Z
-DTSTART:20261225T220000Z
-DTEND:20261226T010000Z
+UID:-a-very-merry-circus-|mckinney|see-showtimes-2026-12-26@letsdoitdallas.
+ com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:"A Very Merry Circus"
 LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-25&e=-a-very-merry-circus-%7Cm
- ckinney%7C4-00-pm-5-00-pm
+URL:https://letsdoitdallas.com/?date=2026-12-26&e=-a-very-merry-circus-%7Cm
+ ckinney%7Csee-showtimes
 DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
  agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
  oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
  king aerial performances\, playful clowns\, comedy\, and festive surprises
  \, — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-very-stix-christmas|mckinney|7-00-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261227T010000Z
-DTSTART:20261227T010000Z
-DTEND:20261227T040000Z
-SUMMARY:A Very Stix Christmas
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=a-very-stix-christmas%7Cm
- ckinney%7C7-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Tinseltown Tavern returns to The Stix Ic
- ehouse in McKinney from November 17\, 2026\, through January 3\, 2027\, wi
- th festive events throughout the holiday season. Enjoy Pictures with Santa
- \, Christmas trivia and music bingo\, an ugly sweater contest\, snowball f
- ight — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2026-12-27@letsdoitdallas.
@@ -1055,6 +1040,102 @@ SUMMARY:Tim Burton Tea Party (6th-12th Grade)
 LOCATION:6861 W Eldorado Parkway · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=tim-burton-tea-party-6th-
  12th-grade-%7C6861-w-eldorado-parkway-mckinney%7C06-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:farmers-market-storytime-all-ages-10-am|315-s-chestnut-st-mckinney|10-0
+ 0-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T160000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T190000Z
+SUMMARY:Farmers Market Storytime (All Ages) - 10 AM
+LOCATION:315 S Chestnut St · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=farmers-market-storytime-
+ all-ages-10-am%7C315-s-chestnut-st-mckinney%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:history-of-astronomy|101-e-hunt-st-mckinney|10-15-am-2027-01-09@letsdoi
+ tdallas.com
+DTSTAMP:20270109T161500Z
+DTSTART:20270109T161500Z
+DTEND:20270109T191500Z
+SUMMARY:History of Astronomy
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=history-of-astronomy%7C10
+ 1-e-hunt-st-mckinney%7C10-15-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2027-01-09@l
+ etsdoitdallas.com
+DTSTAMP:20270109T163000Z
+DTSTART:20270109T163000Z
+DTEND:20270109T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T170000Z
+DTSTART:20270109T170000Z
+DTEND:20270109T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|11-00-am-2027-0
+ 1-09@letsdoitdallas.com
+DTSTAMP:20270109T170000Z
+DTSTART:20270109T170000Z
+DTEND:20270109T200000Z
+SUMMARY:Tales of Time Traveler (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=tales-of-time-traveler-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01-09@let
+ sdoitdallas.com
+DTSTAMP:20270109T183000Z
+DTSTART:20270109T183000Z
+DTEND:20270109T213000Z
+SUMMARY:Jupiter & Europa (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=jupiter-europa-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:holst-tour|101-e-hunt-st-mckinney|04-00-pm-2027-01-09@letsdoitdallas.co
+ m
+DTSTAMP:20270109T220000Z
+DTSTART:20270109T220000Z
+DTEND:20270110T010000Z
+SUMMARY:Holst Tour
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=holst-tour%7C101-e-hunt-s
+ t-mckinney%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:psychedelic-mixtape-teens-adults-|101-e-hunt-st-mckinney|05-00-pm-2027-
+ 01-09@letsdoitdallas.com
+DTSTAMP:20270109T230000Z
+DTSTART:20270109T230000Z
+DTEND:20270110T020000Z
+SUMMARY:Psychedelic Mixtape (Teens & Adults)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=psychedelic-mixtape-teens
+ -adults-%7C101-e-hunt-st-mckinney%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 END:VCALENDAR

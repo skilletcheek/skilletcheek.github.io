@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-zoo-lights-2026|dallas-zoo-dallas|see-details-2026-12-26@letsdoi
- tdallas.com
-DTSTAMP:20261226T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Dallas Zoo Lights 2026
-LOCATION:Dallas Zoo
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=dallas-zoo-lights-2026%7C
- dallas-zoo-dallas%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Celebrate the magic of the holidays at t
- he Dallas Zoo — where it’s merry\, wild\, and bright! Wander through a
-  glowing wonderland filled with dazzling lights\, larger-than-life themed 
- areas\, and festive surprises around every corner. Experience the magic of
-  the — More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
 UID:family-story-time|lancaster-veterans-memorial-library-1600-veterans-mem
  orial-parkway-lancaster|10-30-am-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T163000Z
@@ -1677,6 +1661,125 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=night-sky-tour-all-ages-%
  7C101-e-hunt-st-mckinney%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:farmers-market-storytime-all-ages-10-am|315-s-chestnut-st-mckinney|10-0
+ 0-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T160000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T190000Z
+SUMMARY:Farmers Market Storytime (All Ages) - 10 AM
+LOCATION:315 S Chestnut St · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=farmers-market-storytime-
+ all-ages-10-am%7C315-s-chestnut-st-mckinney%7C10-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2027-01-09@l
+ etsdoitdallas.com
+DTSTAMP:20270109T163000Z
+DTSTART:20270109T163000Z
+DTEND:20270109T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:story-time-for-tots-18mo-3y-|104-s-wisteria-st-mansfield|10-30-am-2027-
+ 01-09@letsdoitdallas.com
+DTSTAMP:20270109T163000Z
+DTSTART:20270109T163000Z
+DTEND:20270109T193000Z
+SUMMARY:Story Time for Tots (18mo-3Y)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=story-time-for-tots-18mo-
+ 3y-%7C104-s-wisteria-st-mansfield%7C10-30-am
+DESCRIPTION:Come enjoy books\, songs\, finger-plays and rhymes. Story Time 
+ for Tots introduces toddlers and parents to developmentally appropriate li
+ terature and related activities. It introduces group listening skills and 
+ provides interaction with others. January 9\, 2027 10:30 AM - 11:00 AM 1 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:k-pop-party-saturday-january-9-at-11-00-a-m-all-ages-|3900-main-street-
+ rowlett|11-00-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T170000Z
+DTSTART:20270109T170000Z
+DTEND:20270109T200000Z
+SUMMARY:K-Pop Party – Saturday\, January 9 at 11:00 a.m. (All Ages)
+LOCATION:3900 Main Street · Rowlett
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=k-pop-party-saturday-janu
+ ary-9-at-11-00-a-m-all-ages-%7C3900-main-street-rowlett%7C11-00-am
+DESCRIPTION:Show off your fandom and hang out with fellow fans of all ages.
+  Enjoy music\, dance along to your favorite videos\, and make custom fan-t
+ hemed crafts to take home. January 9\, 2027 11:00 AM - 11:59 PM 3900 Main 
+ StreetRowlett\, TX 75088 https://www.rowletttx.gov/Calendar.aspx?EID=1769 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T170000Z
+DTSTART:20270109T170000Z
+DTEND:20270109T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|11-00-am-2027-0
+ 1-09@letsdoitdallas.com
+DTSTAMP:20270109T170000Z
+DTSTART:20270109T170000Z
+DTEND:20270109T200000Z
+SUMMARY:Tales of Time Traveler (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=tales-of-time-traveler-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01-09@let
+ sdoitdallas.com
+DTSTAMP:20270109T183000Z
+DTSTART:20270109T183000Z
+DTEND:20270109T213000Z
+SUMMARY:Jupiter & Europa (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=jupiter-europa-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:cuentos-stories-bilingual-storytime|desoto|01-00-pm-2027-01-09@letsdoit
+ dallas.com
+DTSTAMP:20270109T190000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:Cuentos & Stories - Bilingual Storytime
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=cuentos-stories-bilingual
+ -storytime%7Cdesoto%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:teen-minecraft-castle-siege|4700-drexel-dr-highland-park|01-00-pm-2027-
+ 01-09@letsdoitdallas.com
+DTSTAMP:20270109T190000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:Teen Minecraft Castle Siege
+LOCATION:4700 Drexel Dr · Highland Park
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=teen-minecraft-castle-sie
+ ge%7C4700-drexel-dr-highland-park%7C01-00-pm
+DESCRIPTION:Embark on an epic castle siege! January 9\, 2027 01:00 PM - 03:
+ 00 PM 4700 Drexel DrHighland Park\, TX 75205 https://www.hptx.org/Calendar
+ .aspx?EID=5391/639332986780000000 — More: https://letsdoitdallas.com/thi
+ ngs-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-vs-santa-cruz-warriors|fifth-third-arena-frisco|7-00-pm-2

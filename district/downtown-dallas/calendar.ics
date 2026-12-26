@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-25@letsdoitdallas.com
-DTSTAMP:20261225T140000Z
-DTSTART:20261225T140000Z
-DTEND:20261225T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-25&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:boxing-day-with-the-dead-thing|poor-david-s-pub-dallas|doors-see-listin
  g-2026-12-26@letsdoitdallas.com
 DTSTAMP:20261226T000000Z
@@ -1104,16 +1088,43 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-cavaliers|american-airlines-center-2500-victory-ave-dallas
- -75219|7-00-pm-2027-01-23@letsdoitdallas.com
+UID:brothel-in-belize|the-cambridge-room-at-house-of-blues-dallas|7-00-pm-2
+ 027-01-23@letsdoitdallas.com
 DTSTAMP:20270124T010000Z
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
-SUMMARY:Mavericks vs. Cavaliers
+SUMMARY:Brothel in Belize
+LOCATION:The Cambridge Room at House Of Blues · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=brothel-in-belize%7Cthe-c
+ ambridge-room-at-house-of-blues-dallas%7C7-00-pm
+DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
+ doitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-mavericks-vs-cleveland-cavaliers|american-airlines-center-dallas
+ |7-00-pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270124T010000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:Dallas Mavericks vs. Cleveland Cavaliers
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-23&e=mavericks-vs-cavaliers%7C
- american-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=dallas-mavericks-vs-cleve
+ land-cavaliers%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:kxt-homegrown-concert|house-of-blues-dallas-dallas|7-00-pm-2027-01-23@l
+ etsdoitdallas.com
+DTSTAMP:20270124T010000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:KXT Homegrown Concert
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=kxt-homegrown-concert%7Ch
+ ouse-of-blues-dallas-dallas%7C7-00-pm
+DESCRIPTION:Multimedia event via Ticketmaster. — More: https://letsdoitda
+ llas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:tailgate-poets-live-album-release-show-|poor-david-s-pub-dallas|doors-s
@@ -1137,6 +1148,22 @@ DTEND:20270124T170000Z
 SUMMARY:Tea Around Town® Dallas
 LOCATION:Tea Around Town · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-24&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-25@letsdoitdallas.com
+DTSTAMP:20270125T140000Z
+DTSTART:20270125T140000Z
+DTEND:20270125T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-25&e=tea-around-town-dallas%7C
  tea-around-town-646-main-street-dallas-75202%7C8-00-am
 DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  as brings vibrant city views and a cozy afternoon tea experience aboard ou

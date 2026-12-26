@@ -27,41 +27,41 @@ DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
 END:VEVENT
 BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-rally-day-tour-dallas-cowboys-locker-room|at-t-
- stadium-arlington|9-00-am-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T150000Z
-DTSTART:20261226T150000Z
-DTEND:20261226T180000Z
+ stadium-arlington|9-20-am-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T152000Z
+DTSTART:20261226T152000Z
+DTEND:20261226T182000Z
 SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Dallas Cowboys Locker Room
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour-dallas-cowboys-locker-room%7Cat-t-stadium-arlington%7C9-00-a
+ ally-day-tour-dallas-cowboys-locker-room%7Cat-t-stadium-arlington%7C9-20-a
  m
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|10-45-am-
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|11-00-am-
  2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T164500Z
-DTSTART:20261226T164500Z
-DTEND:20261226T194500Z
+DTSTAMP:20261226T170000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T200000Z
 SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C10-45-am
+ ally-day-tour%7Cat-t-stadium-arlington%7C11-00-am
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour-jerry-jones-experience|at-t-stad
- ium-arlington|12-20-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T182000Z
-DTSTART:20261226T182000Z
-DTEND:20261226T212000Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Jerry Jones Experience
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|12-45-pm-
+ 2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T184500Z
+DTSTART:20261226T184500Z
+DTEND:20261226T214500Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour-jerry-jones-experience%7Cat-t-stadium-arlington%7C12-20-pm
+ ally-day-tour%7Cat-t-stadium-arlington%7C12-45-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/things-to-do/sports/
 END:VEVENT
@@ -95,28 +95,28 @@ DESCRIPTION:Runs Dec 4 – Dec 27. Experience an authentic Texas rodeo at t
  e ic — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|2-00-pm-2
- 026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T200000Z
-DTSTART:20261226T200000Z
-DTEND:20261226T230000Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
+UID:at-t-stadium-vip-guided-rally-day-tour-jerry-jones-experience|at-t-stad
+ ium-arlington|2-20-pm-2026-12-26@letsdoitdallas.com
+DTSTAMP:20261226T202000Z
+DTSTART:20261226T202000Z
+DTEND:20261226T232000Z
+SUMMARY:AT&T Stadium VIP Guided Rally Day Tour + Jerry Jones Experience
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C2-00-pm
+ ally-day-tour-jerry-jones-experience%7Cat-t-stadium-arlington%7C2-20-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|3-45-pm-2
+UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|4-00-pm-2
  026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T214500Z
-DTSTART:20261226T214500Z
-DTEND:20261227T004500Z
+DTSTAMP:20261226T220000Z
+DTSTART:20261226T220000Z
+DTEND:20261227T010000Z
 SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
 LOCATION:AT&T Stadium · Arlington
 URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C3-45-pm
+ ally-day-tour%7Cat-t-stadium-arlington%7C4-00-pm
 DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/things-to-do/sports/
 END:VEVENT
@@ -764,6 +764,19 @@ DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:corpus-christi-icerays-at-lone-star-brahmas|nytex-sports-centre-north-r
+ ichland-hills|7-30-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Corpus Christi IceRays at Lone Star Brahmas
+LOCATION:NYTEX Sports Centre · North Richland Hills
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=corpus-christi-icerays-at
+ -lone-star-brahmas%7Cnytex-sports-centre-north-richland-hills%7C7-30-pm
+DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
+ oitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
  01-08@letsdoitdallas.com
 DTSTAMP:20270109T013000Z
@@ -788,6 +801,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=dallas-mavericks-vs-phoen
  ix-suns%7Camerican-airlines-center-dallas%7C8-30-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:phenology-walk|dogwood-canyon-cedar-hill|12-00-pm-2027-01-09@letsdoitda
+ llas.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T210000Z
+SUMMARY:Phenology Walk
+LOCATION:Dogwood Canyon · Cedar Hill
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=phenology-walk%7Cdogwood-
+ canyon-cedar-hill%7C12-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-texas-tech-red-raiders-mens-basketb
@@ -1481,32 +1506,94 @@ DESCRIPTION:Martial Arts event via Ticketmaster. — More: https://letsdoit
  dallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-cavaliers|american-airlines-center-2500-victory-ave-dallas
- -75219|7-00-pm-2027-01-23@letsdoitdallas.com
+UID:fwssr-college-rodeo-finals|will-rogers-coliseum-fort-worth|6-30-pm-2027
+ -01-23@letsdoitdallas.com
+DTSTAMP:20270124T003000Z
+DTSTART:20270124T003000Z
+DTEND:20270124T033000Z
+SUMMARY:FWSSR: College Rodeo Finals
+LOCATION:Will Rogers Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=fwssr-college-rodeo-final
+ s%7Cwill-rogers-coliseum-fort-worth%7C6-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-mavericks-vs-cleveland-cavaliers|american-airlines-center-dallas
+ |7-00-pm-2027-01-23@letsdoitdallas.com
 DTSTAMP:20270124T010000Z
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
-SUMMARY:Mavericks vs. Cavaliers
+SUMMARY:Dallas Mavericks vs. Cleveland Cavaliers
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-23&e=mavericks-vs-cavaliers%7C
- american-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=dallas-mavericks-vs-cleve
+ land-cavaliers%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-121-east-exchange-avenue
- -fort-worth-76164|1-30-pm-2027-01-24@letsdoitdallas.com
+UID:fwssr-prorodeo-tournament-bracket-1-round-2|ariat-arena-fort-worth|7-30
+ -pm-2027-01-23@letsdoitdallas.com
+DTSTAMP:20270124T013000Z
+DTSTART:20270124T013000Z
+DTEND:20270124T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 1\, Round 2
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=fwssr-prorodeo-tournament
+ -bracket-1-round-2%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-23@letsdoitdallas.com
+DTSTAMP:20270124T013000Z
+DTSTART:20270124T013000Z
+DTEND:20270124T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
+ 7-01-24@letsdoitdallas.com
+DTSTAMP:20270124T140000Z
+DTSTART:20270124T140000Z
+DTEND:20270124T170000Z
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-24@letsdoitdallas.com
 DTSTAMP:20270124T193000Z
 DTSTART:20270124T193000Z
 DTEND:20270124T223000Z
 SUMMARY:Stockyards Championship Rodeo
 LOCATION:Cowtown Coliseum · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-24&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C1-30-p
- m
-DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
- historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
- rodeo features timed events such as tie-down roping\, breakaway roping\, t
- eam roping and barrel racing. We also offer the excitement of rough stock 
- — More: https://letsdoitdallas.com/things-to-do/sports/
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-2-round-1|ariat-arena-fort-worth|2-00
+ -pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T200000Z
+DTSTART:20270124T200000Z
+DTEND:20270124T230000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 2\, Round 1
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=fwssr-prorodeo-tournament
+ -bracket-2-round-1%7Cariat-arena-fort-worth%7C2-00-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

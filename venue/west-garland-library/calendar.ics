@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Garland Library — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at West Garland Library.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:family-read-play-ages-0-5-|west-garland-library-garland|10-30-am-2027-0
+ 1-06@letsdoitdallas.com
+DTSTAMP:20270106T163000Z
+DTSTART:20270106T163000Z
+DTEND:20270106T193000Z
+SUMMARY:Family Read & Play (Ages 0-5)
+LOCATION:West Garland Library
+URL:https://letsdoitdallas.com/?date=2027-01-06&e=family-read-play-ages-0-5
+ -%7Cwest-garland-library-garland%7C10-30-am
+DESCRIPTION:10:30 a.m.\; The whole family will learn\, play\, and grow duri
+ ng this interactive storytime full of stories\, creative movement\, and so
+ ngs that will strengthen listening\, language\, and early literacy skills.
+  This storytime is ideal for children from birth to 5 years old and their 
+ ca — More: https://letsdoitdallas.com/venue/west-garland-library/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-bounce-read-birth-18-months-|west-garland-library-garland|10-30-am
+ -2027-01-08@letsdoitdallas.com
+DTSTAMP:20270108T163000Z
+DTSTART:20270108T163000Z
+DTEND:20270108T193000Z
+SUMMARY:Baby Bounce & Read (Birth-18 Months)
+LOCATION:West Garland Library
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=baby-bounce-read-birth-18
+ -months-%7Cwest-garland-library-garland%7C10-30-am
+DESCRIPTION:10:30 a.m.\; Babies\, birth to 18 months\, and their caregivers
+  will learn\, play\, and grow together in this lap-sit storytime that intr
+ oduces books\, rhymes\, tickles\, and bounces designed to incorporate earl
+ y literacy practices into their everyday lives. January 8\, 2027 10:30 AM 
+ - 11 — More: https://letsdoitdallas.com/venue/west-garland-library/
+END:VEVENT
+BEGIN:VEVENT
+UID:start-your-vegetables-from-seed-gardening-basics-with-a-master-gardener
+ |west-garland-library-garland|10-30-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T163000Z
+DTSTART:20270109T163000Z
+DTEND:20270109T193000Z
+SUMMARY:Start Your Vegetables from Seed: Gardening Basics with a Master Gar
+ dener
+LOCATION:West Garland Library
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=start-your-vegetables-fro
+ m-seed-gardening-basics-with-a-master-gardener%7Cwest-garland-library-garl
+ and%7C10-30-am
+DESCRIPTION:10:30 a.m.\; Ready to grow your own food from the very beginnin
+ g? Join us for a hands-on program taught by a Dallas Master Gardener. You 
+ will learn the basics of starting vegetables from seed\, discover simple t
+ echniques for successful seed starting and take home your own newly pla 
+ — More: https://letsdoitdallas.com/venue/west-garland-library/
+END:VEVENT
+END:VCALENDAR

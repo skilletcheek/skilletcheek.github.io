@@ -126,19 +126,6 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/arlington-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|7-00-pm-2027-01-02@le
- tsdoitdallas.com
-DTSTAMP:20270103T010000Z
-DTSTART:20270103T010000Z
-DTEND:20270103T040000Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-02&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:ron-taylor|improv-comedy-club-arlington-arlington|9-30-pm-2027-01-02@le
  tsdoitdallas.com
 DTSTAMP:20270103T033000Z
@@ -293,5 +280,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=haha-davis%7Carlington-im
  prov-arlington%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:flip-phone-selena-and-jenni-rivera-drag-brunch-|arlington-improv-arling
+ ton|2-00-pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T200000Z
+DTSTART:20270124T200000Z
+DTEND:20270124T230000Z
+SUMMARY:Flip Phone: Selena and Jenni Rivera Drag Brunchâ
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=flip-phone-selena-and-jen
+ ni-rivera-drag-brunch-%7Carlington-improv-arlington%7C2-00-pm
+DESCRIPTION:Community/Civic event via Ticketmaster. — More: https://letsd
+ oitdallas.com/venue/arlington-improv/
 END:VEVENT
 END:VCALENDAR

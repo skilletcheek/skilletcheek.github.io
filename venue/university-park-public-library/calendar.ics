@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:University Park Public Library — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at University Park Public Library.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:stitch-social-adult-program-|8383-preston-center-plaza-suite-200-univer
+ sity-park|02-00-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T200000Z
+DTSTART:20270109T200000Z
+DTEND:20270109T230000Z
+SUMMARY:Stitch Social (Adult Program)
+LOCATION:8383 Preston Center Plaza · University Park
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=stitch-social-adult-progr
+ am-%7C8383-preston-center-plaza-suite-200-university-park%7C02-00-pm
+DESCRIPTION:Do you crochet\, knit\, cross-stitch\, or have another hobby in
+ volving fiber crafts? Come to the library to connect with other crafters t
+ o share tips and tricks\, discuss current and future projects\, and to mak
+ e new friends! January 9\, 2027 02:00 PM - 04:00 PM 8383 Preston Center Pl
+ a — More: https://letsdoitdallas.com/venue/university-park-public-librar
+ y/
+END:VEVENT
+END:VCALENDAR

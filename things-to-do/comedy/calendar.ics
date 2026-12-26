@@ -823,19 +823,6 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|7-00-pm-2027-01-02@le
- tsdoitdallas.com
-DTSTAMP:20270103T010000Z
-DTSTART:20270103T010000Z
-DTEND:20270103T040000Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-02&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:ruby-setnik|punch-line-irving-irving|7-00-pm-2027-01-02@letsdoitdallas.
  com
 DTSTAMP:20270103T010000Z
@@ -1102,6 +1089,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:brooks-wheelan|dallas-comedy-club-mainstage-theater-dallas|7-30-pm-2027
+ -01-08@letsdoitdallas.com
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T043000Z
+SUMMARY:Brooks Wheelan
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=brooks-wheelan%7Cdallas-c
+ omedy-club-mainstage-theater-dallas%7C7-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-hughley|addison-improv-addison|7-30-pm-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T013000Z
 DTSTART:20270109T013000Z
@@ -1125,6 +1125,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
  mprov-arlington%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:charles-haycock|hyena-s-comedy-night-club-fort-worth-fort-worth|8-00-pm
+ -2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:Charles Haycock
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=charles-haycock%7Chyena-s
+ -comedy-night-club-fort-worth-fort-worth%7C8-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:comedy-allstars|punch-line-irving-irving|9-30-pm-2027-01-08@letsdoitdal
@@ -1824,5 +1837,100 @@ URL:https://letsdoitdallas.com/?date=2027-01-22&e=will-burkart%7Caddison-im
  prov-addison%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:andrea-jin|punch-line-irving-irving|7-00-pm-2027-01-23@letsdoitdallas.c
+ om
+DTSTAMP:20270124T010000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:Andrea Jin
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=andrea-jin%7Cpunch-line-i
+ rving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:will-burkart|addison-improv-addison|7-00-pm-2027-01-23@letsdoitdallas.c
+ om
+DTSTAMP:20270124T010000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:Will Burkart
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=will-burkart%7Caddison-im
+ prov-addison%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:andrea-jin|punch-line-irving-irving|9-15-pm-2027-01-23@letsdoitdallas.c
+ om
+DTSTAMP:20270124T031500Z
+DTSTART:20270124T031500Z
+DTEND:20270124T061500Z
+SUMMARY:Andrea Jin
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=andrea-jin%7Cpunch-line-i
+ rving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:will-burkart|addison-improv-addison|9-30-pm-2027-01-23@letsdoitdallas.c
+ om
+DTSTAMP:20270124T033000Z
+DTSTART:20270124T033000Z
+DTEND:20270124T063000Z
+SUMMARY:Will Burkart
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=will-burkart%7Caddison-im
+ prov-addison%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:flip-phone-selena-and-jenni-rivera-drag-brunch-|arlington-improv-arling
+ ton|2-00-pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T200000Z
+DTSTART:20270124T200000Z
+DTEND:20270124T230000Z
+SUMMARY:Flip Phone: Selena and Jenni Rivera Drag Brunchâ
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=flip-phone-selena-and-jen
+ ni-rivera-drag-brunch-%7Carlington-improv-arlington%7C2-00-pm
+DESCRIPTION:Community/Civic event via Ticketmaster. — More: https://letsd
+ oitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:jesse-peyton-s-couples-therapy-tour|addison-improv-addison|6-00-pm-2027
+ -01-24@letsdoitdallas.com
+DTSTAMP:20270125T000000Z
+DTSTART:20270125T000000Z
+DTEND:20270125T030000Z
+SUMMARY:Jesse Peyton's Couples Therapy Tour
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=jesse-peyton-s-couples-th
+ erapy-tour%7Caddison-improv-addison%7C6-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-laugh-open-mic|big-laugh-comedy-club-fort-worth-604-main-st-sui
+ te-100-fort-worth-76102|8-00-pm-2027-01-25@letsdoitdallas.com
+DTSTAMP:20270126T020000Z
+DTSTART:20270126T020000Z
+DTEND:20270126T050000Z
+SUMMARY:The Big Laugh Open Mic
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-25&e=the-big-laugh-open-mic%7C
+ big-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C
+ 8-00-pm
+DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
+ o get a good laugh?” Look no further because we have the spot for you. T
+ he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
+ ugh and have a good time. So grab your grandma or your side piece and head
+  — More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 END:VCALENDAR
