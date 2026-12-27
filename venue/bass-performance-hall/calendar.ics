@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|8-
- 00-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261227T020000Z
-DTSTART:20261227T020000Z
-DTEND:20261227T050000Z
-SUMMARY:Texas Ballet Theater: The Nutcracker
-LOCATION:Bass Performance Hall · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=texas-ballet-theater-the-
- nutcracker%7Cbass-performance-hall-fort-worth%7C8-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/bass-performance-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:texas-ballet-theater-the-nutcracker|bass-performance-hall-fort-worth|2-
  00-pm-2026-12-27@letsdoitdallas.com
 DTSTAMP:20261227T200000Z
@@ -48,20 +35,17 @@ DESCRIPTION:Blues event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/bass-performance-hall/
 END:VEVENT
 BEGIN:VEVENT
-UID:pink-martini|bass-performance-hall-525-commerce-street-fort-worth-76102
- |7-30-pm-2027-01-09@letsdoitdallas.com
+UID:pink-martini|bass-performance-hall-fort-worth|7-30-pm-2027-01-09@letsdo
+ itdallas.com
 DTSTAMP:20270110T013000Z
 DTSTART:20270110T013000Z
 DTEND:20270110T043000Z
 SUMMARY:Pink Martini
 LOCATION:Bass Performance Hall · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=pink-martini%7Cbass-perfo
- rmance-hall-525-commerce-street-fort-worth-76102%7C7-30-pm
-DESCRIPTION:Overview Join the Fort Worth Symphony Orchestra for a vibrant n
- ight of music featuring Pink Martini! Known for their dazzling blend of ja
- zz\, classical\, and vintage pop\, Pink Martini has performed on stages fr
- om the Hollywood Bowl to Carnegie Hall and sold over three million album 
- — More: https://letsdoitdallas.com/venue/bass-performance-hall/
+ rmance-hall-fort-worth%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/bass-performance-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:jane-glover-conducts-sibelius-and-shostakovich|bass-performance-hall-52

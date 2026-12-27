@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Studio at the Bomb Factory — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at The Studio at the Bomb Factory.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:vansire|the-studio-at-the-bomb-factory-dallas|8-00-pm-2027-01-24@letsdo
+ itdallas.com
+DTSTAMP:20270125T020000Z
+DTSTART:20270125T020000Z
+DTEND:20270125T050000Z
+SUMMARY:Vansire
+LOCATION:The Studio at the Bomb Factory · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=vansire%7Cthe-studio-at-t
+ he-bomb-factory-dallas%7C8-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/the-studio-at-the-bomb-factory/
+END:VEVENT
+END:VCALENDAR

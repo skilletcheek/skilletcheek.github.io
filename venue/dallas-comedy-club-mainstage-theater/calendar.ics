@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:prime-time-comedy|dallas-comedy-club-mainstage-theater-dallas|8-30-pm-2
- 026-12-26@letsdoitdallas.com
-DTSTAMP:20261227T023000Z
-DTSTART:20261227T023000Z
-DTEND:20261227T053000Z
-SUMMARY:Prime Time Comedy
-LOCATION:Dallas Comedy Club - Mainstage Theater
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=prime-time-comedy%7Cdalla
- s-comedy-club-mainstage-theater-dallas%7C8-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/dallas-comedy-club-mainstage-theater/
-END:VEVENT
-BEGIN:VEVENT
 UID:vincent-bryant|dallas-comedy-club-mainstage-theater-dallas|7-00-pm-2027
  -01-07@letsdoitdallas.com
 DTSTAMP:20270108T010000Z
@@ -69,6 +56,32 @@ DTEND:20270109T063000Z
 SUMMARY:Brooks Wheelan
 LOCATION:Dallas Comedy Club - Mainstage Theater
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=brooks-wheelan%7Cdallas-c
+ omedy-club-mainstage-theater-dallas%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/dallas-comedy-club-mainstage-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:brooks-wheelan|dallas-comedy-club-mainstage-theater-dallas|7-30-pm-2027
+ -01-09@letsdoitdallas.com
+DTSTAMP:20270110T013000Z
+DTSTART:20270110T013000Z
+DTEND:20270110T043000Z
+SUMMARY:Brooks Wheelan
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=brooks-wheelan%7Cdallas-c
+ omedy-club-mainstage-theater-dallas%7C7-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/dallas-comedy-club-mainstage-theater/
+END:VEVENT
+BEGIN:VEVENT
+UID:brooks-wheelan|dallas-comedy-club-mainstage-theater-dallas|9-30-pm-2027
+ -01-09@letsdoitdallas.com
+DTSTAMP:20270110T033000Z
+DTSTART:20270110T033000Z
+DTEND:20270110T063000Z
+SUMMARY:Brooks Wheelan
+LOCATION:Dallas Comedy Club - Mainstage Theater
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=brooks-wheelan%7Cdallas-c
  omedy-club-mainstage-theater-dallas%7C9-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/dallas-comedy-club-mainstage-theater/

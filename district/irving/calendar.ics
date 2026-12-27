@@ -10,32 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lemaire-lee|punch-line-irving-irving|7-00-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T010000Z
-DTSTART:20261227T010000Z
-DTEND:20261227T040000Z
-SUMMARY:LeMaire Lee
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=lemaire-lee%7Cpunch-line-
- irving-irving%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
-UID:lemaire-lee|punch-line-irving-irving|9-15-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T031500Z
-DTSTART:20261227T031500Z
-DTEND:20261227T061500Z
-SUMMARY:LeMaire Lee
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=lemaire-lee%7Cpunch-line-
- irving-irving%7C9-15-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:lemaire-lee|punch-line-irving-irving|7-00-pm-2026-12-27@letsdoitdallas.
  com
 DTSTAMP:20261228T010000Z
@@ -415,6 +389,19 @@ SUMMARY:Andrea Jin
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-23&e=andrea-jin%7Cpunch-line-i
  rving-irving%7C9-15-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:punchlines-for-paws|punch-line-irving-irving|7-00-pm-2027-01-24@letsdoi
+ tdallas.com
+DTSTAMP:20270125T010000Z
+DTSTART:20270125T010000Z
+DTEND:20270125T040000Z
+SUMMARY:Punchlines for Paws
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=punchlines-for-paws%7Cpun
+ ch-line-irving-irving%7C7-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

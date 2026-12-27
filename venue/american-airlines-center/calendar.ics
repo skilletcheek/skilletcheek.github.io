@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-mavericks-vs-phoenix-suns|american-airlines-center-dallas|7-00-p
- m-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261227T010000Z
-DTSTART:20261227T010000Z
-DTEND:20261227T040000Z
-SUMMARY:Dallas Mavericks vs. Phoenix Suns
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=dallas-mavericks-vs-phoen
- ix-suns%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/venue/american-airlines-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-mavericks-vs-miami-heat|american-airlines-center-dallas|7-00-pm-
  2026-12-29@letsdoitdallas.com
 DTSTAMP:20261230T010000Z
@@ -176,5 +163,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-23&e=dallas-mavericks-vs-cleve
  land-cavaliers%7Camerican-airlines-center-dallas%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-ducks|american-airlines-center-2500-victory-ave-dallas-75219|7
+ -00-pm-2027-01-26@letsdoitdallas.com
+DTSTAMP:20270127T010000Z
+DTSTART:20270127T010000Z
+DTEND:20270127T040000Z
+SUMMARY:Stars vs. Ducks
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=stars-vs-ducks%7Camerican
+ -airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
+ /
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Womens Museum - Dallas — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at The Womens Museum - Dallas.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:the-black-academy-of-arts-and-letters-dallas|the-womens-museum-dallas-d
+ allas|8-00-pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T050000Z
+SUMMARY:The Black Academy of Arts and Letters - Dallas
+LOCATION:The Womens Museum - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=the-black-academy-of-arts
+ -and-letters-dallas%7Cthe-womens-museum-dallas-dallas%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-womens-museum-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-black-academy-of-arts-and-letters-dallas|the-womens-museum-dallas-d
+ allas|10-00-am-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270109T160000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T190000Z
+SUMMARY:The Black Academy of Arts and Letters - Dallas
+LOCATION:The Womens Museum - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=the-black-academy-of-arts
+ -and-letters-dallas%7Cthe-womens-museum-dallas-dallas%7C10-00-am
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-womens-museum-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-black-academy-of-arts-and-letters-dallas|the-womens-museum-dallas-d
+ allas|8-00-pm-2027-01-09@letsdoitdallas.com
+DTSTAMP:20270110T020000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T050000Z
+SUMMARY:The Black Academy of Arts and Letters - Dallas
+LOCATION:The Womens Museum - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=the-black-academy-of-arts
+ -and-letters-dallas%7Cthe-womens-museum-dallas-dallas%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/the-womens-museum-dallas/
+END:VEVENT
+END:VCALENDAR

@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bresh-party-18-and-over-|silo-dallas|9-00-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T030000Z
-DTSTART:20261227T030000Z
-DTEND:20261227T060000Z
-SUMMARY:BRESH Party (18 and Over)
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=bresh-party-18-and-over-%
- 7Csilo-dallas%7C9-00-pm
-DESCRIPTION:Latin event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:sofi-tukker|silo-dallas|9-00-pm-2026-12-27@letsdoitdallas.com
 DTSTAMP:20261228T030000Z
 DTSTART:20261228T030000Z
@@ -322,5 +309,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-23&e=it-s-a-2000s-party-dallas
  -18-event%7Cthe-echo-lounge-music-hall-dallas%7C10-00-pm
 DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
  doitdallas.com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:yheti-x-toadface-ages-18-|silo-dallas|7-00-pm-2027-01-24@letsdoitdallas
+ .com
+DTSTAMP:20270125T010000Z
+DTSTART:20270125T010000Z
+DTEND:20270125T040000Z
+SUMMARY:Yheti x Toadface - Ages 18+
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=yheti-x-toadface-ages-18-
+ %7Csilo-dallas%7C7-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/design-district/
 END:VEVENT
 END:VCALENDAR

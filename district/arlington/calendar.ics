@@ -10,87 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:at-t-stadium-self-guided-rally-day-tour|at-t-stadium-arlington|10-00-am
- -2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T160000Z
-DTSTART:20261226T160000Z
-DTEND:20261226T190000Z
-SUMMARY:AT&T Stadium Self-Guided Rally Day Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-self-guided-
- rally-day-tour%7Cat-t-stadium-arlington%7C10-00-am
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|2-30-pm-2
- 026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T203000Z
-DTSTART:20261226T203000Z
-DTEND:20261226T233000Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C2-30-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:at-t-stadium-vip-guided-rally-day-tour|at-t-stadium-arlington|4-15-pm-2
- 026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T221500Z
-DTSTART:20261226T221500Z
-DTEND:20261227T011500Z
-SUMMARY:AT&T Stadium VIP Guided Rally Day Tour
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=at-t-stadium-vip-guided-r
- ally-day-tour%7Cat-t-stadium-arlington%7C4-15-pm
-DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|7-00-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T010000Z
-DTSTART:20261227T010000Z
-DTEND:20261227T040000Z
-SUMMARY:Guy Torry
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=guy-torry%7Carlington-imp
- rov-arlington%7C7-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-christkindl-market|texas-christkindl-market-arlington|7-00-pm-202
- 6-12-26@letsdoitdallas.com
-DTSTAMP:20261227T010000Z
-DTSTART:20261227T010000Z
-DTEND:20261227T040000Z
-SUMMARY:TEXAS CHRISTKINDL MARKET
-LOCATION:Texas Christkindl Market · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=texas-christkindl-market%
- 7Ctexas-christkindl-market-arlington%7C7-00-pm
-DESCRIPTION:Runs Nov 27 – Dec 27. They welcome you to visit the 2026 Texa
- s Christkindl Market. Our market is expanding presenting new vendors\, mor
- e entertainment and FUN! The over 75-year relationship between Arlington a
- nd Sister City\, Bad Königshofen\, inspired the Texas Christkindl Market 
- t — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|9-30-pm-2026-12-26@letsdoitdallas.
- com
-DTSTAMP:20261227T033000Z
-DTSTART:20261227T033000Z
-DTEND:20261227T063000Z
-SUMMARY:Guy Torry
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=guy-torry%7Carlington-imp
- rov-arlington%7C9-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:guy-torry|arlington-improv-arlington|6-00-pm-2026-12-27@letsdoitdallas.
  com
 DTSTAMP:20261228T000000Z
@@ -1085,6 +1004,32 @@ DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2027-01-09@
+ letsdoitdallas.com
+DTSTAMP:20270109T220000Z
+DTSTART:20270109T220000Z
+DTEND:20270110T010000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C4-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-elite-wrestling|esports-stadium-arlington-arlington|6-30-pm-2027-01
+ -09@letsdoitdallas.com
+DTSTAMP:20270110T003000Z
+DTSTART:20270110T003000Z
+DTEND:20270110T033000Z
+SUMMARY:All Elite Wrestling
+LOCATION:Esports Stadium Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=all-elite-wrestling%7Cesp
+ orts-stadium-arlington-arlington%7C6-30-pm
+DESCRIPTION:wrestling event via SeatGeek. — More: https://letsdoitdallas.
+ com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:funny-marco|arlington-improv-arlington|7-00-pm-2027-01-09@letsdoitdalla
  s.com
 DTSTAMP:20270110T010000Z
@@ -1098,6 +1043,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:desperado-eagles-tribute|arlington-music-hall-arlington|8-00-pm-2027-01
+ -09@letsdoitdallas.com
+DTSTAMP:20270110T020000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T050000Z
+SUMMARY:Desperado - Eagles Tribute
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=desperado-eagles-tribute%
+ 7Carlington-music-hall-arlington%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:funny-marco|arlington-improv-arlington|9-30-pm-2027-01-09@letsdoitdalla
  s.com
 DTSTAMP:20270110T033000Z
@@ -1109,6 +1067,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=funny-marco%7Carlington-i
  mprov-arlington%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2027-01-10
+ @letsdoitdallas.com
+DTSTAMP:20270110T160000Z
+DTSTART:20270110T160000Z
+DTEND:20270110T190000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C10-00-am
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-10@le

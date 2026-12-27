@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paul Voertman Concert Hall at the Music Building — Lets Do I
+ t Dallas
+X-WR-CALDESC:Upcoming shows at Paul Voertman Concert Hall at the Music Buil
+ ding.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:guest-artist-recital-sergei-nakariakov-trumpet|paul-voertman-concert-ha
+ ll-at-the-music-building-denton|6-30-pm-2027-01-26@letsdoitdallas.com
+DTSTAMP:20270127T003000Z
+DTSTART:20270127T003000Z
+DTEND:20270127T033000Z
+SUMMARY:Guest Artist Recital: Sergei Nakariakov\, trumpet
+LOCATION:Paul Voertman Concert Hall at the Music Building · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=guest-artist-recital-serg
+ ei-nakariakov-trumpet%7Cpaul-voertman-concert-hall-at-the-music-building-d
+ enton%7C6-30-pm
+DESCRIPTION:Important Links and Information      Program    Please note\, t
+ his program is subject to change. Final program will be available by the d
+ ay of the performance.      Livestream is not available for this event.   
+   This event is free and open to the public with general seating. — More
+ : https://letsdoitdallas.com/venue/paul-voertman-concert-hall-at-the-music
+ -building/
+END:VEVENT
+END:VCALENDAR

@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-scandals-captain-calavera-casual-relapse-no-fun|three-links-deep-el
- lum-dallas|8-00-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261227T020000Z
-DTSTART:20261227T020000Z
-DTEND:20261227T050000Z
-SUMMARY:The Scandals\, Captain Calavera\, Casual Relapse\, No Fun
-LOCATION:Three Links Deep Ellum · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=the-scandals-captain-cala
- vera-casual-relapse-no-fun%7Cthree-links-deep-ellum-dallas%7C8-00-pm
-DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/deep-ellum/
-END:VEVENT
-BEGIN:VEVENT
 UID:promiscuous-nye-2000s-club-bangers-party|trees-dallas|doors-see-listing
  -2026-12-31@letsdoitdallas.com
 DTSTAMP:20261231T000000Z
@@ -175,5 +162,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-22&e=road-to-grimefest-ft-riot
  -ten-b2b-phaseone-%7C-dallas%7Ctrees-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
  ep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:hourhouse-be-gotten-chrry-obsessed-skincage-gloom-tx|three-links-deep-e
+ llum-dallas|7-45-pm-2027-01-24@letsdoitdallas.com
+DTSTAMP:20270125T014500Z
+DTSTART:20270125T014500Z
+DTEND:20270125T044500Z
+SUMMARY:HourHouse\, Be//gotten\, Chrry Obsessed\, SKINCAGE\, Gloom.tx
+LOCATION:Three Links Deep Ellum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=hourhouse-be-gotten-chrry
+ -obsessed-skincage-gloom-tx%7Cthree-links-deep-ellum-dallas%7C7-45-pm
+DESCRIPTION:Metal event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:vansire|the-studio-at-the-bomb-factory-dallas|8-00-pm-2027-01-24@letsdo
+ itdallas.com
+DTSTAMP:20270125T020000Z
+DTSTART:20270125T020000Z
+DTEND:20270125T050000Z
+SUMMARY:Vansire
+LOCATION:The Studio at the Bomb Factory · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=vansire%7Cthe-studio-at-t
+ he-bomb-factory-dallas%7C8-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/deep-ellum/
 END:VEVENT
 END:VCALENDAR

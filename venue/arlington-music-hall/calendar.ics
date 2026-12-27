@@ -22,6 +22,19 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/arlington-music-hall/
 END:VEVENT
 BEGIN:VEVENT
+UID:desperado-eagles-tribute|arlington-music-hall-arlington|8-00-pm-2027-01
+ -09@letsdoitdallas.com
+DTSTAMP:20270110T020000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T050000Z
+SUMMARY:Desperado - Eagles Tribute
+LOCATION:Arlington Music Hall
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=desperado-eagles-tribute%
+ 7Carlington-music-hall-arlington%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/arlington-music-hall/
+END:VEVENT
+BEGIN:VEVENT
 UID:symphony-arlington-the-beauty-of-the-piano|arlington-music-hall-arlingt
  on|7-30-pm-2027-01-14@letsdoitdallas.com
 DTSTAMP:20270115T013000Z

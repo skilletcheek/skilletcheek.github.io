@@ -11,23 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:paw-patrol-rescue-pups-an-immersive-experience|paw-patrol-rescue-pups-a
- n-immersive-experience-plano|2-00-pm-8-00-pm-2026-12-26@letsdoitdallas.com
-DTSTAMP:20261226T200000Z
-DTSTART:20261226T200000Z
-DTEND:20261226T230000Z
-SUMMARY:Paw Patrol Rescue Pups: An Immersive Experience
-LOCATION:Paw Patrol Rescue Pups: An Immersive Experience · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-26&e=paw-patrol-rescue-pups-an
- -immersive-experience%7Cpaw-patrol-rescue-pups-an-immersive-experience-pla
- no%7C2-00-pm-8-00-pm
-DESCRIPTION:Runs Dec 16 – Dec 27. Step into the world of PAW Patrol with 
- an immersive\, family-friendly adventure featuring interactive rescue miss
- ions\, hands-on challenges\, and iconic locations from Adventure Bay broug
- ht to life with special effects and scenic designs. Young fans can test th
-  — More: https://letsdoitdallas.com/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:paw-patrol-rescue-pups-an-immersive-experience|paw-patrol-rescue-pups-a
  n-immersive-experience-plano|2-00-pm-8-00-pm-2026-12-27@letsdoitdallas.com
 DTSTAMP:20261227T200000Z
 DTSTART:20261227T200000Z
@@ -206,6 +189,45 @@ DTEND:20270109T063000Z
 SUMMARY:My Cousin Tiera
 LOCATION:Mic Drop Comedy - Plano
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=my-cousin-tiera%7Cmic-dro
+ p-comedy-plano-plano%7C9-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:my-cousin-tiera|mic-drop-comedy-plano-plano|7-00-pm-2027-01-09@letsdoit
+ dallas.com
+DTSTAMP:20270110T010000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:My Cousin Tiera
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=my-cousin-tiera%7Cmic-dro
+ p-comedy-plano-plano%7C7-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:shameless-a-tribute-to-garth-brooks|legacy-hall-plano|8-00-pm-2027-01-0
+ 9@letsdoitdallas.com
+DTSTAMP:20270110T020000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T050000Z
+SUMMARY:Shameless - A Tribute to Garth Brooks
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=shameless-a-tribute-to-ga
+ rth-brooks%7Clegacy-hall-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:my-cousin-tiera|mic-drop-comedy-plano-plano|9-30-pm-2027-01-09@letsdoit
+ dallas.com
+DTSTAMP:20270110T033000Z
+DTSTART:20270110T033000Z
+DTEND:20270110T063000Z
+SUMMARY:My Cousin Tiera
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=my-cousin-tiera%7Cmic-dro
  p-comedy-plano-plano%7C9-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/plano/

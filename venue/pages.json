@@ -32,9 +32,9 @@
   "american-airlines-center": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2027-01-23",
+   "last": "2027-01-26",
    "name": "American Airlines Center",
-   "street": null
+   "street": "2500 Victory Ave"
   },
   "angelika-film-center": {
    "city": "Dallas",
@@ -74,7 +74,7 @@
   "at-t-stadium": {
    "city": "Arlington",
    "district": "arlington",
-   "last": "2027-01-09",
+   "last": "2027-01-10",
    "name": "AT&T Stadium",
    "street": null
   },
@@ -242,7 +242,7 @@
   "dallas-comedy-club-mainstage-theater": {
    "city": "Dallas",
    "district": null,
-   "last": "2027-01-08",
+   "last": "2027-01-09",
    "name": "Dallas Comedy Club - Mainstage Theater",
    "street": null
   },
@@ -291,7 +291,7 @@
   "ferris-wheelers-backyard-and-bbq": {
    "city": "Dallas",
    "district": null,
-   "last": "2026-12-19",
+   "last": "2027-01-09",
    "name": "Ferris Wheelers Backyard and BBQ",
    "street": null
   },
@@ -319,7 +319,7 @@
   "fort-worth-museum-of-science-and-history": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-23",
+   "last": "2027-01-26",
    "name": "Fort Worth Museum of Science and History",
    "street": "1600 Gendy Street"
   },
@@ -333,7 +333,7 @@
   "fwssr-stock-show-grounds": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-24",
+   "last": "2027-01-25",
    "name": "FWSSR Stock Show Grounds",
    "street": null
   },
@@ -431,7 +431,7 @@
   "hyena-s-comedy-night-club-fort-worth": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-08",
+   "last": "2027-01-09",
    "name": "Hyena's Comedy Night Club - Fort Worth",
    "street": null
   },
@@ -452,7 +452,7 @@
   "it-ll-do-club": {
    "city": "Dallas",
    "district": null,
-   "last": "2027-01-02",
+   "last": "2027-01-09",
    "name": "It'll Do Club",
    "street": null
   },
@@ -466,7 +466,7 @@
   "legacy-hall": {
    "city": "Plano",
    "district": "plano",
-   "last": "2027-01-08",
+   "last": "2027-01-09",
    "name": "Legacy Hall",
    "street": null
   },
@@ -529,7 +529,7 @@
   "mic-drop-comedy-plano": {
    "city": "Plano",
    "district": "plano",
-   "last": "2027-01-08",
+   "last": "2027-01-09",
    "name": "Mic Drop Comedy - Plano",
    "street": null
   },
@@ -571,14 +571,14 @@
   "nytex-sports-centre": {
    "city": "North Richland Hills",
    "district": null,
-   "last": "2027-01-08",
+   "last": "2027-01-09",
    "name": "NYTEX Sports Centre",
    "street": null
   },
   "paul-voertman-concert-hall-at-the-music-building": {
    "city": "Denton",
    "district": null,
-   "last": "2026-11-30",
+   "last": "2027-01-26",
    "name": "Paul Voertman Concert Hall at the Music Building",
    "street": null
   },
@@ -613,7 +613,7 @@
   "punch-line-irving": {
    "city": "Irving",
    "district": "irving",
-   "last": "2027-01-23",
+   "last": "2027-01-24",
    "name": "Punch Line Irving",
    "street": null
   },
@@ -627,7 +627,7 @@
   "puzzling-adventures-start-finish-location": {
    "city": "Fort Worth",
    "district": "fort-worth",
-   "last": "2027-01-25",
+   "last": "2027-01-26",
    "name": "Puzzling Adventures Start & Finish Location",
    "street": "400 Jones St"
   },
@@ -683,7 +683,7 @@
   "silo": {
    "city": "Dallas",
    "district": "design-district",
-   "last": "2027-01-23",
+   "last": "2027-01-24",
    "name": "SILO",
    "street": null
   },
@@ -732,7 +732,7 @@
   "tea-around-town": {
    "city": "Dallas",
    "district": "downtown-dallas",
-   "last": "2027-01-25",
+   "last": "2027-01-26",
    "name": "Tea Around Town",
    "street": "646 Main Street"
   },
@@ -823,7 +823,7 @@
   "the-studio-at-the-bomb-factory": {
    "city": "Dallas",
    "district": "deep-ellum",
-   "last": "2026-12-16",
+   "last": "2027-01-24",
    "name": "The Studio at the Bomb Factory",
    "street": null
   },
@@ -834,10 +834,17 @@
    "name": "The Women's Museum",
    "street": null
   },
+  "the-womens-museum-dallas": {
+   "city": "Dallas",
+   "district": null,
+   "last": "2027-01-09",
+   "name": "The Womens Museum - Dallas",
+   "street": null
+  },
   "three-links-deep-ellum": {
    "city": "Dallas",
    "district": "deep-ellum",
-   "last": "2027-01-17",
+   "last": "2027-01-24",
    "name": "Three Links Deep Ellum",
    "street": null
   },
