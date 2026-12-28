@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-vs-jacksonville|texas-live-1650-east-randol-mill-road-arlington-
- 76011|7-00-pm-2026-12-27@letsdoitdallas.com
-DTSTAMP:20261228T010000Z
-DTSTART:20261228T010000Z
-DTEND:20261228T040000Z
-SUMMARY:Dallas VS Jacksonville
-LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=dallas-vs-jacksonville%7C
- texas-live-1650-east-randol-mill-road-arlington-76011%7C7-00-pm
-DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
- now for the ultimate game day experience. — More: https://letsdoitdallas
- .com/venue/texas-live/
-END:VEVENT
-BEGIN:VEVENT
 UID:family-friendly-cotton-bowl-classic-experience|texas-live-1650-east-ran
  dol-mill-road-arlington-76011|6-00-pm-2026-12-31@letsdoitdallas.com
 DTSTAMP:20270101T000000Z
@@ -38,18 +24,16 @@ DESCRIPTION:Next door to the Stadium\, bring the entire family and kick off
  nue/texas-live/
 END:VEVENT
 BEGIN:VEVENT
-UID:nye-live-with-kyle-cooke|texas-live-1650-east-randol-mill-road-arlingto
- n-76011|8-00-pm-2026-12-31@letsdoitdallas.com
+UID:kyle-cooke|texas-live-arlington|8-00-pm-2026-12-31@letsdoitdallas.com
 DTSTAMP:20270101T020000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
-SUMMARY:NYE Live! with Kyle Cooke
+SUMMARY:Kyle Cooke
 LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=nye-live-with-kyle-cooke%
- 7Ctexas-live-1650-east-randol-mill-road-arlington-76011%7C8-00-pm
-DESCRIPTION:Let the confetti rain as 2027 kicks off with Sickick opening an
- d Kyle Cooke headlining! — More: https://letsdoitdallas.com/venue/texas-
- live/
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=kyle-cooke%7Ctexas-live-a
+ rlington%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/texas-live/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-vs-new-york|texas-live-1650-east-randol-mill-road-arlington-7601

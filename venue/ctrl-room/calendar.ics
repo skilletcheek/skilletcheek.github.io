@@ -9,6 +9,18 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:reggaeton-wednesdays-|-welcome-2k27|ctrl-room-dallas|9-00-pm-2026-12-30
+ @letsdoitdallas.com
+DTSTAMP:20261231T030000Z
+DTSTART:20261231T030000Z
+DTEND:20261231T060000Z
+SUMMARY:Reggaeton Wednesdays | Welcome 2K27
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=reggaeton-wednesdays-%7C-
+ welcome-2k27%7Cctrl-room-dallas%7C9-00-pm
+DESCRIPTION:Ages 21+. — More: https://letsdoitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
 UID:ctrl-room-nye-12-31-26|ctrl-room-dallas|9-00-pm-2026-12-31@letsdoitdall
  as.com
 DTSTAMP:20270101T030000Z
@@ -33,6 +45,20 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=tree-haus-nye-2027%7Cctrl
 DESCRIPTION:More: https://letsdoitdallas.com/venue/ctrl-room/
 END:VEVENT
 BEGIN:VEVENT
+UID:ari-with-von-kelvo-at-tree-haus|ctrl-room-2511-swiss-ave-dallas|10-00-p
+ m-2-00-am-2027-01-01@letsdoitdallas.com
+DTSTAMP:20270102T040000Z
+DTSTART:20270102T040000Z
+DTEND:20270102T070000Z
+SUMMARY:ARI with Von & Kelvo at Tree Haus
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=ari-with-von-kelvo-at-tre
+ e-haus%7Cctrl-room-2511-swiss-ave-dallas%7C10-00-pm-2-00-am
+DESCRIPTION:ARI with support from Von and Kelvo in Tree Haus at CTRL Room\,
+  10 PM to 2 AM on New Year's Day. Free with RSVP\, 21+. — More: https://
+ letsdoitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-does-disco-at-tree-haus-goshfather|ctrl-room-2511-swiss-ave-dall
  as|10-00-pm-2-00-am-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270103T040000Z
@@ -46,6 +72,20 @@ DESCRIPTION:Disco night at Tree Haus at CTRL Room with Goshfather\, MGR Mik
  e\, Jake Gatewood and YNDENT\, presented with Discoluminati. 21+. The firs
  t 100 tickets are free\, the next 150 are $15 and day-of tickets are $20 (
  plus fees). — More: https://letsdoitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-invited-takeover-with-deluna-at-ctrl-room|ctrl-room-2511-swiss-ave-
+ dallas|10-00-pm-2-00-am-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T040000Z
+DTSTART:20270109T040000Z
+DTEND:20270109T070000Z
+SUMMARY:The Invited Takeover with DeLuna at CTRL Room
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=the-invited-takeover-with
+ -deluna-at-ctrl-room%7Cctrl-room-2511-swiss-ave-dallas%7C10-00-pm-2-00-am
+DESCRIPTION:The Invited takes over CTRL Room with DeLuna\, Johnboy and a ba
+ ck-to-back set from Mala Fama and Jusflo\, 10 PM to 2 AM. Free with RSVP\,
+  21+. — More: https://letsdoitdallas.com/venue/ctrl-room/
 END:VEVENT
 BEGIN:VEVENT
 UID:tyler-tamblyn-at-ctrl-room-1-9-27|ctrl-room-dallas|10-00-pm-2027-01-09@
@@ -112,5 +152,18 @@ LOCATION:CTRL Room · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-22&e=tom-collins-at-ctrl-room-
  1-22-27%7Cctrl-room-dallas%7C10-00-pm
 DESCRIPTION:Ages 21+. — More: https://letsdoitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
+UID:ekow-at-ctrl-room|ctrl-room-2511-swiss-ave-dallas|10-00-pm-2-00-am-2027
+ -01-23@letsdoitdallas.com
+DTSTAMP:20270124T040000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T070000Z
+SUMMARY:EKOW at CTRL Room
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=ekow-at-ctrl-room%7Cctrl-
+ room-2511-swiss-ave-dallas%7C10-00-pm-2-00-am
+DESCRIPTION:EKOW takes over CTRL Room on Saturday\, 10 PM to 2 AM. Free wit
+ h RSVP\, 21+. — More: https://letsdoitdallas.com/venue/ctrl-room/
 END:VEVENT
 END:VCALENDAR

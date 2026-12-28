@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Winspear Performance Hall at the Murchison Performing Arts Cen
+ ter — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Winspear Performance Hall at the Murchison P
+ erforming Arts Center.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:concert-orchestra-spring-2027|winspear-performance-hall-at-the-murchiso
+ n-performing-arts-center-denton|7-30-pm-2027-01-27@letsdoitdallas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Concert Orchestra Spring 2027
+LOCATION:Winspear Performance Hall at the Murchison Performing Arts Center 
+ · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=concert-orchestra-spring-
+ 2027%7Cwinspear-performance-hall-at-the-murchison-performing-arts-center-d
+ enton%7C7-30-pm
+DESCRIPTION:Important Links and Information      Program    Please note\, t
+ his program is subject to change. Final program will be available by the d
+ ay of the performance.      Livestream link below. — More: https://letsd
+ oitdallas.com/venue/winspear-performance-hall-at-the-murchison-performing-
+ arts-c/
+END:VEVENT
+END:VCALENDAR

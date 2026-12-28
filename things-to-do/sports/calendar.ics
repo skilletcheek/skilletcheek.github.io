@@ -11,91 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-27@letsdoitdallas.com
-DTSTAMP:20261227T140000Z
-DTSTART:20261227T140000Z
-DTEND:20261227T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2026-
- 12-27@letsdoitdallas.com
-DTSTAMP:20261227T193000Z
-DTSTART:20261227T193000Z
-DTEND:20261227T223000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
-DESCRIPTION:rodeo event via SeatGeek. — More: https://letsdoitdallas.com/
- things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo-tickets|fort-worth|1-30-pm-2026-12-27@let
- sdoitdallas.com
-DTSTAMP:20261227T193000Z
-DTSTART:20261227T193000Z
-DTEND:20261227T223000Z
-SUMMARY:Stockyards Championship Rodeo Tickets
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=stockyards-championship-r
- odeo-tickets%7Cfort-worth%7C1-30-pm
-DESCRIPTION:Runs Dec 4 – Dec 27. Experience an authentic Texas rodeo at t
- he Stockyards Championship Rodeo\, held year-round at the historic Cowtown
-  Coliseum in Fort Worth. Watch exciting rodeo events\, including bull ridi
- ng\, bronc riding\, barrel racing\, team roping\, and more\, all inside th
- e ic — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:allen-americans-vs-tulsa-oilers|credit-union-of-texas-event-center-alle
- n|5-00-pm-2026-12-27@letsdoitdallas.com
-DTSTAMP:20261227T230000Z
-DTSTART:20261227T230000Z
-DTEND:20261228T020000Z
-SUMMARY:Allen Americans vs Tulsa Oilers
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=allen-americans-vs-tulsa-
- oilers%7Ccredit-union-of-texas-event-center-allen%7C5-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-vs-jacksonville|texas-live-1650-east-randol-mill-road-arlington-
- 76011|7-00-pm-2026-12-27@letsdoitdallas.com
-DTSTAMP:20261228T010000Z
-DTSTART:20261228T010000Z
-DTEND:20261228T040000Z
-SUMMARY:Dallas VS Jacksonville
-LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=dallas-vs-jacksonville%7C
- texas-live-1650-east-randol-mill-road-arlington-76011%7C7-00-pm
-DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
- now for the ultimate game day experience. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-cowboys-vs-jacksonville-jaguars|at-t-stadium-arlington|7-20-pm-2
- 026-12-27@letsdoitdallas.com
-DTSTAMP:20261228T012000Z
-DTSTART:20261228T012000Z
-DTEND:20261228T042000Z
-SUMMARY:Dallas Cowboys vs. Jacksonville Jaguars
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=dallas-cowboys-vs-jackson
- ville-jaguars%7Cat-t-stadium-arlington%7C7-20-pm
-DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
- as.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
  -2026-12-28@letsdoitdallas.com
 DTSTAMP:20261228T140000Z
 DTSTART:20261228T140000Z
@@ -109,6 +24,19 @@ DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
  the city. With pickup games\, tournaments\, training sessions\, events\, a
  nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
  hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:legacy-of-the-longhorn|cowtown-coliseum-fort-worth|12-30-pm-2026-12-28@
+ letsdoitdallas.com
+DTSTAMP:20261228T183000Z
+DTSTART:20261228T183000Z
+DTEND:20261228T213000Z
+SUMMARY:Legacy of the Longhorn
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-28&e=legacy-of-the-longhorn%7C
+ cowtown-coliseum-fort-worth%7C12-30-pm
+DESCRIPTION:rodeo event via SeatGeek. — More: https://letsdoitdallas.com/
+ things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:texas-legends-vs-stockton-kings|fifth-third-arena-frisco|7-00-pm-2026-1
@@ -1533,6 +1461,33 @@ DTEND:20270125T170000Z
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-25&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-2-round-2-tarleton-state-day|ariat-ar
+ ena-fort-worth|7-30-pm-2027-01-25@letsdoitdallas.com
+DTSTAMP:20270126T013000Z
+DTSTART:20270126T013000Z
+DTEND:20270126T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 2\, Round 2 - Tarleton State D
+ ay
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-25&e=fwssr-prorodeo-tournament
+ -bracket-2-round-2-tarleton-state-day%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
+ 7-01-26@letsdoitdallas.com
+DTSTAMP:20270126T140000Z
+DTSTART:20270126T140000Z
+DTEND:20270126T170000Z
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=fwssr-grounds-admission%7
  Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/

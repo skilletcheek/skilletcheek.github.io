@@ -45,4 +45,29 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=that-1-guy%7Crubber-glove
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/rubber-gloves/
 END:VEVENT
+BEGIN:VEVENT
+UID:that-1-guy|rubber-gloves-denton|7-00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270111T010000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T040000Z
+SUMMARY:That 1 Guy
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=that-1-guy%7Crubber-glove
+ s-denton%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/rubber-gloves/
+END:VEVENT
+BEGIN:VEVENT
+UID:elektra-denton|rubber-gloves-denton|9-00-pm-2027-01-10@letsdoitdallas.c
+ om
+DTSTAMP:20270111T030000Z
+DTSTART:20270111T030000Z
+DTEND:20270111T060000Z
+SUMMARY:Elektra - Denton
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=elektra-denton%7Crubber-g
+ loves-denton%7C9-00-pm
+DESCRIPTION:opera event via SeatGeek. — More: https://letsdoitdallas.com/
+ venue/rubber-gloves/
+END:VEVENT
 END:VCALENDAR

@@ -10,34 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-black-dog-jazz-jam|scat-jazz-lounge-111-w-4th-st-fort-worth-76102|8
- -00-pm-2026-12-27@letsdoitdallas.com
-DTSTAMP:20261228T020000Z
-DTSTART:20261228T020000Z
-DTEND:20261228T050000Z
-SUMMARY:The Black Dog Jazz Jam
-LOCATION:Scat Jazz Lounge · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=the-black-dog-jazz-jam%7C
- scat-jazz-lounge-111-w-4th-st-fort-worth-76102%7C8-00-pm
-DESCRIPTION:Don’t miss this long running tradition at the Lounge. It’s 
- the Black Dog Jazz Jam with Joey Carter & Paul Metzger as your fearless ba
- nd leaders. Come sit in or just take it all in as musicians from near and 
- far gather every Sunday and make music together. 21 & up only. — More: h
- ttps://letsdoitdallas.com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
-UID:sofi-tukker|silo-dallas|9-00-pm-2026-12-27@letsdoitdallas.com
-DTSTAMP:20261228T030000Z
-DTSTART:20261228T030000Z
-DTEND:20261228T060000Z
-SUMMARY:Sofi Tukker
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=sofi-tukker%7Csilo-dallas
- %7C9-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/things-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:horsegiirl-18-event-|silo-dallas|9-00-pm-2026-12-28@letsdoitdallas.com
 DTSTAMP:20261229T030000Z
 DTSTART:20261229T030000Z
@@ -269,18 +241,16 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:nye-live-with-kyle-cooke|texas-live-1650-east-randol-mill-road-arlingto
- n-76011|8-00-pm-2026-12-31@letsdoitdallas.com
+UID:kyle-cooke|texas-live-arlington|8-00-pm-2026-12-31@letsdoitdallas.com
 DTSTAMP:20270101T020000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
-SUMMARY:NYE Live! with Kyle Cooke
+SUMMARY:Kyle Cooke
 LOCATION:Texas Live! · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=nye-live-with-kyle-cooke%
- 7Ctexas-live-1650-east-randol-mill-road-arlington-76011%7C8-00-pm
-DESCRIPTION:Let the confetti rain as 2027 kicks off with Sickick opening an
- d Kyle Cooke headlining! — More: https://letsdoitdallas.com/things-to-do
- /live-music/
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=kyle-cooke%7Ctexas-live-a
+ rlington%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:me-n-u|it-ll-do-club-dallas|8-00-pm-2026-12-31@letsdoitdallas.com
@@ -1155,19 +1125,6 @@ DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
-UID:janeane-garofalo|granada-theater-lower-greenville-dallas|doors-see-list
- ing-2027-01-10@letsdoitdallas.com
-DTSTAMP:20270110T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Janeane Garofalo
-LOCATION:Granada Theater · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-10&e=janeane-garofalo%7Cgranad
- a-theater-lower-greenville-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
- hings-to-do/live-music/
-END:VEVENT
-BEGIN:VEVENT
 UID:songwriter-sunday-with-grace-wynn-amy-miller-katherine-paterson|poor-da
  vid-s-pub-dallas|doors-see-listing-2027-01-10@letsdoitdallas.com
 DTSTAMP:20270110T000000Z
@@ -1192,6 +1149,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-10&e=john-digweed-ages-21-%7Cs
  ilo-dallas%7C4-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:songs-stories|community-beer-co-dallas-dallas|6-00-pm-2027-01-10@letsdo
+ itdallas.com
+DTSTAMP:20270111T000000Z
+DTSTART:20270111T000000Z
+DTEND:20270111T030000Z
+SUMMARY:Songs & Stories
+LOCATION:Community Beer Co - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=songs-stories%7Ccommunity
+ -beer-co-dallas-dallas%7C6-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:that-1-guy|rubber-gloves-denton|7-00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270111T010000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T040000Z
+SUMMARY:That 1 Guy
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=that-1-guy%7Crubber-glove
+ s-denton%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:always-booked-x-talking-animals-books-presents-acotar-7-midnight-releas
@@ -1221,6 +1203,20 @@ URL:https://letsdoitdallas.com/?date=2027-01-14&e=chicago-tribute-windy-cit
  y%7Cgranada-theater-lower-greenville-dallas%7Cdoors-see-listing
 DESCRIPTION:Live at Granada Theater. — More: https://letsdoitdallas.com/t
  hings-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:thursdays-are-for-punks-with-armchair-rebels-and-love-cuts|poor-david-s
+ -pub-dallas|doors-see-listing-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Thursdays are for Punks with Armchair Rebels and Love Cuts
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=thursdays-are-for-punks-w
+ ith-armchair-rebels-and-love-cuts%7Cpoor-david-s-pub-dallas%7Cdoors-see-li
+ sting
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ things-to-do/live-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:wes-hoffman-casper-flip-atomic-youth-tomorrow-fades-away|three-links-de
@@ -2111,5 +2107,40 @@ DESCRIPTION:Important Links and Information      Program    Please note\, t
  ay of the performance.      Livestream is not available for this event.   
    This event is free and open to the public with general seating. — More
  : https://letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:cliburn-concerts-sterling-elliott-cello-elliot-wuu-piano|kimbell-art-mu
+ seum-3333-camp-bowie-boulevard-fort-worth-76107|7-30-pm-2027-01-27@letsdoi
+ tdallas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Cliburn Concerts: Sterling Elliott\, cello + Elliot Wuu\, piano
+LOCATION:Kimbell Art Museum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=cliburn-concerts-sterling
+ -elliott-cello-elliot-wuu-piano%7Ckimbell-art-museum-3333-camp-bowie-boule
+ vard-fort-worth-76107%7C7-30-pm
+DESCRIPTION:Cellist Sterling Elliott is a star on the rise\, acclaimed for 
+ his charming stage presence and joyous musicianship. An award-winning solo
+ ist\, he received a 2021 Avery Fisher Career Grant and the 2024 Sphinx Med
+ al of Excellence\, and has appeared with orchestras including the Philad 
+ — More: https://letsdoitdallas.com/things-to-do/live-music/
+END:VEVENT
+BEGIN:VEVENT
+UID:concert-orchestra-spring-2027|winspear-performance-hall-at-the-murchiso
+ n-performing-arts-center-denton|7-30-pm-2027-01-27@letsdoitdallas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Concert Orchestra Spring 2027
+LOCATION:Winspear Performance Hall at the Murchison Performing Arts Center 
+ · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=concert-orchestra-spring-
+ 2027%7Cwinspear-performance-hall-at-the-murchison-performing-arts-center-d
+ enton%7C7-30-pm
+DESCRIPTION:Important Links and Information      Program    Please note\, t
+ his program is subject to change. Final program will be available by the d
+ ay of the performance.      Livestream link below. — More: https://letsd
+ oitdallas.com/things-to-do/live-music/
 END:VEVENT
 END:VCALENDAR

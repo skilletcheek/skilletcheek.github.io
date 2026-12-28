@@ -11,22 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
- -details-2026-12-27@letsdoitdallas.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:ICE! featuring Harry Potter at Gaylord Texan
-LOCATION:Gaylord Texan · Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=ice-featuring-harry-potte
- r-at-gaylord-texan%7Cgaylord-texan-grapevine%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Experience a winter wonderland at ICE! a
- t Gaylord Texan Resort\, featuring more than two million pounds of hand-ca
- rved ice sculptures and immersive scenes inspired by Harry Potter. Explore
-  breathtaking frozen displays\, two-story ice slides\, and interactive hol
-  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:ice-featuring-harry-potter-at-gaylord-texan|gaylord-texan-grapevine|see
  -details-2026-12-28@letsdoitdallas.com
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -56,21 +40,6 @@ DESCRIPTION:All day today during the winter break from school\, come to the
  ing world of Snap and Squishy Circuits! With plenty of kits and books of e
  xperiments\, you're sure to walk out with more knowledge of just how fu 
  — More: https://letsdoitdallas.com/district/grapevine/
-END:VEVENT
-BEGIN:VEVENT
-UID:stem-lab-18-|grapevine|10-00-am-2026-12-28@letsdoitdallas.com
-DTSTAMP:20261228T160000Z
-DTSTART:20261228T160000Z
-DTEND:20261228T190000Z
-SUMMARY:STEM Lab (18+)
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=stem-lab-18-%7Cgrapevine%
- 7C10-00-am
-DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
- at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
- ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
- edgeable staff will be available to provide guidance\, tips\, and support 
- as — More: https://letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:chefsville-new-year-s-party-eats|grapevine-public-library-1201-municipa
@@ -799,6 +768,52 @@ DESCRIPTION:Who: Ages 8+ What: The Esports Academy's gaming PCs and console
  r Smash Bros.Tournament and Mario Kart Grand Prix. Stop by this Sunday to 
  hone your in-game skills\, learn strategy\, and compete with peers! Whe 
  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:stem-lab-18-|grapevine|10-00-am-2027-01-11@letsdoitdallas.com
+DTSTAMP:20270111T160000Z
+DTSTART:20270111T160000Z
+DTEND:20270111T190000Z
+SUMMARY:STEM Lab (18+)
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-11&e=stem-lab-18-%7Cgrapevine%
+ 7C10-00-am
+DESCRIPTION:Mondays & Wednesdays 10 AM-1:00 PM (Adults\, ages 18+) Join us 
+ at Grapevine Makerspace for our STEM Lab! During this session\, you’ll h
+ ave access to 3D printers\, laser cutters\, and other equipment. Our knowl
+ edgeable staff will be available to provide guidance\, tips\, and support 
+ as — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:brain-builders|grapevine|03-30-pm-2027-01-11@letsdoitdallas.com
+DTSTAMP:20270111T213000Z
+DTSTART:20270111T213000Z
+DTEND:20270112T003000Z
+SUMMARY:Brain Builders
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-11&e=brain-builders%7Cgrapevin
+ e%7C03-30-pm
+DESCRIPTION:Join us from 3:30-5:00 PM as we build using manipulatives\, leg
+ os\, marble runs\, magnatiles and more. No registration or supplies needed
+ . Just bring your imagination. January 11\, 2027 03:30 PM - 05:00 PM Grape
+ vine\, TX 76051 https://www.grapevinetexas.gov/Calendar.aspx?EID=18312/639
+  — More: https://letsdoitdallas.com/district/grapevine/
+END:VEVENT
+BEGIN:VEVENT
+UID:tinker-create-innovate-3d-adventure-with-tinkercad|grapevine|05-30-pm-2
+ 027-01-11@letsdoitdallas.com
+DTSTAMP:20270111T233000Z
+DTSTART:20270111T233000Z
+DTEND:20270112T023000Z
+SUMMARY:Tinker\, Create\, Innovate: 3D Adventure with TinkerCAD
+LOCATION:Grapevine
+URL:https://letsdoitdallas.com/?date=2027-01-11&e=tinker-create-innovate-3d
+ -adventure-with-tinkercad%7Cgrapevine%7C05-30-pm
+DESCRIPTION:Who: Ages 8+ When: Monday\, January 11th\, from 5:30 to 6:30 pm
+  Where: The Grapevine Library Esports Academy No Registration Required. Ja
+ nuary 11\, 2027 05:30 PM - 06:30 PM Grapevine\, TX 76051 https://www.grape
+ vinetexas.gov/Calendar.aspx?EID=18371/639334734840000000 — More: https:/
+ /letsdoitdallas.com/district/grapevine/
 END:VEVENT
 BEGIN:VEVENT
 UID:grapevine-main-live-|peace-plaza-801-s-main-street-grapevine-76051|7-30

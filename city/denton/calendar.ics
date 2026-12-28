@@ -113,6 +113,31 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/city/denton/
 END:VEVENT
 BEGIN:VEVENT
+UID:that-1-guy|rubber-gloves-denton|7-00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270111T010000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T040000Z
+SUMMARY:That 1 Guy
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=that-1-guy%7Crubber-glove
+ s-denton%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:elektra-denton|rubber-gloves-denton|9-00-pm-2027-01-10@letsdoitdallas.c
+ om
+DTSTAMP:20270111T030000Z
+DTSTART:20270111T030000Z
+DTEND:20270111T060000Z
+SUMMARY:Elektra - Denton
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=elektra-denton%7Crubber-g
+ loves-denton%7C9-00-pm
+DESCRIPTION:opera event via SeatGeek. — More: https://letsdoitdallas.com/
+ city/denton/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-tulane-green-wave-mens-baske
  tball|unt-superpit-denton|see-details-2027-01-14@letsdoitdallas.com
 DTSTAMP:20270114T000000Z
@@ -173,5 +198,22 @@ DESCRIPTION:Important Links and Information      Program    Please note\, t
  ay of the performance.      Livestream is not available for this event.   
    This event is free and open to the public with general seating. — More
  : https://letsdoitdallas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:concert-orchestra-spring-2027|winspear-performance-hall-at-the-murchiso
+ n-performing-arts-center-denton|7-30-pm-2027-01-27@letsdoitdallas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Concert Orchestra Spring 2027
+LOCATION:Winspear Performance Hall at the Murchison Performing Arts Center 
+ · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=concert-orchestra-spring-
+ 2027%7Cwinspear-performance-hall-at-the-murchison-performing-arts-center-d
+ enton%7C7-30-pm
+DESCRIPTION:Important Links and Information      Program    Please note\, t
+ his program is subject to change. Final program will be available by the d
+ ay of the performance.      Livestream link below. — More: https://letsd
+ oitdallas.com/city/denton/
 END:VEVENT
 END:VCALENDAR

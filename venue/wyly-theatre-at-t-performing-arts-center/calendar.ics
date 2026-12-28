@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-christmas-carol|wyly-theatre-dallas|7-30-pm-2026-12-27@letsdoitdallas
- .com
-DTSTAMP:20261228T013000Z
-DTSTART:20261228T013000Z
-DTEND:20261228T043000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wyly Theatre · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=a-christmas-carol%7Cwyly-
- theatre-dallas%7C7-30-pm
-DESCRIPTION:Runs Nov 27 – Dec 27. Embark on a magical Christmas Eve adven
- ture with Ebenezer Scrooge as three otherworldly spirits whisk him away on
-  a breathtaking journey of hope and redemption. From the nostalgic warmth 
- of Christmases past to the stark truths of the present and the ominous —
-  More: https://letsdoitdallas.com/venue/wyly-theatre-at-t-performing-arts-
- center/
-END:VEVENT
-BEGIN:VEVENT
 UID:swan-lake-symphony-of-lights-dallas|wyly-theatre-at-t-performing-arts-c
  enter-dallas|7-00-pm-2027-01-06@letsdoitdallas.com
 DTSTAMP:20270107T010000Z
@@ -88,6 +71,32 @@ SUMMARY:Potted Potter - Dallas
 LOCATION:Wyly Theatre - AT&T Performing Arts Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=potted-potter-dallas%7Cwy
  ly-theatre-at-t-performing-arts-center-dallas%7C8-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/wyly-theatre-at-t-performing-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:potted-potter-dallas|wyly-theatre-at-t-performing-arts-center-dallas|2-
+ 00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T200000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T230000Z
+SUMMARY:Potted Potter - Dallas
+LOCATION:Wyly Theatre - AT&T Performing Arts Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=potted-potter-dallas%7Cwy
+ ly-theatre-at-t-performing-arts-center-dallas%7C2-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/wyly-theatre-at-t-performing-arts-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:potted-potter-dallas|wyly-theatre-at-t-performing-arts-center-dallas|5-
+ 00-pm-2027-01-10@letsdoitdallas.com
+DTSTAMP:20270110T230000Z
+DTSTART:20270110T230000Z
+DTEND:20270111T020000Z
+SUMMARY:Potted Potter - Dallas
+LOCATION:Wyly Theatre - AT&T Performing Arts Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=potted-potter-dallas%7Cwy
+ ly-theatre-at-t-performing-arts-center-dallas%7C5-00-pm
 DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/wyly-theatre-at-t-performing-arts-center/
 END:VEVENT

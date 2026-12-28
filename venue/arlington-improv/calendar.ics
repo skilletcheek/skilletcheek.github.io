@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|6-00-pm-2026-12-27@letsdoitdallas.
- com
-DTSTAMP:20261228T000000Z
-DTSTART:20261228T000000Z
-DTEND:20261228T030000Z
-SUMMARY:Guy Torry
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
- rov-arlington%7C6-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:guy-torry|arlington-improv-arlington|8-30-pm-2026-12-27@letsdoitdallas.
- com
-DTSTAMP:20261228T023000Z
-DTSTART:20261228T023000Z
-DTEND:20261228T053000Z
-SUMMARY:Guy Torry
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-27&e=guy-torry%7Carlington-imp
- rov-arlington%7C8-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-30@letsdoitdal
  las.com
 DTSTAMP:20261231T003000Z
