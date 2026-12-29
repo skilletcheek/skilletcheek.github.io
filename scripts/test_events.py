@@ -10,6 +10,7 @@ in for the repo root, so the real event/ pages are never touched.
 import pathlib
 import re
 import sys
+from pathlib import Path
 import tempfile
 from datetime import datetime, timedelta, timezone
 
@@ -389,6 +390,24 @@ def main():
         check("a show that books again gets a normal page",
               ("This date has passed" in back[past[0]], "TICKETS" in back[past[0]]),
               (False, True))
+
+        print("\na title that tries to close the script block")
+        evil = 'Bad </script><script>alert(1)</script><!-- Show'
+        r = {**row(evil, 3), "description": evil}
+        shown = run([r])
+        page = next(h for h in shown.values() if "Bad " in h)
+        check("never reaches the page as markup",
+              ("<script>alert" in page, "<!-- Show" in page), (False, False))
+        blocks = F.re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, F.re.S)
+        items = [F.json.loads(b) for b in blocks]
+        check("and reads back unchanged from the JSON-LD",
+              items[0]["itemListElement"][0]["item"]["name"], evil)
+        crumbs = F._breadcrumb_jsonld([("Home", "/"), (evil, None)])
+        check("breadcrumbs too", ("<" in crumbs, F.json.loads(crumbs)["itemListElement"][1]["name"]),
+              (False, evil))
+        src = (Path(F.__file__)).read_text()
+        check("no template puts json.dumps() in a script tag",
+              F.re.findall(r"<script[^>]*>\{json\.dumps", src), [])
     finally:
         F.ROOT, F.EVENT_REGISTRY = saved
     print(f"\n{len(FAILURES)} failure(s)")

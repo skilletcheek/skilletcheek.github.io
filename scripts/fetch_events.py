@@ -2425,6 +2425,15 @@ def _city_of(area: str) -> str | None:
     return None
 
 
+def _script_json(obj, **kw) -> str:
+    """json.dumps() for text going inside a <script> element.
+
+    JSON does not escape "<", so an event titled "</script><script>..." would
+    close the block early and run as code on our own page. \\u003c is the same
+    character to any JSON parser. Use this, never json.dumps(), in a <script>."""
+    return json.dumps(obj, **kw).replace("<", "\\u003c")
+
+
 def _breadcrumb_jsonld(trail):
     """BreadcrumbList for a page, from [(label, path-or-None), ...].
 
@@ -2439,9 +2448,9 @@ def _breadcrumb_jsonld(trail):
         if path is not None:
             node["item"] = f"{SITE}{path}"
         items.append(node)
-    return json.dumps({"@context": "https://schema.org",
-                       "@type": "BreadcrumbList", "itemListElement": items},
-                      ensure_ascii=False)
+    return _script_json({"@context": "https://schema.org",
+                         "@type": "BreadcrumbList", "itemListElement": items},
+                        ensure_ascii=False)
 
 
 def _hub_trail(path, heading):
@@ -2600,7 +2609,7 @@ def _jsonld(events):
             offer["priceCurrency"] = "USD"
         item["offers"] = offer
         out.append({"@type": "ListItem", "position": i + 1, "item": item})
-    return json.dumps({"@context": "https://schema.org", "@type": "ItemList", "itemListElement": out})
+    return _script_json({"@context": "https://schema.org", "@type": "ItemList", "itemListElement": out})
 
 
 def _analytics_snippet():
@@ -4027,7 +4036,7 @@ def _venue_html(name, city, street, canonical, events, slug, district,
 {_FEED_LINK}
 <meta name="twitter:image" content="{og_img}"/>
 <script type="application/ld+json">{_jsonld(events)}</script>
-<script type="application/ld+json">{json.dumps(place)}</script>
+<script type="application/ld+json">{_script_json(place)}</script>
 <script type="application/ld+json">{_breadcrumb_jsonld(trail)}</script>
 {_FONT_HEAD}
 <style>{_PAGE_CSS}</style>{_analytics_snippet()}</head><body>

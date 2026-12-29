@@ -1601,7 +1601,10 @@ version put one Deep Ellum room in slots 01 and 03 of the same card.
 - All feed text must go through `esc()` before `innerHTML`, and feed URLs
   through `safeUrl()`. Real listings contain `<angle brackets>` and quotes.
   **The same rule applies in Python**: `_hub_row()` escapes via `_html.escape`
-  and whitelists the URL scheme. 107 of 541 names carry a bare `&`.
+  and whitelists the URL scheme. 107 of 541 names carry a bare `&`. **JSON
+  inside a `<script>` goes through `_script_json()`, never `json.dumps()`**
+  (since 2026-12-29): a title containing `</script>` would otherwise run as
+  code. `test_events.py` checks.
 
 ## Two-layer mirrors
 
