@@ -756,6 +756,18 @@ DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:bo-dacious|addison-improv-addison|7-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:Bo Dacious
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=bo-dacious%7Caddison-impr
+ ov-addison%7C7-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:joselito-dapuppet|punch-line-irving-irving|7-30-pm-2027-01-07@letsdoitd
  allas.com
 DTSTAMP:20270108T013000Z
@@ -1605,6 +1617,19 @@ SUMMARY:Yurie Collins
 LOCATION:Addison Improv
 URL:https://letsdoitdallas.com/?date=2027-01-19&e=yurie-collins%7Caddison-i
  mprov-addison%7C7-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:paul-varghese|addison-improv-addison|7-00-pm-2027-01-20@letsdoitdallas.
+ com
+DTSTAMP:20270121T010000Z
+DTSTART:20270121T010000Z
+DTEND:20270121T040000Z
+SUMMARY:Paul Varghese
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=paul-varghese%7Caddison-i
+ mprov-addison%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/things-to-do/comedy/
 END:VEVENT
