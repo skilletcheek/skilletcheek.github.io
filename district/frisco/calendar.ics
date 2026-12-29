@@ -10,17 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bowling|frisco|01-00-pm-2026-12-29@letsdoitdallas.com
-DTSTAMP:20261229T190000Z
-DTSTART:20261229T190000Z
-DTEND:20261229T220000Z
-SUMMARY:Bowling
-LOCATION:Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=bowling%7Cfrisco%7C01-00-
- pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-29@letsd
  oitdallas.com
 DTSTAMP:20261229T233000Z

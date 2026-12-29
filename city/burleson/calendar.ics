@@ -190,20 +190,20 @@ DESCRIPTION:Fire pits\, Texas wine\, and live jazz. Your Saturday night jus
  — More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
-UID:loteria-game-night|lost-oak-winery-8101-county-road-802-burleson|2-00-p
- m-2027-01-10@letsdoitdallas.com
+UID:loteria-game-day|lost-oak-winery-8101-county-road-802-burleson|2-00-pm-
+ 2027-01-10@letsdoitdallas.com
 DTSTAMP:20270110T200000Z
 DTSTART:20270110T200000Z
 DTEND:20270110T230000Z
-SUMMARY:Loteria Game Night
+SUMMARY:Loteria Game Day
 LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2027-01-10&e=loteria-game-night%7Clost
- -oak-winery-8101-county-road-802-burleson%7C2-00-pm
+URL:https://letsdoitdallas.com/?date=2027-01-10&e=loteria-game-day%7Clost-o
+ ak-winery-8101-county-road-802-burleson%7C2-00-pm
 DESCRIPTION:Meet the Fun: The Lotería Lady We are thrilled to welcome back
   the incredible The Lotería Lady to the Lost Oak stage. If you’ve never
-  experienced a live Lotería night\, you are in for a serious treat! The L
- otería Lady is known for delivering a high-energy\, laugh-out-loud\, and 
- seri — More: https://letsdoitdallas.com/city/burleson/
+  experienced a live Lotería game\, you are in for a serious treat! The Lo
+ tería Lady is known for delivering a high-energy\, laugh-out-loud\, and s
+ erio — More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
@@ -350,8 +350,46 @@ URL:https://letsdoitdallas.com/?date=2027-01-21&e=uncorked-booked-new-lost-
 DESCRIPTION:Calling all book lovers and wine enthusiasts! We’re turning t
  he page on a new tradition at Lost Oak with the launch of our monthly book
   club \, Uncorked & Booked ! Join us in the Tasting Room on the third Thur
- sday of every month at 6:30 PM for an evening of good books\, great wine\,
-  — More: https://letsdoitdallas.com/city/burleson/
+ sday of every month at 6:30 PM for an evening of good books\, great Texas 
+ — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-wine-sale-rare-past-vintages-wine-club-member-access-only-|lost
+ -oak-winery-8101-county-road-802-burleson|all-day-2027-01-22@letsdoitdalla
+ s.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Library Wine Sale: Rare Past Vintages (Wine Club member access only
+ )
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=library-wine-sale-rare-pa
+ st-vintages-wine-club-member-access-only-%7Clost-oak-winery-8101-county-ro
+ ad-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Wine Club M
+ embers — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-wine-sale-rare-past-vintages-wine-club-member-access-only-|lost
+ -oak-winery-8101-county-road-802-burleson|all-day-2027-01-23@letsdoitdalla
+ s.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Library Wine Sale: Rare Past Vintages (Wine Club member access only
+ )
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=library-wine-sale-rare-pa
+ st-vintages-wine-club-member-access-only-%7Clost-oak-winery-8101-county-ro
+ ad-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Wine Club M
+ embers — More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
@@ -370,20 +408,23 @@ DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
   More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
-UID:winter-wine-jazz|lost-oak-winery-8101-county-road-802-burleson|5-00-pm-
- 2027-01-23@letsdoitdallas.com
-DTSTAMP:20270123T230000Z
-DTSTART:20270123T230000Z
-DTEND:20270124T020000Z
-SUMMARY:Winter Wine & Jazz
+UID:library-wine-sale-rare-past-vintages-wine-club-member-access-only-|lost
+ -oak-winery-8101-county-road-802-burleson|all-day-2027-01-24@letsdoitdalla
+ s.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Library Wine Sale: Rare Past Vintages (Wine Club member access only
+ )
 LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2027-01-23&e=winter-wine-jazz%7Clost-o
- ak-winery-8101-county-road-802-burleson%7C5-00-pm
-DESCRIPTION:Fire pits\, Texas wine\, and live jazz. Your Saturday night jus
- t got cozier. Beat the winter chill with an evening of free live jazz on t
- he patio at Lost Oak Winery . Saturdays in January\, from 5:00 to 8:00 PM 
- \, come cozy up with a glass of Texas wine and let the music set the mood 
- — More: https://letsdoitdallas.com/city/burleson/
+URL:https://letsdoitdallas.com/?date=2027-01-24&e=library-wine-sale-rare-pa
+ st-vintages-wine-club-member-access-only-%7Clost-oak-winery-8101-county-ro
+ ad-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Wine Club M
+ embers — More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
@@ -400,5 +441,37 @@ DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
  Discover the perfect harmony between iconic seasonal flavors and our award
  -winning wines in a beautiful winery setting. Perfect for wine enthusi —
   More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-wine-sale-rare-past-vintages|lost-oak-winery-8101-county-road-8
+ 02-burleson|all-day-2027-01-27@letsdoitdallas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Library Wine Sale: Rare Past Vintages
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=library-wine-sale-rare-pa
+ st-vintages%7Clost-oak-winery-8101-county-road-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Open to Eve
+ ryone — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-wine-sale-rare-past-vintages|lost-oak-winery-8101-county-road-8
+ 02-burleson|all-day-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Library Wine Sale: Rare Past Vintages
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=library-wine-sale-rare-pa
+ st-vintages%7Clost-oak-winery-8101-county-road-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Open to Eve
+ ryone — More: https://letsdoitdallas.com/city/burleson/
 END:VEVENT
 END:VCALENDAR
