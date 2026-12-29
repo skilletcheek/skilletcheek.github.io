@@ -180,4 +180,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-24&e=tailgate-poets-live-album
 DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
  venue/poor-david-s-pub/
 END:VEVENT
+BEGIN:VEVENT
+UID:dev-wulf-cosmic-affair|poor-david-s-pub-dallas|doors-see-listing-2027-0
+ 1-28@letsdoitdallas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Dev Wulf - Cosmic Affair
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=dev-wulf-cosmic-affair%7C
+ poor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ venue/poor-david-s-pub/
+END:VEVENT
 END:VCALENDAR

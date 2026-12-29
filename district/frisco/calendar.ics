@@ -10,34 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-28@letsd
- oitdallas.com
-DTSTAMP:20261228T233000Z
-DTSTART:20261228T233000Z
-DTEND:20261229T023000Z
-SUMMARY:The Light Park Frisco 2026
-LOCATION:Riders Field · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=the-light-park-frisco-202
- 6%7Criders-field-frisco%7C5-30-pm
-DESCRIPTION:Runs Nov 6 – Jan 3. Experience dazzling lights synced to the 
- rhythm of holiday tunes all from the comfort of your vehicle. Enjoy option
- al tasty treats and beverages\, and get ready to be in awe with the whole 
- family! — More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-legends-vs-stockton-kings|fifth-third-arena-frisco|7-00-pm-2026-1
- 2-28@letsdoitdallas.com
-DTSTAMP:20261229T010000Z
-DTSTART:20261229T010000Z
-DTEND:20261229T040000Z
-SUMMARY:Texas Legends vs. Stockton Kings
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=texas-legends-vs-stockton
- -kings%7Cfifth-third-arena-frisco%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:bowling|frisco|01-00-pm-2026-12-29@letsdoitdallas.com
 DTSTAMP:20261229T190000Z
 DTSTART:20261229T190000Z
@@ -259,6 +231,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=texas-legends-vs-santa-cr
  uz-warriors%7Cfifth-third-arena-frisco%7C7-00-pm
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:bowling|frisco|01-00-pm-2027-01-12@letsdoitdallas.com
+DTSTAMP:20270112T190000Z
+DTSTART:20270112T190000Z
+DTEND:20270112T220000Z
+SUMMARY:Bowling
+LOCATION:Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-12&e=bowling%7Cfrisco%7C01-00-
+ pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-dallas-pulse-full-season|fifth-third-arena-frisco|3-01-am-2027-01-

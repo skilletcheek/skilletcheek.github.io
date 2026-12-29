@@ -165,15 +165,28 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/american-airlines-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-ducks|american-airlines-center-2500-victory-ave-dallas-75219|7
- -00-pm-2027-01-26@letsdoitdallas.com
+UID:dallas-stars-vs-anaheim-ducks|american-airlines-center-dallas|7-00-pm-2
+ 027-01-26@letsdoitdallas.com
 DTSTAMP:20270127T010000Z
 DTSTART:20270127T010000Z
 DTEND:20270127T040000Z
-SUMMARY:Stars vs. Ducks
+SUMMARY:Dallas Stars vs. Anaheim Ducks
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-26&e=stars-vs-ducks%7Camerican
- -airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=dallas-stars-vs-anaheim-d
+ ucks%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-canucks|american-airlines-center-2500-victory-ave-dallas-75219
+ |7-00-pm-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270129T010000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T040000Z
+SUMMARY:Stars vs. Canucks
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=stars-vs-canucks%7Cameric
+ an-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
  /
 END:VEVENT

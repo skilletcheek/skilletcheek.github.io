@@ -11,51 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-28@letsdoitdallas.com
-DTSTAMP:20261228T140000Z
-DTSTART:20261228T140000Z
-DTEND:20261228T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:legacy-of-the-longhorn|cowtown-coliseum-121-east-exchange-avenue-fort-w
- orth-76164|12-30-pm-2026-12-28@letsdoitdallas.com
-DTSTAMP:20261228T183000Z
-DTSTART:20261228T183000Z
-DTEND:20261228T213000Z
-SUMMARY:Legacy of the Longhorn
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=legacy-of-the-longhorn%7C
- cowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C12-30-pm
-DESCRIPTION:Event Details “ Where the World Meets the West\, Cowtown Coli
- seum welcomes its newest show\, Legacy of the Longhorn\, beginning at 12:3
- 0 PM\, Monday – Thursday. In partnership with the Fort Worth Herd\, this
-  exciting new production celebrates the grit\, tradition\, and spirit of t
- he Ame — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:texas-legends-vs-stockton-kings|fifth-third-arena-frisco|7-00-pm-2026-1
- 2-28@letsdoitdallas.com
-DTSTAMP:20261229T010000Z
-DTSTART:20261229T010000Z
-DTEND:20261229T040000Z
-SUMMARY:Texas Legends vs. Stockton Kings
-LOCATION:Fifth Third Arena · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=texas-legends-vs-stockton
- -kings%7Cfifth-third-arena-frisco%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
  -2026-12-29@letsdoitdallas.com
 DTSTAMP:20261229T140000Z
 DTSTART:20261229T140000Z
@@ -1496,15 +1451,69 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-ducks|american-airlines-center-2500-victory-ave-dallas-75219|7
- -00-pm-2027-01-26@letsdoitdallas.com
+UID:dallas-stars-vs-anaheim-ducks|american-airlines-center-dallas|7-00-pm-2
+ 027-01-26@letsdoitdallas.com
 DTSTAMP:20270127T010000Z
 DTSTART:20270127T010000Z
 DTEND:20270127T040000Z
-SUMMARY:Stars vs. Ducks
+SUMMARY:Dallas Stars vs. Anaheim Ducks
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-26&e=stars-vs-ducks%7Camerican
- -airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=dallas-stars-vs-anaheim-d
+ ucks%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-3-round-1-stock-show-goes-pink|ariat-
+ arena-fort-worth|7-30-pm-2027-01-26@letsdoitdallas.com
+DTSTAMP:20270127T013000Z
+DTSTART:20270127T013000Z
+DTEND:20270127T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 3\, Round 1 - Stock Show Goes 
+ Pink
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=fwssr-prorodeo-tournament
+ -bracket-3-round-1-stock-show-goes-pink%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:tcu-horned-frogs-mens-basketball-vs-byu-cougars-mens-basketball|ed-and-
+ rae-schollmaier-arena-fort-worth|see-details-2027-01-27@letsdoitdallas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:TCU Horned Frogs Mens Basketball vs. BYU Cougars Mens Basketball
+LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=tcu-horned-frogs-mens-bas
+ ketball-vs-byu-cougars-mens-basketball%7Ced-and-rae-schollmaier-arena-fort
+ -worth%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
+ 7-01-27@letsdoitdallas.com
+DTSTAMP:20270127T140000Z
+DTSTART:20270127T140000Z
+DTEND:20270127T170000Z
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-canucks|american-airlines-center-2500-victory-ave-dallas-75219
+ |7-00-pm-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270129T010000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T040000Z
+SUMMARY:Stars vs. Canucks
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=stars-vs-canucks%7Cameric
+ an-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR

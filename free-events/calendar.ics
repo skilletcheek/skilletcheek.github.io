@@ -11,22 +11,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-28@let
- sdoitdallas.com
-DTSTAMP:20261228T230000Z
-DTSTART:20261228T230000Z
-DTEND:20261229T020000Z
-SUMMARY:Vitruvian Lights
-LOCATION:Vitruvian Park · Addison
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=vitruvian-lights%7Cvitruv
- ian-park-addison%7C5-00-pm-11-00-pm
-DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
- o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
- hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
- 70 trees\, creating a festive experience for visitors to enjoy. Guests are
-  — More: https://letsdoitdallas.com/free-events/
-END:VEVENT
-BEGIN:VEVENT
 UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2026-12-29@let
  sdoitdallas.com
 DTSTAMP:20261229T230000Z
@@ -900,5 +884,23 @@ DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
  t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
   absolutely addictive\, your new Wednesday night ritual. Expect lightning-
  qu — More: https://letsdoitdallas.com/free-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:special-exhibition-|-on-assignment-dallas-times-herald-1963|the-sixth-f
+ loor-museum-at-dealey-plaza-dallas|10-00-am-5-00-pm-2027-01-28@letsdoitdal
+ las.com
+DTSTAMP:20270128T160000Z
+DTSTART:20270128T160000Z
+DTEND:20270128T190000Z
+SUMMARY:Special Exhibition | On Assignment\, Dallas Times Herald 1963
+LOCATION:The Sixth Floor Museum at Dealey Plaza · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=special-exhibition-%7C-on
+ -assignment-dallas-times-herald-1963%7Cthe-sixth-floor-museum-at-dealey-pl
+ aza-dallas%7C10-00-am-5-00-pm
+DESCRIPTION:Runs Apr 29 – Mar 28. On Assignment: Dallas Times Herald 1963
+  is an immersive exhibition that places visitors inside the newsroom durin
+ g one of the most consequential weekends in American history. Through the 
+ work of Dallas Times Herald reporters and photographers\, the exhibition 
+ — More: https://letsdoitdallas.com/free-events/
 END:VEVENT
 END:VCALENDAR

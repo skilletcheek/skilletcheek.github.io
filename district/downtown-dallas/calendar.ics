@@ -11,35 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-28@letsdoitdallas.com
-DTSTAMP:20261228T140000Z
-DTSTART:20261228T140000Z
-DTEND:20261228T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-30-p
- m-2026-12-28@letsdoitdallas.com
-DTSTAMP:20261229T013000Z
-DTSTART:20261229T013000Z
-DTEND:20261229T043000Z
-SUMMARY:The Phantom of the Opera (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-28&e=the-phantom-of-the-opera-
- touring-%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2026-12-29@letsdoitdallas.com
 DTSTAMP:20261229T140000Z
 DTSTART:20261229T140000Z
@@ -1132,16 +1103,17 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-ducks|american-airlines-center-2500-victory-ave-dallas-75219|7
- -00-pm-2027-01-26@letsdoitdallas.com
+UID:dallas-stars-vs-anaheim-ducks|american-airlines-center-dallas|7-00-pm-2
+ 027-01-26@letsdoitdallas.com
 DTSTAMP:20270127T010000Z
 DTSTART:20270127T010000Z
 DTEND:20270127T040000Z
-SUMMARY:Stars vs. Ducks
+SUMMARY:Dallas Stars vs. Anaheim Ducks
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-26&e=stars-vs-ducks%7Camerican
- -airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+URL:https://letsdoitdallas.com/?date=2027-01-26&e=dallas-stars-vs-anaheim-d
+ ucks%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
@@ -1158,5 +1130,46 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
  and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
  — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dev-wulf-cosmic-affair|poor-david-s-pub-dallas|doors-see-listing-2027-0
+ 1-28@letsdoitdallas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Dev Wulf - Cosmic Affair
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=dev-wulf-cosmic-affair%7C
+ poor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270128T140000Z
+DTSTART:20270128T140000Z
+DTEND:20270128T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:stars-vs-canucks|american-airlines-center-2500-victory-ave-dallas-75219
+ |7-00-pm-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270129T010000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T040000Z
+SUMMARY:Stars vs. Canucks
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=stars-vs-canucks%7Cameric
+ an-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR
