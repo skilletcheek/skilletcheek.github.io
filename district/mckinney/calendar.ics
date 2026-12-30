@@ -43,18 +43,6 @@ DESCRIPTION:Bundle up and join us for a winter day of discovery! In this on
  — More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
-UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2026-12-30@let
- sdoitdallas.com
-DTSTAMP:20261230T183000Z
-DTSTART:20261230T183000Z
-DTEND:20261230T213000Z
-SUMMARY:Jupiter & Europa (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=jupiter-europa-all-ages-%
- 7C101-e-hunt-st-mckinney%7C12-30-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|04-00-pm-2026-12
  -30@letsdoitdallas.com
 DTSTAMP:20261230T220000Z
@@ -119,6 +107,18 @@ URL:https://letsdoitdallas.com/?date=2026-12-31&e=noon-years-eve-all-ages-%
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
+UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|11-00-am-2026-1
+ 2-31@letsdoitdallas.com
+DTSTAMP:20261231T170000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+SUMMARY:Tales of Time Traveler (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=tales-of-time-traveler-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
 UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2026-12
  -31@letsdoitdallas.com
 DTSTAMP:20261231T183000Z
@@ -128,6 +128,30 @@ SUMMARY:Secret Lives of Stars (All Ages)
 LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2026-12-31&e=secret-lives-of-stars-all
  -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:dynamic-earth|101-e-hunt-st-mckinney|01-00-pm-2026-12-31@letsdoitdallas
+ .com
+DTSTAMP:20261231T190000Z
+DTSTART:20261231T190000Z
+DTEND:20261231T220000Z
+SUMMARY:Dynamic Earth
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=dynamic-earth%7C101-e-hun
+ t-st-mckinney%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:experience-the-aurora|101-e-hunt-st-mckinney|03-00-pm-2026-12-31@letsdo
+ itdallas.com
+DTSTAMP:20261231T210000Z
+DTSTART:20261231T210000Z
+DTEND:20270101T000000Z
+SUMMARY:Experience the Aurora
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=experience-the-aurora%7C1
+ 01-e-hunt-st-mckinney%7C03-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 BEGIN:VEVENT
