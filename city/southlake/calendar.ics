@@ -9,30 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:toddler-story-time|1400-main-street-suite-130-southlake|10-00-am-2026-1
- 2-30@letsdoitdallas.com
-DTSTAMP:20261230T160000Z
-DTSTART:20261230T160000Z
-DTEND:20261230T190000Z
-SUMMARY:Toddler Story Time
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=toddler-story-time%7C1400
- -main-street-suite-130-southlake%7C10-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
-UID:preschool-open-play|1400-main-street-suite-130-southlake|11-15-am-2026-
- 12-30@letsdoitdallas.com
-DTSTAMP:20261230T171500Z
-DTSTART:20261230T171500Z
-DTEND:20261230T201500Z
-SUMMARY:Preschool Open Play
-LOCATION:1400 Main Street · Southlake
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=preschool-open-play%7C140
- 0-main-street-suite-130-southlake%7C11-15-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/southlake/
-END:VEVENT
-BEGIN:VEVENT
 UID:southlake-kids-interested-in-leadership-meeting|1400-main-street-southl
  ake|04-00-pm-2027-01-12@letsdoitdallas.com
 DTSTAMP:20270112T220000Z

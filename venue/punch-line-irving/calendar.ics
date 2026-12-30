@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:comedy-allstars|punch-line-irving-irving|7-30-pm-2026-12-29@letsdoitdal
- las.com
-DTSTAMP:20261230T013000Z
-DTSTART:20261230T013000Z
-DTEND:20261230T043000Z
-SUMMARY:Comedy Allstars
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=comedy-allstars%7Cpunch-l
- ine-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
  rving|7-30-pm-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261231T013000Z
@@ -343,6 +330,19 @@ SUMMARY:Punchlines for Paws
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-24&e=punchlines-for-paws%7Cpun
  ch-line-irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:kerwin-claiborne|punch-line-irving-irving|7-30-pm-2027-01-27@letsdoitda
+ llas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Kerwin Claiborne
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=kerwin-claiborne%7Cpunch-
+ line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

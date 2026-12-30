@@ -10,58 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:comedy-allstars|punch-line-irving-irving|7-30-pm-2026-12-29@letsdoitdal
- las.com
-DTSTAMP:20261230T013000Z
-DTSTART:20261230T013000Z
-DTEND:20261230T043000Z
-SUMMARY:Comedy Allstars
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=comedy-allstars%7Cpunch-l
- ine-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:marlon-wayans|addison-improv-addison|7-30-pm-2026-12-29@letsdoitdallas.
- com
-DTSTAMP:20261230T013000Z
-DTSTART:20261230T013000Z
-DTEND:20261230T043000Z
-SUMMARY:Marlon Wayans
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=marlon-wayans%7Caddison-i
- mprov-addison%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:paul-varghese-ages-21-|mic-drop-comedy-plano-plano|7-30-pm-2026-12-29@l
- etsdoitdallas.com
-DTSTAMP:20261230T013000Z
-DTSTART:20261230T013000Z
-DTEND:20261230T043000Z
-SUMMARY:Paul Varghese - Ages: 21+
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=paul-varghese-ages-21-%7C
- mic-drop-comedy-plano-plano%7C7-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:marlon-wayans|addison-improv-addison|9-45-pm-2026-12-29@letsdoitdallas.
- com
-DTSTAMP:20261230T034500Z
-DTSTART:20261230T034500Z
-DTEND:20261230T064500Z
-SUMMARY:Marlon Wayans
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=marlon-wayans%7Caddison-i
- mprov-addison%7C9-45-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-see-listing-2
  026-12-30@letsdoitdallas.com
 DTSTAMP:20261230T000000Z
@@ -577,6 +525,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:comedy-show-fort-worth|the-woman-s-club-of-fort-worth-fort-worth|9-30-p
+ m-2027-01-02@letsdoitdallas.com
+DTSTAMP:20270103T033000Z
+DTSTART:20270103T033000Z
+DTEND:20270103T063000Z
+SUMMARY:Comedy Show - Fort Worth
+LOCATION:The Woman's Club of Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=comedy-show-fort-worth%7C
+ the-woman-s-club-of-fort-worth-fort-worth%7C9-30-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:ismo-live-|addison-improv-addison|9-30-pm-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270103T033000Z
 DTSTART:20270103T033000Z
@@ -942,6 +903,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-08&e=charles-haycock%7Chyena-s
  -comedy-night-club-fort-worth-fort-worth%7C10-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedy-show-fort-worth|the-woman-s-club-of-fort-worth-fort-worth|10-00-
+ pm-2027-01-08@letsdoitdallas.com
+DTSTAMP:20270109T040000Z
+DTSTART:20270109T040000Z
+DTEND:20270109T070000Z
+SUMMARY:Comedy Show - Fort Worth
+LOCATION:The Woman's Club of Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-08&e=comedy-show-fort-worth%7C
+ the-woman-s-club-of-fort-worth-fort-worth%7C10-00-pm
+DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
+ m/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:charles-haycock|hyena-s-comedy-night-club-fort-worth-fort-worth|7-00-pm
@@ -1834,6 +1808,32 @@ DESCRIPTION:Have you wondered to yourself\, “where can I go on a Monday t
  he Big Laugh Open Mic is a perfect setting for anyone who is looking to la
  ugh and have a good time. So grab your grandma or your side piece and head
   — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:robert-s-powell-iii|addison-improv-addison|7-00-pm-2027-01-27@letsdoitd
+ allas.com
+DTSTAMP:20270128T010000Z
+DTSTART:20270128T010000Z
+DTEND:20270128T040000Z
+SUMMARY:Robert S. Powell III
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=robert-s-powell-iii%7Cadd
+ ison-improv-addison%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:kerwin-claiborne|punch-line-irving-irving|7-30-pm-2027-01-27@letsdoitda
+ llas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Kerwin Claiborne
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=kerwin-claiborne%7Cpunch-
+ line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m

@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-29@letsd
- oitdallas.com
-DTSTAMP:20261229T233000Z
-DTSTART:20261229T233000Z
-DTEND:20261230T023000Z
-SUMMARY:The Light Park Frisco 2026
-LOCATION:Riders Field · Frisco
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=the-light-park-frisco-202
- 6%7Criders-field-frisco%7C5-30-pm
-DESCRIPTION:Runs Nov 6 – Jan 3. Experience dazzling lights synced to the 
- rhythm of holiday tunes all from the comfort of your vehicle. Enjoy option
- al tasty treats and beverages\, and get ready to be in awe with the whole 
- family! — More: https://letsdoitdallas.com/district/frisco/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-light-park-frisco-2026|riders-field-frisco|5-30-pm-2026-12-30@letsd
  oitdallas.com
 DTSTAMP:20261230T233000Z
@@ -230,6 +215,18 @@ SUMMARY:Bowling
 LOCATION:Frisco
 URL:https://letsdoitdallas.com/?date=2027-01-12&e=bowling%7Cfrisco%7C01-00-
  pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:social-services-and-housing-board|6101-frisco-square-blvd-frisco|06-30-
+ pm-2027-01-13@letsdoitdallas.com
+DTSTAMP:20270114T003000Z
+DTSTART:20270114T003000Z
+DTEND:20270114T033000Z
+SUMMARY:Social Services and Housing Board
+LOCATION:6101 Frisco Square Blvd.
+URL:https://letsdoitdallas.com/?date=2027-01-13&e=social-services-and-housi
+ ng-board%7C6101-frisco-square-blvd-frisco%7C06-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT

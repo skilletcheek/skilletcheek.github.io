@@ -10,19 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:comedy-allstars|punch-line-irving-irving|7-30-pm-2026-12-29@letsdoitdal
- las.com
-DTSTAMP:20261230T013000Z
-DTSTART:20261230T013000Z
-DTEND:20261230T043000Z
-SUMMARY:Comedy Allstars
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=comedy-allstars%7Cpunch-l
- ine-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
  rving|7-30-pm-2026-12-30@letsdoitdallas.com
 DTSTAMP:20261231T013000Z
@@ -34,6 +21,22 @@ URL:https://letsdoitdallas.com/?date=2026-12-30&e=sylvia-scott-s-parents-ni
  ght-out-new-year-s-eve-eve%7Cpunch-line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-new-years-celebration-on-the-plaza|irving|8-00-pm-2-00-am-2026-12-
+ 31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:2027 New Years Celebration on The Plaza
+LOCATION:Irving
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=2027-new-years-celebratio
+ n-on-the-plaza%7Cirving%7C8-00-pm-2-00-am
+DESCRIPTION:Ring in 2027 in spectacular fashion at Toyota Music Factory’s
+  Times Square-style New Year’s Eve celebration! The Plaza transforms int
+ o a lively outdoor party filled with live entertainment\, festive energy\,
+  and everything needed for an unforgettable countdown to midnight Enjoy a 
+ m — More: https://letsdoitdallas.com/district/irving/
 END:VEVENT
 BEGIN:VEVENT
 UID:kenny-lee-friends|punch-line-irving-irving|9-00-pm-2026-12-31@letsdoitd
@@ -389,6 +392,19 @@ SUMMARY:Punchlines for Paws
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-24&e=punchlines-for-paws%7Cpun
  ch-line-irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:kerwin-claiborne|punch-line-irving-irving|7-30-pm-2027-01-27@letsdoitda
+ llas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:Kerwin Claiborne
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=kerwin-claiborne%7Cpunch-
+ line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/irving/
 END:VEVENT

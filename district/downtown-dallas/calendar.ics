@@ -10,61 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2026-12-29@letsdoitdallas.com
-DTSTAMP:20261229T140000Z
-DTSTART:20261229T140000Z
-DTEND:20261229T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-mavericks-vs-miami-heat|american-airlines-center-dallas|7-00-pm-
- 2026-12-29@letsdoitdallas.com
-DTSTAMP:20261230T010000Z
-DTSTART:20261230T010000Z
-DTEND:20261230T040000Z
-SUMMARY:Dallas Mavericks vs. Miami Heat
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=dallas-mavericks-vs-miami
- -heat%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:the-phantom-of-the-opera-touring-|music-hall-at-fair-park-dallas|7-30-p
- m-2026-12-29@letsdoitdallas.com
-DTSTAMP:20261230T013000Z
-DTSTART:20261230T013000Z
-DTEND:20261230T043000Z
-SUMMARY:The Phantom of the Opera (Touring)
-LOCATION:Music Hall At Fair Park · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=the-phantom-of-the-opera-
- touring-%7Cmusic-hall-at-fair-park-dallas%7C7-30-pm
-DESCRIPTION:Theatre event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:spoon|longhorn-ballroom-backyard-amphitheater-dallas|8-00-pm-2026-12-29
- @letsdoitdallas.com
-DTSTAMP:20261230T020000Z
-DTSTART:20261230T020000Z
-DTEND:20261230T050000Z
-SUMMARY:Spoon
-LOCATION:Longhorn Ballroom & Backyard Amphitheater · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=spoon%7Clonghorn-ballroom
- -backyard-amphitheater-dallas%7C8-00-pm
-DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
- allas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-see-listing-2
  026-12-30@letsdoitdallas.com
 DTSTAMP:20261230T000000Z
@@ -1132,6 +1077,22 @@ DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
  — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:presley-regier-sensitive-to-the-room-sensitive-to-the-sound-tour|the-ca
+ mbridge-room-at-house-of-blues-dallas|7-00-pm-2027-01-27@letsdoitdallas.co
+ m
+DTSTAMP:20270128T010000Z
+DTSTART:20270128T010000Z
+DTEND:20270128T040000Z
+SUMMARY:Presley Regier - Sensitive to the room\, sensitive to the sound: To
+ ur
+LOCATION:The Cambridge Room at House Of Blues · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=presley-regier-sensitive-
+ to-the-room-sensitive-to-the-sound-tour%7Cthe-cambridge-room-at-house-of-b
+ lues-dallas%7C7-00-pm
+DESCRIPTION:Pop event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:dev-wulf-cosmic-affair|poor-david-s-pub-dallas|doors-see-listing-2027-0
  1-28@letsdoitdallas.com
 DTSTAMP:20270128T000000Z
@@ -1170,6 +1131,47 @@ SUMMARY:Stars vs. Canucks
 LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-28&e=stars-vs-canucks%7Cameric
  an-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:katsuk-11-years-of-labyrinth|poor-david-s-pub-dallas|doors-see-listing-
+ 2027-01-29@letsdoitdallas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:KatsuK - 11 Years of Labyrinth
+LOCATION:Poor David's Pub · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=katsuk-11-years-of-labyri
+ nth%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
+ district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270129T140000Z
+DTSTART:20270129T140000Z
+DTEND:20270129T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-pistons|american-airlines-center-2500-victory-ave-dallas-7
+ 5219|7-00-pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270130T010000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Mavericks vs. Pistons
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=mavericks-vs-pistons%7Cam
+ erican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

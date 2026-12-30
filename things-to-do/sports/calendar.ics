@@ -11,51 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-29@letsdoitdallas.com
-DTSTAMP:20261229T140000Z
-DTSTART:20261229T140000Z
-DTEND:20261229T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-mavericks-vs-miami-heat|american-airlines-center-dallas|7-00-pm-
- 2026-12-29@letsdoitdallas.com
-DTSTAMP:20261230T010000Z
-DTSTART:20261230T010000Z
-DTEND:20261230T040000Z
-SUMMARY:Dallas Mavericks vs. Miami Heat
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=dallas-mavericks-vs-miami
- -heat%7Camerican-airlines-center-dallas%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:tcu-horned-frogs-mens-basketball-vs-oral-roberts-golden-eagles-mens-bas
- ketball|ed-and-rae-schollmaier-arena-fort-worth|7-00-pm-2026-12-29@letsdoi
- tdallas.com
-DTSTAMP:20261230T010000Z
-DTSTART:20261230T010000Z
-DTEND:20261230T040000Z
-SUMMARY:TCU Horned Frogs Mens Basketball vs. Oral Roberts Golden Eagles Men
- s Basketball
-LOCATION:Ed and Rae Schollmaier Arena · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-29&e=tcu-horned-frogs-mens-bas
- ketball-vs-oral-roberts-golden-eagles-mens-basketball%7Ced-and-rae-schollm
- aier-arena-fort-worth%7C7-00-pm
-DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
- llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
  -2026-12-30@letsdoitdallas.com
 DTSTAMP:20261230T140000Z
 DTSTART:20261230T140000Z
@@ -69,6 +24,22 @@ DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
  the city. With pickup games\, tournaments\, training sessions\, events\, a
  nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
  hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2026-12-30@letsdoitda
+ llas.com
+DTSTAMP:20261230T170000Z
+DTSTART:20261230T170000Z
+DTEND:20261230T200000Z
+SUMMARY:Stockyards Rodeo Rink
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-30&e=stockyards-rodeo-rink%7Cf
+ ort-worth%7C11-00-am-6-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
+ ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
+ ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
+ l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
+ r — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:south-florida-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
@@ -98,6 +69,22 @@ DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
  the city. With pickup games\, tournaments\, training sessions\, events\, a
  nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
  hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2026-12-31@letsdoitda
+ llas.com
+DTSTAMP:20261231T170000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+SUMMARY:Stockyards Rodeo Rink
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=stockyards-rodeo-rink%7Cf
+ ort-worth%7C11-00-am-6-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
+ ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
+ ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
+ l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
+ r — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-at-ut-arlington|college-park-center-arlington|2-00-pm-2026
@@ -167,6 +154,22 @@ DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
  as.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-01@letsdoitda
+ llas.com
+DTSTAMP:20270101T170000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:Stockyards Rodeo Rink
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-rodeo-rink%7Cf
+ ort-worth%7C11-00-am-6-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
+ ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
+ ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
+ l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
+ r — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
  enter-allen|7-00-pm-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270102T010000Z
@@ -191,6 +194,22 @@ URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-championship-r
  odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-02@letsdoitda
+ llas.com
+DTSTAMP:20270102T170000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
+SUMMARY:Stockyards Rodeo Rink
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=stockyards-rodeo-rink%7Cf
+ ort-worth%7C11-00-am-6-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
+ ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
+ ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
+ l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
+ r — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
@@ -309,6 +328,22 @@ URL:https://letsdoitdallas.com/?date=2027-01-03&e=dallas-vs-new-york%7Ctexa
 DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
  now for the ultimate game day experience. — More: https://letsdoitdallas
  .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-03@letsdoitda
+ llas.com
+DTSTAMP:20270103T170000Z
+DTSTART:20270103T170000Z
+DTEND:20270103T200000Z
+SUMMARY:Stockyards Rodeo Rink
+LOCATION:Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=stockyards-rodeo-rink%7Cf
+ ort-worth%7C11-00-am-6-00-pm
+DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
+ ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
+ ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
+ l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
+ r — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-cowboys-vs-new-york-giants|at-t-stadium-arlington|12-00-pm-2027-
@@ -739,6 +774,19 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:wichita-state-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
+ -denton|6-30-pm-2027-01-13@letsdoitdallas.com
+DTSTAMP:20270114T003000Z
+DTSTART:20270114T003000Z
+DTEND:20270114T033000Z
+SUMMARY:Wichita State Womens BB at North Texas Womens BB
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-13&e=wichita-state-womens-bb-a
+ t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-tulane-green-wave-mens-baske
  tball|unt-superpit-denton|see-details-2027-01-14@letsdoitdallas.com
 DTSTAMP:20270114T000000Z
@@ -768,6 +816,19 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-15@letsdoitdallas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-dallas-pulse-full-season|fifth-third-arena-frisco|3-01-am-2027-01-
  15@letsdoitdallas.com
 DTSTAMP:20270115T090100Z
@@ -779,19 +840,6 @@ URL:https://letsdoitdallas.com/?date=2027-01-15&e=2027-dallas-pulse-full-se
  ason%7Cfifth-third-arena-frisco%7C3-01-am
 DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-15@letsdoitdallas.com
-DTSTAMP:20270115T140000Z
-DTSTART:20270115T140000Z
-DTEND:20270115T170000Z
-SUMMARY:FWSSR: Grounds Admission
-LOCATION:FWSSR Stock Show Grounds · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-15&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
-DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
- com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-americans-vs-ft-wayne-komets|credit-union-of-texas-event-center-a
@@ -846,15 +894,15 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-16@letsdoitdallas.com
-DTSTAMP:20270116T140000Z
-DTSTART:20270116T140000Z
-DTEND:20270116T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-16&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -924,6 +972,19 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-17@letsdoitdallas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-17&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-unc-charlotte-49ers-mens-bas
  ketball|unt-superpit-denton|see-details-2027-01-17@letsdoitdallas.com
 DTSTAMP:20270117T000000Z
@@ -937,19 +998,6 @@ URL:https://letsdoitdallas.com/?date=2027-01-17&e=north-texas-mean-green-me
  n%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-17@letsdoitdallas.com
-DTSTAMP:20270117T140000Z
-DTSTART:20270117T140000Z
-DTEND:20270117T170000Z
-SUMMARY:FWSSR: Grounds Admission
-LOCATION:FWSSR Stock Show Grounds · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-17&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
-DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
- com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
@@ -1004,15 +1052,15 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-18@letsdoitdallas.com
-DTSTAMP:20270118T140000Z
-DTSTART:20270118T140000Z
-DTEND:20270118T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-18@letsdoitdallas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-18&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1056,15 +1104,15 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-19@letsdoitdallas.com
-DTSTAMP:20270119T140000Z
-DTSTART:20270119T140000Z
-DTEND:20270119T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-19@letsdoitdallas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-19&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1109,6 +1157,19 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-20@letsdoitdallas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-20&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-wichita-state-shockers-mens-
  basketball|unt-superpit-denton|see-details-2027-01-20@letsdoitdallas.com
 DTSTAMP:20270120T000000Z
@@ -1122,19 +1183,6 @@ URL:https://letsdoitdallas.com/?date=2027-01-20&e=north-texas-mean-green-me
  nton%7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-20@letsdoitdallas.com
-DTSTAMP:20270120T140000Z
-DTSTART:20270120T140000Z
-DTEND:20270120T170000Z
-SUMMARY:FWSSR: Grounds Admission
-LOCATION:FWSSR Stock Show Grounds · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-20&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
-DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
- com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:tri-city-storm-vs-des-moines-buccaneers|comerica-center-frisco|7-05-pm-
@@ -1163,15 +1211,15 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-21@letsdoitdallas.com
-DTSTAMP:20270121T140000Z
-DTSTART:20270121T140000Z
-DTEND:20270121T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-21@letsdoitdallas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-21&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1189,15 +1237,15 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-22@letsdoitdallas.com
-DTSTAMP:20270122T140000Z
-DTSTART:20270122T140000Z
-DTEND:20270122T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-22@letsdoitdallas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-22&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1267,15 +1315,15 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-23@letsdoitdallas.com
-DTSTAMP:20270123T140000Z
-DTSTART:20270123T140000Z
-DTEND:20270123T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-23@letsdoitdallas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-23&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1372,15 +1420,15 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-24@letsdoitdallas.com
-DTSTAMP:20270124T140000Z
-DTSTART:20270124T140000Z
-DTEND:20270124T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-24@letsdoitdallas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-24&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1411,15 +1459,15 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-25@letsdoitdallas.com
-DTSTAMP:20270125T140000Z
-DTSTART:20270125T140000Z
-DTEND:20270125T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-25@letsdoitdallas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-25&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1438,15 +1486,15 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-26@letsdoitdallas.com
-DTSTAMP:20270126T140000Z
-DTSTART:20270126T140000Z
-DTEND:20270126T170000Z
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-26@letsdoitdallas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:FWSSR: Grounds Admission
 LOCATION:FWSSR Stock Show Grounds · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-26&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1478,6 +1526,19 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-27@letsdoitdallas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-byu-cougars-mens-basketball|ed-and-
  rae-schollmaier-arena-fort-worth|see-details-2027-01-27@letsdoitdallas.com
 DTSTAMP:20270127T000000Z
@@ -1492,15 +1553,15 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|8-00-am-202
- 7-01-27@letsdoitdallas.com
-DTSTAMP:20270127T140000Z
-DTSTART:20270127T140000Z
-DTEND:20270127T170000Z
-SUMMARY:FWSSR: Grounds Admission
-LOCATION:FWSSR Stock Show Grounds · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-27&e=fwssr-grounds-admission%7
- Cfwssr-stock-show-grounds-fort-worth%7C8-00-am
+UID:fwssr-prorodeo-tournament-bracket-3-round-2|ariat-arena-fort-worth|7-30
+ -pm-2027-01-27@letsdoitdallas.com
+DTSTAMP:20270128T013000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 3\, Round 2
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-27&e=fwssr-prorodeo-tournament
+ -bracket-3-round-2%7Cariat-arena-fort-worth%7C7-30-pm
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
@@ -1514,6 +1575,18 @@ SUMMARY:Stars vs. Canucks
 LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-28&e=stars-vs-canucks%7Cameric
  an-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-pistons|american-airlines-center-2500-victory-ave-dallas-7
+ 5219|7-00-pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270130T010000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Mavericks vs. Pistons
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=mavericks-vs-pistons%7Cam
+ erican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 END:VCALENDAR
