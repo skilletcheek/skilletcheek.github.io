@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Will Rogers Coliseum — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Will Rogers Coliseum.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fwssr-college-rodeo|will-rogers-coliseum-fort-worth|6-30-pm-2027-01-22@
+ letsdoitdallas.com
+DTSTAMP:20270123T003000Z
+DTSTART:20270123T003000Z
+DTEND:20270123T033000Z
+SUMMARY:FWSSR: College Rodeo
+LOCATION:Will Rogers Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-22&e=fwssr-college-rodeo%7Cwil
+ l-rogers-coliseum-fort-worth%7C6-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/will-rogers-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-college-rodeo-finals|will-rogers-coliseum-fort-worth|6-30-pm-2027
+ -01-23@letsdoitdallas.com
+DTSTAMP:20270124T003000Z
+DTSTART:20270124T003000Z
+DTEND:20270124T033000Z
+SUMMARY:FWSSR: College Rodeo Finals
+LOCATION:Will Rogers Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=fwssr-college-rodeo-final
+ s%7Cwill-rogers-coliseum-fort-worth%7C6-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/will-rogers-coliseum/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-mustang-magic-top-10-finals|will-rogers-coliseum-fort-worth|6-00-
+ pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T000000Z
+DTEND:20270130T030000Z
+SUMMARY:FWSSR: Mustang Magic Top 10 Finals
+LOCATION:Will Rogers Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=fwssr-mustang-magic-top-1
+ 0-finals%7Cwill-rogers-coliseum-fort-worth%7C6-00-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/will-rogers-coliseum/
+END:VEVENT
+END:VCALENDAR

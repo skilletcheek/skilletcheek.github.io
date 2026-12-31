@@ -177,4 +177,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-27&e=fwssr-grounds-admission%7
 DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/venue/fwssr-stock-show-grounds/
 END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-28@letsdoitdallas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/fwssr-stock-show-grounds/
+END:VEVENT
 END:VCALENDAR

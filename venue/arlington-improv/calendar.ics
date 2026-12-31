@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-30@letsdoitdal
- las.com
-DTSTAMP:20261231T003000Z
-DTSTART:20261231T003000Z
-DTEND:20261231T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:ron-taylor|improv-comedy-club-arlington-arlington|7-00-pm-2026-12-31@le
  tsdoitdallas.com
 DTSTAMP:20270101T010000Z
@@ -113,6 +100,21 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
 BEGIN:VEVENT
+UID:tonight-at-the-improv-ft-cain-fonzo-crow-vanity-the-comedian-dez-o|arli
+ ngton-improv-arlington|7-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:Tonight At the Improv Ft. Cain\, Fonzo Crow\, Vanity the Comedian\,
+  Dez O
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=tonight-at-the-improv-ft-
+ cain-fonzo-crow-vanity-the-comedian-dez-o%7Carlington-improv-arlington%7C7
+ -30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
 UID:funny-marco|arlington-improv-arlington|7-30-pm-2027-01-08@letsdoitdalla
  s.com
 DTSTAMP:20270109T013000Z
@@ -174,6 +176,21 @@ SUMMARY:Funny Marco
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2027-01-10&e=funny-marco%7Carlington-i
  mprov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:tonight-at-the-improv-ft-day-day-owens-trey-mack-dezz-white-taylor|arli
+ ngton-improv-arlington|7-30-pm-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270115T013000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T043000Z
+SUMMARY:Tonight At the Improv Ft. Day Day Owens\, Trey Mack\, Dezz White\, 
+ Taylor
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=tonight-at-the-improv-ft-
+ day-day-owens-trey-mack-dezz-white-taylor%7Carlington-improv-arlington%7C7
+ -30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
@@ -254,5 +271,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-24&e=flip-phone-selena-and-jen
  ni-rivera-drag-brunch-%7Carlington-improv-arlington%7C2-00-pm
 DESCRIPTION:Community/Civic event via Ticketmaster. — More: https://letsd
  oitdallas.com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:kris-gardner|arlington-improv-arlington|7-30-pm-2027-01-28@letsdoitdall
+ as.com
+DTSTAMP:20270129T013000Z
+DTSTART:20270129T013000Z
+DTEND:20270129T043000Z
+SUMMARY:Kris Gardner
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=kris-gardner%7Carlington-
+ improv-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
 END:VEVENT
 END:VCALENDAR

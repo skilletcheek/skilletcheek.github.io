@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:local-author-event-keidra-mcgriff|211-e-pleasant-run-rd-desoto|04-00-pm
- -2026-12-30@letsdoitdallas.com
-DTSTAMP:20261230T220000Z
-DTSTART:20261230T220000Z
-DTEND:20261231T010000Z
-SUMMARY:Local Author Event – Keidra McGriff
-LOCATION:211 E. Pleasant Run Rd. · DeSoto
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=local-author-event-keidra
- -mcgriff%7C211-e-pleasant-run-rd-desoto%7C04-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
-END:VEVENT
-BEGIN:VEVENT
 UID:cuentos-stories-bilingual-storytime|desoto|01-00-pm-2027-01-02@letsdoit
  dallas.com
 DTSTAMP:20270102T190000Z
@@ -290,6 +278,45 @@ SUMMARY:Culture Club Wednesdays - Afterschool Enrichment Program
 LOCATION:211 E. Pleasant Run Road · DeSoto
 URL:https://letsdoitdallas.com/?date=2027-01-13&e=culture-club-wednesdays-a
  fterschool-enrichment-program%7C211-e-pleasant-run-road-desoto%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:preschool-power-hour-ages-3-5-years-|desoto|10-30-am-2027-01-14@letsdoi
+ tdallas.com
+DTSTAMP:20270114T163000Z
+DTSTART:20270114T163000Z
+DTEND:20270114T193000Z
+SUMMARY:Preschool Power Hour (Ages 3-5 Years)
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=preschool-power-hour-ages
+ -3-5-years-%7Cdesoto%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:game-daze-thursdays-afterschool-enrichement-program|211-e-pleasant-run-
+ road-desoto|05-00-pm-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270114T230000Z
+DTSTART:20270114T230000Z
+DTEND:20270115T020000Z
+SUMMARY:Game Daze Thursdays - Afterschool Enrichement Program
+LOCATION:211 E. Pleasant Run Road · DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=game-daze-thursdays-after
+ school-enrichement-program%7C211-e-pleasant-run-road-desoto%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
+END:VEVENT
+BEGIN:VEVENT
+UID:virtual-event-time-truth-and-yesteryear-in-conversation-with-caro-clair
+ e-burke|211-e-pleasant-run-rd-desoto|06-00-pm-2027-01-14@letsdoitdallas.co
+ m
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T000000Z
+DTEND:20270115T030000Z
+SUMMARY:Virtual Event – Time\, Truth\, and Yesteryear: In Conversation wi
+ th Caro Claire Burke
+LOCATION:211 E. Pleasant Run Rd. · DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=virtual-event-time-truth-
+ and-yesteryear-in-conversation-with-caro-claire-burke%7C211-e-pleasant-run
+ -rd-desoto%7C06-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/city/desoto/
 END:VEVENT
 END:VCALENDAR

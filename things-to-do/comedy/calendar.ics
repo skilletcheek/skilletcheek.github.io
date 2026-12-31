@@ -10,88 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:open-mic-hosted-by-rob-case|poor-david-s-pub-dallas|doors-see-listing-2
- 026-12-30@letsdoitdallas.com
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Open Mic - Hosted by Rob Case
-LOCATION:Poor David's Pub · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=open-mic-hosted-by-rob-ca
- se%7Cpoor-david-s-pub-dallas%7Cdoors-see-listing
-DESCRIPTION:Live at Poor David's Pub. — More: https://letsdoitdallas.com/
- things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-30@letsdoitdal
- las.com
-DTSTAMP:20261231T003000Z
-DTSTART:20261231T003000Z
-DTEND:20261231T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:marlon-wayans|addison-improv-addison|7-30-pm-2026-12-30@letsdoitdallas.
- com
-DTSTAMP:20261231T013000Z
-DTSTART:20261231T013000Z
-DTEND:20261231T043000Z
-SUMMARY:Marlon Wayans
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
- mprov-addison%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
- rving|7-30-pm-2026-12-30@letsdoitdallas.com
-DTSTAMP:20261231T013000Z
-DTSTART:20261231T013000Z
-DTEND:20261231T043000Z
-SUMMARY:Sylvia & Scott's Parents Night Out: New Year's Eve Eve
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=sylvia-scott-s-parents-ni
- ght-out-new-year-s-eve-eve%7Cpunch-line-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:wizop-wednesday-s-open-mic-night|big-laugh-comedy-club-fort-worth-604-m
- ain-st-suite-100-fort-worth-76102|9-30-pm-2026-12-30@letsdoitdallas.com
-DTSTAMP:20261231T033000Z
-DTSTART:20261231T033000Z
-DTEND:20261231T063000Z
-SUMMARY:Wizop Wednesday’s Open Mic Night
-LOCATION:Big Laugh Comedy Club – Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=wizop-wednesday-s-open-mi
- c-night%7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-wort
- h-76102%7C9-30-pm
-DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
-  ridiculous? Wizop Wednesdays is where fresh jokes are born\, wild bits ge
- t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
-  absolutely addictive\, your new Wednesday night ritual. Expect lightning-
- qu — More: https://letsdoitdallas.com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
-UID:marlon-wayans|addison-improv-addison|9-45-pm-2026-12-30@letsdoitdallas.
- com
-DTSTAMP:20261231T034500Z
-DTSTART:20261231T034500Z
-DTEND:20261231T064500Z
-SUMMARY:Marlon Wayans
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=marlon-wayans%7Caddison-i
- mprov-addison%7C9-45-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/comedy/
-END:VEVENT
-BEGIN:VEVENT
 UID:william-lee-martin|hyena-s-comedy-night-club-fort-worth-fort-worth|6-00
  -pm-2026-12-31@letsdoitdallas.com
 DTSTAMP:20270101T000000Z
@@ -725,6 +643,21 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
+UID:tonight-at-the-improv-ft-cain-fonzo-crow-vanity-the-comedian-dez-o|arli
+ ngton-improv-arlington|7-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:Tonight At the Improv Ft. Cain\, Fonzo Crow\, Vanity the Comedian\,
+  Dez O
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=tonight-at-the-improv-ft-
+ cain-fonzo-crow-vanity-the-comedian-dez-o%7Carlington-improv-arlington%7C7
+ -30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
 UID:mason-james|hyena-s-comedy-nightclub-dallas-dallas|8-00-pm-2027-01-07@l
  etsdoitdallas.com
 DTSTAMP:20270108T020000Z
@@ -1220,6 +1153,34 @@ URL:https://letsdoitdallas.com/?date=2027-01-14&e=russell-peters%7Caddison-
  improv-addison%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:tonight-at-the-improv-ft-day-day-owens-trey-mack-dezz-white-taylor|arli
+ ngton-improv-arlington|7-30-pm-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270115T013000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T043000Z
+SUMMARY:Tonight At the Improv Ft. Day Day Owens\, Trey Mack\, Dezz White\, 
+ Taylor
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=tonight-at-the-improv-ft-
+ day-day-owens-trey-mack-dezz-white-taylor%7Carlington-improv-arlington%7C7
+ -30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:ryan-conner|hyena-s-comedy-night-club-fort-worth-fort-worth|8-00-pm-202
+ 7-01-14@letsdoitdallas.com
+DTSTAMP:20270115T020000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T050000Z
+SUMMARY:Ryan Conner
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=ryan-conner%7Chyena-s-com
+ edy-night-club-fort-worth-fort-worth%7C8-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /things-to-do/comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:russell-peters|addison-improv-addison|9-45-pm-2027-01-14@letsdoitdallas
@@ -1864,5 +1825,77 @@ DESCRIPTION:Wizop Wednesdays: Open Mic Comedy Looking for a midweek jolt of
  t tested\, and legends-in-the-making grab the mic. It’s raw\, fast\, and
   absolutely addictive\, your new Wednesday night ritual. Expect lightning-
  qu — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:addisons-a-list|addison-improv-addison|7-00-pm-2027-01-28@letsdoitdalla
+ s.com
+DTSTAMP:20270129T010000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T040000Z
+SUMMARY:Addisons A-List
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=addisons-a-list%7Caddison
+ -improv-addison%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:kris-gardner|arlington-improv-arlington|7-30-pm-2027-01-28@letsdoitdall
+ as.com
+DTSTAMP:20270129T013000Z
+DTSTART:20270129T013000Z
+DTEND:20270129T043000Z
+SUMMARY:Kris Gardner
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=kris-gardner%7Carlington-
+ improv-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:livewire-clean-comedy-night|punch-line-irving-irving|7-30-pm-2027-01-28
+ @letsdoitdallas.com
+DTSTAMP:20270129T013000Z
+DTSTART:20270129T013000Z
+DTEND:20270129T043000Z
+SUMMARY:Livewire: Clean Comedy Night
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=livewire-clean-comedy-nig
+ ht%7Cpunch-line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:luz-pazos-live|big-laugh-comedy-club-fort-worth-604-main-st-suite-100-f
+ ort-worth-76102|8-00-pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T020000Z
+DTSTART:20270131T020000Z
+DTEND:20270131T050000Z
+SUMMARY:Luz Pazos: Live
+LOCATION:Big Laugh Comedy Club – Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=luz-pazos-live%7Cbig-laug
+ h-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%7C8-00-pm
+DESCRIPTION:Luz Pazos doesn’t hold back. This Peruvian-born\, LA-based co
+ median\, with credits on Comics Unleashed\, HBO Max’s Comedy Chingonas a
+ nd Kroll Show\, brings her high-energy\, unapologetic stand-up to Fort Wor
+ th. Dating\, immigrant life\, American culture: nothing is off limits. If 
+ you lo — More: https://letsdoitdallas.com/things-to-do/comedy/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-main-act-comedy-show|big-laugh-comedy-club-fort-worth-604-main-st-s
+ uite-100-fort-worth-76102|8-00-pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T020000Z
+DTSTART:20270131T020000Z
+DTEND:20270131T050000Z
+SUMMARY:The Main Act Comedy Show
+LOCATION:Big Laugh Comedy Club Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=the-main-act-comedy-show%
+ 7Cbig-laugh-comedy-club-fort-worth-604-main-st-suite-100-fort-worth-76102%
+ 7C8-00-pm
+DESCRIPTION:The Main Act Comedy Show Fort Worth’s Headlining Comedy Showc
+ ase When you’ve only got one night out\, you don’t gamble. You go to T
+ he Main Act. This is Big Laugh’s headlining showcase\, the night we stac
+ k the lineup with the strongest comics we book all week and let them do wh
+ at th — More: https://letsdoitdallas.com/things-to-do/comedy/
 END:VEVENT
 END:VCALENDAR

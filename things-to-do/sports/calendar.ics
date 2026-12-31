@@ -10,83 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-30@letsdoitdallas.com
-DTSTAMP:20261230T140000Z
-DTSTART:20261230T140000Z
-DTEND:20261230T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2026-12-30@letsdoitda
- llas.com
-DTSTAMP:20261230T170000Z
-DTSTART:20261230T170000Z
-DTEND:20261230T200000Z
-SUMMARY:Stockyards Rodeo Rink
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=stockyards-rodeo-rink%7Cf
- ort-worth%7C11-00-am-6-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
- ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
- ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
- l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
- r — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:south-florida-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
- -denton|6-30-pm-2026-12-30@letsdoitdallas.com
-DTSTAMP:20261231T003000Z
-DTSTART:20261231T003000Z
-DTEND:20261231T033000Z
-SUMMARY:South Florida Womens BB at North Texas Womens BB
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=south-florida-womens-bb-a
- t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:vanta-athletics|12th-floor-parking-plaza-of-the-americas-dallas|8-00-am
- -2026-12-31@letsdoitdallas.com
-DTSTAMP:20261231T140000Z
-DTSTART:20261231T140000Z
-DTEND:20261231T170000Z
-SUMMARY:Vanta Athletics
-LOCATION:12th Floor. Parking - Plaza of the Americas · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=vanta-athletics%7C12th-fl
- oor-parking-plaza-of-the-americas-dallas%7C8-00-am
-DESCRIPTION:Runs Jun 30 – Dec 31. Dallas’ newest rooftop sports destina
- tion brings soccer\, basketball\, and community together 12 stories above 
- the city. With pickup games\, tournaments\, training sessions\, events\, a
- nd a rooftop space for every occasion\, it’s a one-of-a-kind spot for at
- hletes a — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2026-12-31@letsdoitda
- llas.com
-DTSTAMP:20261231T170000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T200000Z
-SUMMARY:Stockyards Rodeo Rink
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=stockyards-rodeo-rink%7Cf
- ort-worth%7C11-00-am-6-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
- ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
- ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
- l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
- r — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:jacksonville-at-ut-arlington|college-park-center-arlington|2-00-pm-2026
  -12-31@letsdoitdallas.com
 DTSTAMP:20261231T200000Z
@@ -126,6 +49,21 @@ DESCRIPTION:minor league hockey event via SeatGeek. — More: https://letsd
  oitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:buckin-new-years-eve|dallas|8-00-pm-2026-12-31@letsdoitdallas.com
+DTSTAMP:20270101T020000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Buckin' New Years Eve
+LOCATION:Dallas
+URL:https://letsdoitdallas.com/?date=2026-12-31&e=buckin-new-years-eve%7Cda
+ llas%7C8-00-pm
+DESCRIPTION:The high-energy Buckin' New Year's Eve celebration is returning
+  to the historic Cowtown Coliseum in the Fort Worth Stockyards on Thursday
+ \, December 31\, 2026. This unique event blends professional rodeo action 
+ with live country music to "buck off" 2026 and welcome 2027 in true Tex 
+ — More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-stars-vs-new-york-rangers|american-airlines-center-dallas|8-00-p
  m-2026-12-31@letsdoitdallas.com
 DTSTAMP:20270101T020000Z
@@ -154,22 +92,6 @@ DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
  as.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-01@letsdoitda
- llas.com
-DTSTAMP:20270101T170000Z
-DTSTART:20270101T170000Z
-DTEND:20270101T200000Z
-SUMMARY:Stockyards Rodeo Rink
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-rodeo-rink%7Cf
- ort-worth%7C11-00-am-6-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
- ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
- ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
- l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
- r — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
  enter-allen|7-00-pm-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270102T010000Z
@@ -194,22 +116,6 @@ URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-championship-r
  odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
 DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-02@letsdoitda
- llas.com
-DTSTAMP:20270102T170000Z
-DTSTART:20270102T170000Z
-DTEND:20270102T200000Z
-SUMMARY:Stockyards Rodeo Rink
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-02&e=stockyards-rodeo-rink%7Cf
- ort-worth%7C11-00-am-6-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
- ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
- ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
- l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
- r — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
@@ -328,22 +234,6 @@ URL:https://letsdoitdallas.com/?date=2027-01-03&e=dallas-vs-new-york%7Ctexa
 DESCRIPTION:The 2026 Dallas football season is coming—reserve your table 
  now for the ultimate game day experience. — More: https://letsdoitdallas
  .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-03@letsdoitda
- llas.com
-DTSTAMP:20270103T170000Z
-DTSTART:20270103T170000Z
-DTEND:20270103T200000Z
-SUMMARY:Stockyards Rodeo Rink
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-03&e=stockyards-rodeo-rink%7Cf
- ort-worth%7C11-00-am-6-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
- ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
- ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
- l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
- r — More: https://letsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-cowboys-vs-new-york-giants|at-t-stadium-arlington|12-00-pm-2027-
@@ -761,6 +651,18 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:open-gym-12-45-2-15-pm|106-s-wisteria-st-mansfield|12-45-pm-2027-01-11@
+ letsdoitdallas.com
+DTSTAMP:20270111T184500Z
+DTSTART:20270111T184500Z
+DTEND:20270111T214500Z
+SUMMARY:Open Gym 12:45-2:15 PM
+LOCATION:106 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-11&e=open-gym-12-45-2-15-pm%7C
+ 106-s-wisteria-st-mansfield%7C12-45-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-stars-vs-ottawa-senators|american-airlines-center-dallas|7-00-pm
  -2027-01-12@letsdoitdallas.com
 DTSTAMP:20270113T010000Z
@@ -827,6 +729,45 @@ URL:https://letsdoitdallas.com/?date=2027-01-14&e=allen-americans-vs-ft-way
  00-am
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:clemson-womens-bb-at-smu-womens-bb|moody-coliseum-dallas|6-00-pm-2027-0
+ 1-14@letsdoitdallas.com
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T000000Z
+DTEND:20270115T030000Z
+SUMMARY:Clemson Womens BB at SMU Womens BB
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=clemson-womens-bb-at-smu-
+ womens-bb%7Cmoody-coliseum-dallas%7C6-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulane-at-north-texas|unt-coliseum-super-pit-denton|7-00-pm-2027-01-14@
+ letsdoitdallas.com
+DTSTAMP:20270115T010000Z
+DTSTART:20270115T010000Z
+DTEND:20270115T040000Z
+SUMMARY:Tulane at North Texas
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=tulane-at-north-texas%7Cu
+ nt-coliseum-super-pit-denton%7C7-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:baylor-womens-bb-at-tcu-womens-bb|ed-rae-schollmaier-arena-fort-worth|8
+ -00-pm-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270115T020000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T050000Z
+SUMMARY:Baylor Womens BB at TCU Womens BB
+LOCATION:Ed & Rae Schollmaier Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=baylor-womens-bb-at-tcu-w
+ omens-bb%7Ced-rae-schollmaier-arena-fort-worth%7C8-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
@@ -1579,16 +1520,82 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stars-vs-canucks|american-airlines-center-2500-victory-ave-dallas-75219
- |7-00-pm-2027-01-28@letsdoitdallas.com
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-28@letsdoitdallas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-pulse-volleyball-vs-orlando-valkyries|fifth-third-arena-frisco|7
+ -00-pm-2027-01-28@letsdoitdallas.com
 DTSTAMP:20270129T010000Z
 DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
-SUMMARY:Stars vs. Canucks
+SUMMARY:Dallas PULSE Volleyball vs. Orlando Valkyries
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=dallas-pulse-volleyball-v
+ s-orlando-valkyries%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Volleyball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-stars-vs-vancouver-canucks|american-airlines-center-dallas|7-00-
+ pm-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270129T010000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T040000Z
+SUMMARY:Dallas Stars vs. Vancouver Canucks
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-28&e=stars-vs-canucks%7Cameric
- an-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/sports/
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=dallas-stars-vs-vancouver
+ -canucks%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-4-round-1-tcu-day|ariat-arena-fort-wo
+ rth|7-30-pm-2027-01-28@letsdoitdallas.com
+DTSTAMP:20270129T013000Z
+DTSTART:20270129T013000Z
+DTEND:20270129T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 4\, Round 1 - TCU Day
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=fwssr-prorodeo-tournament
+ -bracket-4-round-1-tcu-day%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-4-round-2|ariat-arena-fort-worth|2-00
+ -pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270129T200000Z
+DTSTART:20270129T200000Z
+DTEND:20270129T230000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 4\, Round 2
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=fwssr-prorodeo-tournament
+ -bracket-4-round-2%7Cariat-arena-fort-worth%7C2-00-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-mustang-magic-top-10-finals|will-rogers-coliseum-fort-worth|6-00-
+ pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T000000Z
+DTEND:20270130T030000Z
+SUMMARY:FWSSR: Mustang Magic Top 10 Finals
+LOCATION:Will Rogers Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=fwssr-mustang-magic-top-1
+ 0-finals%7Cwill-rogers-coliseum-fort-worth%7C6-00-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:mavericks-vs-pistons|american-airlines-center-2500-victory-ave-dallas-7

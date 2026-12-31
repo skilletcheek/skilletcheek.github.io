@@ -11,48 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:passion-2027|globe-life-field-734-stadium-drive-arlington-76011|10-00-a
- m-2026-12-30@letsdoitdallas.com
-DTSTAMP:20261230T160000Z
-DTSTART:20261230T160000Z
-DTEND:20261230T190000Z
-SUMMARY:Passion 2027
-LOCATION:Globe Life Field · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=passion-2027%7Cglobe-life
- -field-734-stadium-drive-arlington-76011%7C10-00-am
-DESCRIPTION:Tuesday\, December 29\, 2026 – Thursday\, December 31\, 2026 
- Passion is coming to Globe Life Field in 2027! For 30 years\, Passion Conf
- erences has been gathering a generation for the glory of God\, and this mo
- ment is unlike any seen before. Across campuses and cities around the worl
- d\, — More: https://letsdoitdallas.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2026-12-30@let
- sdoitdallas.com
-DTSTAMP:20261230T230000Z
-DTSTART:20261230T230000Z
-DTEND:20261231T020000Z
-SUMMARY:Arcade Game Key
-LOCATION:Black Dog Retro Arcade · Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=arcade-game-key%7Cblack-d
- og-retro-arcade-arlington%7C5-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:test-your-mic|arlington-improv-arlington|6-30-pm-2026-12-30@letsdoitdal
- las.com
-DTSTAMP:20261231T003000Z
-DTSTART:20261231T003000Z
-DTEND:20261231T033000Z
-SUMMARY:Test Your Mic
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=test-your-mic%7Carlington
- -improv-arlington%7C6-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:passion-2027|globe-life-field-734-stadium-drive-arlington-76011|10-00-a
  m-2026-12-31@letsdoitdallas.com
 DTSTAMP:20261231T160000Z
 DTSTART:20261231T160000Z
@@ -605,6 +563,21 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:tonight-at-the-improv-ft-cain-fonzo-crow-vanity-the-comedian-dez-o|arli
+ ngton-improv-arlington|7-30-pm-2027-01-07@letsdoitdallas.com
+DTSTAMP:20270108T013000Z
+DTSTART:20270108T013000Z
+DTEND:20270108T043000Z
+SUMMARY:Tonight At the Improv Ft. Cain\, Fonzo Crow\, Vanity the Comedian\,
+  Dez O
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-07&e=tonight-at-the-improv-ft-
+ cain-fonzo-crow-vanity-the-comedian-dez-o%7Carlington-improv-arlington%7C7
+ -30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2027-01-08
  @letsdoitdallas.com
 DTSTAMP:20270108T160000Z
@@ -1112,6 +1085,21 @@ DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:tonight-at-the-improv-ft-day-day-owens-trey-mack-dezz-white-taylor|arli
+ ngton-improv-arlington|7-30-pm-2027-01-14@letsdoitdallas.com
+DTSTAMP:20270115T013000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T043000Z
+SUMMARY:Tonight At the Improv Ft. Day Day Owens\, Trey Mack\, Dezz White\, 
+ Taylor
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=tonight-at-the-improv-ft-
+ day-day-owens-trey-mack-dezz-white-taylor%7Carlington-improv-arlington%7C7
+ -30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-15@let
  sdoitdallas.com
 DTSTAMP:20270115T230000Z
@@ -1328,6 +1316,32 @@ DTEND:20270129T020000Z
 SUMMARY:Arcade Game Key
 LOCATION:Black Dog Retro Arcade · Arlington
 URL:https://letsdoitdallas.com/?date=2027-01-28&e=arcade-game-key%7Cblack-d
+ og-retro-arcade-arlington%7C5-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:kris-gardner|arlington-improv-arlington|7-30-pm-2027-01-28@letsdoitdall
+ as.com
+DTSTAMP:20270129T013000Z
+DTSTART:20270129T013000Z
+DTEND:20270129T043000Z
+SUMMARY:Kris Gardner
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=kris-gardner%7Carlington-
+ improv-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-29@let
+ sdoitdallas.com
+DTSTAMP:20270129T230000Z
+DTSTART:20270129T230000Z
+DTEND:20270130T020000Z
+SUMMARY:Arcade Game Key
+LOCATION:Black Dog Retro Arcade · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=arcade-game-key%7Cblack-d
  og-retro-arcade-arlington%7C5-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/

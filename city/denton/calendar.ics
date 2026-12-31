@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:south-florida-womens-bb-at-north-texas-womens-bb|unt-coliseum-super-pit
- -denton|6-30-pm-2026-12-30@letsdoitdallas.com
-DTSTAMP:20261231T003000Z
-DTSTART:20261231T003000Z
-DTEND:20261231T033000Z
-SUMMARY:South Florida Womens BB at North Texas Womens BB
-LOCATION:UNT Coliseum (Super Pit) · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=south-florida-womens-bb-a
- t-north-texas-womens-bb%7Cunt-coliseum-super-pit-denton%7C6-30-pm
-DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
- tsdoitdallas.com/city/denton/
-END:VEVENT
-BEGIN:VEVENT
 UID:petty-theft-tom-petty-tribute-band-new-year-s-eve-matinee|dan-s-silverl
  eaf-denton|5-00-pm-2026-12-31@letsdoitdallas.com
 DTSTAMP:20261231T230000Z
@@ -190,6 +177,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-14&e=north-texas-mean-green-me
  7Csee-details
 DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/city/denton/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulane-at-north-texas|unt-coliseum-super-pit-denton|7-00-pm-2027-01-14@
+ letsdoitdallas.com
+DTSTAMP:20270115T010000Z
+DTSTART:20270115T010000Z
+DTEND:20270115T040000Z
+SUMMARY:Tulane at North Texas
+LOCATION:UNT Coliseum (Super Pit) · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=tulane-at-north-texas%7Cu
+ nt-coliseum-super-pit-denton%7C7-00-pm
+DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
+ allas.com/city/denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:north-texas-mean-green-men-s-basketball-vs-unc-charlotte-49ers-mens-bas

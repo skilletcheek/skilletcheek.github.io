@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:reggaeton-wednesdays-|-welcome-2k27|ctrl-room-dallas|9-00-pm-2026-12-30
- @letsdoitdallas.com
-DTSTAMP:20261231T030000Z
-DTSTART:20261231T030000Z
-DTEND:20261231T060000Z
-SUMMARY:Reggaeton Wednesdays | Welcome 2K27
-LOCATION:CTRL Room · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=reggaeton-wednesdays-%7C-
- welcome-2k27%7Cctrl-room-dallas%7C9-00-pm
-DESCRIPTION:Ages 21+. — More: https://letsdoitdallas.com/venue/ctrl-room/
-END:VEVENT
-BEGIN:VEVENT
 UID:ctrl-room-nye-12-31-26|ctrl-room-dallas|9-00-pm-2026-12-31@letsdoitdall
  as.com
 DTSTAMP:20270101T030000Z
@@ -179,5 +167,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-29&e=pnp-takeover-at-ctrl-room
 DESCRIPTION:PNP Takeover brings Lextra\, Noyola\, Wala and Patrick Andrews 
  to CTRL Room\, 10 PM to 2 AM. Free with RSVP\, 21+. — More: https://lets
  doitdallas.com/venue/ctrl-room/
+END:VEVENT
+BEGIN:VEVENT
+UID:blaise-bracic-at-ctrl-room|ctrl-room-2511-swiss-ave-dallas|10-00-pm-2-0
+ 0-am-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T040000Z
+DTSTART:20270131T040000Z
+DTEND:20270131T070000Z
+SUMMARY:Blaise Bracic at CTRL Room
+LOCATION:CTRL Room · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=blaise-bracic-at-ctrl-roo
+ m%7Cctrl-room-2511-swiss-ave-dallas%7C10-00-pm-2-00-am
+DESCRIPTION:Blaise Bracic at CTRL Room\, 10 PM to 2 AM. Free entry with RSV
+ P. 21+. — More: https://letsdoitdallas.com/venue/ctrl-room/
 END:VEVENT
 END:VCALENDAR

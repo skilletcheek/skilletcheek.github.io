@@ -52,6 +52,19 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/venue/moody-coliseum/
 END:VEVENT
 BEGIN:VEVENT
+UID:clemson-womens-bb-at-smu-womens-bb|moody-coliseum-dallas|6-00-pm-2027-0
+ 1-14@letsdoitdallas.com
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T000000Z
+DTEND:20270115T030000Z
+SUMMARY:Clemson Womens BB at SMU Womens BB
+LOCATION:Moody Coliseum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=clemson-womens-bb-at-smu-
+ womens-bb%7Cmoody-coliseum-dallas%7C6-00-pm
+DESCRIPTION:ncaa womens basketball event via SeatGeek. — More: https://le
+ tsdoitdallas.com/venue/moody-coliseum/
+END:VEVENT
+BEGIN:VEVENT
 UID:smu-mustangs-mens-basketball-vs-georgia-tech-yellow-jackets-mens-basket
  ball|moody-coliseum-dallas|3-30-pm-2027-01-23@letsdoitdallas.com
 DTSTAMP:20270123T213000Z

@@ -112,6 +112,19 @@ DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/district/deep-ellum/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-love-mic-10-year-reunion-|trees-dallas|doors-see-listing-2027-01-11
+ @letsdoitdallas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:THE LOVE MIC (10 YEAR REUNION!)
+LOCATION:Trees · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-11&e=the-love-mic-10-year-reun
+ ion-%7Ctrees-dallas%7Cdoors-see-listing
+DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
+ ep-ellum/
+END:VEVENT
+BEGIN:VEVENT
 UID:taiki-nulight|deep-ellum-art-co-dallas|10-00-pm-2027-01-13@letsdoitdall
  as.com
 DTSTAMP:20270114T040000Z
@@ -240,5 +253,20 @@ URL:https://letsdoitdallas.com/?date=2027-01-27&e=liam-st-john-izzy-mahoubi
  -delaney-ramsdell%7Cthree-links-deep-ellum-dallas%7C7-00-pm
 DESCRIPTION:Blues event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/deep-ellum/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-english-channels-the-cure-tribute-is-it-cake-elite-deftones-tribute
+ -|trees-dallas|doors-see-listing-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:THE ENGLISH CHANNELS (THE CURE TRIBUTE )* IS IT CAKE * ELITE (DEFTO
+ NES TRIBUTE)
+LOCATION:Trees · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=the-english-channels-the-
+ cure-tribute-is-it-cake-elite-deftones-tribute-%7Ctrees-dallas%7Cdoors-see
+ -listing
+DESCRIPTION:Live at Trees. — More: https://letsdoitdallas.com/district/de
+ ep-ellum/
 END:VEVENT
 END:VCALENDAR

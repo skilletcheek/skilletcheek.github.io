@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:the-toadies|billy-bob-s-fort-worth|9-00-pm-2026-12-30@letsdoitdallas.co
- m
-DTSTAMP:20261231T030000Z
-DTSTART:20261231T030000Z
-DTEND:20261231T060000Z
-SUMMARY:The Toadies
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=the-toadies%7Cbilly-bob-s
- -fort-worth%7C9-00-pm
-DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
- allas.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
 UID:lone-star-murder-mystery-dinner-show|billy-bob-s-fort-worth|7-30-pm-202
  6-12-31@letsdoitdallas.com
 DTSTAMP:20270101T013000Z
@@ -160,6 +147,19 @@ SUMMARY:Pat Green (18 and Over)
 LOCATION:Billy Bob's · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-23&e=pat-green-18-and-over-%7C
  billy-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:david-lewis-18-and-over-|billy-bob-s-fort-worth|9-00-pm-2027-01-28@lets
+ doitdallas.com
+DTSTAMP:20270129T030000Z
+DTSTART:20270129T030000Z
+DTEND:20270129T060000Z
+SUMMARY:David Lewis (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=david-lewis-18-and-over-%
+ 7Cbilly-bob-s-fort-worth%7C9-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/venue/billy-bob-s/
 END:VEVENT

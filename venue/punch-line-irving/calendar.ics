@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sylvia-scott-s-parents-night-out-new-year-s-eve-eve|punch-line-irving-i
- rving|7-30-pm-2026-12-30@letsdoitdallas.com
-DTSTAMP:20261231T013000Z
-DTSTART:20261231T013000Z
-DTEND:20261231T043000Z
-SUMMARY:Sylvia & Scott's Parents Night Out: New Year's Eve Eve
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-30&e=sylvia-scott-s-parents-ni
- ght-out-new-year-s-eve-eve%7Cpunch-line-irving-irving%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:kenny-lee-friends|punch-line-irving-irving|9-00-pm-2026-12-31@letsdoitd
  allas.com
 DTSTAMP:20270101T030000Z
@@ -343,6 +330,19 @@ SUMMARY:Kerwin Claiborne
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-27&e=kerwin-claiborne%7Cpunch-
  line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:livewire-clean-comedy-night|punch-line-irving-irving|7-30-pm-2027-01-28
+ @letsdoitdallas.com
+DTSTAMP:20270129T013000Z
+DTSTART:20270129T013000Z
+DTEND:20270129T043000Z
+SUMMARY:Livewire: Clean Comedy Night
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-28&e=livewire-clean-comedy-nig
+ ht%7Cpunch-line-irving-irving%7C7-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT
