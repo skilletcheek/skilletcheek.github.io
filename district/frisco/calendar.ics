@@ -132,6 +132,18 @@ DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
  llas.com/district/frisco/
 END:VEVENT
 BEGIN:VEVENT
+UID:multicultural-committee-meeting|6101-frisco-square-blvd-frisco|04-30-pm
+ -2027-01-11@letsdoitdallas.com
+DTSTAMP:20270111T223000Z
+DTSTART:20270111T223000Z
+DTEND:20270112T013000Z
+SUMMARY:Multicultural Committee Meeting
+LOCATION:6101 Frisco Square Blvd.
+URL:https://letsdoitdallas.com/?date=2027-01-11&e=multicultural-committee-m
+ eeting%7C6101-frisco-square-blvd-frisco%7C04-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/frisco/
+END:VEVENT
+BEGIN:VEVENT
 UID:bowling|frisco|01-00-pm-2027-01-12@letsdoitdallas.com
 DTSTAMP:20270112T190000Z
 DTSTART:20270112T190000Z
