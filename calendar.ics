@@ -88,18 +88,6 @@ DESCRIPTION:Thursday-night after-hours at COBA: doors 2 AM\, running to 5 A
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-bird-count-birding-event|cedar-hill|08-00-am-2027-01-01@letsd
- oitdallas.com
-DTSTAMP:20270101T140000Z
-DTSTART:20270101T140000Z
-DTEND:20270101T170000Z
-SUMMARY:Christmas Bird Count Birding Event
-LOCATION:Cedar Hill
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=christmas-bird-count-bird
- ing-event%7Ccedar-hill%7C08-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-tree-recycling|1454-e-first-st-prosper|08-00-am-2027-01-01@le
  tsdoitdallas.com
 DTSTAMP:20270101T140000Z
@@ -228,19 +216,19 @@ DESCRIPTION:Runs Apr 29 – Mar 28. On Assignment: Dallas Times Herald 1963
  — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic-iowa-vs-
- notre-dame|at-t-stadium-arlington|11-00-am-2027-01-01@letsdoitdallas.com
+UID:goodyear-cotton-bowl-classic-cfp-quarterfinal-3-notre-dame-vs-11-iowa|a
+ t-t-stadium-arlington|11-00-am-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270101T170000Z
 DTSTART:20270101T170000Z
 DTEND:20270101T200000Z
-SUMMARY:2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic: Iow
- a vs Notre Dame
+SUMMARY:Goodyear Cotton Bowl Classic - CFP Quarterfinal: #3 Notre Dame vs #
+ 11 Iowa
 LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=2027-cfp-quarterfinal-at-
- the-91st-goodyear-cotton-bowl-classic-iowa-vs-notre-dame%7Cat-t-stadium-ar
- lington%7C11-00-am
-DESCRIPTION:Football event via Ticketmaster. — More: https://letsdoitdall
- as.com/
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=goodyear-cotton-bowl-clas
+ sic-cfp-quarterfinal-3-notre-dame-vs-11-iowa%7Cat-t-stadium-arlington%7C11
+ -00-am
+DESCRIPTION:ncaa football event via SeatGeek. — More: https://letsdoitdal
+ las.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:national-multi-cultural-western-heritage-museum|the-national-multicultu
@@ -9961,6 +9949,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-13&e=austin-peay-at-ut-arlingt
  on%7Ccollege-park-center-arlington%7C7-00-pm
 DESCRIPTION:ncaa basketball event via SeatGeek. — More: https://letsdoitd
  allas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:doc-meets-world-a-pod-meets-world-documentary|the-texas-theatre-dallas-
+ dallas|7-00-pm-2027-01-13@letsdoitdallas.com
+DTSTAMP:20270114T010000Z
+DTSTART:20270114T010000Z
+DTEND:20270114T040000Z
+SUMMARY:Doc Meets World: A Pod Meets World Documentary
+LOCATION:The Texas Theatre - Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-13&e=doc-meets-world-a-pod-mee
+ ts-world-documentary%7Cthe-texas-theatre-dallas-dallas%7C7-00-pm
+DESCRIPTION:film event via SeatGeek. — More: https://letsdoitdallas.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:don-mcmillan|mic-drop-comedy-plano-plano|7-00-pm-2027-01-13@letsdoitdal

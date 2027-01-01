@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:christmas-bird-count-birding-event|cedar-hill|08-00-am-2027-01-01@letsd
- oitdallas.com
-DTSTAMP:20270101T140000Z
-DTSTART:20270101T140000Z
-DTEND:20270101T170000Z
-SUMMARY:Christmas Bird Count Birding Event
-LOCATION:Cedar Hill
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=christmas-bird-count-bird
- ing-event%7Ccedar-hill%7C08-00-am
-DESCRIPTION:More: https://letsdoitdallas.com/city/cedar-hill/
-END:VEVENT
-BEGIN:VEVENT
 UID:first-saturday|dogwood-canyon-audubon-center-cedar-hill|08-30-am-2027-0
  1-02@letsdoitdallas.com
 DTSTAMP:20270102T143000Z
