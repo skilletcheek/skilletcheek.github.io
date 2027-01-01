@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-stars-vs-new-york-rangers|american-airlines-center-dallas|8-00-p
- m-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:Dallas Stars vs. New York Rangers
-LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=dallas-stars-vs-new-york-
- rangers%7Camerican-airlines-center-dallas%7C8-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/american-airlines-center/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-stars-vs-chicago-blackhawks|american-airlines-center-dallas|7-00
  -pm-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270103T010000Z
@@ -178,15 +165,28 @@ DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/american-airlines-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:mavericks-vs-pistons|american-airlines-center-2500-victory-ave-dallas-7
- 5219|7-00-pm-2027-01-29@letsdoitdallas.com
+UID:dallas-mavericks-vs-detroit-pistons|american-airlines-center-dallas|7-0
+ 0-pm-2027-01-29@letsdoitdallas.com
 DTSTAMP:20270130T010000Z
 DTSTART:20270130T010000Z
 DTEND:20270130T040000Z
-SUMMARY:Mavericks vs. Pistons
+SUMMARY:Dallas Mavericks vs. Detroit Pistons
 LOCATION:American Airlines Center · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-29&e=mavericks-vs-pistons%7Cam
- erican-airlines-center-2500-victory-ave-dallas-75219%7C7-00-pm
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=dallas-mavericks-vs-detro
+ it-pistons%7Camerican-airlines-center-dallas%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/venue/american-airlines-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:mavericks-vs-rockets|american-airlines-center-2500-victory-ave-dallas-7
+ 5219|7-30-pm-2027-01-31@letsdoitdallas.com
+DTSTAMP:20270201T013000Z
+DTSTART:20270201T013000Z
+DTEND:20270201T043000Z
+SUMMARY:Mavericks vs. Rockets
+LOCATION:American Airlines Center · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=mavericks-vs-rockets%7Cam
+ erican-airlines-center-2500-victory-ave-dallas-75219%7C7-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/venue/american-airlines-center
  /
 END:VEVENT

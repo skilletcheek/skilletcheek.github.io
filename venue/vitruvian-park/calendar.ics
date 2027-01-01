@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vitruvian Park — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Vitruvian Park.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2027-01-01@let
+ sdoitdallas.com
+DTSTAMP:20270101T230000Z
+DTSTART:20270101T230000Z
+DTEND:20270102T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/venue/vitruvian-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2027-01-02@let
+ sdoitdallas.com
+DTSTAMP:20270102T230000Z
+DTSTART:20270102T230000Z
+DTEND:20270103T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/venue/vitruvian-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitruvian-lights|vitruvian-park-addison|5-00-pm-11-00-pm-2027-01-03@let
+ sdoitdallas.com
+DTSTAMP:20270103T230000Z
+DTSTART:20270103T230000Z
+DTEND:20270104T020000Z
+SUMMARY:Vitruvian Lights
+LOCATION:Vitruvian Park · Addison
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=vitruvian-lights%7Cvitruv
+ ian-park-addison%7C5-00-pm-11-00-pm
+DESCRIPTION:Runs Nov 28 – Jan 3. Vitruvian Park in Addison transforms int
+ o North Texas’ most magical FREE holiday wonderland during Vitruvian Lig
+ hts\, when more than 1.2 million sparkling LED lights are wrapped around 4
+ 70 trees\, creating a festive experience for visitors to enjoy. Guests are
+  — More: https://letsdoitdallas.com/venue/vitruvian-park/
+END:VEVENT
+END:VCALENDAR

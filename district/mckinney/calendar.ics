@@ -10,68 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|see-showtimes-2026-12-31@letsdoitdallas.
- com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:"A Very Merry Circus"
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=-a-very-merry-circus-%7Cm
- ckinney%7Csee-showtimes
-DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
- agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
- oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
- king aerial performances\, playful clowns\, comedy\, and festive surprises
- \, — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2026-12-31@let
- sdoitdallas.com
-DTSTAMP:20261231T230000Z
-DTSTART:20261231T230000Z
-DTEND:20270101T020000Z
-SUMMARY:Night Sky Tour (All Ages)
-LOCATION:101 E Hunt st · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=night-sky-tour-all-ages-%
- 7C101-e-hunt-st-mckinney%7C05-00-pm
-DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-year-s-laughing-eve-countdown-to-2027-with-peng-dang|the-comedy-are
- na-305-e-virginia-st-mckinney|8-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:New Year's Laughing Eve: Countdown to 2027 with Peng Dang
-LOCATION:The Comedy Arena · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-laughing-eve-c
- ountdown-to-2027-with-peng-dang%7Cthe-comedy-arena-305-e-virginia-st-mckin
- ney%7C8-00-pm
-DESCRIPTION:The 8:00 PM early celebration of New Year's Laughing Eve at The
-  Comedy Arena: stand-up from Peng Dang\, musical improv from Daniel Shimek
- \, a champagne toast and an after party. Arun Rama features. There is a 2 
- item (food or beverage) minimum per person. A 10:30 PM midnight countdo 
- — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-year-s-laughing-eve-countdown-to-2027-with-peng-dang|the-comedy-are
- na-305-e-virginia-st-mckinney|10-30-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T043000Z
-DTSTART:20270101T043000Z
-DTEND:20270101T073000Z
-SUMMARY:New Year's Laughing Eve: Countdown to 2027 with Peng Dang
-LOCATION:The Comedy Arena · McKinney
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-laughing-eve-c
- ountdown-to-2027-with-peng-dang%7Cthe-comedy-arena-305-e-virginia-st-mckin
- ney%7C10-30-pm
-DESCRIPTION:The 10:30 PM Midnight Countdown at The Comedy Arena: late-night
-  stand-up from Peng Dang\, followed by a live countdown to midnight\, with
-  a champagne toast and an after party. Arun Rama features. There is a 2 it
- em (food or beverage) minimum per person. An 8:00 PM early show is also 
- — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2027-01-01@letsdoitdallas.
  com
 DTSTAMP:20270101T000000Z
@@ -1164,6 +1102,65 @@ SUMMARY:Ready to React CPR Training
 LOCATION:2100 Taylor Burk Dr. · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=ready-to-react-cpr-traini
  ng%7C2100-taylor-burk-dr-mckinney%7C06-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:toddler-time-16-months-3-years-|6861-w-eldorado-parkway-mckinney|10-30-
+ am-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270115T163000Z
+DTSTART:20270115T163000Z
+DTEND:20270115T193000Z
+SUMMARY:Toddler Time (16 Months-3 Years)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=toddler-time-16-months-3-
+ years-%7C6861-w-eldorado-parkway-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01-15@let
+ sdoitdallas.com
+DTSTAMP:20270115T183000Z
+DTSTART:20270115T183000Z
+DTEND:20270115T213000Z
+SUMMARY:Jupiter & Europa (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=jupiter-europa-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-lives-of-stars-all-ages-|101-e-hunt-st-mckinney|04-00-pm-2027-01
+ -15@letsdoitdallas.com
+DTSTAMP:20270115T220000Z
+DTSTART:20270115T220000Z
+DTEND:20270116T010000Z
+SUMMARY:Secret Lives of Stars (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=secret-lives-of-stars-all
+ -ages-%7C101-e-hunt-st-mckinney%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:night-sky-tour-all-ages-|101-e-hunt-st-mckinney|05-00-pm-2027-01-15@let
+ sdoitdallas.com
+DTSTAMP:20270115T230000Z
+DTSTART:20270115T230000Z
+DTEND:20270116T020000Z
+SUMMARY:Night Sky Tour (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=night-sky-tour-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C05-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-hours|hall-adults-mckinney|06-30-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T003000Z
+DTSTART:20270116T003000Z
+DTEND:20270116T033000Z
+SUMMARY:After Hours
+LOCATION:Hall (Adults) · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=after-hours%7Chall-adults
+ -mckinney%7C06-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 END:VCALENDAR

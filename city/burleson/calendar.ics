@@ -9,57 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a-merry-little-sangria|lost-oak-winery-8101-county-road-802-burleson|2-
- 00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20261231T200000Z
-DTSTART:20261231T200000Z
-DTEND:20261231T230000Z
-SUMMARY:A Merry Little Sangria
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=a-merry-little-sangria%7C
- lost-oak-winery-8101-county-road-802-burleson%7C2-00-pm
-DESCRIPTION:Unwind with holiday sangria and fire pits every Thursday in Dec
- ember! Make Thursdays your holiday reset. Every Thursday in December\, unw
- ind at Lost Oak Winery with a glass of our Holiday Sangria paired with dar
- k chocolate wafers \; a simple\, cozy treat to sip and savor. Grab a sea 
- — More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-year-s-eve-tasting-room-closes-at-5-pm-30-midnight-pass-for-the-8-p
- m-party|lost-oak-winery-8101-county-road-802-burleson|2-00-pm-2026-12-31@l
- etsdoitdallas.com
-DTSTAMP:20261231T200000Z
-DTSTART:20261231T200000Z
-DTEND:20261231T230000Z
-SUMMARY:New Year’s Eve — Tasting Room Closes at 5 PM · $30 Midnight Pa
- ss for the 8 PM Party
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=new-year-s-eve-tasting-ro
- om-closes-at-5-pm-30-midnight-pass-for-the-8-pm-party%7Clost-oak-winery-81
- 01-county-road-802-burleson%7C2-00-pm
-DESCRIPTION:Closing Early on New Year’s Eve Our Tasting Room will be clos
- ing early on New Year’s Eve \, Thursday\, December 31\, 2026\, at 5:00 P
- M. If you’re planning to pick up last-minute wines for your New Year’s
-  celebrations\, please visit us from 2:00 to 5:00 PM to purchase all your 
- favorite — More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-sparkling-new-year-at-lost-oak-winery|lost-oak-winery-8101-county-roa
- d-802-burleson|8-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:A Sparkling New Year at Lost Oak Winery
-LOCATION:Lost Oak Winery · Burleson
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=a-sparkling-new-year-at-l
- ost-oak-winery%7Clost-oak-winery-8101-county-road-802-burleson%7C8-00-pm
-DESCRIPTION:Ring in 2027 with style at Lost Oak Winery’s NYE Celebration 
- inside our elegant Event Venue! Dance the night away with a DJ High Octane
-  \, strike a pose in the festive photo booth\, and sip your way into the n
- ew year with your favorite Lost Oak wines. Additionally\, we’ll have pre
- mi — More: https://letsdoitdallas.com/city/burleson/
-END:VEVENT
-BEGIN:VEVENT
 UID:josh-weathers|hoots-burleson|8-30-pm-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270102T023000Z
 DTSTART:20270102T023000Z
@@ -268,6 +217,18 @@ DESCRIPTION:Get ready for a night of high-energy\, laugh-out-loud entertain
   Divas for Dueling Pianos on Friday\, January 15\, 2027 ! Doors open at 6:
  00 PM\, and the show runs from 7:00 PM to 10:00 PM. About Dueling Pianos 
  — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:bottomland|hoots-burleson|8-30-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T023000Z
+DTSTART:20270116T023000Z
+DTEND:20270116T053000Z
+SUMMARY:Bottomland
+LOCATION:Hoots · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=bottomland%7Choots-burles
+ on%7C8-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/city/burleson/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
@@ -547,6 +508,38 @@ DTEND:20270131T003000Z
 SUMMARY:Holiday Elevated Tasting
 LOCATION:Lost Oak Winery · Burleson
 URL:https://letsdoitdallas.com/?date=2027-01-30&e=holiday-elevated-tasting%
+ 7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
+DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
+ clusive\, guided journey through four premium Texas wine & food pairings. 
+ Discover the perfect harmony between iconic seasonal flavors and our award
+ -winning wines in a beautiful winery setting. Perfect for wine enthusi —
+  More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:library-wine-sale-rare-past-vintages|lost-oak-winery-8101-county-road-8
+ 02-burleson|all-day-2027-01-31@letsdoitdallas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Library Wine Sale: Rare Past Vintages
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=library-wine-sale-rare-pa
+ st-vintages%7Clost-oak-winery-8101-county-road-802-burleson%7Call-day
+DESCRIPTION:The cellar doors are open. The Library Sale is back! Starting J
+ anuary 21st \, we’re opening our private cellar to release past vintages
+  from the Lost Oak library. These are bottles that have had time to rest\,
+  age\, and develop\, and once they’re gone\, they’re gone. Open to Eve
+ ryone — More: https://letsdoitdallas.com/city/burleson/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-elevated-tasting|lost-oak-winery-8101-county-road-802-burleson|
+ 3-30-pm-2027-01-31@letsdoitdallas.com
+DTSTAMP:20270131T213000Z
+DTSTART:20270131T213000Z
+DTEND:20270201T003000Z
+SUMMARY:Holiday Elevated Tasting
+LOCATION:Lost Oak Winery · Burleson
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=holiday-elevated-tasting%
  7Clost-oak-winery-8101-county-road-802-burleson%7C3-30-pm
 DESCRIPTION:Saturdays and Sundays | 3:30 PM Elevate your weekend with an ex
  clusive\, guided journey through four premium Texas wine & food pairings. 

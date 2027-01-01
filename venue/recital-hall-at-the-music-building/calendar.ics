@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Recital Hall at the Music Building — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Recital Hall at the Music Building.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:guest-artist-recital-natasha-bekker-voice-and-stephen-dubberly-piano|re
+ cital-hall-at-the-music-building-denton|12-30-pm-2027-01-31@letsdoitdallas
+ .com
+DTSTAMP:20270131T183000Z
+DTSTART:20270131T183000Z
+DTEND:20270131T213000Z
+SUMMARY:Guest Artist Recital: Natasha Bekker\, voice\, and Stephen Dubberly
+ \, piano
+LOCATION:Recital Hall at the Music Building · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=guest-artist-recital-nata
+ sha-bekker-voice-and-stephen-dubberly-piano%7Crecital-hall-at-the-music-bu
+ ilding-denton%7C12-30-pm
+DESCRIPTION:Important Links and Information      Program    Please note\, t
+ his program is subject to change. Final program will be available by the d
+ ay of the performance.      Livestream is not available for this event.   
+     This event is free and open to the public with general seating. — Mo
+ re: https://letsdoitdallas.com/venue/recital-hall-at-the-music-building/
+END:VEVENT
+END:VCALENDAR

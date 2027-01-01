@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:forgotten-space-grateful-dead-tribute|deep-ellum-art-co-dallas|8-00-pm-
- 2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:Forgotten Space - Grateful Dead Tribute
-LOCATION:Deep Ellum Art Co. · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=forgotten-space-grateful-
- dead-tribute%7Cdeep-ellum-art-co-dallas%7C8-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/deep-ellum-art-co/
-END:VEVENT
-BEGIN:VEVENT
-UID:forgotten-space-grateful-dead-tribute|deep-ellum-art-co-dallas|8-00-pm-
  2027-01-01@letsdoitdallas.com
 DTSTAMP:20270102T020000Z
 DTSTART:20270102T020000Z
@@ -68,6 +55,19 @@ SUMMARY:TAIKI NULIGHT
 LOCATION:Deep Ellum Art Co. · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-13&e=taiki-nulight%7Cdeep-ellu
  m-art-co-dallas%7C10-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/deep-ellum-art-co/
+END:VEVENT
+BEGIN:VEVENT
+UID:disco-kids|deep-ellum-art-co-dallas|6-00-pm-2027-01-15@letsdoitdallas.c
+ om
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T000000Z
+DTEND:20270116T030000Z
+SUMMARY:Disco Kids
+LOCATION:Deep Ellum Art Co. · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=disco-kids%7Cdeep-ellum-a
+ rt-co-dallas%7C6-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/deep-ellum-art-co/
 END:VEVENT

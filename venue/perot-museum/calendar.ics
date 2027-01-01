@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lets Do It Dallas//DFW Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perot Museum — Lets Do It Dallas
+X-WR-CALDESC:Upcoming shows at Perot Museum.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:soccer-more-than-a-game|perot-museum-dallas|see-details-2027-01-01@lets
+ doitdallas.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Soccer: More Than A Game
+LOCATION:Perot Museum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-01&e=soccer-more-than-a-game%7
+ Cperot-museum-dallas%7Csee-details
+DESCRIPTION:Runs Mar 7 – Jan 4. Soccer: More Than A Game invites you to e
+ xperience the world’s favorite sport in a whole new way! Due to popular 
+ demand\, the Perot Museum's interactive exhibition is giving visitors even
+  more time to experience the science behind the world's most popular sport
+  — More: https://letsdoitdallas.com/venue/perot-museum/
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-more-than-a-game|perot-museum-dallas|see-details-2027-01-02@lets
+ doitdallas.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Soccer: More Than A Game
+LOCATION:Perot Museum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-02&e=soccer-more-than-a-game%7
+ Cperot-museum-dallas%7Csee-details
+DESCRIPTION:Runs Mar 7 – Jan 4. Soccer: More Than A Game invites you to e
+ xperience the world’s favorite sport in a whole new way! Due to popular 
+ demand\, the Perot Museum's interactive exhibition is giving visitors even
+  more time to experience the science behind the world's most popular sport
+  — More: https://letsdoitdallas.com/venue/perot-museum/
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-more-than-a-game|perot-museum-dallas|see-details-2027-01-03@lets
+ doitdallas.com
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Soccer: More Than A Game
+LOCATION:Perot Museum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-03&e=soccer-more-than-a-game%7
+ Cperot-museum-dallas%7Csee-details
+DESCRIPTION:Runs Mar 7 – Jan 4. Soccer: More Than A Game invites you to e
+ xperience the world’s favorite sport in a whole new way! Due to popular 
+ demand\, the Perot Museum's interactive exhibition is giving visitors even
+  more time to experience the science behind the world's most popular sport
+  — More: https://letsdoitdallas.com/venue/perot-museum/
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-more-than-a-game|perot-museum-dallas|see-details-2027-01-04@lets
+ doitdallas.com
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Soccer: More Than A Game
+LOCATION:Perot Museum · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-04&e=soccer-more-than-a-game%7
+ Cperot-museum-dallas%7Csee-details
+DESCRIPTION:Runs Mar 7 – Jan 4. Soccer: More Than A Game invites you to e
+ xperience the world’s favorite sport in a whole new way! Due to popular 
+ demand\, the Perot Museum's interactive exhibition is giving visitors even
+  more time to experience the science behind the world's most popular sport
+  — More: https://letsdoitdallas.com/venue/perot-museum/
+END:VEVENT
+END:VCALENDAR

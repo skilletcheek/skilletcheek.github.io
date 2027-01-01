@@ -9,45 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:william-lee-martin|hyena-s-comedy-night-club-fort-worth-fort-worth|6-00
- -pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T000000Z
-DTEND:20270101T030000Z
-SUMMARY:William Lee Martin
-LOCATION:Hyena's Comedy Night Club - Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=william-lee-martin%7Chyen
- a-s-comedy-night-club-fort-worth-fort-worth%7C6-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-night-club-fort-worth/
-END:VEVENT
-BEGIN:VEVENT
-UID:chris-porter|hyena-s-comedy-night-club-fort-worth-fort-worth|8-00-pm-20
- 26-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:Chris Porter
-LOCATION:Hyena's Comedy Night Club - Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=chris-porter%7Chyena-s-co
- medy-night-club-fort-worth-fort-worth%7C8-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-night-club-fort-worth/
-END:VEVENT
-BEGIN:VEVENT
-UID:chris-porter|hyena-s-comedy-night-club-fort-worth-fort-worth|10-30-pm-2
- 026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T043000Z
-DTSTART:20270101T043000Z
-DTEND:20270101T073000Z
-SUMMARY:Chris Porter
-LOCATION:Hyena's Comedy Night Club - Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=chris-porter%7Chyena-s-co
- medy-night-club-fort-worth-fort-worth%7C10-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/hyena-s-comedy-night-club-fort-worth/
-END:VEVENT
-BEGIN:VEVENT
 UID:sam-salem|hyena-s-comedy-night-club-fort-worth-fort-worth|7-30-pm-2027-
  01-01@letsdoitdallas.com
 DTSTAMP:20270102T013000Z
@@ -161,6 +122,32 @@ SUMMARY:Ryan Conner
 LOCATION:Hyena's Comedy Night Club - Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-14&e=ryan-conner%7Chyena-s-com
  edy-night-club-fort-worth-fort-worth%7C8-00-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-night-club-fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:arynne-wexler|hyena-s-comedy-night-club-fort-worth-fort-worth|7-30-pm-2
+ 027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:Arynne Wexler
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=arynne-wexler%7Chyena-s-c
+ omedy-night-club-fort-worth-fort-worth%7C7-30-pm
+DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
+ /venue/hyena-s-comedy-night-club-fort-worth/
+END:VEVENT
+BEGIN:VEVENT
+UID:arynne-wexler|hyena-s-comedy-night-club-fort-worth-fort-worth|9-30-pm-2
+ 027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T033000Z
+DTSTART:20270116T033000Z
+DTEND:20270116T063000Z
+SUMMARY:Arynne Wexler
+LOCATION:Hyena's Comedy Night Club - Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=arynne-wexler%7Chyena-s-c
+ omedy-night-club-fort-worth-fort-worth%7C9-30-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /venue/hyena-s-comedy-night-club-fort-worth/
 END:VEVENT

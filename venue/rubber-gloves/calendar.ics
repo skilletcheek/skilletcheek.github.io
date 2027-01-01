@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:200-stab-wounds|rubber-gloves-denton|7-00-pm-2026-12-31@letsdoitdallas.
- com
-DTSTAMP:20270101T010000Z
-DTSTART:20270101T010000Z
-DTEND:20270101T040000Z
-SUMMARY:200 Stab Wounds
-LOCATION:Rubber Gloves · Denton
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=200-stab-wounds%7Crubber-
- gloves-denton%7C7-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/rubber-gloves/
-END:VEVENT
-BEGIN:VEVENT
 UID:tribal-gaze|rubber-gloves-denton|6-30-pm-2027-01-07@letsdoitdallas.com
 DTSTAMP:20270108T003000Z
 DTSTART:20270108T003000Z
@@ -80,6 +67,19 @@ SUMMARY:First Day Back
 LOCATION:Rubber Gloves · Denton
 URL:https://letsdoitdallas.com/?date=2027-01-11&e=first-day-back%7Crubber-g
  loves-denton%7C7-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/rubber-gloves/
+END:VEVENT
+BEGIN:VEVENT
+UID:hot-autumn-nights|rubber-gloves-denton|7-00-pm-2027-01-14@letsdoitdalla
+ s.com
+DTSTAMP:20270115T010000Z
+DTSTART:20270115T010000Z
+DTEND:20270115T040000Z
+SUMMARY:Hot Autumn Nights
+LOCATION:Rubber Gloves · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-14&e=hot-autumn-nights%7Crubbe
+ r-gloves-denton%7C7-00-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/rubber-gloves/
 END:VEVENT

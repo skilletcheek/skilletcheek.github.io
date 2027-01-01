@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|7-00-pm-2026-12-31@le
- tsdoitdallas.com
-DTSTAMP:20270101T010000Z
-DTSTART:20270101T010000Z
-DTEND:20270101T040000Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:ron-taylor|arlington-improv-arlington|10-30-pm-2026-12-31@letsdoitdalla
- s.com
-DTSTAMP:20270101T043000Z
-DTSTART:20270101T043000Z
-DTEND:20270101T073000Z
-SUMMARY:Ron Taylor
-LOCATION:Arlington Improv
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=ron-taylor%7Carlington-im
- prov-arlington%7C10-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:ron-taylor|improv-comedy-club-arlington-arlington|7-30-pm-2027-01-01@le
  tsdoitdallas.com
 DTSTAMP:20270102T013000Z
@@ -282,6 +256,32 @@ SUMMARY:Kris Gardner
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2027-01-28&e=kris-gardner%7Carlington-
  improv-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:jay-pharoah|arlington-improv-arlington|7-30-pm-2027-01-29@letsdoitdalla
+ s.com
+DTSTAMP:20270130T013000Z
+DTSTART:20270130T013000Z
+DTEND:20270130T043000Z
+SUMMARY:Jay Pharoah
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=jay-pharoah%7Carlington-i
+ mprov-arlington%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:jay-pharoah|arlington-improv-arlington|9-45-pm-2027-01-29@letsdoitdalla
+ s.com
+DTSTAMP:20270130T034500Z
+DTSTART:20270130T034500Z
+DTEND:20270130T064500Z
+SUMMARY:Jay Pharoah
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=jay-pharoah%7Carlington-i
+ mprov-arlington%7C9-45-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT

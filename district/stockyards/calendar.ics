@@ -10,45 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lone-star-murder-mystery-dinner-show|billy-bob-s-fort-worth|7-30-pm-202
- 6-12-31@letsdoitdallas.com
-DTSTAMP:20270101T013000Z
-DTSTART:20270101T013000Z
-DTEND:20270101T043000Z
-SUMMARY:Lone Star Murder Mystery & Dinner show
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=lone-star-murder-mystery-
- dinner-show%7Cbilly-bob-s-fort-worth%7C7-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:pbr-buckin-new-years-eve|cowtown-coliseum-fort-worth|8-00-pm-2026-12-31
- @letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:PBR Buckin New Years Eve
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=pbr-buckin-new-years-eve%
- 7Ccowtown-coliseum-fort-worth%7C8-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:midland-band-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2026-12-31@le
- tsdoitdallas.com
-DTSTAMP:20270101T040000Z
-DTSTART:20270101T040000Z
-DTEND:20270101T070000Z
-SUMMARY:Midland Band (18 and Over)
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=midland-band-18-and-over-
- %7Cbilly-bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
- com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
  01-01@letsdoitdallas.com
 DTSTAMP:20270102T013000Z
@@ -410,5 +371,48 @@ URL:https://letsdoitdallas.com/?date=2027-01-28&e=david-lewis-18-and-over-%
  7Cbilly-bob-s-fort-worth%7C9-00-pm
 DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
  s.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-29@letsdoitdallas.com
+DTSTAMP:20270130T013000Z
+DTSTART:20270130T013000Z
+DTEND:20270130T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:everclear-ages-18-|billy-bob-s-fort-worth|10-00-pm-2027-01-29@letsdoitd
+ allas.com
+DTSTAMP:20270130T040000Z
+DTSTART:20270130T040000Z
+DTEND:20270130T070000Z
+SUMMARY:Everclear - Ages 18+
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=everclear-ages-18-%7Cbill
+ y-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
+ allas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-121-east-exchange-avenue
+ -fort-worth-76164|1-30-pm-2027-01-31@letsdoitdallas.com
+DTSTAMP:20270131T193000Z
+DTSTART:20270131T193000Z
+DTEND:20270131T223000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C1-30-p
+ m
+DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
+ historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
+ rodeo features timed events such as tie-down roping\, breakaway roping\, t
+ eam roping and barrel racing. We also offer the excitement of rough stock 
+ — More: https://letsdoitdallas.com/district/stockyards/
 END:VEVENT
 END:VCALENDAR

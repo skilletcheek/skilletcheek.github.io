@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kenny-lee-friends|punch-line-irving-irving|9-00-pm-2026-12-31@letsdoitd
- allas.com
-DTSTAMP:20270101T030000Z
-DTSTART:20270101T030000Z
-DTEND:20270101T060000Z
-SUMMARY:Kenny Lee & Friends
-LOCATION:Punch Line Irving
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=kenny-lee-friends%7Cpunch
- -line-irving-irving%7C9-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/punch-line-irving/
-END:VEVENT
-BEGIN:VEVENT
 UID:ruby-setnik|punch-line-irving-irving|7-00-pm-2027-01-02@letsdoitdallas.
  com
 DTSTAMP:20270103T010000Z
@@ -343,6 +330,32 @@ SUMMARY:Livewire: Clean Comedy Night
 LOCATION:Punch Line Irving
 URL:https://letsdoitdallas.com/?date=2027-01-28&e=livewire-clean-comedy-nig
  ht%7Cpunch-line-irving-irving%7C7-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:cipha-sounds|punch-line-irving-irving|7-00-pm-2027-01-29@letsdoitdallas
+ .com
+DTSTAMP:20270130T010000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Cipha Sounds
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=cipha-sounds%7Cpunch-line
+ -irving-irving%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/punch-line-irving/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-roast-of-worldwideru|punch-line-irving-irving|9-30-pm-2027-01-29@le
+ tsdoitdallas.com
+DTSTAMP:20270130T033000Z
+DTSTART:20270130T033000Z
+DTEND:20270130T063000Z
+SUMMARY:The Roast Of Worldwideru
+LOCATION:Punch Line Irving
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=the-roast-of-worldwideru%
+ 7Cpunch-line-irving-irving%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/punch-line-irving/
 END:VEVENT

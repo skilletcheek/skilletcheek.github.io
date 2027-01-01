@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mj-live-plano|legacy-hall-plano|8-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:MJ Live - Plano
-LOCATION:Legacy Hall · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=mj-live-plano%7Clegacy-ha
- ll-plano%7C8-00-pm
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/legacy-hall/
-END:VEVENT
-BEGIN:VEVENT
 UID:guns-4-roses|legacy-hall-plano|8-00-pm-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T020000Z
 DTSTART:20270109T020000Z
@@ -42,6 +30,18 @@ SUMMARY:Shameless - A Tribute to Garth Brooks
 LOCATION:Legacy Hall · Plano
 URL:https://letsdoitdallas.com/?date=2027-01-09&e=shameless-a-tribute-to-ga
  rth-brooks%7Clegacy-hall-plano%7C8-00-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/legacy-hall/
+END:VEVENT
+BEGIN:VEVENT
+UID:pop-punk-nite|legacy-hall-plano|7-15-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T011500Z
+DTSTART:20270116T011500Z
+DTEND:20270116T041500Z
+SUMMARY:Pop Punk Nite
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=pop-punk-nite%7Clegacy-ha
+ ll-plano%7C7-15-pm
 DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/venue/legacy-hall/
 END:VEVENT

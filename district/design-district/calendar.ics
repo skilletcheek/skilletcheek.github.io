@@ -10,18 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jigitz-ages-18-|silo-dallas|9-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T030000Z
-DTSTART:20270101T030000Z
-DTEND:20270101T060000Z
-SUMMARY:Jigitz - Ages 18+
-LOCATION:SILO · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=jigitz-ages-18-%7Csilo-da
- llas%7C9-00-pm
-DESCRIPTION:Dance/Electronic event via Ticketmaster. — More: https://lets
- doitdallas.com/district/design-district/
-END:VEVENT
-BEGIN:VEVENT
 UID:max-dean-b2b-luke-dean-18-and-over-|silo-dallas|9-00-pm-2027-01-01@lets
  doitdallas.com
 DTSTAMP:20270102T030000Z
@@ -282,6 +270,32 @@ SUMMARY:Fairlane - Ages 18+
 LOCATION:SILO · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-28&e=fairlane-ages-18-%7Csilo-
  dallas%7C9-00-pm
+DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:sawyer-hill-everybody-s-home-nobody-s-happy-world-tour|the-echo-lounge-
+ music-hall-dallas|7-00-pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270130T010000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Sawyer Hill - Everybody's Home\, Nobody's Happy World Tour
+LOCATION:The Echo Lounge & Music Hall · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=sawyer-hill-everybody-s-h
+ ome-nobody-s-happy-world-tour%7Cthe-echo-lounge-music-hall-dallas%7C7-00-p
+ m
+DESCRIPTION:Rock event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/design-district/
+END:VEVENT
+BEGIN:VEVENT
+UID:kream-18-and-over-|silo-dallas|9-00-pm-2027-01-29@letsdoitdallas.com
+DTSTAMP:20270130T030000Z
+DTSTART:20270130T030000Z
+DTEND:20270130T060000Z
+SUMMARY:KREAM (18 and Over)
+LOCATION:SILO · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=kream-18-and-over-%7Csilo
+ -dallas%7C9-00-pm
 DESCRIPTION:Other event via Ticketmaster. — More: https://letsdoitdallas.
  com/district/design-district/
 END:VEVENT

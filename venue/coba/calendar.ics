@@ -9,20 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:voltage-6-year-anniversary-day-1-at-coba|coba-2800-canton-st-dallas|2-0
- 0-am-5-00-am-2026-12-31@letsdoitdallas.com
-DTSTAMP:20261231T080000Z
-DTSTART:20261231T080000Z
-DTEND:20261231T110000Z
-SUMMARY:VOLTAGE 6-Year Anniversary: Day 1 at COBA
-LOCATION:COBA · Dallas
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=voltage-6-year-anniversar
- y-day-1-at-coba%7Ccoba-2800-canton-st-dallas%7C2-00-am-5-00-am
-DESCRIPTION:Wednesday-night after-hours at COBA: doors 2 AM\, running to 5 
- AM. Tiered tickets from $15 plus fees. — More: https://letsdoitdallas.co
- m/venue/coba/
-END:VEVENT
-BEGIN:VEVENT
 UID:voltage-6-year-anniversary-nye-afterparty-at-coba|coba-2800-canton-st-d
  allas|2-00-am-5-00-am-2027-01-01@letsdoitdallas.com
 DTSTAMP:20270101T080000Z
@@ -133,5 +119,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-30&e=ritual-squire-b2b-edub-ne
 DESCRIPTION:Friday-night after-hours at COBA: doors 2 AM\, running to 5 AM.
   Tiered tickets from $15 plus fees. — More: https://letsdoitdallas.com/v
  enue/coba/
+END:VEVENT
+BEGIN:VEVENT
+UID:voltage-at-coba|coba-2800-canton-st-dallas|2-00-am-5-00-am-2027-01-31@l
+ etsdoitdallas.com
+DTSTAMP:20270131T080000Z
+DTSTART:20270131T080000Z
+DTEND:20270131T110000Z
+SUMMARY:VOLTAGE at COBA
+LOCATION:COBA · Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=voltage-at-coba%7Ccoba-28
+ 00-canton-st-dallas%7C2-00-am-5-00-am
+DESCRIPTION:Saturday-night after-hours at COBA: doors 2 AM\, running to 5 A
+ M. Tiered tickets from $15 plus fees. — More: https://letsdoitdallas.com
+ /venue/coba/
 END:VEVENT
 END:VCALENDAR

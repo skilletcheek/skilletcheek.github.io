@@ -9,18 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:old-97-s|tulips-ftw-fort-worth|9-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T030000Z
-DTSTART:20270101T030000Z
-DTEND:20270101T060000Z
-SUMMARY:Old 97's
-LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=old-97-s%7Ctulips-ftw-for
- t-worth%7C9-00-pm
-DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
- m/venue/tulips-ftw/
-END:VEVENT
-BEGIN:VEVENT
 UID:electric-tongues|tulips-ftw-112-saint-louis-avenue-fort-worth-76104|8-0
  0-pm-2027-01-08@letsdoitdallas.com
 DTSTAMP:20270109T020000Z
@@ -34,17 +22,16 @@ DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
  -ftw/
 END:VEVENT
 BEGIN:VEVENT
-UID:nik-parr-the-selfless-lovers|tulips-ftw-112-saint-louis-avenue-fort-wor
- th-76104|7-30-pm-2027-01-15@letsdoitdallas.com
+UID:nik-parr|tulips-ftw-fort-worth|7-30-pm-2027-01-15@letsdoitdallas.com
 DTSTAMP:20270116T013000Z
 DTSTART:20270116T013000Z
 DTEND:20270116T043000Z
-SUMMARY:Nik Parr & The Selfless Lovers
+SUMMARY:Nik Parr
 LOCATION:Tulips FTW · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-15&e=nik-parr-the-selfless-lov
- ers%7Ctulips-ftw-112-saint-louis-avenue-fort-worth-76104%7C7-30-pm
-DESCRIPTION:Event Details — More: https://letsdoitdallas.com/venue/tulips
- -ftw/
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=nik-parr%7Ctulips-ftw-for
+ t-worth%7C7-30-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/venue/tulips-ftw/
 END:VEVENT
 BEGIN:VEVENT
 UID:crimewave-a-goth-post-punk-darkwave-party|tulips-ftw-112-saint-louis-av

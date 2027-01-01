@@ -10,44 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2026-12-31@letsdoitdal
- las.com
-DTSTAMP:20270101T010000Z
-DTSTART:20270101T010000Z
-DTEND:20270101T040000Z
-SUMMARY:Jesse Peyton
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=jesse-peyton%7Cmic-drop-c
- omedy-plano-plano%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:mj-live-plano|legacy-hall-plano|8-00-pm-2026-12-31@letsdoitdallas.com
-DTSTAMP:20270101T020000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:MJ Live - Plano
-LOCATION:Legacy Hall · Plano
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=mj-live-plano%7Clegacy-ha
- ll-plano%7C8-00-pm
-DESCRIPTION:theater event via SeatGeek. — More: https://letsdoitdallas.co
- m/district/plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:jesse-peyton|mic-drop-comedy-plano-plano|10-00-pm-2026-12-31@letsdoitda
- llas.com
-DTSTAMP:20270101T040000Z
-DTSTART:20270101T040000Z
-DTEND:20270101T070000Z
-SUMMARY:Jesse Peyton
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2026-12-31&e=jesse-peyton%7Cmic-drop-c
- omedy-plano-plano%7C10-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /district/plano/
-END:VEVENT
-BEGIN:VEVENT
 UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2027-01-01@letsdoitdal
  las.com
 DTSTAMP:20270102T010000Z
@@ -214,5 +176,30 @@ URL:https://letsdoitdallas.com/?date=2027-01-13&e=don-mcmillan%7Cmic-drop-c
  omedy-plano-plano%7C7-00-pm
 DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
  /district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:pop-punk-nite|legacy-hall-plano|7-15-pm-2027-01-15@letsdoitdallas.com
+DTSTAMP:20270116T011500Z
+DTSTART:20270116T011500Z
+DTEND:20270116T041500Z
+SUMMARY:Pop Punk Nite
+LOCATION:Legacy Hall · Plano
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=pop-punk-nite%7Clegacy-ha
+ ll-plano%7C7-15-pm
+DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
+ m/district/plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:masters-of-illusion-plano|mic-drop-comedy-plano-plano|7-30-pm-2027-01-1
+ 5@letsdoitdallas.com
+DTSTAMP:20270116T013000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T043000Z
+SUMMARY:Masters of Illusion - Plano
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-15&e=masters-of-illusion-plano
+ %7Cmic-drop-comedy-plano-plano%7C7-30-pm
+DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/plano/
 END:VEVENT
 END:VCALENDAR

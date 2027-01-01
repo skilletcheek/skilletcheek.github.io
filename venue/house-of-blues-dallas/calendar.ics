@@ -125,4 +125,17 @@ URL:https://letsdoitdallas.com/?date=2027-01-28&e=something-different-prese
 DESCRIPTION:Miscellaneous Theatre event via Ticketmaster. — More: https:/
  /letsdoitdallas.com/venue/house-of-blues-dallas/
 END:VEVENT
+BEGIN:VEVENT
+UID:back-in-black|house-of-blues-dallas-dallas|7-00-pm-2027-01-29@letsdoitd
+ allas.com
+DTSTAMP:20270130T010000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Back In Black
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-29&e=back-in-black%7Chouse-of-
+ blues-dallas-dallas%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/house-of-blues-dallas/
+END:VEVENT
 END:VCALENDAR
