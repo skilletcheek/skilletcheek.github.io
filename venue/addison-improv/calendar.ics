@@ -9,42 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ismo-live-|addison-improv-addison|5-00-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T230000Z
-DTSTART:20270101T230000Z
-DTEND:20270102T020000Z
-SUMMARY:Ismo: Live!
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
- ov-addison%7C5-00-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:ismo-live-|addison-improv-addison|7-30-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270102T013000Z
-DTSTART:20270102T013000Z
-DTEND:20270102T043000Z
-SUMMARY:Ismo: Live!
-LOCATION:Addison Improv
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo-live-%7Caddison-impr
- ov-addison%7C7-30-pm
-DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
- .com/venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:ismo|the-addison-improv-addison|9-45-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270102T034500Z
-DTSTART:20270102T034500Z
-DTEND:20270102T064500Z
-SUMMARY:Ismo
-LOCATION:The Addison Improv
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ismo%7Cthe-addison-improv
- -addison%7C9-45-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/addison-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|addison-improv-addison|2-00-pm-2027-01
  -02@letsdoitdallas.com
 DTSTAMP:20270102T200000Z
@@ -450,5 +414,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-30&e=family-magic-comedy-for-a
  ll-ages%7Caddison-improv-addison%7C2-00-pm
 DESCRIPTION:Magic & Illusion event via Ticketmaster. — More: https://lets
  doitdallas.com/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:rafinha-bastos|addison-improv-addison|7-00-pm-2027-01-30@letsdoitdallas
+ .com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Rafinha Bastos
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=rafinha-bastos%7Caddison-
+ improv-addison%7C7-00-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/addison-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:rafinha-bastos|addison-improv-addison|9-30-pm-2027-01-30@letsdoitdallas
+ .com
+DTSTAMP:20270131T033000Z
+DTSTART:20270131T033000Z
+DTEND:20270131T063000Z
+SUMMARY:Rafinha Bastos
+LOCATION:Addison Improv
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=rafinha-bastos%7Caddison-
+ improv-addison%7C9-30-pm
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/addison-improv/
 END:VEVENT
 END:VCALENDAR

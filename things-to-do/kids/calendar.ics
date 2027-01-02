@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dallas-zoo-lights-2026|dallas-zoo-dallas|see-details-2027-01-01@letsdoi
- tdallas.com
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Dallas Zoo Lights 2026
-LOCATION:Dallas Zoo
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=dallas-zoo-lights-2026%7C
- dallas-zoo-dallas%7Csee-details
-DESCRIPTION:Runs Nov 13 – Jan 3. Celebrate the magic of the holidays at t
- he Dallas Zoo — where it’s merry\, wild\, and bright! Wander through a
-  glowing wonderland filled with dazzling lights\, larger-than-life themed 
- areas\, and festive surprises around every corner. Experience the magic of
-  the — More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
 UID:dallas-zoo-lights-2026|dallas-zoo-dallas|see-details-2027-01-02@letsdoi
  tdallas.com
 DTSTAMP:20270102T000000Z
@@ -1123,6 +1107,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-09&e=tales-of-time-traveler-al
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
+UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
+ 27-01-09@letsdoitdallas.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T210000Z
+SUMMARY:Family Magic & Comedy for All Ages
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=family-magic-comedy-for-a
+ ll-ages%7Carlington-improv-arlington%7C12-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
 UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01-09@let
  sdoitdallas.com
 DTSTAMP:20270109T183000Z
@@ -1439,22 +1436,6 @@ LOCATION:101 E Hunt st · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-12&e=secret-lives-of-stars-all
  -ages-%7C101-e-hunt-st-mckinney%7C12-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
-END:VEVENT
-BEGIN:VEVENT
-UID:teen-open-dnd-mini-adventures-|grapevine|04-30-pm-2027-01-12@letsdoitda
- llas.com
-DTSTAMP:20270112T223000Z
-DTSTART:20270112T223000Z
-DTEND:20270113T013000Z
-SUMMARY:Teen OPEN DnD Mini Adventures!
-LOCATION:Grapevine
-URL:https://letsdoitdallas.com/?date=2027-01-12&e=teen-open-dnd-mini-advent
- ures-%7Cgrapevine%7C04-30-pm
-DESCRIPTION:Have you been wanting to play DnD somewhere and haven't been ab
- le to? Have you been wanting to play here at GPL and haven't been able to?
- ?? Well\, no need to worry about registration for the time being as we now
-  have completely open DnD sessions for you to attend! Come in to the l —
-  More: https://letsdoitdallas.com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:tween-time-rubber-band-race-cars-|12450-elam-rd-balch-springs|04-30-pm-
@@ -2107,6 +2088,94 @@ DESCRIPTION:concert event via SeatGeek. — More: https://letsdoitdallas.co
  m/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2027-01-16@l
+ etsdoitdallas.com
+DTSTAMP:20270116T163000Z
+DTSTART:20270116T163000Z
+DTEND:20270116T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:story-time-for-tots-18mo-3y-|104-s-wisteria-st-mansfield|10-30-am-2027-
+ 01-16@letsdoitdallas.com
+DTSTAMP:20270116T163000Z
+DTSTART:20270116T163000Z
+DTEND:20270116T193000Z
+SUMMARY:Story Time for Tots (18mo-3Y)
+LOCATION:104 S. Wisteria St. · Mansfield
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=story-time-for-tots-18mo-
+ 3y-%7C104-s-wisteria-st-mansfield%7C10-30-am
+DESCRIPTION:Come enjoy books\, songs\, finger-plays and rhymes. Story Time 
+ for Tots introduces toddlers and parents to developmentally appropriate li
+ terature and related activities. It introduces group listening skills and 
+ provides interaction with others. January 16\, 2027 10:30 AM - 11:00 AM 
+ — More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T170000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|11-00-am-2027-0
+ 1-16@letsdoitdallas.com
+DTSTAMP:20270116T170000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T200000Z
+SUMMARY:Tales of Time Traveler (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=tales-of-time-traveler-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01-16@let
+ sdoitdallas.com
+DTSTAMP:20270116T183000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T213000Z
+SUMMARY:Jupiter & Europa (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=jupiter-europa-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:cuentos-stories-bilingual-storytime|desoto|01-00-pm-2027-01-16@letsdoit
+ dallas.com
+DTSTAMP:20270116T190000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T220000Z
+SUMMARY:Cuentos & Stories - Bilingual Storytime
+LOCATION:DeSoto
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=cuentos-stories-bilingual
+ -storytime%7Cdesoto%7C01-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-with-a-grandmaster-all-ages-|6861-w-eldorado-parkway-mckinney|02-
+ 00-pm-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T200000Z
+DTSTART:20270116T200000Z
+DTEND:20270116T230000Z
+SUMMARY:Chess with a Grandmaster (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=chess-with-a-grandmaster-
+ all-ages-%7C6861-w-eldorado-parkway-mckinney%7C02-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|addison-improv-addison|2-00-pm-2027-01
  -16@letsdoitdallas.com
 DTSTAMP:20270116T200000Z
@@ -2118,6 +2187,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-16&e=family-magic-comedy-for-a
  ll-ages%7Caddison-improv-addison%7C2-00-pm
 DESCRIPTION:Magic & Illusion event via Ticketmaster. — More: https://lets
  doitdallas.com/things-to-do/kids/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
+ 27-01-23@letsdoitdallas.com
+DTSTAMP:20270123T180000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T210000Z
+SUMMARY:Family Magic & Comedy for All Ages
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=family-magic-comedy-for-a
+ ll-ages%7Carlington-improv-arlington%7C12-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:family-magic-comedy-for-all-ages|addison-improv-addison|2-00-pm-2027-01

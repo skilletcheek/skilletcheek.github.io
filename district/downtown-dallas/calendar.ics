@@ -11,35 +11,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
- 0-am-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T140000Z
-DTSTART:20270101T140000Z
-DTEND:20270101T170000Z
-SUMMARY:Tea Around Town® Dallas
-LOCATION:Tea Around Town · Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=tea-around-town-dallas%7C
- tea-around-town-646-main-street-dallas-75202%7C8-00-am
-DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
- as brings vibrant city views and a cozy afternoon tea experience aboard ou
- r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
- and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
- — More: https://letsdoitdallas.com/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:r-b-only-live-dallas-tx|house-of-blues-dallas-dallas|8-00-pm-2027-01-01
- @letsdoitdallas.com
-DTSTAMP:20270102T020000Z
-DTSTART:20270102T020000Z
-DTEND:20270102T050000Z
-SUMMARY:R&B ONLY LIVE - Dallas\, TX
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=r-b-only-live-dallas-tx%7
- Chouse-of-blues-dallas-dallas%7C8-00-pm
-DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
- m/district/downtown-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270102T140000Z
 DTSTART:20270102T140000Z
@@ -1200,6 +1171,32 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/downtown-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-j-ghent|house-of-blues-dallas-dallas|7-00-pm-2027-01-30@letsdoitdalla
+ s.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:A.J. Ghent
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=a-j-ghent%7Chouse-of-blue
+ s-dallas-dallas%7C7-00-pm
+DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:derrick-stroup-running-hot-tour|majestic-theatre-dallas-dallas|7-00-pm-
+ 2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Derrick Stroup: Running Hot Tour
+LOCATION:Majestic Theatre Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=derrick-stroup-running-ho
+ t-tour%7Cmajestic-theatre-dallas-dallas%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
  0-am-2027-01-31@letsdoitdallas.com
 DTSTAMP:20270131T140000Z
@@ -1226,5 +1223,21 @@ LOCATION:American Airlines Center · Dallas
 URL:https://letsdoitdallas.com/?date=2027-01-31&e=mavericks-vs-rockets%7Cam
  erican-airlines-center-2500-victory-ave-dallas-75219%7C7-30-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/downtown-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-around-town-dallas|tea-around-town-646-main-street-dallas-75202|8-0
+ 0-am-2027-02-01@letsdoitdallas.com
+DTSTAMP:20270201T140000Z
+DTSTART:20270201T140000Z
+DTEND:20270201T170000Z
+SUMMARY:Tea Around Town® Dallas
+LOCATION:Tea Around Town · Dallas
+URL:https://letsdoitdallas.com/?date=2027-02-01&e=tea-around-town-dallas%7C
+ tea-around-town-646-main-street-dallas-75202%7C8-00-am
+DESCRIPTION:Turn Dallas into your own mobile tea room! Tea Around Town Dall
+ as brings vibrant city views and a cozy afternoon tea experience aboard ou
+ r elegant double-decker bus. Sip teas\, enjoy freshly prepared pastries\, 
+ and take in landmarks like the Arts District\, Reunion Tower\, and the Da 
+ — More: https://letsdoitdallas.com/district/downtown-dallas/
 END:VEVENT
 END:VCALENDAR

@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chris-cagle-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-01@let
- sdoitdallas.com
-DTSTAMP:20270102T040000Z
-DTSTART:20270102T040000Z
-DTEND:20270102T070000Z
-SUMMARY:Chris Cagle (18 and Over)
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=chris-cagle-18-and-over-%
- 7Cbilly-bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/venue/billy-bob-s/
-END:VEVENT
-BEGIN:VEVENT
 UID:the-bellamy-brothers-ages-18-|billy-bob-s-fort-worth|10-00-pm-2027-01-0
  2@letsdoitdallas.com
 DTSTAMP:20270103T040000Z
@@ -149,5 +136,31 @@ URL:https://letsdoitdallas.com/?date=2027-01-29&e=everclear-ages-18-%7Cbill
  y-bob-s-fort-worth%7C10-00-pm
 DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:bill-murray-his-blood-brothers-18-and-over-|billy-bob-s-fort-worth|10-0
+ 0-pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T040000Z
+DTSTART:20270131T040000Z
+DTEND:20270131T070000Z
+SUMMARY:Bill Murray & His Blood Brothers (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=bill-murray-his-blood-bro
+ thers-18-and-over-%7Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Blues event via Ticketmaster. — More: https://letsdoitdallas.
+ com/venue/billy-bob-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-wendell|billy-bob-s-fort-worth|10-00-pm-2027-01-30@letsdoitdall
+ as.com
+DTSTAMP:20270131T040000Z
+DTSTART:20270131T040000Z
+DTEND:20270131T070000Z
+SUMMARY:Jackson Wendell
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=jackson-wendell%7Cbilly-b
+ ob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/venue/billy-bob-s/
 END:VEVENT
 END:VCALENDAR

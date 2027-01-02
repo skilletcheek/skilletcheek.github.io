@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:r-b-only-live-dallas-tx|house-of-blues-dallas-dallas|8-00-pm-2027-01-01
- @letsdoitdallas.com
-DTSTAMP:20270102T020000Z
-DTSTART:20270102T020000Z
-DTEND:20270102T050000Z
-SUMMARY:R&B ONLY LIVE - Dallas\, TX
-LOCATION:House of Blues Dallas
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=r-b-only-live-dallas-tx%7
- Chouse-of-blues-dallas-dallas%7C8-00-pm
-DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
- m/venue/house-of-blues-dallas/
-END:VEVENT
-BEGIN:VEVENT
 UID:intxs-with-mad-world|house-of-blues-dallas-dallas|7-00-pm-2027-01-02@le
  tsdoitdallas.com
 DTSTAMP:20270103T010000Z
@@ -137,5 +124,18 @@ URL:https://letsdoitdallas.com/?date=2027-01-29&e=back-in-black%7Chouse-of-
  blues-dallas-dallas%7C7-00-pm
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/house-of-blues-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-j-ghent|house-of-blues-dallas-dallas|7-00-pm-2027-01-30@letsdoitdalla
+ s.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:A.J. Ghent
+LOCATION:House of Blues Dallas
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=a-j-ghent%7Chouse-of-blue
+ s-dallas-dallas%7C7-00-pm
+DESCRIPTION:R&B event via Ticketmaster. — More: https://letsdoitdallas.co
+ m/venue/house-of-blues-dallas/
 END:VEVENT
 END:VCALENDAR

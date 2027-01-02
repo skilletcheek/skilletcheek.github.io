@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|7-30-pm-2027-01-01@le
- tsdoitdallas.com
-DTSTAMP:20270102T013000Z
-DTSTART:20270102T013000Z
-DTEND:20270102T043000Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C7-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|9-45-pm-2027-01-01@le
- tsdoitdallas.com
-DTSTAMP:20270102T034500Z
-DTSTART:20270102T034500Z
-DTEND:20270102T064500Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C9-45-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/arlington-improv/
-END:VEVENT
-BEGIN:VEVENT
 UID:ron-taylor|improv-comedy-club-arlington-arlington|7-00-pm-2027-01-02@le
  tsdoitdallas.com
 DTSTAMP:20270103T010000Z
@@ -111,6 +85,19 @@ SUMMARY:Funny Marco
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2027-01-08&e=funny-marco%7Carlington-i
  mprov-arlington%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
+ 27-01-09@letsdoitdallas.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T210000Z
+SUMMARY:Family Magic & Comedy for All Ages
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=family-magic-comedy-for-a
+ ll-ages%7Carlington-improv-arlington%7C12-00-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
@@ -234,6 +221,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT
 BEGIN:VEVENT
+UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
+ 27-01-23@letsdoitdallas.com
+DTSTAMP:20270123T180000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T210000Z
+SUMMARY:Family Magic & Comedy for All Ages
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=family-magic-comedy-for-a
+ ll-ages%7Carlington-improv-arlington%7C12-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
 UID:flip-phone-selena-and-jenni-rivera-drag-brunch-|arlington-improv-arling
  ton|2-00-pm-2027-01-24@letsdoitdallas.com
 DTSTAMP:20270124T200000Z
@@ -282,6 +282,32 @@ SUMMARY:Jay Pharoah
 LOCATION:Arlington Improv
 URL:https://letsdoitdallas.com/?date=2027-01-29&e=jay-pharoah%7Carlington-i
  mprov-arlington%7C9-45-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:jay-pharoah|arlington-improv-arlington|7-00-pm-2027-01-30@letsdoitdalla
+ s.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Jay Pharoah
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=jay-pharoah%7Carlington-i
+ mprov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/venue/arlington-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:jay-pharoah|arlington-improv-arlington|9-30-pm-2027-01-30@letsdoitdalla
+ s.com
+DTSTAMP:20270131T033000Z
+DTSTART:20270131T033000Z
+DTEND:20270131T063000Z
+SUMMARY:Jay Pharoah
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=jay-pharoah%7Carlington-i
+ mprov-arlington%7C9-30-pm
 DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/venue/arlington-improv/
 END:VEVENT

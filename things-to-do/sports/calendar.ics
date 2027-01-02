@@ -10,63 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:goodyear-cotton-bowl-classic-cfp-quarterfinal-3-notre-dame-vs-11-iowa|a
- t-t-stadium-arlington|11-00-am-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T170000Z
-DTSTART:20270101T170000Z
-DTEND:20270101T200000Z
-SUMMARY:Goodyear Cotton Bowl Classic - CFP Quarterfinal: #3 Notre Dame vs #
- 11 Iowa
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=goodyear-cotton-bowl-clas
- sic-cfp-quarterfinal-3-notre-dame-vs-11-iowa%7Cat-t-stadium-arlington%7C11
- -00-am
-DESCRIPTION:ncaa football event via SeatGeek. — More: https://letsdoitdal
- las.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-01@letsdoitda
- llas.com
-DTSTAMP:20270101T170000Z
-DTSTART:20270101T170000Z
-DTEND:20270101T200000Z
-SUMMARY:Stockyards Rodeo Rink
-LOCATION:Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-rodeo-rink%7Cf
- ort-worth%7C11-00-am-6-00-pm
-DESCRIPTION:Runs Nov 17 – Jan 3. Ice skating returns to the Fort Worth St
- ockyards at the covered Rodeo Rink\, open daily\, rain or shine\, from Nov
- ember 18 to January 3. Presented by Baylor Scott & White All Saints Medica
- l Center\, it offers 90-minute sessions under chandeliers\, plus a full ba
- r — More: https://letsdoitdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
- enter-allen|7-00-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T040000Z
-SUMMARY:Allen Americans vs Savannah Ghost Pirates
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=allen-americans-vs-savann
- ah-ghost-pirates%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
- 01-01@letsdoitdallas.com
-DTSTAMP:20270102T013000Z
-DTSTART:20270102T013000Z
-DTEND:20270102T043000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/things-to-do/sports/
-END:VEVENT
-BEGIN:VEVENT
 UID:stockyards-rodeo-rink|fort-worth|11-00-am-6-00-pm-2027-01-02@letsdoitda
  llas.com
 DTSTAMP:20270102T170000Z
@@ -1644,6 +1587,19 @@ DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
  tdallas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
+UID:fwssr-grounds-admission|fwssr-stock-show-grounds-fort-worth|see-details
+ -2027-01-30@letsdoitdallas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:FWSSR: Grounds Admission
+LOCATION:FWSSR Stock Show Grounds · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=fwssr-grounds-admission%7
+ Cfwssr-stock-show-grounds-fort-worth%7Csee-details
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
 UID:tcu-horned-frogs-mens-basketball-vs-colorado-buffaloes-mens-basketball|
  ed-and-rae-schollmaier-arena-fort-worth|see-details-2027-01-30@letsdoitdal
  las.com
@@ -1673,21 +1629,111 @@ DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
  com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-121-east-exchange-avenue
- -fort-worth-76164|1-30-pm-2027-01-31@letsdoitdallas.com
+UID:allen-americans-vs-tahoe-knight-monsters-mcdonald-s-night|credit-union-
+ of-texas-event-center-allen|7-00-pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Allen Americans vs Tahoe Knight Monsters - McDonald's Night
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=allen-americans-vs-tahoe-
+ knight-monsters-mcdonald-s-night%7Ccredit-union-of-texas-event-center-alle
+ n%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-vs-mexico-city-capitanes|fifth-third-arena-frisco|7-00-pm
+ -2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Texas Legends vs. Mexico City Capitanes
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=texas-legends-vs-mexico-c
+ ity-capitanes%7Cfifth-third-arena-frisco%7C7-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-6-round-1|ariat-arena-fort-worth|7-30
+ -pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T013000Z
+DTSTART:20270131T013000Z
+DTEND:20270131T043000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 6\, Round 1
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=fwssr-prorodeo-tournament
+ -bracket-6-round-1%7Cariat-arena-fort-worth%7C7-30-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-30@letsdoitdallas.com
+DTSTAMP:20270131T013000Z
+DTSTART:20270131T013000Z
+DTEND:20270131T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:north-texas-mean-green-men-s-basketball-vs-tulsa-golden-hurricane-mens-
+ basketball|unt-superpit-denton|see-details-2027-01-31@letsdoitdallas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:North Texas Mean Green Men's Basketball vs. Tulsa Golden Hurricane 
+ Mens Basketball
+LOCATION:UNT Superpit · Denton
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=north-texas-mean-green-me
+ n-s-basketball-vs-tulsa-golden-hurricane-mens-basketball%7Cunt-superpit-de
+ nton%7Csee-details
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-31@letsdoitdallas.com
 DTSTAMP:20270131T193000Z
 DTSTART:20270131T193000Z
 DTEND:20270131T223000Z
 SUMMARY:Stockyards Championship Rodeo
 LOCATION:Cowtown Coliseum · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-31&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C1-30-p
- m
-DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
- historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
- rodeo features timed events such as tie-down roping\, breakaway roping\, t
- eam roping and barrel racing. We also offer the excitement of rough stock 
- — More: https://letsdoitdallas.com/things-to-do/sports/
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwssr-prorodeo-tournament-bracket-6-round-2|ariat-arena-fort-worth|2-00
+ -pm-2027-01-31@letsdoitdallas.com
+DTSTAMP:20270131T200000Z
+DTSTART:20270131T200000Z
+DTEND:20270131T230000Z
+SUMMARY:FWSSR: PRORODEO Tournament - Bracket 6\, Round 2
+LOCATION:Ariat Arena · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=fwssr-prorodeo-tournament
+ -bracket-6-round-2%7Cariat-arena-fort-worth%7C2-00-pm
+DESCRIPTION:Rodeo event via Ticketmaster. — More: https://letsdoitdallas.
+ com/things-to-do/sports/
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legends-vs-mexico-city-capitanes|fifth-third-arena-frisco|3-00-pm
+ -2027-01-31@letsdoitdallas.com
+DTSTAMP:20270131T210000Z
+DTSTART:20270131T210000Z
+DTEND:20270201T000000Z
+SUMMARY:Texas Legends vs. Mexico City Capitanes
+LOCATION:Fifth Third Arena · Frisco
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=texas-legends-vs-mexico-c
+ ity-capitanes%7Cfifth-third-arena-frisco%7C3-00-pm
+DESCRIPTION:Basketball event via Ticketmaster. — More: https://letsdoitda
+ llas.com/things-to-do/sports/
 END:VEVENT
 BEGIN:VEVENT
 UID:mavericks-vs-rockets|american-airlines-center-2500-victory-ave-dallas-7

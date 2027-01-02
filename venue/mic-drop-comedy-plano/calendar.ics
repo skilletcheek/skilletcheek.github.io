@@ -9,32 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2027-01-01@letsdoitdal
- las.com
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T040000Z
-SUMMARY:Jesse Peyton
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=jesse-peyton%7Cmic-drop-c
- omedy-plano-plano%7C7-00-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/mic-drop-comedy-plano/
-END:VEVENT
-BEGIN:VEVENT
-UID:jesse-peyton|mic-drop-comedy-plano-plano|9-30-pm-2027-01-01@letsdoitdal
- las.com
-DTSTAMP:20270102T033000Z
-DTSTART:20270102T033000Z
-DTEND:20270102T063000Z
-SUMMARY:Jesse Peyton
-LOCATION:Mic Drop Comedy - Plano
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=jesse-peyton%7Cmic-drop-c
- omedy-plano-plano%7C9-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /venue/mic-drop-comedy-plano/
-END:VEVENT
-BEGIN:VEVENT
 UID:jesse-peyton|mic-drop-comedy-plano-plano|7-00-pm-2027-01-02@letsdoitdal
  las.com
 DTSTAMP:20270103T010000Z
@@ -135,6 +109,19 @@ SUMMARY:Masters of Illusion - Plano
 LOCATION:Mic Drop Comedy - Plano
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=masters-of-illusion-plano
  %7Cmic-drop-comedy-plano-plano%7C7-30-pm
+DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
+ las.com/venue/mic-drop-comedy-plano/
+END:VEVENT
+BEGIN:VEVENT
+UID:masters-of-illusion-plano|mic-drop-comedy-plano-plano|4-00-pm-2027-01-1
+ 6@letsdoitdallas.com
+DTSTAMP:20270116T220000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:Masters of Illusion - Plano
+LOCATION:Mic Drop Comedy - Plano
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=masters-of-illusion-plano
+ %7Cmic-drop-comedy-plano-plano%7C4-00-pm
 DESCRIPTION:entertainment event via SeatGeek. — More: https://letsdoitdal
  las.com/venue/mic-drop-comedy-plano/
 END:VEVENT

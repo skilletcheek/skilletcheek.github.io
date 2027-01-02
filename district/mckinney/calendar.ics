@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:-a-very-merry-circus-|mckinney|see-showtimes-2027-01-01@letsdoitdallas.
- com
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:"A Very Merry Circus"
-LOCATION:McKinney
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=-a-very-merry-circus-%7Cm
- ckinney%7Csee-showtimes
-DESCRIPTION:Runs Dec 10 – Jan 3. Experience a little European Christmas m
- agic at A Very Merry Circus by Lone Star Circus\, bringing an enchanting h
- oliday big-top experience to TUPPS Brewery in McKinney. Featuring breathta
- king aerial performances\, playful clowns\, comedy\, and festive surprises
- \, — More: https://letsdoitdallas.com/district/mckinney/
-END:VEVENT
-BEGIN:VEVENT
 UID:-a-very-merry-circus-|mckinney|see-showtimes-2027-01-02@letsdoitdallas.
  com
 DTSTAMP:20270102T000000Z
@@ -1161,6 +1145,102 @@ SUMMARY:After Hours
 LOCATION:Hall (Adults) · McKinney
 URL:https://letsdoitdallas.com/?date=2027-01-15&e=after-hours%7Chall-adults
  -mckinney%7C06-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:history-of-astronomy|101-e-hunt-st-mckinney|10-15-am-2027-01-16@letsdoi
+ tdallas.com
+DTSTAMP:20270116T161500Z
+DTSTART:20270116T161500Z
+DTEND:20270116T191500Z
+SUMMARY:History of Astronomy
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=history-of-astronomy%7C10
+ 1-e-hunt-st-mckinney%7C10-15-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-storytime-all-ages-|101-e-hunt-st-mckinney|10-30-am-2027-01-16@l
+ etsdoitdallas.com
+DTSTAMP:20270116T163000Z
+DTSTART:20270116T163000Z
+DTEND:20270116T193000Z
+SUMMARY:Family Storytime (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=family-storytime-all-ages
+ -%7C101-e-hunt-st-mckinney%7C10-30-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturday-chess-meetup-all-ages-|6861-w-eldorado-parkway-mckinney|11-00-
+ am-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T170000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T200000Z
+SUMMARY:Saturday Chess Meetup (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=saturday-chess-meetup-all
+ -ages-%7C6861-w-eldorado-parkway-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:tales-of-time-traveler-all-ages-|101-e-hunt-st-mckinney|11-00-am-2027-0
+ 1-16@letsdoitdallas.com
+DTSTAMP:20270116T170000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T200000Z
+SUMMARY:Tales of Time Traveler (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=tales-of-time-traveler-al
+ l-ages-%7C101-e-hunt-st-mckinney%7C11-00-am
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:jupiter-europa-all-ages-|101-e-hunt-st-mckinney|12-30-pm-2027-01-16@let
+ sdoitdallas.com
+DTSTAMP:20270116T183000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T213000Z
+SUMMARY:Jupiter & Europa (All Ages)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=jupiter-europa-all-ages-%
+ 7C101-e-hunt-st-mckinney%7C12-30-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-with-a-grandmaster-all-ages-|6861-w-eldorado-parkway-mckinney|02-
+ 00-pm-2027-01-16@letsdoitdallas.com
+DTSTAMP:20270116T200000Z
+DTSTART:20270116T200000Z
+DTEND:20270116T230000Z
+SUMMARY:Chess with a Grandmaster (All Ages)
+LOCATION:6861 W Eldorado Parkway · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=chess-with-a-grandmaster-
+ all-ages-%7C6861-w-eldorado-parkway-mckinney%7C02-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:holst-tour|101-e-hunt-st-mckinney|04-00-pm-2027-01-16@letsdoitdallas.co
+ m
+DTSTAMP:20270116T220000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:Holst Tour
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=holst-tour%7C101-e-hunt-s
+ t-mckinney%7C04-00-pm
+DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
+END:VEVENT
+BEGIN:VEVENT
+UID:psychedelic-mixtape-teens-adults-|101-e-hunt-st-mckinney|05-00-pm-2027-
+ 01-16@letsdoitdallas.com
+DTSTAMP:20270116T230000Z
+DTSTART:20270116T230000Z
+DTEND:20270117T020000Z
+SUMMARY:Psychedelic Mixtape (Teens & Adults)
+LOCATION:101 E Hunt st · McKinney
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=psychedelic-mixtape-teens
+ -adults-%7C101-e-hunt-st-mckinney%7C05-00-pm
 DESCRIPTION:More: https://letsdoitdallas.com/district/mckinney/
 END:VEVENT
 END:VCALENDAR

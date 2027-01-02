@@ -10,32 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
- 01-01@letsdoitdallas.com
-DTSTAMP:20270102T013000Z
-DTSTART:20270102T013000Z
-DTEND:20270102T043000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
-DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
- tdallas.com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
-UID:chris-cagle-18-and-over-|billy-bob-s-fort-worth|10-00-pm-2027-01-01@let
- sdoitdallas.com
-DTSTAMP:20270102T040000Z
-DTSTART:20270102T040000Z
-DTEND:20270102T070000Z
-SUMMARY:Chris Cagle (18 and Over)
-LOCATION:Billy Bob's · Fort Worth
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=chris-cagle-18-and-over-%
- 7Cbilly-bob-s-fort-worth%7C10-00-pm
-DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
- s.com/district/stockyards/
-END:VEVENT
-BEGIN:VEVENT
 UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
  01-02@letsdoitdallas.com
 DTSTAMP:20270102T193000Z
@@ -399,20 +373,55 @@ DESCRIPTION:Alternative event via Ticketmaster. — More: https://letsdoitd
  allas.com/district/stockyards/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockyards-championship-rodeo|cowtown-coliseum-121-east-exchange-avenue
- -fort-worth-76164|1-30-pm-2027-01-31@letsdoitdallas.com
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|7-30-pm-2027-
+ 01-30@letsdoitdallas.com
+DTSTAMP:20270131T013000Z
+DTSTART:20270131T013000Z
+DTEND:20270131T043000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=stockyards-championship-r
+ odeo%7Ccowtown-coliseum-fort-worth%7C7-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:bill-murray-his-blood-brothers-18-and-over-|billy-bob-s-fort-worth|10-0
+ 0-pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T040000Z
+DTSTART:20270131T040000Z
+DTEND:20270131T070000Z
+SUMMARY:Bill Murray & His Blood Brothers (18 and Over)
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=bill-murray-his-blood-bro
+ thers-18-and-over-%7Cbilly-bob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Blues event via Ticketmaster. — More: https://letsdoitdallas.
+ com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-wendell|billy-bob-s-fort-worth|10-00-pm-2027-01-30@letsdoitdall
+ as.com
+DTSTAMP:20270131T040000Z
+DTSTART:20270131T040000Z
+DTEND:20270131T070000Z
+SUMMARY:Jackson Wendell
+LOCATION:Billy Bob's · Fort Worth
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=jackson-wendell%7Cbilly-b
+ ob-s-fort-worth%7C10-00-pm
+DESCRIPTION:Country event via Ticketmaster. — More: https://letsdoitdalla
+ s.com/district/stockyards/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockyards-championship-rodeo|cowtown-coliseum-fort-worth|1-30-pm-2027-
+ 01-31@letsdoitdallas.com
 DTSTAMP:20270131T193000Z
 DTSTART:20270131T193000Z
 DTEND:20270131T223000Z
 SUMMARY:Stockyards Championship Rodeo
 LOCATION:Cowtown Coliseum · Fort Worth
 URL:https://letsdoitdallas.com/?date=2027-01-31&e=stockyards-championship-r
- odeo%7Ccowtown-coliseum-121-east-exchange-avenue-fort-worth-76164%7C1-30-p
- m
-DESCRIPTION:Event Details The Stockyards Championship Rodeo is held in the 
- historic Cowtown Coliseum\, home of the world’s first indoor rodeo. Our 
- rodeo features timed events such as tie-down roping\, breakaway roping\, t
- eam roping and barrel racing. We also offer the excitement of rough stock 
- — More: https://letsdoitdallas.com/district/stockyards/
+ odeo%7Ccowtown-coliseum-fort-worth%7C1-30-pm
+DESCRIPTION:Miscellaneous event via Ticketmaster. — More: https://letsdoi
+ tdallas.com/district/stockyards/
 END:VEVENT
 END:VCALENDAR

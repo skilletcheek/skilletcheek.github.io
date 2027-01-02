@@ -10,60 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:goodyear-cotton-bowl-classic-cfp-quarterfinal-3-notre-dame-vs-11-iowa|a
- t-t-stadium-arlington|11-00-am-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270101T170000Z
-DTSTART:20270101T170000Z
-DTEND:20270101T200000Z
-SUMMARY:Goodyear Cotton Bowl Classic - CFP Quarterfinal: #3 Notre Dame vs #
- 11 Iowa
-LOCATION:AT&T Stadium · Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=goodyear-cotton-bowl-clas
- sic-cfp-quarterfinal-3-notre-dame-vs-11-iowa%7Cat-t-stadium-arlington%7C11
- -00-am
-DESCRIPTION:ncaa football event via SeatGeek. — More: https://letsdoitdal
- las.com/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-01@let
- sdoitdallas.com
-DTSTAMP:20270101T230000Z
-DTSTART:20270101T230000Z
-DTEND:20270102T020000Z
-SUMMARY:Arcade Game Key
-LOCATION:Black Dog Retro Arcade · Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=arcade-game-key%7Cblack-d
- og-retro-arcade-arlington%7C5-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|7-30-pm-2027-01-01@le
- tsdoitdallas.com
-DTSTAMP:20270102T013000Z
-DTSTART:20270102T013000Z
-DTEND:20270102T043000Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C7-30-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /district/arlington/
-END:VEVENT
-BEGIN:VEVENT
-UID:ron-taylor|improv-comedy-club-arlington-arlington|9-45-pm-2027-01-01@le
- tsdoitdallas.com
-DTSTAMP:20270102T034500Z
-DTSTART:20270102T034500Z
-DTEND:20270102T064500Z
-SUMMARY:Ron Taylor
-LOCATION:Improv Comedy Club - Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=ron-taylor%7Cimprov-comed
- y-club-arlington-arlington%7C9-45-pm
-DESCRIPTION:comedy event via SeatGeek. — More: https://letsdoitdallas.com
- /district/arlington/
-END:VEVENT
-BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2027-01-02
  @letsdoitdallas.com
 DTSTAMP:20270102T160000Z
@@ -613,6 +559,19 @@ DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
  las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
+ 27-01-09@letsdoitdallas.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T210000Z
+SUMMARY:Family Magic & Comedy for All Ages
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-09&e=family-magic-comedy-for-a
+ ll-ages%7Carlington-improv-arlington%7C12-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2027-01-09@
  letsdoitdallas.com
 DTSTAMP:20270109T200000Z
@@ -1044,6 +1003,19 @@ DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
  .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|10-00-am-2027-01-16
+ @letsdoitdallas.com
+DTSTAMP:20270116T160000Z
+DTSTART:20270116T160000Z
+DTEND:20270116T190000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C10-00-am
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-16@le
  tsdoitdallas.com
 DTSTAMP:20270116T170000Z
@@ -1055,6 +1027,45 @@ URL:https://letsdoitdallas.com/?date=2027-01-16&e=arcade-game-key%7Cblack-d
  og-retro-arcade-arlington%7C11-00-am
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|12-00-pm-2027-01-16
+ @letsdoitdallas.com
+DTSTAMP:20270116T180000Z
+DTSTART:20270116T180000Z
+DTEND:20270116T210000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C12-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|2-00-pm-2027-01-16@
+ letsdoitdallas.com
+DTSTAMP:20270116T200000Z
+DTSTART:20270116T200000Z
+DTEND:20270116T230000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C2-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:at-t-stadium-vip-guided-tour|at-t-stadium-arlington|4-00-pm-2027-01-16@
+ letsdoitdallas.com
+DTSTAMP:20270116T220000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:AT&T Stadium VIP Guided Tour
+LOCATION:AT&T Stadium · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-16&e=at-t-stadium-vip-guided-t
+ our%7Cat-t-stadium-arlington%7C4-00-pm
+DESCRIPTION:stadium tours event via SeatGeek. — More: https://letsdoitdal
+ las.com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:haha-davis|arlington-improv-arlington|7-00-pm-2027-01-16@letsdoitdallas
@@ -1172,6 +1183,19 @@ URL:https://letsdoitdallas.com/?date=2027-01-23&e=arcade-game-key%7Cblack-d
  og-retro-arcade-arlington%7C11-00-am
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-magic-comedy-for-all-ages|arlington-improv-arlington|12-00-pm-20
+ 27-01-23@letsdoitdallas.com
+DTSTAMP:20270123T180000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T210000Z
+SUMMARY:Family Magic & Comedy for All Ages
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-23&e=family-magic-comedy-for-a
+ ll-ages%7Carlington-improv-arlington%7C12-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
 END:VEVENT
 BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-24@le
@@ -1305,6 +1329,45 @@ DTEND:20270130T200000Z
 SUMMARY:Arcade Game Key
 LOCATION:Black Dog Retro Arcade · Arlington
 URL:https://letsdoitdallas.com/?date=2027-01-30&e=arcade-game-key%7Cblack-d
+ og-retro-arcade-arlington%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:jay-pharoah|arlington-improv-arlington|7-00-pm-2027-01-30@letsdoitdalla
+ s.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Jay Pharoah
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=jay-pharoah%7Carlington-i
+ mprov-arlington%7C7-00-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:jay-pharoah|arlington-improv-arlington|9-30-pm-2027-01-30@letsdoitdalla
+ s.com
+DTSTAMP:20270131T033000Z
+DTSTART:20270131T033000Z
+DTEND:20270131T063000Z
+SUMMARY:Jay Pharoah
+LOCATION:Arlington Improv
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=jay-pharoah%7Carlington-i
+ mprov-arlington%7C9-30-pm
+DESCRIPTION:Comedy event via Ticketmaster. — More: https://letsdoitdallas
+ .com/district/arlington/
+END:VEVENT
+BEGIN:VEVENT
+UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-31@le
+ tsdoitdallas.com
+DTSTAMP:20270131T170000Z
+DTSTART:20270131T170000Z
+DTEND:20270131T200000Z
+SUMMARY:Arcade Game Key
+LOCATION:Black Dog Retro Arcade · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=arcade-game-key%7Cblack-d
  og-retro-arcade-arlington%7C11-00-am
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/district/arlington/

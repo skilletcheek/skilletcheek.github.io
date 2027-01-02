@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
- enter-allen|7-00-pm-2027-01-01@letsdoitdallas.com
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T040000Z
-SUMMARY:Allen Americans vs Savannah Ghost Pirates
-LOCATION:Credit Union of Texas Event Center · Allen
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=allen-americans-vs-savann
- ah-ghost-pirates%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
-DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
- .com/city/allen/
-END:VEVENT
-BEGIN:VEVENT
-UID:allen-americans-vs-savannah-ghost-pirates|credit-union-of-texas-event-c
  enter-allen|7-00-pm-2027-01-02@letsdoitdallas.com
 DTSTAMP:20270103T010000Z
 DTSTART:20270103T010000Z
@@ -124,6 +111,20 @@ SUMMARY:Allen Americans vs Tahoe Knight Monsters
 LOCATION:Credit Union of Texas Event Center · Allen
 URL:https://letsdoitdallas.com/?date=2027-01-29&e=allen-americans-vs-tahoe-
  knight-monsters%7Ccredit-union-of-texas-event-center-allen%7C7-00-pm
+DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
+ .com/city/allen/
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-americans-vs-tahoe-knight-monsters-mcdonald-s-night|credit-union-
+ of-texas-event-center-allen|7-00-pm-2027-01-30@letsdoitdallas.com
+DTSTAMP:20270131T010000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Allen Americans vs Tahoe Knight Monsters - McDonald's Night
+LOCATION:Credit Union of Texas Event Center · Allen
+URL:https://letsdoitdallas.com/?date=2027-01-30&e=allen-americans-vs-tahoe-
+ knight-monsters-mcdonald-s-night%7Ccredit-union-of-texas-event-center-alle
+ n%7C7-00-pm
 DESCRIPTION:Hockey event via Ticketmaster. — More: https://letsdoitdallas
  .com/city/allen/
 END:VEVENT

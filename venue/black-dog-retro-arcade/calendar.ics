@@ -9,19 +9,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:arcade-game-key|black-dog-retro-arcade-arlington|5-00-pm-2027-01-01@let
- sdoitdallas.com
-DTSTAMP:20270101T230000Z
-DTSTART:20270101T230000Z
-DTEND:20270102T020000Z
-SUMMARY:Arcade Game Key
-LOCATION:Black Dog Retro Arcade · Arlington
-URL:https://letsdoitdallas.com/?date=2027-01-01&e=arcade-game-key%7Cblack-d
- og-retro-arcade-arlington%7C5-00-pm
-DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
- om/venue/black-dog-retro-arcade/
-END:VEVENT
-BEGIN:VEVENT
 UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-02@le
  tsdoitdallas.com
 DTSTAMP:20270102T170000Z
@@ -290,6 +277,19 @@ DTEND:20270130T200000Z
 SUMMARY:Arcade Game Key
 LOCATION:Black Dog Retro Arcade · Arlington
 URL:https://letsdoitdallas.com/?date=2027-01-30&e=arcade-game-key%7Cblack-d
+ og-retro-arcade-arlington%7C11-00-am
+DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
+ om/venue/black-dog-retro-arcade/
+END:VEVENT
+BEGIN:VEVENT
+UID:arcade-game-key|black-dog-retro-arcade-arlington|11-00-am-2027-01-31@le
+ tsdoitdallas.com
+DTSTAMP:20270131T170000Z
+DTSTART:20270131T170000Z
+DTEND:20270131T200000Z
+SUMMARY:Arcade Game Key
+LOCATION:Black Dog Retro Arcade · Arlington
+URL:https://letsdoitdallas.com/?date=2027-01-31&e=arcade-game-key%7Cblack-d
  og-retro-arcade-arlington%7C11-00-am
 DESCRIPTION:Live event via Ticketmaster. — More: https://letsdoitdallas.c
  om/venue/black-dog-retro-arcade/
